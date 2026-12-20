@@ -1,0 +1,119 @@
+{
+  "id": "paint-with-my-paws",
+  "not_before": "2026-12-12",
+  "title": "Paint With My Paws",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Creative play with finger paint: tapping spots, drawing wavy lines, making a whole paw print, then washing paws and giving the picture away",
+  "tags": [
+    "finger painting song for kids",
+    "art song for toddlers",
+    "painting song for kids",
+    "creative song for preschool",
+    "colors song for kids"
+  ],
+  "music_style": [
+    "happy, bouncy and playful, a swingy little art-time groove with bright plucky accents",
+    "ukulele, pizzicato strings, marimba and soft shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Big white paper, spread out wide,",
+        "Three paint pots, I peek inside,",
+        "Dip a finger, tap it light,",
+        "Yellow polka dots in sight!"
+      ],
+      "scene": "In a bright sunny craft corner with a low wooden table covered in a big sheet of white paper and little round pots of yellow, blue and pink finger paint with no labels, the bear wears a small cream painting smock and dips one fingertip into the yellow paint, then taps little round yellow spots onto the white paper, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Paint with my paws, dip and press,",
+        "Paper, paint, a happy mess!",
+        "Pink paw, blue paw, swish and smear,",
+        "My own picture, painted here!"
+      ],
+      "scene": "In a bright sunny craft corner with a low wooden table covered in a big sheet of white paper and little round pots of yellow, blue and pink finger paint with no labels, the bear wears a small cream painting smock and smiles with a pink paw and a blue paw held up, the paper is full of colorful spots and smudges, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Draw a line from here to there,",
+        "Curly lines go everywhere,",
+        "Blue and wavy, swoosh and curl,",
+        "Up and over, watch them whirl!"
+      ],
+      "scene": "In a bright sunny craft corner with a low wooden table covered in a big sheet of white paper and little round pots of yellow, blue and pink finger paint with no labels, the bear wears a small cream painting smock and pulls one blue finger across the paper, making long wavy curly lines that swirl up and over, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Paint with my paws, dip and press,",
+        "Paper, paint, a happy mess!",
+        "Pink paw, blue paw, swish and smear,",
+        "My own picture, painted here!"
+      ],
+      "scene": "In a bright sunny craft corner with a low wooden table covered in a big sheet of white paper and little round pots of yellow, blue and pink finger paint with no labels, the bear wears a small cream painting smock and dabs and presses his paws on the paper, blue wavy lines and yellow spots shine side by side, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Open paw, my fingers spread,",
+        "Dip it in the pink instead,",
+        "Press it down, then pull it back,",
+        "Pink paw prints, a happy track!"
+      ],
+      "scene": "In a bright sunny craft corner with a low wooden table covered in a big sheet of white paper and little round pots of yellow, blue and pink finger paint with no labels, the bear wears a small cream painting smock and spreads his paw wide, dips it into the pink paint and presses a whole paw print onto the paper, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Paint with my paws, dip and press,",
+        "Paper, paint, a happy mess!",
+        "Pink paw, blue paw, swish and smear,",
+        "My own picture, painted here!"
+      ],
+      "scene": "In a bright sunny craft corner with a low wooden table covered in a big sheet of white paper and little round pots of yellow, blue and pink finger paint with no labels, the bear wears a small cream painting smock and lifts his paw to show a row of little pink paw prints dancing across the paper, he laughs happily, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "All done painting, to the sink,",
+        "Soap and water, blue and pink,",
+        "Swirling colors rinse away,",
+        "\"Mama, this is yours today!\""
+      ],
+      "scene": "In the bright sunny bathroom, the bear wears a small cream painting smock and washes his colorful paws with soap bubbles at a low sink while standing on a sturdy little step stool, pink and blue water swirls away, Mama Bear in her soft peach apron with tiny white flowers stands right beside him holding the finished painting, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Paint with my paws, dip and press,",
+        "Paper, paint, a happy mess!",
+        "Pink paw, blue paw, swish and smear,",
+        "My own picture, painted here!"
+      ],
+      "scene": "In the bright sunny craft corner, the bear with clean paws hands his colorful painting with yellow spots, blue wavy lines and pink paw prints to Mama Bear in her soft peach apron with tiny white flowers, she holds it up with a big warm smile, the picture has no letters or words, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

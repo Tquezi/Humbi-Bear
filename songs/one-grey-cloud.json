@@ -1,0 +1,119 @@
+{
+  "id": "one-grey-cloud",
+  "not_before": "2026-12-03",
+  "title": "One Grey Cloud",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Sadness is allowed: notice the sad feeling, let the tears come, get comfort from a grown-up, and feel how it slowly gets better again",
+  "tags": [
+    "sad feelings song for kids",
+    "emotions song for toddlers",
+    "feelings song for kids",
+    "crying song for kids",
+    "social emotional learning song for preschool"
+  ],
+  "music_style": [
+    "warm, tender and hopeful at a gentle medium tempo, getting brighter in the last verse",
+    "acoustic guitar, soft piano, cello and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my picture, sun and sky,",
+        "Two big kites that fly up high,",
+        "Then I pulled it, rrrip! It tore,",
+        "Half of it fell on the floor."
+      ],
+      "scene": "in a bright cozy playroom with a low wooden table and a round pastel cup of chunky crayons with no labels, the bear sits at the table and proudly holds up his crayon drawing of a big yellow sun and two colorful kites, smiling wide, no letters or words on the paper, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Let the tears come, cry out loud,",
+        "Rain can fall from one grey cloud,",
+        "Mama's arms are warm and near,",
+        "Hugs can help to dry a tear."
+      ],
+      "scene": "The bear sits at the low wooden table in the bright cozy playroom, looking down with a soft sad face at his drawing that is torn into two halves, no letters or words on the paper, Mama Bear in her soft peach apron with tiny white flowers sits close beside him with a kind gentle face, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Wobbly lip and eyes all wet,",
+        "Tears run down, I'm so upset,",
+        "Sad feels heavy, sad feels grey,",
+        "Tears can help it float away."
+      ],
+      "scene": "The bear sits on the floor of the cozy playroom holding one half of his torn drawing, his lip wobbles and a few small tears roll down his rosy cheeks, the other half of the drawing lies on the floor beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Let the tears come, cry out loud,",
+        "Rain can fall from one grey cloud,",
+        "Mama's arms are warm and near,",
+        "Hugs can help to dry a tear."
+      ],
+      "scene": "The bear sits on the playroom floor and cries softly, Mama Bear in her soft peach apron with tiny white flowers sits down next to him and puts an arm around him, warm gentle light from the window, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Mama kneels down by my side,",
+        "Holds me while the teardrops slide,",
+        "Gives a tissue, soft and white,",
+        "Wipe my nose, she holds me tight."
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers kneels on the playroom floor next to the bear and holds him gently in her arms, she hands him a soft white tissue, the bear wipes his nose, the two halves of the drawing lie nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Let the tears come, cry out loud,",
+        "Rain can fall from one grey cloud,",
+        "Mama's arms are warm and near,",
+        "Hugs can help to dry a tear."
+      ],
+      "scene": "The bear rests his head against Mama Bear in her soft peach apron with tiny white flowers as she hugs him warmly on the playroom floor, his tears are slowing down, a soft tissue in his paw, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Tears all done, my cheeks get dry,",
+        "One big breath, a little sigh,",
+        "Tape the pieces, put them back,",
+        "Sunny picture with a crack!"
+      ],
+      "scene": "The bear and Mama Bear in her soft peach apron with tiny white flowers sit together at the low wooden table and stick the two halves of the drawing together with a strip of clear tape, the sun picture has a small line across it, the bear smiles again, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Let the tears come, cry out loud,",
+        "Rain can fall from one grey cloud,",
+        "Mama's arms are warm and near,",
+        "Hugs can help to dry a tear."
+      ],
+      "scene": "The bear holds up the taped drawing of the yellow sun and kites with a big smile, Mama Bear in her soft peach apron with tiny white flowers hugs him from the side, bright warm sunlight fills the cozy playroom, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

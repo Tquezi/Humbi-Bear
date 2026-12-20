@@ -1,0 +1,16 @@
+# Zugangsdaten - niemals auf GitHub hochladen
+credentials/
+.env
+*.env
+
+# Von der Pipeline erzeugte Dateien (Audio, Bilder, Videos, Thumbnails)
+assets/output/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Schrift wird im Workflow geladen
+assets/fonts/*.ttf

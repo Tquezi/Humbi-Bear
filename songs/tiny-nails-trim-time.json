@@ -1,0 +1,119 @@
+{
+  "id": "tiny-nails-trim-time",
+  "not_before": "2026-11-30",
+  "title": "Tiny Nails, Trim Time",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Nail care without fear: sit still with a grown-up, only the grown-up trims, name the fingers, toes come next, file them smooth and show off tidy paws",
+  "tags": [
+    "nail cutting song for toddlers",
+    "nail trimming song for kids",
+    "hygiene song for kids",
+    "fingers song for preschool",
+    "self care song for kids"
+  ],
+  "music_style": [
+    "gentle, warm and cheerful, medium tempo with a little sparkle on every trim",
+    "soprano recorder, chimes, soft harp and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Papa pats the cozy chair,",
+        "I climb up and settle there,",
+        "Papa holds the clippers right,",
+        "Underneath the lamp's warm light."
+      ],
+      "scene": "In a bright cozy living room, Papa Bear in his cozy sky-blue knitted sweater sits in a big soft armchair beside a warm lamp and pats the seat, the bear climbs up to sit close beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny nails, it's time to trim,",
+        "Sit up close, I count with him,",
+        "Papa trims them short and neat,",
+        "Tidy paws from hands to feet!"
+      ],
+      "scene": "The bear sits calmly next to Papa Bear in his cozy sky-blue knitted sweater in the big soft armchair, his paw resting in Papa's big paw, Papa holds small rounded baby nail clippers, the bear is relaxed and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Thumb goes first, the chubby one,",
+        "Pointer next, and that one's done,",
+        "Middle, ring, and pinky last,",
+        "Still, still paw, it's done so fast!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater gently trims the tip of the bear's thumb nail with small rounded baby nail clippers, only Papa holds the clippers, the bear watches calmly and points to his next finger, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny nails, it's time to trim,",
+        "Sit up close, I count with him,",
+        "Papa trims them short and neat,",
+        "Tidy paws from hands to feet!"
+      ],
+      "scene": "The bear rests his round little paw still on Papa's knee and nods along with a happy face, Papa Bear in his cozy sky-blue knitted sweater trims carefully under the warm lamp light, both shown from a little distance so their calm faces are clear, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now my feet, my toes in line,",
+        "Papa trims each one just fine,",
+        "If it tickles, I just smile,",
+        "Hold so still a little while."
+      ],
+      "scene": "The bear sits in the armchair with one foot resting on a soft cushion on Papa's knee, Papa Bear in his cozy sky-blue knitted sweater trims a toenail with the small rounded baby clippers, the bear smiles because it tickles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny nails, it's time to trim,",
+        "Sit up close, I count with him,",
+        "Papa trims them short and neat,",
+        "Tidy paws from hands to feet!"
+      ],
+      "scene": "The bear laughs and holds very still while Papa Bear in his cozy sky-blue knitted sweater finishes the last toe, a small soft towel on Papa's lap catches the tiny nail bits, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Papa files them, swish, swish, swish,",
+        "Smooth and round, just like I wish!",
+        "Hold them up and show them all,",
+        "Tidy nails on paws so small!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater gently smooths the bear's nails with a soft nail file, the clippers are already put away in a small closed box on a high shelf, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny nails, it's time to trim,",
+        "Sit up close, I count with him,",
+        "Papa trims them short and neat,",
+        "Tidy paws from hands to feet!"
+      ],
+      "scene": "The bear stands on the rug and waves both paws high in the air to show his tidy nails, Papa Bear in his cozy sky-blue knitted sweater smiles and claps in the armchair, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

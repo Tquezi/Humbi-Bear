@@ -1,0 +1,119 @@
+{
+  "id": "roll-like-a-ball",
+  "not_before": "2026-12-15",
+  "title": "Roll Like a Ball, Stand Like a Block",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "3D shapes with movement: a sphere rolls, a cube stands still and stacks, a cylinder can roll and stand",
+  "tags": [
+    "3d shapes song for kids",
+    "shapes song for kids",
+    "movement song for toddlers",
+    "sphere cube cylinder song",
+    "learning song for preschool"
+  ],
+  "music_style": [
+    "playful, bouncy and upbeat, with a soft rolling swoosh and a gentle wooden knock",
+    "xylophone, ukulele, plucked bass, wood block and light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a sphere, so smooth and red,",
+        "Round just like my furry head!",
+        "Give a push, it rolls away,",
+        "Tuck in small and roll that way!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, the bear gives a big soft red sphere ball a gentle push and it rolls across the thick soft play mat, Finn the Fox with orange fur and a mint-green scarf and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat watch with curious smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll like a ball, roll, roll, roll,",
+        "Stand like a block, stiff as a pole,",
+        "Some shapes roll and some shapes stay,",
+        "Roll or stand? Come on, let's play!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, the bear curls up and rolls gently sideways across the thick soft play mat like a ball while Finn the Fox with orange fur and a mint-green scarf and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat stand still and stiff like blocks and laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a cube with sides all flat,",
+        "Give a push, it stays like that,",
+        "Stand up stiff, stand tall and straight,",
+        "Like a block, we stand and wait!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, the bear pushes a big soft blue foam cube that stays still on the thick soft play mat, Finn the Fox with orange fur and a mint-green scarf and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat stand up stiff and straight like blocks beside it, grinning, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll like a ball, roll, roll, roll,",
+        "Stand like a block, stiff as a pole,",
+        "Some shapes roll and some shapes stay,",
+        "Roll or stand? Come on, let's play!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, the bear, Finn the Fox with orange fur and a mint-green scarf and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat stand stiff and straight in a row like three blocks on the thick soft play mat, arms pressed to their sides, all grinning, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Cubes have flat sides, so they stack,",
+        "Finn adds one, then steps right back,",
+        "Dot adds one, it does not fall,",
+        "Stand up stiff, a tower tall!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, Finn the Fox with orange fur and a mint-green scarf places a soft blue foam cube on top of another one, Dot the Duck, a cheerful little yellow duck in a small sky-blue hat adds a third soft foam cube to the little tower, the bear stands stiff and tall beside the tower with a proud smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll like a ball, roll, roll, roll,",
+        "Stand like a block, stiff as a pole,",
+        "Some shapes roll and some shapes stay,",
+        "Roll or stand? Come on, let's play!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, Finn the Fox with orange fur and a mint-green scarf and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat roll gently across the thick soft play mat like balls while the bear stands stiff and tall next to a small tower of three soft blue foam cubes, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Cylinder, so round and long,",
+        "Lay it down, it rolls along,",
+        "Stand it up, flat side on top,",
+        "Rolls and stands, now roll, now stop!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, the bear holds a big soft yellow foam cylinder, one soft yellow cylinder lies on its side and rolls across the thick soft play mat and another stands upright, Finn the Fox with orange fur and a mint-green scarf and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat point at them happily, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll like a ball, roll, roll, roll,",
+        "Stand like a block, stiff as a pole,",
+        "Some shapes roll and some shapes stay,",
+        "Roll or stand? Come on, let's play!"
+      ],
+      "scene": "in a bright cozy playroom with a thick soft mint-green play mat and cream walls, the bear, Finn the Fox with orange fur and a mint-green scarf and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat take turns, one rolls gently across the thick soft play mat while the others stand stiff like blocks, a soft red sphere, a soft blue cube and a soft yellow cylinder lie on the mat, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

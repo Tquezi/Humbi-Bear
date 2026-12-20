@@ -1,0 +1,355 @@
+{
+  "id": "ep038",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 38,
+  "title": "Doctor Badger's Lantern",
+  "theme_de": "Erwachsene um Hilfe bitten",
+  "summary_de": "Das Licht gehört Doctor Badger, einem freundlichen Dachs mit Laterne. Little Bear erinnert sich an Mamas Regel und bittet ihn um Hilfe. Doctor Badger bringt alle sicher heim und hat Milos Familie am Nachmittag gesehen: im alten Baumstumpf am Waldrand, ganz nah. Er gibt Milo einen Tipp: Wenn man sich verirrt, stehen bleiben und laut rufen. Zu Hause warten Mama und Papa Bear.",
+  "summary": "A friendly badger with a lantern comes through the trees! Doctor Badger helps the friends get home safely, and he has some very good news for Milo.",
+  "lesson": "When we're lost or need help, we can ask a grown-up we trust.",
+  "cast": [
+    "Doctor Badger",
+    "Little Bear",
+    "Finn the Fox",
+    "Milo the Mouse",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "asking for help",
+    "safety",
+    "lantern",
+    "doctor badger"
+  ],
+  "music_mood": "evening",
+  "thumbnail_image": "Doctor Badger, a friendly grown-up badger with a striped face and a brown knitted vest, holds up a warm glowing lantern in the snowy night, while Little Bear and Finn the fox cub walk close beside him. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "doctor_badger",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Doctor Badger's Lantern."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A friendly grown-up badger with a glowing lantern steps out from between the snowy trees and smiles.",
+      "characters": [
+        "doctor_badger"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Milo showed Little Bear how the moon and the stars light up the night. Then a little light came through the trees."
+        },
+        {
+          "speaker": "doctor_badger",
+          "text": "Hello there, little ones. It's very late to be out in the snow."
+        },
+        {
+          "speaker": "narrator",
+          "text": "He has a striped face, a cozy brown vest, and very kind eyes."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks up at the badger shyly; Finn stands close.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "doctor_badger"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hello. Who are you?"
+        },
+        {
+          "speaker": "doctor_badger",
+          "text": "I'm Doctor Badger. I take care of anyone in the valley who is hurt or sick. And sometimes, I help lost travellers get home."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn whisper to each other.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Should we ask him for help?",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Mama says when you're lost, find a grown-up you can trust and ask for help.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear steps forward and speaks to Doctor Badger.",
+      "characters": [
+        "little_bear",
+        "doctor_badger"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Doctor Badger, we're far from home, and it's dark. Can you help us?"
+        },
+        {
+          "speaker": "doctor_badger",
+          "text": "Of course. That's what I'm here for. Stay close to my lantern."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger walks ahead with his glowing lantern; the friends walk close behind him through the snowy night.",
+      "characters": [
+        "doctor_badger",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Doctor Badger holds up his lantern, and everyone walks close behind him. Crunch, crunch."
+        },
+        {
+          "speaker": "dot",
+          "text": "It's so much cozier with a lantern!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And look how the snow sparkles in the light!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Like little stars on the ground.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger bends down to look at Milo, who sits on Finn's head.",
+      "characters": [
+        "doctor_badger",
+        "milo",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "doctor_badger",
+          "text": "And who is this very small traveller?"
+        },
+        {
+          "speaker": "milo",
+          "text": "I'm Milo. I'm looking for my family. Mama, Papa, and three little sisters."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger stops and thinks, his lantern raised.",
+      "characters": [
+        "doctor_badger",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "doctor_badger",
+          "text": "Three little sisters? And a mama with a tiny silver bell?"
+        },
+        {
+          "speaker": "milo",
+          "text": "Yes! Yes! That's them!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo holds his breath. His tiny heart goes thump, thump, thump."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger smiles warmly at Milo.",
+      "characters": [
+        "doctor_badger",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "doctor_badger",
+          "text": "I saw them this very afternoon! They've moved into the old tree stump at the edge of the woods. Right near Honey Hollow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo jumps for joy on top of Finn's head.",
+      "characters": [
+        "milo",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "So close? They're so close!"
+        },
+        {
+          "speaker": "finn",
+          "text": "The old tree stump? That's right next to my burrow!"
+        },
+        {
+          "speaker": "milo",
+          "text": "They must have left the mill and walked all the way to Honey Hollow!"
+        },
+        {
+          "speaker": "doctor_badger",
+          "text": "Sometimes, what we're looking for is closer than we think."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger kneels down and speaks seriously and kindly to Milo.",
+      "characters": [
+        "doctor_badger",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "doctor_badger",
+          "text": "And Milo, remember this. If you're ever lost again, stay where you are and call out loud. Someone will hear you."
+        },
+        {
+          "speaker": "milo",
+          "text": "Stay where I am, and call out loud. I'll remember!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the round hut, Mama Bear and Papa Bear wait at the open door with a lantern, looking relieved.",
+      "characters": [
+        "mama_bear",
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "There you are! We were so worried!"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Thank you, Doctor Badger. Thank you so much."
+        },
+        {
+          "speaker": "doctor_badger",
+          "text": "Goodnight, Bear family. Goodnight, little travellers."
+        },
+        {
+          "speaker": "narrator",
+          "text": "And Doctor Badger walks back into the night with his lantern."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear hugs Mama Bear at the door.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "We're sorry we're late. We stayed in the mill too long."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Next time, keep an eye on the sun. But I'm so glad you're safe."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear talks proudly to Papa Bear by the fire.",
+      "characters": [
+        "little_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Papa, it got really dark. But I wasn't so scared. Milo showed me the moon and the stars."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "I'm proud of you, Little Bear."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo lies in his little basket bed, too excited to sleep; Little Bear smiles at him.",
+      "characters": [
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Tomorrow, I'll see my family!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tomorrow, first thing! Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: an old tree stump at the snowy edge of the woods with a tiny round window glowing warmly. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And at the edge of the woods, in an old tree stump, a tiny light is glowing. Is Milo's family really there? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

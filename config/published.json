@@ -1,0 +1,2703 @@
+{
+  "published": [
+    {
+      "id": "sharing-is-caring",
+      "title": "Sharing Is Caring",
+      "video_id": "m05aGsBteZ0",
+      "date": "2026-10-02T23:10:42+00:00"
+    },
+    {
+      "id": "puddle-jump",
+      "title": "Puddle Jump",
+      "video_id": "kv1mYhuhPQI",
+      "date": "2026-10-03T06:37:21+00:00"
+    },
+    {
+      "id": "under-the-sea-friends",
+      "title": "Under the Sea with Little Bear",
+      "video_id": "rhHxbH1DJtU",
+      "date": "2026-10-03T12:55:30+00:00"
+    },
+    {
+      "id": "rainbow-colors-song",
+      "title": "The Rainbow Colors Song",
+      "video_id": "CaBUisqEyAY",
+      "date": "2026-10-03T16:15:45+00:00"
+    },
+    {
+      "id": "on-the-farm-with-little-bear",
+      "title": "On the Farm with Little Bear",
+      "video_id": "R1cEjN9t5Lg",
+      "date": "2026-10-03T22:27:30+00:00"
+    },
+    {
+      "id": "move-your-body",
+      "title": "Move Your Body",
+      "video_id": "0_09A1hDCew",
+      "date": "2026-10-04T13:53:39+00:00",
+      "short_video_id": "6-tnKU4TQbo"
+    },
+    {
+      "id": "bubble-bath-time",
+      "title": "Bubble Bath Time",
+      "video_id": "UAdUgzGoRIM",
+      "date": "2026-10-04T13:59:14+00:00",
+      "short_video_id": "0gZHqiGFZqg"
+    },
+    {
+      "id": "i-love-my-family",
+      "title": "My Family Loves Me",
+      "video_id": "H4JS1Eg15oI",
+      "date": "2026-10-04T18:09:49+00:00",
+      "short_video_id": "j4YYybF9ln0"
+    },
+    {
+      "id": "five-red-apples",
+      "title": "Five Red Apples",
+      "video_id": "VuQ1-LyrSzs",
+      "date": "2026-10-05T06:11:26+00:00",
+      "short_video_id": "ImztezNmEd0"
+    },
+    {
+      "id": "wash-your-hands",
+      "title": "Wash Your Hands",
+      "video_id": "3SJEKm4jjfU",
+      "date": "2026-10-05T12:12:41+00:00",
+      "short_video_id": "qEovw0YXiVA"
+    },
+    {
+      "id": "good-morning-sunshine",
+      "title": "Good Morning, Sunshine",
+      "video_id": "AtpfHOpnU-k",
+      "date": "2026-10-05T21:44:11+00:00",
+      "short_video_id": "4iUQsruOpK8"
+    },
+    {
+      "id": "vroom-vroom-vehicles",
+      "title": "Vroom Vroom, Here We Go",
+      "video_id": "nU-mbPbqgEw",
+      "date": "2026-10-06T06:11:15+00:00",
+      "short_video_id": "0LS42-PY8As"
+    },
+    {
+      "id": "little-bear-rows-his-boat",
+      "title": "Little Bear Rows His Boat",
+      "video_id": "KcxnKX9vE40",
+      "date": "2026-10-06T12:13:15+00:00",
+      "short_video_id": "srE0R1I1OhA"
+    },
+    {
+      "id": "my-feelings",
+      "title": "How Do You Feel Today?",
+      "video_id": "TMrJeZexYM0",
+      "date": "2026-10-06T18:11:11+00:00",
+      "short_video_id": "eEkpSQ_vErE"
+    },
+    {
+      "id": "autumn-leaves-dance",
+      "title": "Autumn Leaves Are Falling",
+      "video_id": "34MZsYO4WWc",
+      "date": "2026-10-07T06:11:27+00:00",
+      "short_video_id": "WpjF1B3Pc9M"
+    },
+    {
+      "id": "bathtime-bubbles-fun",
+      "title": "Bathtime Bubbles Fun",
+      "video_id": "A_Nnfl2eLOs",
+      "date": "2026-10-07T12:17:37+00:00",
+      "short_video_id": "hrWFiOqcQNk"
+    },
+    {
+      "id": "little-bear-s-tidy-day",
+      "title": "Little Bear’s Tidy Day",
+      "video_id": "CaBghMGiay0",
+      "date": "2026-10-07T18:11:44+00:00",
+      "short_video_id": "FwtUrk2sZLo"
+    },
+    {
+      "id": "little-bear-s-color-splash",
+      "title": "Little Bear’s Color Splash",
+      "video_id": "th8upQoLGog",
+      "date": "2026-10-08T06:10:59+00:00",
+      "short_video_id": "nWbzHOsx288"
+    },
+    {
+      "id": "brushing-teeth-with-little-bear",
+      "title": "Brushing Teeth with Little Bear",
+      "video_id": "8leDvh21Utk",
+      "date": "2026-10-08T12:12:08+00:00",
+      "short_video_id": "2NQH-5FsF_g"
+    },
+    {
+      "id": "little-bear-s-sunny-day",
+      "title": "Little Bear’s Sunny Day",
+      "video_id": "1xa1_cQRo30",
+      "date": "2026-10-08T20:00:47+00:00",
+      "short_video_id": "DNGL0fjXVLk"
+    },
+    {
+      "id": "five-little-frogs-jump",
+      "title": "Five Little Frogs Jump",
+      "video_id": "aR3Pp6sW-Sg",
+      "date": "2026-10-09T06:11:18+00:00",
+      "short_video_id": "Aqbmth6mfSg"
+    },
+    {
+      "id": "little-bear-s-kindness-song",
+      "title": "Little Bear’s Kindness Song",
+      "video_id": "srXwdcRJNiw",
+      "date": "2026-10-09T14:45:12+00:00",
+      "short_video_id": "23bKCp2GzEo"
+    },
+    {
+      "id": "tidy-up-time",
+      "title": "Tidy Up Time",
+      "video_id": "vDyeE6t5S7g",
+      "date": "2026-10-11T07:35:09+00:00",
+      "short_video_id": "-XAm90irl-c",
+      "short_date": "2026-10-11T07:35:19+00:00"
+    },
+    {
+      "id": "bear-goes-to-school",
+      "title": "Off to School We Go",
+      "video_id": "UrcjnuRxj-Y",
+      "date": "2026-10-09T13:43:01+00:00"
+    },
+    {
+      "id": "counting-little-bugs",
+      "title": "Counting Little Bugs",
+      "video_id": "0oTqm_riYiA",
+      "date": "2026-10-12T07:47:20+00:00",
+      "short_video_id": "JrjCCHNRXR4",
+      "short_date": "2026-10-12T07:47:33+00:00"
+    },
+    {
+      "id": "little-bear-s-sunny-garden",
+      "title": "Little Bear’s Sunny Garden",
+      "video_id": "UJtOzMFxTHA",
+      "date": "2026-10-12T12:12:57+00:00",
+      "short_video_id": "SoGwiSrZy_4",
+      "short_date": "2026-10-12T12:13:08+00:00"
+    },
+    {
+      "id": "goodnight-moon-with-little-bear",
+      "title": "Goodnight Moon with Little Bear",
+      "video_id": "8D5HcTeH35Y",
+      "date": "2026-10-13T08:46:56+00:00",
+      "short_video_id": "tcY91rNZW4E",
+      "short_date": "2026-10-13T08:47:09+00:00"
+    },
+    {
+      "id": "little-bear-s-weather-song",
+      "title": "Little Bear’s Weather Song",
+      "video_id": "Gr3nAzyFROs",
+      "date": "2026-10-13T12:53:29+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-song",
+      "title": "Little Bear’s Sharing Song",
+      "video_id": "ytXvPM1RR_M",
+      "date": "2026-10-14T18:47:56+00:00"
+    },
+    {
+      "id": "little-bear-s-shape-hop",
+      "title": "Little Bear’s Shape Hop",
+      "video_id": "rwvictFajJI",
+      "date": "2026-10-14T18:53:47+00:00"
+    },
+    {
+      "id": "little-bear-s-five-fingers",
+      "title": "Little Bear’s Five Fingers",
+      "video_id": "94gXqyGkjE0",
+      "date": "2026-10-14T19:54:30+00:00"
+    },
+    {
+      "id": "little-bear-s-bath-time-splash",
+      "title": "Little Bear’s Bath Time Splash",
+      "video_id": "K0P8Xghf7Hs",
+      "date": "2026-10-15T06:11:31+00:00"
+    },
+    {
+      "id": "little-star-goodnight",
+      "title": "Little Star, Goodnight",
+      "video_id": "jBJtu0htB5M",
+      "date": "2026-10-15T19:04:52+00:00"
+    },
+    {
+      "id": "little-bear-s-bedtime-routine",
+      "title": "Little Bear’s Bedtime Routine",
+      "video_id": "s8r7lQQsuR4",
+      "date": "2026-10-15T20:55:15+00:00"
+    },
+    {
+      "id": "little-bear-s-shape-adventure",
+      "title": "Little Bear’s Shape Adventure",
+      "video_id": "SSkjZGVPreg",
+      "date": "2026-10-16T07:09:03+00:00"
+    },
+    {
+      "id": "counting-little-trees",
+      "title": "Counting Little Trees",
+      "video_id": "ywNVXXd5LEo",
+      "date": "2026-10-16T19:50:46+00:00",
+      "tiktok": {
+        "post_id": "6ad28019cf11822320bb03e7",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7697355640359963937",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-sharing-day",
+      "title": "Little Bear’s Sharing Day",
+      "video_id": "zpQi5Qkf780",
+      "date": "2026-10-16T19:58:10+00:00",
+      "tiktok": {
+        "post_id": "6ad281d5caeadd6128d2d3c6",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7697357550869630240",
+        "status": "published"
+      }
+    },
+    {
+      "id": "brush-brush-little-bear",
+      "title": "Brush, Brush, Little Bear",
+      "video_id": "WZa-zW1yYKo",
+      "date": "2026-10-17T06:12:00+00:00",
+      "tiktok": {
+        "post_id": "6ad311b272b9af0a7409a3b2",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7697515703217196320",
+        "status": "published"
+      }
+    },
+    {
+      "id": "counting-clouds-above",
+      "title": "Counting Clouds Above",
+      "video_id": "oaLHkcPZw5c",
+      "date": "2026-10-17T12:11:44+00:00",
+      "tiktok": {
+        "post_id": "6ad366022e83fd8b1395d7db",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7697608417036291360",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-tidy-up-song",
+      "title": "Little Bear’s Tidy Up Song",
+      "video_id": "S3ByJjbkE8E",
+      "date": "2026-10-17T20:50:27+00:00",
+      "tiktok": {
+        "post_id": "6ad3df95c4adc6da564c2488",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7697742071226010913",
+        "status": "published"
+      }
+    },
+    {
+      "id": "colors-in-the-garden",
+      "title": "Colors in the Garden",
+      "video_id": "Ih3fSUwKjSY",
+      "date": "2026-10-18T07:03:09+00:00",
+      "tiktok": {
+        "post_id": "6ad46f2f3b4429a5a3e519ba",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7697899969755270432",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-rainbow-parade",
+      "title": "Little Bear’s Rainbow Parade",
+      "video_id": "w_zB-E24JkY",
+      "date": "2026-10-18T21:12:51+00:00",
+      "tiktok": {
+        "post_id": "6ad536552d3152ca63352a4c",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698118955449224481",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-sunshine-smile",
+      "title": "Little Bear’s Sunshine Smile",
+      "video_id": "E7EiVHMnqdc",
+      "date": "2026-10-18T21:21:04+00:00",
+      "tiktok": {
+        "post_id": "6ad538434f7720fc21a3e341",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698121056858426657",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-shape-dance",
+      "title": "Little Bear’s Shape Dance",
+      "video_id": "iIyo6fyNG2k",
+      "date": "2026-10-19T07:15:25+00:00",
+      "tiktok": {
+        "post_id": "6ad5c393bcb8aedfd7e45bdd",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698274243485715745",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-wash-and-dry",
+      "title": "Little Bear’s Wash and Dry",
+      "video_id": "vfwONnwGw5Y",
+      "date": "2026-10-19T13:10:32+00:00",
+      "tiktok": {
+        "post_id": "6ad616ca0cebcf419b44e9a3",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698365740130323744",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-tidy-toy-time",
+      "title": "Little Bear’s Tidy Toy Time",
+      "video_id": "CLNIR5W-r8U",
+      "date": "2026-10-19T21:55:16+00:00",
+      "tiktok": {
+        "post_id": "6ad691c66dd7d7552801ab84",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698500964524903713",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-sharing-picnic",
+      "title": "Little Bear’s Sharing Picnic",
+      "video_id": "28LZvpa3ALc",
+      "date": "2026-10-20T06:12:35+00:00",
+      "tiktok": {
+        "post_id": "6ad706550cfbaeb136f4eb28",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698629108552518944",
+        "status": "published"
+      }
+    },
+    {
+      "id": "counting-little-paws",
+      "title": "Counting Little Paws",
+      "video_id": "HQ_gsiNsXb4",
+      "date": "2026-10-20T12:13:00+00:00",
+      "tiktok": {
+        "post_id": "6ad75acf72dacf00afa6e9e7",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698721978739412256",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-friendly-pets",
+      "title": "Little Bear’s Friendly Pets",
+      "video_id": "u_cpI00wDfs",
+      "date": "2026-10-20T22:54:27+00:00",
+      "tiktok": {
+        "post_id": "6ad7f126adbd62f9d2894d19",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7698887299475541280",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-morning-stretch",
+      "title": "Little Bear’s Morning Stretch",
+      "video_id": "hr9BlWJLpkA",
+      "date": "2026-10-21T07:12:12+00:00",
+      "tiktok": {
+        "post_id": "6ad865cf53fc34be73f4eebb",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699015555570863392",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-animal-parade",
+      "title": "Little Bear’s Animal Parade",
+      "video_id": "ioI2Dmy2Fzw",
+      "date": "2026-10-21T13:10:51+00:00",
+      "tiktok": {
+        "post_id": "6ad8b9de61983441e17a5940",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699107996533640480",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-rainy-day-dance",
+      "title": "Little Bear’s Rainy Day Dance",
+      "video_id": "KDAWxJh7pKU",
+      "date": "2026-10-21T18:14:01+00:00",
+      "tiktok": {
+        "post_id": "6ad900ec972fd3e249353022",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699186126174784800",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-sharing-time",
+      "title": "Little Bear’s Sharing Time",
+      "video_id": "RF2VJIOAEI4",
+      "date": "2026-10-22T06:12:43+00:00",
+      "tiktok": {
+        "post_id": "6ad9a95eb3ba180c87b0530e",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699371302783601952",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-counting-parade",
+      "title": "Little Bear’s Counting Parade",
+      "video_id": "VP4w_KmD8WA",
+      "date": "2026-10-22T12:13:42+00:00",
+      "tiktok": {
+        "post_id": "6ad9fdf93ac1979a7573cb82",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699464354311228704",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-friendly-feelings",
+      "title": "Little Bear’s Friendly Feelings",
+      "video_id": "TroEymdt6ds",
+      "date": "2026-10-22T19:43:30+00:00",
+      "tiktok": {
+        "post_id": "6ada6765eecadf3e17b86772",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699580280495033633",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-washing-hands",
+      "title": "Little Bear’s Washing Hands",
+      "video_id": "1c-EV0hXk3o",
+      "date": "2026-10-23T06:39:00+00:00",
+      "tiktok": {
+        "post_id": "6adb010644a60ad256b165bb",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699749183124688161",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-happy-morning",
+      "title": "Little Bear’s Happy Morning",
+      "video_id": "W25h64RzWz0",
+      "date": "2026-10-23T14:23:52+00:00",
+      "tiktok": {
+        "post_id": "6adb6dfbbd57babd248f20a7",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7699868988175584544",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-animal-friends",
+      "title": "Little Bear’s Animal Friends",
+      "video_id": "_bgwkxAQchw",
+      "date": "2026-10-23T18:09:35+00:00",
+      "tiktok": {
+        "post_id": "6adba2e3601dd7934b00cca9",
+        "url": null,
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-sunny-smile-time",
+      "title": "Little Bear’s Sunny Smile Time",
+      "video_id": "d2caZFrRFSA",
+      "date": "2026-10-24T06:12:06+00:00",
+      "tiktok": {
+        "post_id": "6adc4c38be190ba9afafde9f",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7700113291347086624",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-bath-time-bop",
+      "title": "Little Bear’s Bath Time Bop",
+      "video_id": "Z6KiRDY0VgA",
+      "date": "2026-10-24T12:12:26+00:00",
+      "tiktok": {
+        "post_id": "6adca0ac4ec57f7e20531ad2",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7700206188255792416",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-rainbow-dance",
+      "title": "Little Bear’s Rainbow Dance",
+      "video_id": "K_yP0hcGcUQ",
+      "date": "2026-10-24T20:03:19+00:00",
+      "tiktok": {
+        "post_id": "6add0f0ad0d29c9b82e453a1",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7700327544633019681",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-counting-kites",
+      "title": "Little Bear’s Counting Kites",
+      "video_id": "l0TQyvFoO5g",
+      "date": "2026-10-25T14:07:43+00:00",
+      "tiktok": {
+        "post_id": "6ade0d32fa8710a3f6511d37",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7700606996436782369",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-tidy-toy-parade",
+      "title": "Little Bear’s Tidy Toy Parade",
+      "video_id": "2y96mS7QjCo",
+      "date": "2026-10-25T17:08:13+00:00",
+      "tiktok": {
+        "post_id": "6ade378034f24a8ad9b623da",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7700653509221436704",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-sharing-basket",
+      "title": "Little Bear’s Sharing Basket",
+      "video_id": "_EU5Fh-3qgY",
+      "date": "2026-10-25T21:12:21+00:00",
+      "tiktok": {
+        "post_id": "6ade70b8533ed4cb92407603",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7700716419935259936",
+        "status": "published"
+      }
+    },
+    {
+      "id": "please-and-thank-you",
+      "title": "Please and Thank You",
+      "video_id": "nNunizoR9dc",
+      "date": "2026-10-26T09:16:07+00:00",
+      "tiktok": {
+        "post_id": "6adf1a5a9a69c98e082d3d87",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7700902917527686433",
+        "status": "published"
+      }
+    },
+    {
+      "id": "shape-parade",
+      "title": "Shape Parade",
+      "video_id": "dn72lo2dc2Q",
+      "date": "2026-10-27T06:10:08+00:00",
+      "tiktok": {
+        "post_id": "6ae040448811af371b1dd19f",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7701226079687560480",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-morning-wake-up",
+      "title": "Little Bear’s Morning Wake-Up",
+      "video_id": "fkJJb2nLln8",
+      "date": "2026-10-27T12:11:40+00:00",
+      "tiktok": {
+        "post_id": "6ae094ff8c0a0b68f6e6ace8",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7701319249003842849",
+        "status": "published"
+      }
+    },
+    {
+      "id": "shapes-all-around",
+      "title": "Shapes All Around",
+      "video_id": "XzEqKQDU1Ac",
+      "date": "2026-10-27T18:11:05+00:00",
+      "tiktok": {
+        "post_id": "6ae0e93cd56d7d4d8d1e7557",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7701411879436209441",
+        "status": "published"
+      }
+    },
+    {
+      "id": "mix-the-colors",
+      "title": "Mix the Colors",
+      "video_id": "eEQJ3gFJPBU",
+      "date": "2026-10-28T08:30:04+00:00",
+      "tiktok": {
+        "post_id": "6ae1b291f0d6a5b278f942ae",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7701633260874419489",
+        "status": "published"
+      }
+    },
+    {
+      "id": "potty-time",
+      "title": "Clap for Potty Time",
+      "video_id": "UNhSeHTIyWg",
+      "date": "2026-10-28T14:34:46+00:00",
+      "tiktok": {
+        "post_id": "6ae208094c035e80d1983154",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7701727230770023712",
+        "status": "published"
+      }
+    },
+    {
+      "id": "freeze-and-wiggle",
+      "title": "Freeze and Wiggle",
+      "video_id": "NGO5JFtwzBc",
+      "date": "2026-10-28T18:10:53+00:00",
+      "tiktok": {
+        "post_id": "6ae23ab174546f2d9f1033c6",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7701782929265020192",
+        "status": "published"
+      }
+    },
+    {
+      "id": "pumpkin-patch-count",
+      "title": "Pumpkin Patch Count",
+      "video_id": "cziMBMkVO84",
+      "date": "2026-10-29T06:12:28+00:00",
+      "tiktok": {
+        "post_id": "6ae2e3ceb37544cc22896228",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7701968816862940449",
+        "status": "published"
+      }
+    },
+    {
+      "id": "my-turn-your-turn",
+      "title": "My Turn, Your Turn",
+      "video_id": "brUgKxp2FOM",
+      "date": "2026-10-29T12:14:34+00:00",
+      "tiktok": {
+        "post_id": "6ae338adb8e75d3f88bf3b4d",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702062166295334177",
+        "status": "published"
+      }
+    },
+    {
+      "id": "bubbles-on-my-head",
+      "title": "Hair Wash Hooray",
+      "video_id": "sRg4wDys1K4",
+      "date": "2026-10-29T20:24:12+00:00",
+      "tiktok": {
+        "post_id": "6ae3ab6e6adf69df6a306489",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702188369090006305",
+        "status": "published"
+      }
+    },
+    {
+      "id": "try-a-little-bite",
+      "title": "Try a Little Bite",
+      "video_id": "H0KJ03_Z5Vc",
+      "date": "2026-10-30T08:31:39+00:00",
+      "tiktok": {
+        "post_id": "6ae455efd900c6b03f9ac825",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702375809012583712",
+        "status": "published"
+      }
+    },
+    {
+      "id": "doctor-checkup-day",
+      "title": "Say Aaah with Doctor Badger",
+      "video_id": "EBBK-I3G63k",
+      "date": "2026-10-30T14:37:10+00:00",
+      "tiktok": {
+        "post_id": "6ae4ab99fb5c339635486a2b",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702470006675639585",
+        "status": "published"
+      }
+    },
+    {
+      "id": "buckle-up",
+      "title": "Click, Click, Buckle Up!",
+      "video_id": "F_6kYUduv7Q",
+      "date": "2026-10-30T18:12:24+00:00",
+      "tiktok": {
+        "post_id": "6ae4de0bb4e8cfbc9d68403b",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702525470910287137",
+        "status": "published"
+      }
+    },
+    {
+      "id": "shoes-on-lets-go",
+      "title": "Shoes On, Let's Go!",
+      "video_id": "xYX-RVDdmRA",
+      "date": "2026-10-31T06:12:12+00:00",
+      "tiktok": {
+        "post_id": "6ae586bf1a6d50aaf7232c6d",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702710921411497248",
+        "status": "published"
+      }
+    },
+    {
+      "id": "ouchie-kiss-it-better",
+      "title": "Ouchie, All Better",
+      "video_id": "NMr6yKbxcNg",
+      "date": "2026-10-31T12:12:08+00:00",
+      "tiktok": {
+        "post_id": "6ae5db1a1f662dac84b44cee",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702803713391430945",
+        "status": "published"
+      }
+    },
+    {
+      "id": "achoo-cover-your-sneeze",
+      "title": "Achoo! Cover Your Sneeze",
+      "video_id": "CUI9JUIoifA",
+      "date": "2026-10-31T18:13:09+00:00",
+      "tiktok": {
+        "post_id": "6ae62fb8a132e9b76d51e7e6",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7702896758023540000",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-sunny-day-play",
+      "title": "Little Bear’s Sunny Day Play",
+      "video_id": "jwQisbjRGiI",
+      "date": "2026-11-01T06:25:38+00:00",
+      "tiktok": {
+        "post_id": "6ae6db655eadd9d240ac79e9",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7703085442672987424",
+        "status": "published"
+      }
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "title": "Waddle, Stomp and Jump",
+      "video_id": "svRxBS3w-X0",
+      "date": "2026-11-04T19:59:47+00:00",
+      "tiktok": {
+        "post_id": "6aeb8eb6538834259452d053",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7704408593600236832",
+        "status": "published"
+      }
+    },
+    {
+      "id": "say-it-with-me",
+      "title": "Say It With Me!",
+      "video_id": "C-ggxYr_S-0",
+      "date": "2026-11-04T20:08:08+00:00",
+      "tiktok": {
+        "post_id": "6aeb90aba73b45af16fa1611",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7704410728366689569",
+        "status": "published"
+      }
+    },
+    {
+      "id": "rocket-countdown",
+      "title": "Crouch Down, Blast Off!",
+      "video_id": "bdDhgqaam9Q",
+      "date": "2026-11-04T21:12:30+00:00",
+      "tiktok": {
+        "post_id": "6aeb9fc1164c221dee520357",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7704427336237665569",
+        "status": "published"
+      }
+    },
+    {
+      "id": "i-dont-want-to-wait",
+      "title": "Is It Time Yet?",
+      "video_id": "XrO6mKYNU6c",
+      "date": "2026-11-05T07:58:28+00:00",
+      "tiktok": {
+        "post_id": "6aec372883281c19d5e945ba",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7704593750491794721",
+        "status": "published"
+      }
+    },
+    {
+      "id": "grrr-i-feel-mad",
+      "title": "Grrr! I Feel Mad",
+      "video_id": "020nb0pyM1Y",
+      "date": "2026-11-05T20:54:50+00:00",
+      "tiktok": {
+        "post_id": "6aeced1dbc9c38cc37a49768",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7704793853039136033",
+        "status": "published"
+      }
+    },
+    {
+      "id": "wave-hello-friends",
+      "title": "Wave Hello, Friends!",
+      "video_id": "031UVn5KQ24",
+      "date": "2026-11-05T22:59:59+00:00",
+      "tiktok": {
+        "post_id": "6aed0a73714763fb1864c916",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7704826102736293153",
+        "status": "published"
+      }
+    },
+    {
+      "id": "see-you-soon",
+      "title": "See You Soon",
+      "video_id": "XdtHsyNK8ZI",
+      "date": "2026-11-06T10:59:10+00:00",
+      "tiktok": {
+        "post_id": "6aedb3010ee45f209802ba42",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705011425336397088",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-bedtime-hug",
+      "title": "Little Bear’s Bedtime Hug",
+      "video_id": "IGjfMlUUT2w",
+      "date": "2026-11-06T22:58:48+00:00",
+      "tiktok": {
+        "post_id": "6aee5bab80004fc6db6d0a3a",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705196859949698337",
+        "status": "published"
+      }
+    },
+    {
+      "id": "up-and-down-fast-and-slow",
+      "title": "Up and Down, Fast and Slow",
+      "video_id": "wNVe7k4enLE",
+      "date": "2026-11-06T23:06:19+00:00",
+      "tiktok": {
+        "post_id": "6aee5d6f885ae336e6248d4e",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705198813182430496",
+        "status": "published"
+      }
+    },
+    {
+      "id": "hic-hic-hiccups",
+      "title": "My Silly Hiccups",
+      "video_id": "UDVAGsCJM2I",
+      "date": "2026-11-07T07:58:56+00:00",
+      "tiktok": {
+        "post_id": "6aeeda42e68cd205bcf53508",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705336062662511905",
+        "status": "published"
+      }
+    },
+    {
+      "id": "wheres-my-mama",
+      "title": "Mama's Here!",
+      "video_id": "WgggBUMRUKE",
+      "date": "2026-11-07T13:58:53+00:00",
+      "tiktok": {
+        "post_id": "6aef2e9f8a5a2ff383f6c048",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705428812128963872",
+        "status": "published"
+      }
+    },
+    {
+      "id": "grocery-store-helper",
+      "title": "Grocery Store Helper",
+      "video_id": "q7IUxU_dS2U",
+      "date": "2026-11-08T08:09:50+00:00",
+      "tiktok": {
+        "post_id": "6af02e50a35cff978810f4ef",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705709923413314848",
+        "status": "published"
+      }
+    },
+    {
+      "id": "wrap-a-gift-for-finn",
+      "title": "Wrap a Gift for Finn",
+      "video_id": "S4nlsCoNnYc",
+      "date": "2026-11-08T14:06:03+00:00",
+      "tiktok": {
+        "post_id": "6af081ce8bc5badc464d9d8d",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705801748090326304",
+        "status": "published"
+      }
+    },
+    {
+      "id": "im-sorry-friend",
+      "title": "I'm Sorry, Friend",
+      "video_id": "b_pnrIEiRwA",
+      "date": "2026-11-08T20:09:24+00:00",
+      "tiktok": {
+        "post_id": "6af0d6f70795df063ac7f6f2",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7705895402704244000",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-bedtime-wishes",
+      "title": "Little Bear’s Bedtime Wishes",
+      "video_id": "JJCkmlwg6hw",
+      "date": "2026-11-09T07:58:16+00:00",
+      "tiktok": {
+        "post_id": "6af17d1bb02a98d2bcb88159",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706078052580691232",
+        "status": "published"
+      }
+    },
+    {
+      "id": "little-bear-s-weather-fun",
+      "title": "Little Bear’s Weather Fun",
+      "video_id": "BJetgVjcFHU",
+      "date": "2026-11-09T14:00:04+00:00",
+      "tiktok": {
+        "post_id": "6af1d1e6420c4e5af85696cb",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706171315039866145",
+        "status": "published"
+      }
+    },
+    {
+      "id": "shapes-on-the-move",
+      "title": "Shapes on the Move",
+      "video_id": "2wBjIxKhOa4",
+      "date": "2026-11-09T19:58:09+00:00",
+      "tiktok": {
+        "post_id": "6af225d43834ca84df53cd29",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706263578663341345",
+        "status": "published"
+      }
+    },
+    {
+      "id": "counting-steps-with-little-bear",
+      "title": "Counting Steps with Little Bear",
+      "video_id": "OOjeN0ifLik",
+      "date": "2026-11-10T07:59:30+00:00",
+      "tiktok": {
+        "post_id": "6af2cee47d7ccb1824758263",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706449447634439457",
+        "status": "published"
+      }
+    },
+    {
+      "id": "feelings-in-my-heart",
+      "title": "Feelings in My Heart",
+      "video_id": "OeNWV7hdCRQ",
+      "date": "2026-11-10T13:01:37+00:00",
+      "tiktok": {
+        "post_id": "6af315b335bb4380b54c801a",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706527327651384608",
+        "status": "published"
+      }
+    },
+    {
+      "id": "shapes-in-motion",
+      "title": "Shapes in Motion",
+      "video_id": "sjGhPLMYtt4",
+      "date": "2026-11-10T20:42:15+00:00",
+      "tiktok": {
+        "post_id": "6af381a93354200fdb277edd",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706646023409650976",
+        "status": "published"
+      }
+    },
+    {
+      "id": "kindness-everywhere",
+      "title": "Kindness Everywhere",
+      "video_id": "r_hmW_LN_Ww",
+      "date": "2026-11-11T10:57:51+00:00",
+      "tiktok": {
+        "post_id": "6af44a3198a6f2a4b319e72e",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706866495896292640",
+        "status": "published"
+      }
+    },
+    {
+      "id": "jump-and-count-with-little-bear",
+      "title": "Jump and Count with Little Bear",
+      "video_id": "O1AYghKsbVo",
+      "date": "2026-11-11T13:59:47+00:00",
+      "tiktok": {
+        "post_id": "6af474d708fe67767c676ef0",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7706913398449048865",
+        "status": "published"
+      }
+    },
+    {
+      "id": "i-tried-and-i-did-it",
+      "title": "I Tried and I Did It",
+      "video_id": "0jX9J9yvRR4",
+      "date": "2026-11-11T19:59:43+00:00",
+      "tiktok": {
+        "post_id": "6af4c931f35e66c3484139f6",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707006125291490592",
+        "status": "published"
+      }
+    },
+    {
+      "id": "make-it-lighter",
+      "title": "Make It Lighter",
+      "video_id": "ND7ryylopGU",
+      "date": "2026-11-12T07:59:00+00:00",
+      "tiktok": {
+        "post_id": "6af571c63d5a0053d712d61d",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707191483446693152",
+        "status": "published"
+      }
+    },
+    {
+      "id": "float-or-sink",
+      "title": "Float or Sink?",
+      "video_id": "B4klb93KkIQ",
+      "date": "2026-11-12T13:19:05+00:00",
+      "tiktok": {
+        "post_id": "6af5bccb969aaf02fa766fef",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707273985943194913",
+        "status": "published"
+      }
+    },
+    {
+      "id": "we-built-it-together",
+      "title": "We Built It Together!",
+      "video_id": "Uq2PBY3ifoE",
+      "date": "2026-11-12T21:11:04+00:00",
+      "tiktok": {
+        "post_id": "6af62b6a3b922a092e489155",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707395622315363616",
+        "status": "published"
+      }
+    },
+    {
+      "id": "boing-swish-pop",
+      "title": "Boing! Swish! Pop!",
+      "video_id": "FRb0fWezTIo",
+      "date": "2026-11-13T10:59:47+00:00",
+      "tiktok": {
+        "post_id": "6af6eda57ec162495a9899bb",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707609173269155105",
+        "status": "published"
+      }
+    },
+    {
+      "id": "brave-on-the-big-potty",
+      "title": "Brave on the Big Potty",
+      "video_id": "gOkiMA6SO2Q",
+      "date": "2026-11-13T13:58:57+00:00",
+      "tiktok": {
+        "post_id": "6af717a276f1ccb825352e53",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707655330842381601",
+        "status": "published"
+      }
+    },
+    {
+      "id": "mittens-on-boots-on",
+      "title": "Bundle Up for Snow!",
+      "video_id": "aE-FLBOlWqE",
+      "date": "2026-11-13T19:58:42+00:00",
+      "tiktok": {
+        "post_id": "6af76bf4aab92d9861ec8f1b",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707748043948395809",
+        "status": "published"
+      }
+    },
+    {
+      "id": "peck-flap-hop",
+      "title": "Birdie Breakfast",
+      "video_id": "X7j_3V5KX-A",
+      "date": "2026-11-14T07:57:57+00:00",
+      "tiktok": {
+        "post_id": "6af81487517664f93ed442de",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7707933369538972960",
+        "status": "published"
+      }
+    },
+    {
+      "id": "match-the-socks",
+      "title": "Match the Socks",
+      "video_id": "WLJYK8gxzkY",
+      "date": "2026-11-14T13:59:05+00:00",
+      "tiktok": {
+        "post_id": "6af8692aad6f8aba90efb57c",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708026461839461665",
+        "status": "published"
+      }
+    },
+    {
+      "id": "snip-snip-haircut-day",
+      "title": "Snip, Snip, Haircut Day",
+      "video_id": "jO4o3h9K3wA",
+      "date": "2026-11-14T22:58:51+00:00",
+      "tiktok": {
+        "post_id": "6af8e7ae3b3ef1e150f2932a",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708165571249999137",
+        "status": "published"
+      }
+    },
+    {
+      "id": "loud-voice-quiet-voice",
+      "title": "Loud Voice, Quiet Voice",
+      "video_id": "pxTaIQS9l1Y",
+      "date": "2026-11-15T08:40:56+00:00",
+      "tiktok": {
+        "post_id": "6af970197ba85aeeaeaabf86",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708315572232129824",
+        "status": "published"
+      }
+    },
+    {
+      "id": "blow-blow-little-nose",
+      "title": "Blow, Blow, Little Nose",
+      "video_id": "R7r2pQyurvc",
+      "date": "2026-11-15T17:09:26+00:00",
+      "tiktok": {
+        "post_id": "6af9e747d1a29620fa951af6",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708446611181030689",
+        "status": "published"
+      }
+    },
+    {
+      "id": "gentle-paws-for-kitty",
+      "title": "Gentle Paws for Kitty",
+      "video_id": "JJmYtJEa0FA",
+      "date": "2026-11-15T20:05:58+00:00",
+      "tiktok": {
+        "post_id": "6afa10a91efe61c501e96ac6",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708492104934165792",
+        "status": "published"
+      }
+    },
+    {
+      "id": "thankful-today",
+      "title": "Thankful Today",
+      "video_id": "bY_Ok3azv9U",
+      "date": "2026-11-16T08:00:02+00:00",
+      "tiktok": {
+        "post_id": "6afab80b5b98805c9c85ae24",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708676281407163680",
+        "status": "published"
+      }
+    },
+    {
+      "id": "thats-too-loud",
+      "title": "That's Too Loud!",
+      "video_id": "GVqWC2njY6k",
+      "date": "2026-11-16T14:42:43+00:00",
+      "tiktok": {
+        "post_id": "6afb1665ce88e58512fa4fc7",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708779911695093025",
+        "status": "published"
+      }
+    },
+    {
+      "id": "where-did-finn-go",
+      "title": "Where Did Finn Go?",
+      "video_id": "EGRuax9acZ8",
+      "date": "2026-11-16T19:58:58+00:00",
+      "tiktok": {
+        "post_id": "6afb60855400c6285c08d02e",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7708861388164271392",
+        "status": "published"
+      }
+    },
+    {
+      "id": "papa-is-a-lion",
+      "title": "Papa Is a Lion!",
+      "video_id": "yctti3AdD3Y",
+      "date": "2026-11-17T07:59:42+00:00",
+      "tiktok": {
+        "post_id": "6afc0970e7435b5610bec9b2",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709047095163948320",
+        "status": "published"
+      }
+    },
+    {
+      "id": "beep-boop-robot-dance",
+      "title": "Beep Boop Robot Dance",
+      "video_id": "vQbTiyUE4Dg",
+      "date": "2026-11-17T13:58:01+00:00",
+      "tiktok": {
+        "post_id": "6afc5d6bb8de608448adeaee",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709139444665732385",
+        "status": "published"
+      }
+    },
+    {
+      "id": "stop-at-the-curb",
+      "title": "Stop at the Curb",
+      "video_id": "8PxUcwVFimQ",
+      "date": "2026-11-17T22:59:46+00:00",
+      "tiktok": {
+        "post_id": "6afcdc65e63e4da5983e0469",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709279044675570976",
+        "status": "published"
+      }
+    },
+    {
+      "id": "lets-bake-cookies",
+      "title": "Let's Bake Cookies",
+      "video_id": "m8F4gknaoxE",
+      "date": "2026-11-18T10:58:07+00:00",
+      "tiktok": {
+        "post_id": "6afd84c1a0e371a70f7bbf5c",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709464150367538465",
+        "status": "published"
+      }
+    },
+    {
+      "id": "can-i-play-too",
+      "title": "Can I Play Too?",
+      "video_id": "NYIgyxOZhXE",
+      "date": "2026-11-18T19:59:06+00:00",
+      "tiktok": {
+        "post_id": "6afe038cc78519bd427a017d",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709603586510032160",
+        "status": "published"
+      }
+    },
+    {
+      "id": "one-more-slide-then-home",
+      "title": "One More Slide, Then Home",
+      "video_id": "1v_IYUU_GDw",
+      "date": "2026-11-18T20:06:15+00:00",
+      "tiktok": {
+        "post_id": "6afe0539f847ac9b1947e764",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709605418573565217",
+        "status": "published"
+      }
+    },
+    {
+      "id": "draw-shapes-in-the-air",
+      "title": "Draw Shapes in the Air",
+      "video_id": "gp3IEKduh8o",
+      "date": "2026-11-19T07:58:49+00:00",
+      "tiktok": {
+        "post_id": "6afeac3bcd7a64088a4b731c",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709789031999016224",
+        "status": "published"
+      }
+    },
+    {
+      "id": "i-didnt-win-this-time",
+      "title": "I Didn't Win This Time",
+      "video_id": "ZJ8F2p3f2DM",
+      "date": "2026-11-19T13:55:50+00:00",
+      "tiktok": {
+        "post_id": "6afeffe82f7ee2cfe6de6c3c",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7709881058682064160",
+        "status": "published"
+      }
+    },
+    {
+      "id": "wipe-up-the-spill",
+      "title": "Wipe Up the Spill",
+      "video_id": "O3wz5RQ5JSk",
+      "date": "2026-11-19T23:00:01+00:00",
+      "tiktok": {
+        "post_id": "6aff7f7455df5a0ed4aed7b5",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7710021280526847264",
+        "status": "published"
+      }
+    },
+    {
+      "id": "bubble-beard-bubble-ears",
+      "title": "Bubble Beard, Bubble Ears",
+      "video_id": "DqlcPz93lNw",
+      "date": "2026-11-20T09:14:34+00:00",
+      "tiktok": {
+        "post_id": "6b000f7bc5fbfb26ea92a8d1",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7710179618770242848",
+        "status": "published"
+      }
+    },
+    {
+      "id": "join-the-little-band",
+      "title": "Join the Little Band",
+      "video_id": "F6fcCFV7Azc",
+      "date": "2026-11-20T16:58:51+00:00",
+      "tiktok": {
+        "post_id": "6b007c4db835870b043ce0b5",
+        "url": null,
+        "status": "published"
+      }
+    },
+    {
+      "id": "elevator-ride",
+      "title": "Elevator Ride",
+      "video_id": "7YltOMjFx1Q",
+      "date": "2026-11-21T07:58:48+00:00",
+      "tiktok": {
+        "post_id": "6b014f3df5960208b26c8c6a",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7710531210879061280",
+        "status": "published"
+      }
+    },
+    {
+      "id": "knock-knock-who-lives-here",
+      "title": "Knock, Knock, Who Lives Here?",
+      "video_id": "TXY7zF991Bc",
+      "date": "2026-11-21T13:59:53+00:00",
+      "tiktok": {
+        "post_id": "6b01a3dc86160a8706d622ea",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7710624266575760672",
+        "status": "published"
+      }
+    },
+    {
+      "id": "pack-my-backpack",
+      "title": "Pack My Backpack",
+      "video_id": "ZJIeMWCTuGM",
+      "date": "2026-11-21T19:58:50+00:00",
+      "tiktok": {
+        "post_id": "6b01f7fcc1d17c3ab517cafd",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7710716769542950176",
+        "status": "published"
+      }
+    },
+    {
+      "id": "how-many-steps",
+      "title": "How Many Steps?",
+      "video_id": "dLeLcSBoptE",
+      "date": "2026-11-22T09:05:56+00:00",
+      "tiktok": {
+        "post_id": "6b02b07617c3f8ebbbeec6c2",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7710919619426487585",
+        "status": "published"
+      }
+    },
+    {
+      "id": "teddys-turn",
+      "title": "Teddy's Turn!",
+      "video_id": "-_M0q20aWrc",
+      "date": "2026-11-22T17:13:05+00:00",
+      "tiktok": {
+        "post_id": "6b0322a32c6e6484ec24e0d8",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7711045133126470944",
+        "status": "published"
+      }
+    },
+    {
+      "id": "sugar-bug-hunt",
+      "title": "Sugar Bug Hunt",
+      "video_id": "kuSVwRSsbOs",
+      "date": "2026-11-22T20:13:34+00:00",
+      "tiktok": {
+        "post_id": "6b034cf10519dbbd56046353",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7711091679696096545",
+        "status": "published"
+      }
+    },
+    {
+      "id": "whos-that-shadow",
+      "title": "Who's That Shadow?",
+      "video_id": "h3owvQScPGA",
+      "date": "2026-11-23T07:57:55+00:00",
+      "tiktok": {
+        "post_id": "6b03f2059e0335e6eee836c3",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7711273152852118817",
+        "status": "published"
+      }
+    },
+    {
+      "id": "hot-let-it-cool",
+      "title": "Hot! Let It Cool",
+      "video_id": "SEbwa8OujmE",
+      "date": "2026-11-23T13:59:43+00:00",
+      "tiktok": {
+        "post_id": "6b0446d0113aa0ad975d64c3",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7711366393010130209",
+        "status": "published"
+      }
+    },
+    {
+      "id": "roll-a-snowman",
+      "title": "Roll a Snowman",
+      "video_id": "Tz6SyVhxLCc",
+      "date": "2026-11-23T19:58:58+00:00",
+      "tiktok": {
+        "post_id": "6b049b05a74a966fd6d54ce5",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7711458991309589792",
+        "status": "published"
+      }
+    },
+    {
+      "id": "a-little-door-each-day",
+      "title": "A Little Door Each Day",
+      "video_id": "FVgkyTTQbhk",
+      "date": "2026-11-24T06:27:41+00:00",
+      "tiktok": {
+        "post_id": "6b052e6084c66f1d12564df9",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7711620964575989025",
+        "status": "published"
+      }
+    },
+    {
+      "id": "rainbow-on-my-plate",
+      "title": "Rainbow on My Plate",
+      "video_id": "cGYKKT_Bva0",
+      "date": "2026-11-24T13:58:13+00:00",
+      "tiktok": {
+        "post_id": "6b0597f70adeb93c97fbf90b",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7711737104383905063",
+        "status": "published"
+      }
+    },
+    {
+      "id": "twinkle-lights-on",
+      "title": "Twinkle Lights, On!",
+      "video_id": "a-jqUhg_vD8",
+      "date": "2026-11-25T07:59:49+00:00",
+      "tiktok": {
+        "post_id": "6b06957796b4237d637ff018",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712015794451828007",
+        "status": "published"
+      }
+    },
+    {
+      "id": "scarf-toss-and-catch",
+      "title": "Toss and Catch the Scarf",
+      "video_id": "wmrpzxcDrpE",
+      "date": "2026-11-25T13:59:32+00:00",
+      "tiktok": {
+        "post_id": "6b06e9c67d2b3d5c386d0b26",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712108523609509153",
+        "status": "published"
+      }
+    },
+    {
+      "id": "whats-in-the-feely-box",
+      "title": "What's in the Feely Box?",
+      "video_id": "SkFG3kY3cBY",
+      "date": "2026-11-25T19:59:38+00:00",
+      "tiktok": {
+        "post_id": "6b073e2c54896d0da3d93e67",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712201364792773927",
+        "status": "published"
+      }
+    },
+    {
+      "id": "hang-up-my-coat",
+      "title": "Hang Up My Coat",
+      "video_id": "qN8v6rcZCLI",
+      "date": "2026-11-26T07:59:31+00:00",
+      "tiktok": {
+        "post_id": "6b07e6e5a8516b21a092e5b1",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712386777109105959",
+        "status": "published"
+      }
+    },
+    {
+      "id": "can-you-help-me",
+      "title": "Can You Help Me, Please?",
+      "video_id": "8wxck_YzTHQ",
+      "date": "2026-11-26T14:00:04+00:00",
+      "tiktok": {
+        "post_id": "6b083b6ae01bb09af8fb61ab",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712479789860261159",
+        "status": "published"
+      }
+    },
+    {
+      "id": "rubber-duck-rescue",
+      "title": "Rubber Duck Rescue",
+      "video_id": "HQvsqV2_PK0",
+      "date": "2026-11-26T22:58:46+00:00",
+      "tiktok": {
+        "post_id": "6b08b9a8a1af5526c4a744b4",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712618536845315367",
+        "status": "published"
+      }
+    },
+    {
+      "id": "guess-the-tail",
+      "title": "Guess the Tail",
+      "video_id": "CFzSVhQGZws",
+      "date": "2026-11-27T11:00:04+00:00",
+      "tiktok": {
+        "post_id": "6b0962b72010ee2f90a5bfc8",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712804472258317607",
+        "status": "published"
+      }
+    },
+    {
+      "id": "when-friends-say-stop",
+      "title": "When Friends Say Stop",
+      "video_id": "bVmU4MxDGPQ",
+      "date": "2026-11-27T14:20:55+00:00",
+      "tiktok": {
+        "post_id": "6b0991c98b4780215d7579ea",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712856186290326823",
+        "status": "published"
+      }
+    },
+    {
+      "id": "copy-finn",
+      "title": "Copy Finn!",
+      "video_id": "CL_S8QGRwFU",
+      "date": "2026-11-27T19:57:53+00:00",
+      "tiktok": {
+        "post_id": "6b09e0c5ce0deb80727d40b1",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7712943040230411553",
+        "status": "published"
+      }
+    },
+    {
+      "id": "screen-off-lets-play",
+      "title": "Screen Off, Let's Play",
+      "video_id": "br2dltB_JEA",
+      "date": "2026-11-28T07:59:38+00:00",
+      "tiktok": {
+        "post_id": "6b0a89ec7f592817f49ad733",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7713128987672841511",
+        "status": "published"
+      }
+    },
+    {
+      "id": "special-delivery",
+      "title": "Special Delivery!",
+      "video_id": "5oy5evv20xk",
+      "date": "2026-11-30T07:01:08+00:00",
+      "tiktok": {
+        "post_id": "6b0d1f3787ced730a3ffe069",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7713856083843910951",
+        "status": "published"
+      }
+    },
+    {
+      "id": "tiny-nails-trim-time",
+      "title": "Tiny Nails, Trim Time",
+      "video_id": "Svvoo_iMmI4",
+      "date": "2026-11-30T13:01:37+00:00",
+      "tiktok": {
+        "post_id": "6b0d73b31e17406e69089bc8",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7713949003091676455",
+        "status": "published"
+      }
+    },
+    {
+      "id": "peekaboo-clean-face",
+      "title": "Peekaboo, Clean Face!",
+      "video_id": "J9gzI1cye_4",
+      "date": "2026-11-30T19:01:43+00:00",
+      "tiktok": {
+        "post_id": "6b0dc81a4e1db55f459ea6b4",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7714041837131959591",
+        "status": "published"
+      }
+    },
+    {
+      "id": "sing-high-sing-low",
+      "title": "Sing High, Sing Low",
+      "video_id": "5p4NRp837vE",
+      "date": "2026-12-01T07:01:21+00:00",
+      "tiktok": {
+        "post_id": "6b0e70c344346e0cacf40d5f",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7714227228057341223",
+        "status": "published"
+      }
+    },
+    {
+      "id": "over-under-through",
+      "title": "Over, Under, Through",
+      "video_id": "q2sI0APN6ls",
+      "date": "2026-12-01T12:59:46+00:00",
+      "tiktok": {
+        "post_id": "6b0ec4c4768fd9ee25087ceb",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7714319633309814049",
+        "status": "published"
+      }
+    },
+    {
+      "id": "wash-every-finger-clean",
+      "title": "Wash Every Finger Clean",
+      "video_id": "vryro6IXqDw",
+      "date": "2026-12-03T08:13:22+00:00",
+      "tiktok": {
+        "post_id": "6b1124a496affef967b3237d",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7714987978434661665",
+        "status": "published"
+      }
+    },
+    {
+      "id": "bored-bear-busy-bear",
+      "title": "Bored Bear, Busy Bear",
+      "video_id": "6mbrRBXiG_Q",
+      "date": "2026-12-03T12:59:21+00:00",
+      "tiktok": {
+        "post_id": "6b1167abbc7628cb131d4932",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7715061686595603745",
+        "status": "published"
+      }
+    },
+    {
+      "id": "open-the-box-say-thank-you",
+      "title": "Open the Box, Say Thank You",
+      "video_id": "BdnF8-jdZKo",
+      "date": "2026-12-03T18:58:46+00:00",
+      "tiktok": {
+        "post_id": "6b11bbe89d15abc38e0dadfd",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7715154336958926119",
+        "status": "published"
+      }
+    },
+    {
+      "id": "roll-the-big-dice",
+      "title": "Roll the Big Dice",
+      "video_id": "PYFCu1OdxCo",
+      "date": "2026-12-04T12:58:23+00:00",
+      "tiktok": {
+        "post_id": "6b12b8f26cfb8be66c3dbc55",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7715432530236820775",
+        "status": "published"
+      }
+    },
+    {
+      "id": "march-around-the-room",
+      "title": "March Around the Room",
+      "video_id": "67aylCA-kYA",
+      "date": "2026-12-05T19:00:57+00:00",
+      "tiktok": {
+        "post_id": "6b145f6b45d6792874e26051",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7715897047601204519",
+        "status": "published"
+      }
+    },
+    {
+      "id": "hello-i-am-humbi",
+      "title": "Hello, I Am Humbi",
+      "video_id": "MnUMgFulZqw",
+      "date": "2026-12-06T19:12:45+00:00",
+      "tiktok": {
+        "post_id": "6b15b3ae240c06b12a37bcae",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7716271189286456615",
+        "status": "published"
+      }
+    },
+    {
+      "id": "chase-the-bubbles",
+      "title": "Chase the Bubbles",
+      "video_id": "Zm4QLg64_fc",
+      "date": "2026-12-07T15:45:30+00:00",
+      "tiktok": {
+        "post_id": "6b16d49b9aa14908e99ce227",
+        "url": "https://www.tiktok.com/@tinytunebear/video/7716588844426071335",
+        "status": "published"
+      }
+    },
+    {
+      "id": "sit-down-in-the-tub",
+      "title": "Sit Down in the Tub",
+      "video_id": "sMqBDK-ThC4",
+      "date": "2026-12-08T12:25:17+00:00",
+      "tiktok": {
+        "post_id": "6b17f72f09647b7e397cd26a",
+        "url": "https://www.tiktok.com/@humbibear/video/7716908303120452903",
+        "status": "published"
+      }
+    },
+    {
+      "id": "sick-day-on-the-sofa",
+      "title": "Sick Day on the Sofa",
+      "video_id": "WuW9isOcTPo",
+      "date": "2026-12-09T12:46:11+00:00",
+      "tiktok": {
+        "post_id": "6b194d94faf954f580e43ff8",
+        "url": "https://www.tiktok.com/@humbibear/video/7717284791774661927",
+        "status": "published"
+      }
+    },
+    {
+      "id": "stomp-like-a-big-bear",
+      "title": "Stomp Like a Big Bear",
+      "video_id": "EXMVFmV8YvI",
+      "date": "2026-12-10T12:45:03+00:00",
+      "tiktok": {
+        "post_id": "6b1a9ed215e8dede46500bd6",
+        "url": "https://www.tiktok.com/@humbibear/video/7717655554302283047",
+        "status": "published"
+      }
+    },
+    {
+      "id": "crawl-walk-run-jump",
+      "title": "Crawl, Walk, Run, Jump",
+      "video_id": "DK6H3oTlbBc",
+      "date": "2026-12-11T12:45:58+00:00",
+      "tiktok": {
+        "post_id": "6b1bf088b3f13a382e2e6928",
+        "url": "https://www.tiktok.com/@humbibear/video/7718026908759248167",
+        "status": "published"
+      }
+    },
+    {
+      "id": "hum-hum-papas-song",
+      "title": "Hum, Hum, Papa's Song",
+      "video_id": "-HU9UzpCwuM",
+      "date": "2026-12-12T12:48:31+00:00",
+      "tiktok": {
+        "post_id": "6b1d42a183958e4b7721adc4",
+        "url": "https://www.tiktok.com/@humbibear/video/7718398634143911201",
+        "status": "published"
+      }
+    },
+    {
+      "id": "zigzag-curvy-straight",
+      "title": "Zigzag, Curvy, Straight",
+      "video_id": "KWWTJ9icC24",
+      "date": "2026-12-13T12:46:19+00:00",
+      "tiktok": {
+        "post_id": "6b1e939d30f2ed839c06cf07",
+        "url": "https://www.tiktok.com/@humbibear/video/7718769158539791655",
+        "status": "published"
+      }
+    },
+    {
+      "id": "floppy-sleepy-bear",
+      "title": "Floppy, Sleepy Bear",
+      "video_id": "1EM-rjQF9EU",
+      "date": "2026-12-14T12:46:52+00:00",
+      "tiktok": {
+        "post_id": "6b1fe53efd56b2acd11dabc6",
+        "url": "https://www.tiktok.com/@humbibear/video/7719140348555005223",
+        "status": "published"
+      }
+    },
+    {
+      "id": "tip-toe-like-milo",
+      "title": "Tip-Toe Like Milo",
+      "video_id": "jQPuyul3nfQ",
+      "date": "2026-12-15T12:46:49+00:00",
+      "tiktok": {
+        "post_id": "6b2136bb118d4f1da515b0dd",
+        "url": "https://www.tiktok.com/@humbibear/video/7719511435251928353",
+        "status": "published"
+      }
+    },
+    {
+      "id": "one-big-yawn",
+      "title": "One Big Yawn",
+      "video_id": "W-aoFiE8-4w",
+      "date": "2026-12-16T12:49:18+00:00",
+      "tiktok": {
+        "post_id": "6b2288d003bab8ace9e52726",
+        "url": "https://www.tiktok.com/@humbibear/video/7719883200775965991",
+        "status": "published"
+      }
+    }
+  ],
+  "failed": [],
+  "pending_uploads": [],
+  "attempts": [
+    {
+      "id": "move-your-body",
+      "date": "2026-10-04T13:48:16+00:00"
+    },
+    {
+      "id": "bubble-bath-time",
+      "date": "2026-10-04T13:53:52+00:00"
+    },
+    {
+      "id": "i-love-my-family",
+      "date": "2026-10-04T18:05:43+00:00"
+    },
+    {
+      "id": "five-red-apples",
+      "date": "2026-10-05T06:06:34+00:00"
+    },
+    {
+      "id": "wash-your-hands",
+      "date": "2026-10-05T12:07:53+00:00"
+    },
+    {
+      "id": "good-morning-sunshine",
+      "date": "2026-10-05T18:05:46+00:00"
+    },
+    {
+      "id": "good-morning-sunshine",
+      "date": "2026-10-05T21:38:45+00:00"
+    },
+    {
+      "id": "vroom-vroom-vehicles",
+      "date": "2026-10-06T06:05:40+00:00"
+    },
+    {
+      "id": "little-bear-rows-his-boat",
+      "date": "2026-10-06T12:06:26+00:00"
+    },
+    {
+      "id": "my-feelings",
+      "date": "2026-10-06T18:05:37+00:00"
+    },
+    {
+      "id": "autumn-leaves-dance",
+      "date": "2026-10-07T06:06:02+00:00"
+    },
+    {
+      "id": "bathtime-bubbles-fun",
+      "date": "2026-10-07T12:12:27+00:00"
+    },
+    {
+      "id": "little-bear-s-tidy-day",
+      "date": "2026-10-07T18:07:47+00:00"
+    },
+    {
+      "id": "little-bear-s-color-splash",
+      "date": "2026-10-08T06:06:07+00:00"
+    },
+    {
+      "id": "brushing-teeth-with-little-bear",
+      "date": "2026-10-08T12:07:18+00:00"
+    },
+    {
+      "id": "little-bear-s-kindness-song",
+      "date": "2026-10-08T18:05:35+00:00"
+    },
+    {
+      "id": "little-bear-s-sunny-day",
+      "date": "2026-10-08T19:56:48+00:00"
+    },
+    {
+      "id": "five-little-frogs-jump",
+      "date": "2026-10-09T06:05:50+00:00"
+    },
+    {
+      "id": "tidy-up-time",
+      "date": "2026-10-09T12:05:34+00:00"
+    },
+    {
+      "id": "bear-goes-to-school",
+      "date": "2026-10-09T13:38:21+00:00"
+    },
+    {
+      "id": "little-bear-s-kindness-song",
+      "date": "2026-10-09T14:39:41+00:00"
+    },
+    {
+      "id": "tidy-up-time",
+      "date": "2026-10-09T18:05:41+00:00"
+    },
+    {
+      "id": "counting-little-bugs",
+      "date": "2026-10-12T07:42:01+00:00"
+    },
+    {
+      "id": "little-bear-s-sunny-garden",
+      "date": "2026-10-12T12:07:36+00:00"
+    },
+    {
+      "id": "goodnight-moon-with-little-bear",
+      "date": "2026-10-13T08:41:20+00:00"
+    },
+    {
+      "id": "little-bear-s-weather-song",
+      "date": "2026-10-13T12:48:19+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-song",
+      "date": "2026-10-13T18:05:41+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-song",
+      "date": "2026-10-13T19:49:36+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-song",
+      "date": "2026-10-13T20:52:15+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-song",
+      "date": "2026-10-14T18:42:46+00:00"
+    },
+    {
+      "id": "little-bear-s-shape-hop",
+      "date": "2026-10-14T18:47:58+00:00"
+    },
+    {
+      "id": "little-bear-s-five-fingers",
+      "date": "2026-10-14T19:48:57+00:00"
+    },
+    {
+      "id": "little-bear-s-bath-time-splash",
+      "date": "2026-10-15T06:06:14+00:00"
+    },
+    {
+      "id": "little-star-goodnight",
+      "date": "2026-10-15T18:59:20+00:00"
+    },
+    {
+      "id": "little-bear-s-bedtime-routine",
+      "date": "2026-10-15T20:50:31+00:00"
+    },
+    {
+      "id": "little-bear-s-shape-adventure",
+      "date": "2026-10-16T07:04:12+00:00"
+    },
+    {
+      "id": "counting-little-trees",
+      "date": "2026-10-16T19:45:07+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-day",
+      "date": "2026-10-16T19:52:19+00:00"
+    },
+    {
+      "id": "brush-brush-little-bear",
+      "date": "2026-10-17T06:05:33+00:00"
+    },
+    {
+      "id": "counting-clouds-above",
+      "date": "2026-10-17T12:05:35+00:00"
+    },
+    {
+      "id": "little-bear-s-tidy-up-song",
+      "date": "2026-10-17T20:44:44+00:00"
+    },
+    {
+      "id": "colors-in-the-garden",
+      "date": "2026-10-18T06:58:04+00:00"
+    },
+    {
+      "id": "little-bear-s-rainbow-parade",
+      "date": "2026-10-18T21:06:08+00:00"
+    },
+    {
+      "id": "little-bear-s-sunshine-smile",
+      "date": "2026-10-18T21:14:24+00:00"
+    },
+    {
+      "id": "little-bear-s-shape-dance",
+      "date": "2026-10-19T07:10:19+00:00"
+    },
+    {
+      "id": "little-bear-s-wash-and-dry",
+      "date": "2026-10-19T13:03:39+00:00"
+    },
+    {
+      "id": "little-bear-s-tidy-toy-time",
+      "date": "2026-10-19T21:48:20+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-picnic",
+      "date": "2026-10-20T06:05:44+00:00"
+    },
+    {
+      "id": "counting-little-paws",
+      "date": "2026-10-20T12:07:33+00:00"
+    },
+    {
+      "id": "little-bear-s-friendly-pets",
+      "date": "2026-10-20T22:48:16+00:00"
+    },
+    {
+      "id": "little-bear-s-morning-stretch",
+      "date": "2026-10-21T07:06:11+00:00"
+    },
+    {
+      "id": "little-bear-s-animal-parade",
+      "date": "2026-10-21T13:04:36+00:00"
+    },
+    {
+      "id": "little-bear-s-rainy-day-dance",
+      "date": "2026-10-21T18:06:22+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-time",
+      "date": "2026-10-22T06:05:48+00:00"
+    },
+    {
+      "id": "little-bear-s-counting-parade",
+      "date": "2026-10-22T12:06:50+00:00"
+    },
+    {
+      "id": "little-bear-s-friendly-feelings",
+      "date": "2026-10-22T19:37:23+00:00"
+    },
+    {
+      "id": "little-bear-s-washing-hands",
+      "date": "2026-10-23T06:33:03+00:00"
+    },
+    {
+      "id": "little-bear-s-happy-morning",
+      "date": "2026-10-23T14:16:52+00:00"
+    },
+    {
+      "id": "little-bear-s-animal-friends",
+      "date": "2026-10-23T18:05:26+00:00"
+    },
+    {
+      "id": "little-bear-s-sunny-smile-time",
+      "date": "2026-10-24T06:06:08+00:00"
+    },
+    {
+      "id": "little-bear-s-bath-time-bop",
+      "date": "2026-10-24T12:05:30+00:00"
+    },
+    {
+      "id": "little-bear-s-rainbow-dance",
+      "date": "2026-10-24T19:56:06+00:00"
+    },
+    {
+      "id": "little-bear-s-counting-kites",
+      "date": "2026-10-25T14:01:45+00:00"
+    },
+    {
+      "id": "little-bear-s-tidy-toy-parade",
+      "date": "2026-10-25T17:02:54+00:00"
+    },
+    {
+      "id": "little-bear-s-sharing-basket",
+      "date": "2026-10-25T21:05:26+00:00"
+    },
+    {
+      "id": "please-and-thank-you",
+      "date": "2026-10-26T09:09:00+00:00"
+    },
+    {
+      "id": "pumpkin-patch-count",
+      "date": "2026-10-26T15:06:43+00:00"
+    },
+    {
+      "id": "pumpkin-patch-count",
+      "date": "2026-10-26T17:20:23+00:00"
+    },
+    {
+      "id": "pumpkin-patch-count",
+      "date": "2026-10-26T20:08:53+00:00"
+    },
+    {
+      "id": "shape-parade",
+      "date": "2026-10-27T06:05:30+00:00"
+    },
+    {
+      "id": "little-bear-s-morning-wake-up",
+      "date": "2026-10-27T12:05:29+00:00"
+    },
+    {
+      "id": "shapes-all-around",
+      "date": "2026-10-27T18:05:33+00:00"
+    },
+    {
+      "id": "mix-the-colors",
+      "date": "2026-10-28T08:23:03+00:00"
+    },
+    {
+      "id": "potty-time",
+      "date": "2026-10-28T14:27:42+00:00"
+    },
+    {
+      "id": "freeze-and-wiggle",
+      "date": "2026-10-28T18:05:29+00:00"
+    },
+    {
+      "id": "pumpkin-patch-count",
+      "date": "2026-10-29T06:05:26+00:00"
+    },
+    {
+      "id": "my-turn-your-turn",
+      "date": "2026-10-29T12:06:25+00:00"
+    },
+    {
+      "id": "bubbles-on-my-head",
+      "date": "2026-10-29T20:18:52+00:00"
+    },
+    {
+      "id": "try-a-little-bite",
+      "date": "2026-10-30T08:25:39+00:00"
+    },
+    {
+      "id": "doctor-checkup-day",
+      "date": "2026-10-30T14:30:02+00:00"
+    },
+    {
+      "id": "buckle-up",
+      "date": "2026-10-30T18:05:26+00:00"
+    },
+    {
+      "id": "shoes-on-lets-go",
+      "date": "2026-10-31T06:05:25+00:00"
+    },
+    {
+      "id": "ouchie-kiss-it-better",
+      "date": "2026-10-31T12:05:21+00:00"
+    },
+    {
+      "id": "achoo-cover-your-sneeze",
+      "date": "2026-10-31T18:05:25+00:00"
+    },
+    {
+      "id": "little-bear-s-sunny-day-play",
+      "date": "2026-11-01T06:18:57+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-01T12:18:51+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-01T14:29:11+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-01T18:18:47+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-02T06:05:33+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-02T09:10:22+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-02T12:07:28+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-03T06:05:27+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-03T09:08:47+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-03T12:06:40+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-04T12:28:57+00:00"
+    },
+    {
+      "id": "waddle-stomp-and-hop",
+      "date": "2026-11-04T19:52:49+00:00"
+    },
+    {
+      "id": "say-it-with-me",
+      "date": "2026-11-04T20:01:21+00:00"
+    },
+    {
+      "id": "rocket-countdown",
+      "date": "2026-11-04T21:05:35+00:00"
+    },
+    {
+      "id": "i-dont-want-to-wait",
+      "date": "2026-11-05T07:52:46+00:00"
+    },
+    {
+      "id": "grrr-i-feel-mad",
+      "date": "2026-11-05T20:48:50+00:00"
+    },
+    {
+      "id": "wave-hello-friends",
+      "date": "2026-11-05T22:52:52+00:00"
+    },
+    {
+      "id": "see-you-soon",
+      "date": "2026-11-06T10:52:46+00:00"
+    },
+    {
+      "id": "little-bear-s-bedtime-hug",
+      "date": "2026-11-06T22:52:45+00:00"
+    },
+    {
+      "id": "up-and-down-fast-and-slow",
+      "date": "2026-11-06T23:00:22+00:00"
+    },
+    {
+      "id": "hic-hic-hiccups",
+      "date": "2026-11-07T07:52:47+00:00"
+    },
+    {
+      "id": "wheres-my-mama",
+      "date": "2026-11-07T13:52:46+00:00"
+    },
+    {
+      "id": "grocery-store-helper",
+      "date": "2026-11-08T08:03:37+00:00"
+    },
+    {
+      "id": "wrap-a-gift-for-finn",
+      "date": "2026-11-08T14:00:54+00:00"
+    },
+    {
+      "id": "im-sorry-friend",
+      "date": "2026-11-08T20:03:19+00:00"
+    },
+    {
+      "id": "little-bear-s-bedtime-wishes",
+      "date": "2026-11-09T07:53:07+00:00"
+    },
+    {
+      "id": "little-bear-s-weather-fun",
+      "date": "2026-11-09T13:52:48+00:00"
+    },
+    {
+      "id": "shapes-on-the-move",
+      "date": "2026-11-09T19:52:58+00:00"
+    },
+    {
+      "id": "counting-steps-with-little-bear",
+      "date": "2026-11-10T07:52:49+00:00"
+    },
+    {
+      "id": "feelings-in-my-heart",
+      "date": "2026-11-10T12:56:13+00:00"
+    },
+    {
+      "id": "shapes-in-motion",
+      "date": "2026-11-10T20:35:39+00:00"
+    },
+    {
+      "id": "kindness-everywhere",
+      "date": "2026-11-11T10:52:45+00:00"
+    },
+    {
+      "id": "jump-and-count-with-little-bear",
+      "date": "2026-11-11T13:52:49+00:00"
+    },
+    {
+      "id": "i-tried-and-i-did-it",
+      "date": "2026-11-11T19:52:48+00:00"
+    },
+    {
+      "id": "make-it-lighter",
+      "date": "2026-11-12T07:52:47+00:00"
+    },
+    {
+      "id": "float-or-sink",
+      "date": "2026-11-12T13:12:06+00:00"
+    },
+    {
+      "id": "we-built-it-together",
+      "date": "2026-11-12T21:03:56+00:00"
+    },
+    {
+      "id": "boing-swish-pop",
+      "date": "2026-11-13T10:52:47+00:00"
+    },
+    {
+      "id": "brave-on-the-big-potty",
+      "date": "2026-11-13T13:52:49+00:00"
+    },
+    {
+      "id": "mittens-on-boots-on",
+      "date": "2026-11-13T19:52:59+00:00"
+    },
+    {
+      "id": "peck-flap-hop",
+      "date": "2026-11-14T07:52:45+00:00"
+    },
+    {
+      "id": "match-the-socks",
+      "date": "2026-11-14T13:52:47+00:00"
+    },
+    {
+      "id": "snip-snip-haircut-day",
+      "date": "2026-11-14T22:52:49+00:00"
+    },
+    {
+      "id": "loud-voice-quiet-voice",
+      "date": "2026-11-15T08:34:53+00:00"
+    },
+    {
+      "id": "blow-blow-little-nose",
+      "date": "2026-11-15T17:03:22+00:00"
+    },
+    {
+      "id": "gentle-paws-for-kitty",
+      "date": "2026-11-15T20:00:37+00:00"
+    },
+    {
+      "id": "thankful-today",
+      "date": "2026-11-16T07:52:51+00:00"
+    },
+    {
+      "id": "thats-too-loud",
+      "date": "2026-11-16T14:36:37+00:00"
+    },
+    {
+      "id": "where-did-finn-go",
+      "date": "2026-11-16T19:52:47+00:00"
+    },
+    {
+      "id": "papa-is-a-lion",
+      "date": "2026-11-17T07:52:46+00:00"
+    },
+    {
+      "id": "beep-boop-robot-dance",
+      "date": "2026-11-17T13:52:52+00:00"
+    },
+    {
+      "id": "stop-at-the-curb",
+      "date": "2026-11-17T22:52:47+00:00"
+    },
+    {
+      "id": "lets-bake-cookies",
+      "date": "2026-11-18T10:52:47+00:00"
+    },
+    {
+      "id": "can-i-play-too",
+      "date": "2026-11-18T16:52:51+00:00"
+    },
+    {
+      "id": "can-i-play-too",
+      "date": "2026-11-18T19:52:53+00:00"
+    },
+    {
+      "id": "one-more-slide-then-home",
+      "date": "2026-11-18T20:00:09+00:00"
+    },
+    {
+      "id": "draw-shapes-in-the-air",
+      "date": "2026-11-19T07:53:02+00:00"
+    },
+    {
+      "id": "i-didnt-win-this-time",
+      "date": "2026-11-19T13:49:38+00:00"
+    },
+    {
+      "id": "wipe-up-the-spill",
+      "date": "2026-11-19T22:53:00+00:00"
+    },
+    {
+      "id": "bubble-beard-bubble-ears",
+      "date": "2026-11-20T09:07:40+00:00"
+    },
+    {
+      "id": "join-the-little-band",
+      "date": "2026-11-20T16:52:46+00:00"
+    },
+    {
+      "id": "elevator-ride",
+      "date": "2026-11-21T07:52:49+00:00"
+    },
+    {
+      "id": "knock-knock-who-lives-here",
+      "date": "2026-11-21T13:52:46+00:00"
+    },
+    {
+      "id": "pack-my-backpack",
+      "date": "2026-11-21T19:52:46+00:00"
+    },
+    {
+      "id": "how-many-steps",
+      "date": "2026-11-22T08:59:01+00:00"
+    },
+    {
+      "id": "teddys-turn",
+      "date": "2026-11-22T17:06:23+00:00"
+    },
+    {
+      "id": "sugar-bug-hunt",
+      "date": "2026-11-22T20:06:34+00:00"
+    },
+    {
+      "id": "whos-that-shadow",
+      "date": "2026-11-23T07:52:45+00:00"
+    },
+    {
+      "id": "hot-let-it-cool",
+      "date": "2026-11-23T13:52:46+00:00"
+    },
+    {
+      "id": "roll-a-snowman",
+      "date": "2026-11-23T19:52:49+00:00"
+    },
+    {
+      "id": "a-little-door-each-day",
+      "date": "2026-11-24T06:20:47+00:00"
+    },
+    {
+      "id": "rainbow-on-my-plate",
+      "date": "2026-11-24T13:52:50+00:00"
+    },
+    {
+      "id": "twinkle-lights-on",
+      "date": "2026-11-25T07:52:45+00:00"
+    },
+    {
+      "id": "scarf-toss-and-catch",
+      "date": "2026-11-25T13:52:48+00:00"
+    },
+    {
+      "id": "whats-in-the-feely-box",
+      "date": "2026-11-25T19:52:49+00:00"
+    },
+    {
+      "id": "hang-up-my-coat",
+      "date": "2026-11-26T07:52:47+00:00"
+    },
+    {
+      "id": "can-you-help-me",
+      "date": "2026-11-26T13:52:47+00:00"
+    },
+    {
+      "id": "rubber-duck-rescue",
+      "date": "2026-11-26T22:52:47+00:00"
+    },
+    {
+      "id": "guess-the-tail",
+      "date": "2026-11-27T10:52:46+00:00"
+    },
+    {
+      "id": "when-friends-say-stop",
+      "date": "2026-11-27T14:15:39+00:00"
+    },
+    {
+      "id": "copy-finn",
+      "date": "2026-11-27T19:52:45+00:00"
+    },
+    {
+      "id": "screen-off-lets-play",
+      "date": "2026-11-28T07:52:47+00:00"
+    },
+    {
+      "id": "peekaboo-clean-face",
+      "date": "2026-11-28T13:52:45+00:00"
+    },
+    {
+      "id": "peekaboo-clean-face",
+      "date": "2026-11-28T16:52:44+00:00"
+    },
+    {
+      "id": "peekaboo-clean-face",
+      "date": "2026-11-28T18:24:49+00:00"
+    },
+    {
+      "id": "special-delivery",
+      "date": "2026-11-30T06:54:43+00:00"
+    },
+    {
+      "id": "tiny-nails-trim-time",
+      "date": "2026-11-30T12:54:34+00:00"
+    },
+    {
+      "id": "peekaboo-clean-face",
+      "date": "2026-11-30T18:54:33+00:00"
+    },
+    {
+      "id": "sing-high-sing-low",
+      "date": "2026-12-01T06:54:33+00:00"
+    },
+    {
+      "id": "over-under-through",
+      "date": "2026-12-01T12:54:33+00:00"
+    },
+    {
+      "id": "squish-the-playdough",
+      "date": "2026-12-01T21:54:31+00:00"
+    },
+    {
+      "id": "stack-the-color-rings",
+      "date": "2026-12-02T06:54:30+00:00"
+    },
+    {
+      "id": "stack-the-color-rings",
+      "date": "2026-12-02T09:54:31+00:00"
+    },
+    {
+      "id": "stack-the-color-rings",
+      "date": "2026-12-02T12:54:32+00:00"
+    },
+    {
+      "id": "one-grey-cloud",
+      "date": "2026-12-03T06:54:36+00:00"
+    },
+    {
+      "id": "wash-every-finger-clean",
+      "date": "2026-12-03T08:08:34+00:00"
+    },
+    {
+      "id": "bored-bear-busy-bear",
+      "date": "2026-12-03T12:54:34+00:00"
+    },
+    {
+      "id": "open-the-box-say-thank-you",
+      "date": "2026-12-03T18:54:34+00:00"
+    },
+    {
+      "id": "roll-the-big-dice",
+      "date": "2026-12-04T12:54:31+00:00"
+    },
+    {
+      "id": "march-around-the-room",
+      "date": "2026-12-05T18:55:48+00:00"
+    },
+    {
+      "id": "hello-i-am-humbi",
+      "date": "2026-12-06T19:07:53+00:00"
+    },
+    {
+      "id": "chase-the-bubbles",
+      "date": "2026-12-07T15:41:37+00:00"
+    },
+    {
+      "id": "sit-down-in-the-tub",
+      "date": "2026-12-08T12:20:23+00:00"
+    },
+    {
+      "id": "sick-day-on-the-sofa",
+      "date": "2026-12-09T12:41:29+00:00"
+    },
+    {
+      "id": "stomp-like-a-big-bear",
+      "date": "2026-12-10T12:41:24+00:00"
+    },
+    {
+      "id": "crawl-walk-run-jump",
+      "date": "2026-12-11T12:41:27+00:00"
+    },
+    {
+      "id": "hum-hum-papas-song",
+      "date": "2026-12-12T12:41:26+00:00"
+    },
+    {
+      "id": "zigzag-curvy-straight",
+      "date": "2026-12-13T12:41:31+00:00"
+    },
+    {
+      "id": "floppy-sleepy-bear",
+      "date": "2026-12-14T12:41:25+00:00"
+    },
+    {
+      "id": "tip-toe-like-milo",
+      "date": "2026-12-15T12:41:28+00:00"
+    },
+    {
+      "id": "one-big-yawn",
+      "date": "2026-12-16T12:41:27+00:00"
+    }
+  ],
+  "compilations": [
+    {
+      "date": "2026-10-18T12:54:04+00:00",
+      "video_id": "9KbV79hi8a4",
+      "title": "13 Min Nursery Rhymes for Toddlers 🌈🧸🔢 | Colors in the Garden, Tidy Up Song & More | Tiny Tune Bear",
+      "songs": [
+        "colors-in-the-garden",
+        "little-bear-s-tidy-up-song",
+        "counting-clouds-above",
+        "brush-brush-little-bear",
+        "little-bear-s-sharing-day",
+        "counting-little-trees"
+      ]
+    },
+    {
+      "date": "2026-10-25T08:23:17+00:00",
+      "video_id": "FWNJNghKmQI",
+      "title": "17 Min Nursery Rhymes for Toddlers 🌈🛁☀️ | Rainbow Dance, Bath Time Bop & More | Tiny Tune Bear",
+      "songs": [
+        "little-bear-s-rainbow-dance",
+        "little-bear-s-bath-time-bop",
+        "little-bear-s-sunny-smile-time",
+        "little-bear-s-washing-hands",
+        "little-bear-s-friendly-feelings",
+        "little-bear-s-counting-parade",
+        "little-bear-s-animal-friends",
+        "little-bear-s-happy-morning"
+      ]
+    },
+    {
+      "date": "2026-12-05T10:01:51+00:00",
+      "kind": "compilation",
+      "title": "Cozy Winter Songs with Humbi Bear | 33 Minutes",
+      "songs": [
+        "open-the-box-say-thank-you",
+        "twinkle-lights-on",
+        "a-little-door-each-day",
+        "wrap-a-gift-for-finn",
+        "roll-a-snowman",
+        "hot-let-it-cool",
+        "knock-knock-who-lives-here",
+        "mittens-on-boots-on",
+        "little-bear-s-weather-fun",
+        "bored-bear-busy-bear",
+        "wash-every-finger-clean",
+        "peekaboo-clean-face",
+        "tiny-nails-trim-time",
+        "special-delivery",
+        "screen-off-lets-play"
+      ],
+      "theme": "winter",
+      "video_id": "ACcRuGbNOfM",
+      "status": "uploaded"
+    },
+    {
+      "date": "2026-12-06T19:07:52+00:00",
+      "kind": "compilation",
+      "title": "Move and Dance with Humbi Bear | 33 Minutes",
+      "songs": [
+        "over-under-through",
+        "copy-finn",
+        "scarf-toss-and-catch",
+        "join-the-little-band",
+        "draw-shapes-in-the-air",
+        "beep-boop-robot-dance",
+        "peck-flap-hop",
+        "boing-swish-pop",
+        "jump-and-count-with-little-bear",
+        "shapes-in-motion",
+        "counting-steps-with-little-bear",
+        "shapes-on-the-move",
+        "rocket-countdown",
+        "waddle-stomp-and-hop",
+        "freeze-and-wiggle"
+      ],
+      "theme": "moving",
+      "image_style": "openai",
+      "replaces": "lullaby",
+      "video_id": "Pgt9gYGPfcM",
+      "status": "uploaded"
+    },
+    {
+      "date": "2026-12-12T15:58:00+00:00",
+      "kind": "compilation",
+      "title": "Bath, Brush and Bedtime Routines with Humbi Bear | 33 Minutes",
+      "songs": [
+        "rubber-duck-rescue",
+        "hang-up-my-coat",
+        "sugar-bug-hunt",
+        "bubble-beard-bubble-ears",
+        "blow-blow-little-nose",
+        "snip-snip-haircut-day",
+        "brave-on-the-big-potty",
+        "float-or-sink",
+        "say-it-with-me",
+        "achoo-cover-your-sneeze",
+        "bubbles-on-my-head",
+        "potty-time",
+        "little-bear-s-morning-wake-up",
+        "little-bear-s-tidy-toy-parade",
+        "little-bear-s-tidy-toy-time"
+      ],
+      "theme": "routines",
+      "image_style": "openai",
+      "video_id": "7ZwB2sbjE5o",
+      "status": "uploaded"
+    },
+    {
+      "date": "2026-12-13T18:55:11+00:00",
+      "kind": "compilation",
+      "title": "Feelings and Friends with Humbi Bear | 33 Minutes",
+      "songs": [
+        "when-friends-say-stop",
+        "guess-the-tail",
+        "can-you-help-me",
+        "whos-that-shadow",
+        "teddys-turn",
+        "i-didnt-win-this-time",
+        "can-i-play-too",
+        "lets-bake-cookies",
+        "where-did-finn-go",
+        "thats-too-loud",
+        "thankful-today",
+        "gentle-paws-for-kitty",
+        "match-the-socks",
+        "we-built-it-together",
+        "i-tried-and-i-did-it"
+      ],
+      "theme": "friends",
+      "image_style": "openai",
+      "replaces": "lullaby",
+      "video_id": "mgdhC0anWzs",
+      "status": "uploaded"
+    }
+  ],
+  "weekly_attempts": [
+    {
+      "kind": "compilation",
+      "date": "2026-12-05T10:01:31+00:00",
+      "result": "built",
+      "note": "Cozy Winter Songs with Humbi Bear | 33 Minutes"
+    },
+    {
+      "kind": "lullaby",
+      "date": "2026-12-06T18:51:09+00:00",
+      "result": "skipped",
+      "note": "nur 4 verschiedene veroeffentlichte ruhige Lieder im Stil openai, mindestens 10 pro Stil noetig (Owner-Regel: nichts soll sich wiederholen)"
+    },
+    {
+      "kind": "sunday_compilation",
+      "date": "2026-12-06T19:07:35+00:00",
+      "result": "built",
+      "note": "Move and Dance with Humbi Bear | 33 Minutes"
+    },
+    {
+      "kind": "compilation",
+      "date": "2026-12-12T15:57:42+00:00",
+      "result": "built",
+      "note": "Bath, Brush and Bedtime Routines with Humbi Bear | 33 Minutes"
+    },
+    {
+      "kind": "lullaby",
+      "date": "2026-12-13T18:41:30+00:00",
+      "result": "skipped",
+      "note": "nur 4 verschiedene veroeffentlichte ruhige Lieder im Stil openai, mindestens 10 pro Stil noetig (Owner-Regel: nichts soll sich wiederholen)"
+    },
+    {
+      "kind": "sunday_compilation",
+      "date": "2026-12-13T18:54:49+00:00",
+      "result": "built",
+      "note": "Feelings and Friends with Humbi Bear | 33 Minutes"
+    }
+  ]
+}

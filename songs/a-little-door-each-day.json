@@ -1,0 +1,119 @@
+{
+  "id": "a-little-door-each-day",
+  "not_before": "2026-11-24",
+  "title": "A Little Door Each Day",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Waiting with joy in the weeks before the winter holidays: open just one little calendar door each day, enjoy the small picture inside and look forward to tomorrow",
+  "tags": [
+    "advent calendar song for kids",
+    "december song for toddlers",
+    "waiting song for kids",
+    "winter song for preschool",
+    "holiday countdown song for kids"
+  ],
+  "music_style": [
+    "cheerful, warm and bouncy, light swing",
+    "melodica, glockenspiel, soft sleigh bells and walking bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Hanging on the kitchen wall,",
+        "Little doors, so neat and small,",
+        "Pull one flap, and what's inside?",
+        "A silver moon is smiling wide!"
+      ],
+      "scene": "In a cozy warm kitchen, a big handmade paper calendar shaped like a little house hangs low on the kitchen wall, with many small paper doors decorated with tiny pictures of snowflakes and leaves, no numbers and no letters on the doors, the bear stands in front of it and opens one small paper door, behind it is a tiny picture of a smiling silver moon, Mama Bear in her soft peach apron with tiny white flowers stands beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open up a little door,",
+        "Just one door and not one more,",
+        "Peek inside, a picture new,",
+        "One more waits tomorrow, too!"
+      ],
+      "scene": "The bear holds one finger on a single small open paper door of the house-shaped paper calendar and smiles, all other little doors stay closed, Mama Bear in her soft peach apron with tiny white flowers smiles beside him, no numbers and no letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Morning comes, I jump up quick,",
+        "Which door, Mama? Help me pick!",
+        "There's a mitten, warm and red,",
+        "With a snowflake made of thread!"
+      ],
+      "scene": "In the cozy kitchen in soft morning light, the bear points at the house-shaped paper calendar, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and helps him choose one little door, behind it is a tiny picture of a red mitten with a white snowflake, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open up a little door,",
+        "Just one door and not one more,",
+        "Peek inside, a picture new,",
+        "One more waits tomorrow, too!"
+      ],
+      "scene": "The bear holds up his own small red mitten next to the tiny mitten picture behind the open paper door and grins, Mama Bear in her soft peach apron with tiny white flowers laughs beside him, no numbers and no letters on the calendar, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Next I find a golden bell,",
+        "Tap it, and it rings so well,",
+        "Other doors stay shut tonight,",
+        "I can wait till morning light!"
+      ],
+      "scene": "The bear opens another little paper door on the house-shaped calendar and behind it is a tiny picture of a golden bell, Papa Bear in his cozy sky-blue knitted sweater stands beside him, smiles and holds up a big golden jingle bell on a wide ribbon that the bear taps gently with one paw, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open up a little door,",
+        "Just one door and not one more,",
+        "Peek inside, a picture new,",
+        "One more waits tomorrow, too!"
+      ],
+      "scene": "The bear sits on the kitchen floor with his paws folded in his lap and looks up patiently at the closed little doors of the paper calendar, Papa Bear in his cozy sky-blue knitted sweater sits next to him and gives him a warm smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Evening comes, a sleepy yawn,",
+        "Next door opens with the dawn,",
+        "Waiting is a happy thing,",
+        "Who knows what the next will bring?"
+      ],
+      "scene": "In the softly lit kitchen in the evening, the bear yawns and waves goodnight to the house-shaped paper calendar, Mama Bear in her soft peach apron with tiny white flowers and Papa Bear in his cozy sky-blue knitted sweater stand close by, a calm dark-blue sky with a pale moon shows through the window, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open up a little door,",
+        "Just one door and not one more,",
+        "Peek inside, a picture new,",
+        "One more waits tomorrow, too!"
+      ],
+      "scene": "The bear, Mama Bear in her soft peach apron with tiny white flowers and Papa Bear in his cozy sky-blue knitted sweater stand together in front of the house-shaped paper calendar and smile, three little doors are open with a moon, a mitten and a bell inside, all other doors are closed, no numbers and no letters, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

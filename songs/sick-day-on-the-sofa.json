@@ -1,0 +1,119 @@
+{
+  "id": "sick-day-on-the-sofa",
+  "not_before": "2026-12-23",
+  "title": "Sick Day on the Sofa",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Taking care of yourself with a cold: resting on the sofa, quiet play, keeping tissues near, drinking small sips of water, and feeling better again",
+  "tags": [
+    "sick song for kids",
+    "feeling better song",
+    "cold song for toddlers",
+    "healthy habits song for kids",
+    "get well song for kids"
+  ],
+  "music_style": [
+    "gentle, warm and cheerful, a cozy mid-tempo sing-along that brightens up at the end",
+    "ukulele, soft piano, glockenspiel and light brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Humbi's got a stuffy nose,",
+        "Sleepy paws and sleepy toes,",
+        "No big games for me today,",
+        "Cozy sofa, here I stay!"
+      ],
+      "scene": "in a cozy living room on a winter day with a frosty window, a soft cream sofa with a soft mint-green blanket with tiny white stars and fluffy pillows, a small box of tissues and a little covered paper bin beside it, the bear with rosy cheeks and sleepy eyes sits on the sofa wrapped in the soft mint-green blanket with tiny white stars and gives a small sleepy yawn, his toy blocks rest untouched in a basket nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sick day on the sofa, rest and rest,",
+        "Quiet time is always best,",
+        "Blanket up and tissue near,",
+        "Better days are almost here!"
+      ],
+      "scene": "in a cozy living room on a winter day with a frosty window, a soft cream sofa with a soft mint-green blanket with tiny white stars and fluffy pillows, a small box of tissues and a little covered paper bin beside it, the bear lies comfortably on the fluffy pillows under the soft mint-green blanket with tiny white stars with a calm little smile, the tissue box within reach, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Elephant tucked on my lap,",
+        "Pillows ready for a nap,",
+        "Little puzzles, quiet play,",
+        "Sniffles, sniffles, go away!"
+      ],
+      "scene": "in a cozy living room on a winter day with a frosty window, a soft cream sofa with a soft mint-green blanket with tiny white stars and fluffy pillows, a small box of tissues and a little covered paper bin beside it, the bear leans back on a pile of fluffy pillows with a soft grey toy elephant tucked on his lap and does a simple wooden puzzle on a little tray beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sick day on the sofa, rest and rest,",
+        "Quiet time is always best,",
+        "Blanket up and tissue near,",
+        "Better days are almost here!"
+      ],
+      "scene": "in a cozy living room on a winter day with a frosty window, a soft cream sofa with a soft mint-green blanket with tiny white stars and fluffy pillows, a small box of tissues and a little covered paper bin beside it, the bear rests calmly under the soft mint-green blanket with tiny white stars hugging the soft grey toy elephant, the finished wooden puzzle on the tray beside him, the tissue box within reach, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Papa fills my stripy cup,",
+        "Tiny sips, I drink it up,",
+        "Then he reads a book to me,",
+        "Bunny, boat and bumblebee!"
+      ],
+      "scene": "in a cozy living room on a winter day with a frosty window, a soft cream sofa with a soft mint-green blanket with tiny white stars and fluffy pillows, a small box of tissues and a little covered paper bin beside it, Papa Bear in his cozy sky-blue knitted sweater sits beside the bear and hands him a small stripy cup of water, the bear takes a tiny sip and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sick day on the sofa, rest and rest,",
+        "Quiet time is always best,",
+        "Blanket up and tissue near,",
+        "Better days are almost here!"
+      ],
+      "scene": "in a cozy living room on a winter day with a frosty window, a soft cream sofa with a soft mint-green blanket with tiny white stars and fluffy pillows, a small box of tissues and a little covered paper bin beside it, Papa Bear in his cozy sky-blue knitted sweater reads a big colorful picture book with a bunny, a boat and a bumblebee to the bear, who leans against his arm under the soft mint-green blanket with tiny white stars, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Morning sunshine, open eyes,",
+        "Nose feels better, up I rise!",
+        "Off the sofa, toys come out,",
+        "Playtime's back, we laugh and shout!"
+      ],
+      "scene": "in the same cozy living room the next morning, bright winter sunshine streams through the window, the bear sits up on the cream sofa, stretches his arms wide and smiles with a happy face and bright rested eyes, the soft mint-green blanket with tiny white stars folded beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sick day on the sofa, rest and rest,",
+        "Quiet time is always best,",
+        "Blanket up and tissue near,",
+        "Better days are almost here!"
+      ],
+      "scene": "in the sunny cozy living room, the bear happily takes his colorful toy blocks out of the basket on the soft rug and laughs, Papa Bear in his cozy sky-blue knitted sweater smiles from the sofa, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

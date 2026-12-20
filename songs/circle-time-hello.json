@@ -1,0 +1,119 @@
+{
+  "id": "circle-time-hello",
+  "not_before": "2026-12-18",
+  "title": "Circle Time Hello",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Group greeting ritual: listening for your own name, standing up, waving and sitting back down, then starting the morning songs together",
+  "tags": [
+    "hello song for kids",
+    "circle time song",
+    "good morning song for kids",
+    "preschool greeting song",
+    "names song for toddlers"
+  ],
+  "music_style": [
+    "bright, warm and bouncy, a friendly morning groove with a little chime on every name",
+    "acoustic guitar, glockenspiel, soft hand drum and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Cushions in a ring today,",
+        "Toys are resting, put away,",
+        "Grandpa Owl begins the song,",
+        "Every name will come along!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, the bear sits cross-legged on a cushion in the circle next to Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears, the toys rest neatly on a low wooden shelf, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses sits on a low wooden stool in the circle and opens his beak to sing, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hear your name, then up you stand,",
+        "Give a wave with one small hand,",
+        "Say \"Hello!\" – a happy sound,",
+        "Sit back down, the circle's round!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, Finn the Fox with orange fur and a mint-green scarf stands up from his cushion and gives a happy wave while the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears clap softly from their cushions, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses smiles on his low wooden stool, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Grandpa sings, \"Good morning, Finn!\"",
+        "Finn stands up with a big grin,",
+        "Next he sings, \"Good morning, Pip!\"",
+        "Up she stands with one small skip!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, Finn the Fox with orange fur and a mint-green scarf stands up from his cushion with a big grin, then Pip the Bunny, a tiny grey bunny girl with long soft ears pops up with a tiny skip, the bear watches cheerfully from his cushion, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses sings on his low wooden stool, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hear your name, then up you stand,",
+        "Give a wave with one small hand,",
+        "Say \"Hello!\" – a happy sound,",
+        "Sit back down, the circle's round!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, Pip the Bunny, a tiny grey bunny girl with long soft ears waves one paw and sits back down on her cushion, the bear and Finn the Fox with orange fur and a mint-green scarf wave back from the circle, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses nods kindly on his low wooden stool, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Dot stands up and flaps her wings,",
+        "Milo squeaks while Grandpa sings,",
+        "Hazel's turn, then Tilly's too,",
+        "Up and down, the way we do!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, Dot the Duck, a cheerful little yellow duck in a small sky-blue hat stands up and flaps her little wings while Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack stands up from his cushion with a happy little squeak, the bear smiles and listens on his cushion, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses sings on his low wooden stool, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hear your name, then up you stand,",
+        "Give a wave with one small hand,",
+        "Say \"Hello!\" – a happy sound,",
+        "Sit back down, the circle's round!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell stand up from their cushions and wave, the bear, Dot the Duck, a cheerful little yellow duck in a small sky-blue hat and Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack wave back from the circle, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses smiles on his low wooden stool, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Last he sings, \"Good morning, Bear!\"",
+        "Up I stand, one paw in air!",
+        "All are here now, everyone,",
+        "Morning songs have just begun!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, the bear stands up proudly from his cushion and raises one paw up in the air with a big happy smile, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses clap for him from the circle, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses sings on his low wooden stool, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hear your name, then up you stand,",
+        "Give a wave with one small hand,",
+        "Say \"Hello!\" – a happy sound,",
+        "Sit back down, the circle's round!"
+      ],
+      "scene": "in a bright cozy playgroup room with a big round sunny-yellow rug, soft cushions laid in a circle and a wide window full of morning sunshine, the bear, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears, Dot the Duck, a cheerful little yellow duck in a small sky-blue hat, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell sit together in the circle holding paws and sing along happily, the bright morning sun shines through the wide window, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses spreads his soft wings happily on his low wooden stool, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

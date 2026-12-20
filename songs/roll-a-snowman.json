@@ -1,0 +1,119 @@
+{
+  "id": "roll-a-snowman",
+  "not_before": "2026-11-21",
+  "title": "Roll a Snowman",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Ordering by size (small, bigger, biggest) while building a snowman in the first snow",
+  "tags": [
+    "snowman song for kids",
+    "winter song for toddlers",
+    "snow song for kids",
+    "sizes song for preschool",
+    "first snow song for kids"
+  ],
+  "music_style": [
+    "cheerful and bouncy, with a crisp wintry sparkle",
+    "sleigh bells, celesta, pizzicato strings and soft tom drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Fluffy snow fell in the night,",
+        "All the garden, soft and white,",
+        "Pat a snowball, pack it in,",
+        "Roll a small one, give a spin!"
+      ],
+      "scene": "In a snowy garden on a bright morning after the first snowfall, the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, pats a small snowball between his mittens, soft white snow on the bushes and the fence, Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it stands close by, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll a snowman, roll it round,",
+        "Snowballs growing on the ground,",
+        "Small, then bigger, biggest one,",
+        "Stack them up, the snowman's done!"
+      ],
+      "scene": "the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, rolls a small snowball across the soft snow in the garden, a little track behind it, Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here comes Finn to roll some more,",
+        "Bigger than the one before,",
+        "Push and push across the yard,",
+        "Bigger snowballs, pushing hard!"
+      ],
+      "scene": "Finn the Fox with orange fur, a mint-green scarf and a small mint-green knitted beanie with a white pompom sitting between his pointy ears runs into the snowy garden and helps the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, push a bigger snowball, the small snowball rests beside them, Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it watches close by, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll a snowman, roll it round,",
+        "Snowballs growing on the ground,",
+        "Small, then bigger, biggest one,",
+        "Stack them up, the snowman's done!"
+      ],
+      "scene": "the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, and Finn the Fox with orange fur, a mint-green scarf and a small mint-green knitted beanie with a white pompom sitting between his pointy ears push the bigger snowball side by side across the snowy yard, both laughing, the small snowball beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now the biggest, push, push, push,",
+        "Rolling past the snowy bush,",
+        "Biggest first, then middle size,",
+        "Smallest on top, what a prize!"
+      ],
+      "scene": "the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, and Finn the Fox with orange fur, a mint-green scarf and a small mint-green knitted beanie with a white pompom sitting between his pointy ears push the biggest snowball past a snowy bush, Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it helps them push, three snowballs in three sizes in the garden, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll a snowman, roll it round,",
+        "Snowballs growing on the ground,",
+        "Small, then bigger, biggest one,",
+        "Stack them up, the snowman's done!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it lifts the middle snowball onto the biggest one, the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, holds up the smallest snowball with both mittens, Finn the Fox with orange fur, a mint-green scarf and a small mint-green knitted beanie with a white pompom sitting between his pointy ears cheers, three snowballs from biggest to smallest, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Two thin twigs for arms that sway,",
+        "Pebble buttons, smooth and grey,",
+        "Finn's warm hat on top, so neat,",
+        "Now our snowman is complete!"
+      ],
+      "scene": "the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, pushes two thin twigs into the sides of the snowman as arms and presses smooth grey pebbles on its front as buttons, Finn the Fox with orange fur and a mint-green scarf takes off his small mint-green knitted beanie with a white pompom and places it on top of the snowman, Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it smiles nearby, the snowman has a friendly face made of small pebbles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Roll a snowman, roll it round,",
+        "Snowballs growing on the ground,",
+        "Small, then bigger, biggest one,",
+        "Stack them up, the snowman's done!"
+      ],
+      "scene": "the bear in a cozy pastel-yellow snowsuit, warm boots and mittens, Finn the Fox with orange fur and a mint-green scarf, now without his hat, and Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it stand around the finished snowman with twig arms, pebble buttons and Finn's small mint-green knitted beanie with a white pompom on top, everyone smiling in the snowy garden, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-13",
+  "written_by": "studio"
+}

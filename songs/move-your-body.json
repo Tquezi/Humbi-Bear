@@ -1,0 +1,96 @@
+{
+  "id": "move-your-body",
+  "title": "Move Your Body",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Naming body parts and moving: clap, stomp, wiggle, jump, stretch",
+  "tags": [
+    "action song for kids",
+    "movement song",
+    "body parts song",
+    "dance song for toddlers",
+    "exercise song for kids"
+  ],
+  "music_style": [
+    "upbeat kids dance pop",
+    "funky bass, claps and brass stabs",
+    "energetic but friendly"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Hands up high and clap, clap, clap,",
+        "Give your knees a tap, tap, tap,",
+        "Stomp your feet upon the floor,",
+        "Let's do it a little more!"
+      ],
+      "scene": "The bear claps his paws high above his head in a bright playroom, small animal friends copying him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Move your body, move it now,",
+        "Little Bear will show you how,",
+        "Hop and stretch and turn around,",
+        "Move your body up and down!"
+      ],
+      "scene": "The bear and friends do a little dance, turning around in a circle on a colourful rug."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Wiggle, wiggle, wiggle your nose,",
+        "Wiggle, wiggle, wiggle your toes,",
+        "Shake your shoulders, side to side,",
+        "Swing your arms out nice and wide."
+      ],
+      "scene": "The bear wiggles his toes and nose with a funny face, a giggling kitten copying him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Move your body, move it now,",
+        "Little Bear will show you how,",
+        "Hop and stretch and turn around,",
+        "Move your body up and down!"
+      ],
+      "scene": "The bear swings his arms wide like an airplane, friends lined up behind him."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Jump, jump, jump up high,",
+        "Can you reach up to the sky?",
+        "Now sit down and take a rest,",
+        "Little movers, you're the best!"
+      ],
+      "scene": "The bear jumps high in the air reaching for a paper cloud hanging from the ceiling."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Move your body, move it now,",
+        "Little Bear will show you how,",
+        "Hop and stretch and turn around,",
+        "Move your body up and down!"
+      ],
+      "scene": "The bear and friends sit on cushions, resting and smiling after the dance."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-sunshine-smile",
+  "title": "Little Bear’s Sunshine Smile",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "feelings - recognising and sharing happiness",
+  "tags": [
+    "happiness",
+    "feelings",
+    "smiling",
+    "toddlers",
+    "preschool",
+    "little bear",
+    "emotions",
+    "positive",
+    "kindness"
+  ],
+  "music_style": [
+    "bouncy",
+    "piano",
+    "joyful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sunshine smiles on Little Bear,",
+        "Happy feelings everywhere,",
+        "Spread your smile both far and near,",
+        "Joy and love for all to hear."
+      ],
+      "scene": "Little Bear smiling brightly under a shining sun in a colorful meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, bright and wide,",
+        "Happy feelings deep inside,",
+        "Smile, smile, share your cheer,",
+        "Little Bear’s sunshine is here!"
+      ],
+      "scene": "Little Bear waving happily with a big smile in a sunny playground."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "When you feel the sun’s warm light,",
+        "Smile and make the world so bright,",
+        "Friendship grows with every grin,",
+        "Happy feelings start within."
+      ],
+      "scene": "Little Bear playing with friends, all smiling and laughing together."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, bright and wide,",
+        "Happy feelings deep inside,",
+        "Smile, smile, share your cheer,",
+        "Little Bear’s sunshine is here!"
+      ],
+      "scene": "Little Bear and friends smiling and holding hands in a circle."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "When you smile, the clouds go by,",
+        "Colours shine up in the sky,",
+        "Little Bear’s smile is true,",
+        "Sharing joy from me to you."
+      ],
+      "scene": "Little Bear smiling as rain clouds part to reveal a bright sky with colors."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, bright and wide,",
+        "Happy feelings deep inside,",
+        "Smile, smile, share your cheer,",
+        "Little Bear’s sunshine is here!"
+      ],
+      "scene": "Little Bear waving with a huge smile near a rainbow arch."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Keep your smile all day long,",
+        "Sing with Little Bear this song,",
+        "Happiness is what we share,",
+        "Smiles are magic everywhere."
+      ],
+      "scene": "Little Bear happily dancing in a sunlit garden filled with flowers."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, bright and wide,",
+        "Happy feelings deep inside,",
+        "Smile, smile, share your cheer,",
+        "Little Bear’s sunshine is here!"
+      ],
+      "scene": "Little Bear blowing kisses and waving goodbye with a shining smile."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

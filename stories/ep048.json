@@ -1,0 +1,373 @@
+{
+  "id": "ep048",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 48,
+  "title": "Hazel's Hard Day",
+  "theme_de": "Trösten und ermutigen",
+  "summary_de": "Beim Reparieren des Dachs gelingt Hazel heute nichts: Die Nägel fallen herunter, der Knoten rutscht auf, die Rinde liegt falsch herum. Sie will aufhören und rollt sich an der Brombeerhecke zu einer kleinen Kugel zusammen. Die Freunde kommen nach und erinnern sie an alles, was sie schon geschafft hat. Hazel rollt sich wieder auf, und mit Pip zusammen hält der Knoten.",
+  "summary": "Today, nothing works for Hazel. The nails fall, the knots slip, and she wants to give up. Can her friends help her feel better?",
+  "lesson": "Everyone has hard days. Friends can help by reminding us of what we can do.",
+  "cast": [
+    "Hazel the Hedgehog",
+    "Little Bear",
+    "Benny the Beaver",
+    "Dot the Duck",
+    "Finn the Fox",
+    "Pip the Bunny",
+    "Milo the Mouse"
+  ],
+  "tags": [
+    "encouragement",
+    "hard days",
+    "comfort",
+    "hazel the hedgehog"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Hazel the little hedgehog with round glasses smiles shyly while Little Bear and Pip the little grey bunny sit close beside her next to a bramble hedge, comforting her. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "hazel",
+    "little_bear",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Hazel's Hard Day."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: under the oak, Benny holds up a piece of bark and shows the friends how to lay it like feathers.",
+      "characters": [
+        "benny",
+        "little_bear",
+        "dot",
+        "hazel",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the rain came through the roof. Today, the friends are fixing it. The bark goes on top of each other, like Dot's feathers."
+        },
+        {
+          "speaker": "benny",
+          "text": "Today we fix the roof. Hazel, can you help me with the nails?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Of course. Nails are my specialty."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel trips and the box of nails falls; nails scatter over the grass.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hazel carries the box of nails. But she trips on a root. And crash! The nails fly everywhere."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Oh no!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny and Dot help her pick them up. One, two, three... so many nails."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel tries to tie a rope knot for the basket, but the knot slips open.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Hazel tries to tie the rope for the whoosh basket. But the knot slips open. Once. Twice. Three times."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Come on, knot. Please hold.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny gently points at a piece of bark Hazel is holding upside down.",
+      "characters": [
+        "benny",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Hazel, that piece goes the other way round."
+        },
+        {
+          "speaker": "hazel",
+          "text": "The other way? Oh. Of course.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel sits down on the grass, her glasses crooked, looking very unhappy.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Nothing works today! Nothing at all!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Her glasses slide down her nose. Her spines go all droopy."
+        },
+        {
+          "speaker": "dot",
+          "text": "Hazel? Are you okay?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel walks away toward the bramble hedge with her head down.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "I'm not good at building. I'm going home.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And Hazel walks away, slowly, all by herself."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny puts down his hammer and watches her go."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Dot and Pip watch her go, looking worried.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hazel looks so sad."
+        },
+        {
+          "speaker": "dot",
+          "text": "Let's go after her!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Quietly. Gently.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "So they walk after her. Very quietly. Very gently."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "By the bramble hedge, Hazel is curled up into a small, round, spiky ball.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the bramble hedge, Hazel has curled up into a little ball. That's what hedgehogs do when they feel sad."
+        },
+        {
+          "speaker": "narrator",
+          "text": "A round, prickly ball. Only a tiny bit of nose is peeking out."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits down quietly next to Hazel's ball; Pip sits on the other side.",
+      "characters": [
+        "little_bear",
+        "pip",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear sits down next to her. He doesn't say anything at first. He just stays."
+        },
+        {
+          "speaker": "pip",
+          "text": "Hazel? We miss you.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "hazel",
+          "text": "I can't do anything right.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot and Finn kneel next to Hazel; Dot speaks with big eyes.",
+      "characters": [
+        "dot",
+        "finn",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "That's not true! You stopped me on the thin ice!"
+        },
+        {
+          "speaker": "finn",
+          "text": "And you checked the branch when we rescued my scarf."
+        },
+        {
+          "speaker": "dot",
+          "text": "You're the most careful friend we have!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip and Milo smile at Hazel's ball; Milo stands on a little pebble.",
+      "characters": [
+        "pip",
+        "milo",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "You showed us how to make lanterns.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "milo",
+          "text": "And you sorted all the nails. Perfectly! Big ones and small ones!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Inside the prickly ball, something moves a tiny bit."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear speaks kindly to Hazel.",
+      "characters": [
+        "little_bear",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Everyone has hard days, Hazel. Even you. But one hard day doesn't change how good you are."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Slowly, Hazel uncurls and peeks out with a small smile, pushing her glasses up.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Slowly, slowly, Hazel uncurls. First her nose. Then her eyes. Then her little smile."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Thank you. I think I just needed my friends."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "That's what friends are for. Even on hard days."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Back at the oak, Hazel ties the rope knot while Pip holds the other end; Benny cheers.",
+      "characters": [
+        "hazel",
+        "pip",
+        "benny",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Everyone drops nails sometimes. I drop them all the time!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "This time, Pip holds the other end of the rope. And Hazel ties the knot. Pull... and it holds!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic, Hazel!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "We did it. Together.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: the treehouse roof with neatly overlapping bark, like feathers. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The roof is fixed. The treehouse is almost finished. Just one last thing to do. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

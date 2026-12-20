@@ -1,0 +1,119 @@
+{
+  "id": "twirl-like-a-snowflake",
+  "not_before": "2026-12-07",
+  "title": "Twirl Like a Snowflake",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Movement and tempo: float down softly, twirl fast, land gently and rise again like a snowflake in the wind",
+  "tags": [
+    "winter dance song for kids",
+    "snowflake song for kids",
+    "movement song for toddlers",
+    "snow dance song for toddlers",
+    "winter songs for kids"
+  ],
+  "music_style": [
+    "light and swirling, quick spinning parts and soft floating parts in turn",
+    "harp glissandos, breezy flute, hand claps and soft wind chimes"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "High up in the clouds today,",
+        "Tiny snowflakes come to play,",
+        "Little paws spread gently out,",
+        "Drifting softly all about."
+      ],
+      "scene": "In the cozy living room with a soft cream rug and a big window showing gently falling snow outside, the bear stands on tiptoe with his arms stretched wide like a floating snowflake, Pip the Bunny, a tiny grey bunny girl with long soft ears does the same beside him, tiny soft white sparkles drift in the air, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Twirl like a snowflake, spin around,",
+        "Land like feathers on the ground,",
+        "Puff! The wind comes, up we rise,",
+        "Dancing through the winter skies!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears spin gently on the soft cream rug with arms out, plenty of space and no furniture nearby, then sink down slowly, outside the big window big snowflakes float down, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Now the snowflakes spin so fast,",
+        "Twirling, whirling, swirling past,",
+        "Faster, faster, turn and spin,",
+        "Pip is twirling with a grin!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears twirl quickly side by side on the soft cream rug, their arms out, little sparkles swirl around them, plenty of space and no furniture nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Twirl like a snowflake, spin around,",
+        "Land like feathers on the ground,",
+        "Puff! The wind comes, up we rise,",
+        "Dancing through the winter skies!"
+      ],
+      "scene": "Pip the Bunny, a tiny grey bunny girl with long soft ears twirls fast with a big grin, the bear spins next to her, both laughing, plenty of space and no furniture nearby, snow swirls outside the big window, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Softer now, the breeze is done,",
+        "Down we settle, everyone,",
+        "Tiptoe, bend and touch the floor,",
+        "Listen, wind blows by the door!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears slowly bend their knees and land softly on the cream rug, paws touching the floor, calm and quiet like resting snowflakes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Twirl like a snowflake, spin around,",
+        "Land like feathers on the ground,",
+        "Puff! The wind comes, up we rise,",
+        "Dancing through the winter skies!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears crouch quietly on the rug and listen, outside the big window the wind blows the falling snow sideways, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Up we spring, the breeze is strong,",
+        "Fast and soft, we twirl along,",
+        "Quick, then gentle, sway and slide,",
+        "Snowflake dancers, twirl and glide!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears jump up together and rise onto tiptoe with arms high, as if the wind lifted them, snowflakes dance outside the window, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Twirl like a snowflake, spin around,",
+        "Land like feathers on the ground,",
+        "Puff! The wind comes, up we rise,",
+        "Dancing through the winter skies!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears glide from side to side across the soft cream rug with plenty of space and no furniture nearby, one quick twirl, then a gentle sway, both smiling in the warm cozy room, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

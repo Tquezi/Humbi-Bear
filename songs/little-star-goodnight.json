@@ -1,0 +1,96 @@
+{
+  "id": "little-star-goodnight",
+  "title": "Little Star, Goodnight",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Calm bedtime routine and counting stars",
+  "tags": [
+    "bedtime song",
+    "lullaby for babies",
+    "star song for kids",
+    "sleep music for toddlers",
+    "goodnight song"
+  ],
+  "music_style": [
+    "gentle lullaby",
+    "music box, soft piano and harp",
+    "slow and dreamy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear looks up so high,",
+        "Sees a star up in the sky,",
+        "Shining softly, shining bright,",
+        "Saying hello to the night."
+      ],
+      "scene": "The bear sits on a soft grassy hill at dusk, looking up at one big friendly star that sparkles above him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little star, goodnight, goodnight,",
+        "Thank you for your silver light,",
+        "Shine on me while I'm asleep,",
+        "Little star, your light I'll keep."
+      ],
+      "scene": "Close-up of the bear smiling with sparkly eyes, tiny stars twinkling all around him in a deep blue sky."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "One small star and two and three,",
+        "Peeking through the apple tree,",
+        "Four and five, they start to play,",
+        "Dancing on the Milky Way."
+      ],
+      "scene": "Five little smiling stars peek through the branches of an apple tree while the bear counts them on his paws."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little star, goodnight, goodnight,",
+        "Thank you for your silver light,",
+        "Shine on me while I'm asleep,",
+        "Little star, your light I'll keep."
+      ],
+      "scene": "The bear lies on a picnic blanket, pointing at stars that form the shape of a little heart."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now the moon is round and white,",
+        "Hugging every star tonight,",
+        "Little Bear yawns, closes his eyes,",
+        "Underneath the sleepy skies."
+      ],
+      "scene": "A big round friendly moon gently hugs a group of small stars; the bear waves at them from his window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little star, goodnight, goodnight,",
+        "Thank you for your silver light,",
+        "Shine on me while I'm asleep,",
+        "Little star, your light I'll keep."
+      ],
+      "scene": "The bear tucked into a small bed with a quilt, a soft nightlight glowing and star shapes on the ceiling."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

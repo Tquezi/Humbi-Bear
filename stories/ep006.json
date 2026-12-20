@@ -1,0 +1,348 @@
+{
+  "id": "ep006",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 6,
+  "title": "Dot and the Puddle",
+  "theme_de": "Andere sind anders, und das ist schön",
+  "summary_de": "Nach dem Regen treffen Little Bear und Finn am Teich Dot, eine Ente, die ohne Pause redet. Finn wird ungeduldig. Als Dot von einem geheimen Pfad zum Bach erzählt, merkt er, dass Zuhören sich lohnt. Am Ende hört auch Dot einmal zu.",
+  "summary": "After a rainy night, Little Bear and Finn meet Dot, a cheerful little duck who loves puddles and talks and talks and talks. Finn gets impatient, until Dot tells them about a secret path.",
+  "lesson": "Everyone is different. When we listen to each other, we discover wonderful things.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck"
+  ],
+  "tags": [
+    "listening",
+    "puddles",
+    "being different",
+    "dot the duck"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear, Finn the fox cub and Dot, a cheerful little yellow duck with a small blue hat, jump into a big sparkling puddle together, water splashing everywhere, all laughing. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "dot"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Dot and the Puddle."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A fresh morning after the rain: the meadow sparkles with puddles; Little Bear and Finn walk along the wet path toward the round pond.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Finn met a very shy bunny called Pip. Last night it rained and rained, and now the whole valley sparkles."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Let's go to the pond. After the rain, the frogs are singing!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the round pond with reeds and lily pads, Dot, a cheerful little yellow duck in a small blue hat, jumps in a big puddle; water splashes up.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the pond, something goes splash, splash, splash! A little yellow duck is jumping in a big puddle."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot flaps her wings happily at Little Bear and Finn, water drops flying from her feathers.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Oh, hello, hello! I'm Dot! Do you like puddles? I love puddles! Big ones, small ones, muddy ones, sparkly ones!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hi, Dot. I'm Little Bear, and this is..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot talks excitedly and waves one wing while Little Bear and Finn listen with wide eyes.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "And this is my hat! It's blue, like the sky. Well, not today. Today the sky is grey. Did you know frogs sing at night? Ribbit, ribbit! And yesterday I found a shiny stone, and then..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot talks and talks and talks. She hardly stops to breathe."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn fidgets with the end of his green scarf and whispers to Little Bear.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "She never stops talking. Can we go?",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Let's listen a little longer. She's so happy to have visitors.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot points with her wing toward the tall reeds behind the pond.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "...and behind the reeds, there's a secret path. It goes all the way to the stream. Nobody knows about it. Only me!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Wait. A secret path?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn's ears perk up with interest and he steps closer to Dot.",
+      "characters": [
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "To the stream? Can you show us?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Of course! Follow me! Waddle, waddle, waddle!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot waddles ahead through a narrow green tunnel of tall reeds; Little Bear and Finn follow her.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot waddles into the tall reeds. There is a narrow little path, like a green tunnel. Little Bear and Finn follow her."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The reed tunnel opens to a bright little stream that bubbles over smooth stones, with a tiny waterfall.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And at the end... the stream! The water bubbles over smooth stones, and there is a tiny waterfall."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Wow! Tune-tastic!"
+        },
+        {
+          "speaker": "finn",
+          "text": "I didn't know this place was here!"
+        },
+        {
+          "speaker": "dot",
+          "text": "The frogs live here too. And the dragonflies. And a very old fish called Bubbles!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Dot, you know so many things!"
+        },
+        {
+          "speaker": "dot",
+          "text": "That's because I talk to everyone!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Next to the stream there is a perfect round puddle; Dot jumps in with a big splash.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "And here's the best puddle in the whole valley!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Splash! Dot jumps in. Then Little Bear jumps in. And then Finn jumps in too. Splish, splash, splosh!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "All three splash in the puddle together, laughing, sparkling water drops all around them.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "This is so much fun!"
+        },
+        {
+          "speaker": "dot",
+          "text": "I told you! Puddles are the best!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits on a smooth stone next to Dot, looking a little shy and rubbing the back of his head.",
+      "characters": [
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Dot... I'm sorry. Before, I thought you talked too much. But if I hadn't listened, I wouldn't know about this path."
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh! That's okay. I do talk a lot. My mama calls me a little chatterbox."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot tilts her head and looks at Finn, curious and quiet for a moment.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "What about you, Finn? What do you like?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And this time, Dot waits. She listens."
+        },
+        {
+          "speaker": "finn",
+          "text": "I like climbing trees. And jumping in leaves. And now... puddles!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear smiles at Dot and Finn, all three sitting by the stream.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Everyone is different. Dot loves talking, Finn loves climbing, and I love music."
+        },
+        {
+          "speaker": "dot",
+          "text": "And all of us love puddles!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Late afternoon: Little Bear, Finn and Dot walk back along the secret reed path, wet and happy.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "They walk back along the secret path, wet and happy. Dot chatters the whole way. And this time, Finn doesn't mind at all."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Where the path bends stands a big thorny bramble hedge full of dark blackberries; underneath it, something small, round and prickly is moving in the leaves. No face is visible.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But where the path bends, next to the big bramble hedge, something round and prickly is moving in the leaves. Who could that be? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

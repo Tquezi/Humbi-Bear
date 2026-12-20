@@ -1,0 +1,96 @@
+{
+  "id": "autumn-leaves-dance",
+  "title": "Autumn Leaves Are Falling",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Seasons: autumn colours, falling leaves and harvest",
+  "tags": [
+    "autumn song for kids",
+    "fall song",
+    "seasons song",
+    "leaves song for toddlers",
+    "nature songs"
+  ],
+  "music_style": [
+    "cozy folk",
+    "acoustic guitar, flute and light percussion",
+    "warm and gentle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Leaves are turning red and gold,",
+        "Mornings are a little cold,",
+        "Little Bear puts on his scarf,",
+        "Hears the windy branches laugh."
+      ],
+      "scene": "The bear in a cozy scarf walks through a park where trees have red and golden leaves."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Autumn leaves are falling down,",
+        "Red and yellow, gold and brown,",
+        "Swish and swirl and twirl around,",
+        "Gently landing on the ground."
+      ],
+      "scene": "Colourful leaves swirl around the bear as he spins with his arms out."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Swirling, twirling, round they fly,",
+        "Dancing in the autumn sky,",
+        "Rake them up into a pile,",
+        "Jump right in and rest a while."
+      ],
+      "scene": "The bear rakes a big pile of orange and yellow leaves with a little rake."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Autumn leaves are falling down,",
+        "Red and yellow, gold and brown,",
+        "Swish and swirl and twirl around,",
+        "Gently landing on the ground."
+      ],
+      "scene": "The bear jumps into the leaf pile, leaves flying everywhere, a squirrel laughing."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pumpkins orange, apples sweet,",
+        "Crunchy leaves beneath our feet,",
+        "Squirrels gather nuts to store,",
+        "Autumn, we love you more and more!"
+      ],
+      "scene": "The bear sits next to round orange pumpkins and a basket of apples at a small farm stand."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Autumn leaves are falling down,",
+        "Red and yellow, gold and brown,",
+        "Swish and swirl and twirl around,",
+        "Gently landing on the ground."
+      ],
+      "scene": "A squirrel shares a nut with the bear under a golden tree at sunset."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

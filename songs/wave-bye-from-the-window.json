@@ -1,0 +1,119 @@
+{
+  "id": "wave-bye-from-the-window",
+  "not_before": "2026-12-27",
+  "title": "Wave Bye From the Window",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Saying goodbye in the morning: a hug at the door, waving from the window, going back to play and knowing Papa comes home in the evening",
+  "tags": [
+    "goodbye song for kids",
+    "daddy song for kids",
+    "separation song for toddlers",
+    "morning routine song for kids",
+    "waving song for preschool"
+  ],
+  "music_style": [
+    "warm, sunny and bouncy, a light skipping beat with a happy little whistle",
+    "acoustic guitar, marimba, soft hand claps and a playful whistle melody"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's jacket, zipped and snug,",
+        "At the door, a great big hug,",
+        "One more, Papa? One more, please!",
+        "Papa laughs and bends his knees!"
+      ],
+      "scene": "at the closed wooden front door of the cozy bear family home in the morning sun, Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket kneels down and gives the bear a big warm hug, a small brown bag stands next to him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wave bye from the window, see?",
+        "Papa's waving back at me!",
+        "Papa works the whole day long,",
+        "Back tonight to hear my song!"
+      ],
+      "scene": "in the cozy living room of the bear family home in the morning, with a big closed window, a soft rug, a basket of wooden blocks and a view of the front garden path and a little garden gate in the morning sun, the bear stands on the soft rug at the closed window and waves with one paw, outside on the garden path Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket waves back with a big smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "To the window, quick, I run,",
+        "Window shining in the sun,",
+        "There's my Papa on his way,",
+        "Waving: \"Have a happy day!\""
+      ],
+      "scene": "in the cozy living room of the bear family home in the morning, with a big closed window, a soft rug, a basket of wooden blocks and a view of the front garden path and a little garden gate in the morning sun, the bear stands on the soft rug in front of the closed window with both paws resting on the low wide windowsill and looks out happily, outside Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket walks down the garden path, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wave bye from the window, see?",
+        "Papa's waving back at me!",
+        "Papa works the whole day long,",
+        "Back tonight to hear my song!"
+      ],
+      "scene": "in the cozy living room of the bear family home in the morning, with a big closed window, a soft rug, a basket of wooden blocks and a view of the front garden path and a little garden gate in the morning sun, the bear waves with both paws at the closed window, outside near the gate Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket waves his hand high, both smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "By the gate, he turns around,",
+        "Blows a kiss without a sound,",
+        "Catch it, press it on my cheek,",
+        "One more wave and one more peek!"
+      ],
+      "scene": "in the cozy living room of the bear family home in the morning, with a big closed window, a soft rug, a basket of wooden blocks and a view of the front garden path and a little garden gate in the morning sun, outside by the little garden gate Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket turns around and blows a kiss, inside the bear stands on the rug at the closed window and pretends to catch it, pressing one paw to his cheek, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wave bye from the window, see?",
+        "Papa's waving back at me!",
+        "Papa works the whole day long,",
+        "Back tonight to hear my song!"
+      ],
+      "scene": "in the cozy living room of the bear family home in the morning, with a big closed window, a soft rug, a basket of wooden blocks and a view of the front garden path and a little garden gate in the morning sun, the bear waves once more at the closed window, outside Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket gives a last wave beside a round green hedge, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Back I go to trains and play,",
+        "Papa's busy through the day,",
+        "When the stars come out tonight,",
+        "Papa's back to say goodnight!"
+      ],
+      "scene": "in the cozy living room of the bear family home in the morning, with a big closed window, a soft rug, a basket of wooden blocks and a view of the front garden path and a little garden gate in the morning sun, the bear kneels on the soft rug and pushes a little wooden toy train around a small round wooden track, smiling, next to him stands a cozy armchair with a grown-up's soft knitted cardigan and an open picture book on it, through the closed window the garden path is empty and sunny, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wave bye from the window, see?",
+        "Papa's waving back at me!",
+        "Papa works the whole day long,",
+        "Back tonight to hear my song!"
+      ],
+      "scene": "in the cozy living room of the bear family home in the morning, with a big closed window, a soft rug, a basket of wooden blocks and a view of the front garden path and a little garden gate in the morning sun, the bear sits on the soft rug, holds up his little wooden toy train and smiles happily at the window, beside him the cozy armchair with the grown-up's soft knitted cardigan and the open picture book, through the closed window the empty garden path is bright, calm and sunny, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "blow-blow-little-nose",
+  "title": "Blow, Blow, Little Nose",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Blowing your nose: get a tissue, blow gently, put the tissue in the bin and wash your paws",
+  "tags": [
+    "blow your nose song for kids",
+    "healthy habits for kids",
+    "runny nose song for toddlers",
+    "tissue song for kids",
+    "wash your hands song for preschool"
+  ],
+  "music_style": [
+    "light, comforting and bouncy",
+    "accordion, xylophone, soft tuba and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sniffle, sniffle, drip and drop,",
+        "Runny nose, it will not stop,",
+        "Mama says, \"I know what to do,",
+        "Here's a tissue, just for you!\""
+      ],
+      "scene": "In a cozy living room, the bear sniffles with a slightly runny nose, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and holds out a soft white tissue with a kind smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Blow, blow, little nose,",
+        "Soft and gentle, here it goes,",
+        "Wipe it, toss it in the bin,",
+        "Wash my paws and grin, grin, grin!"
+      ],
+      "scene": "The bear holds a soft white tissue to his nose and blows gently, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and nods, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Tissue soft upon my nose,",
+        "Hold it here, like Mama shows,",
+        "One side first, then blow, blow, blow,",
+        "Then the other side, just so!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers shows the bear how to hold the tissue on his nose with both paws, the bear copies her with a concentrated face, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Blow, blow, little nose,",
+        "Soft and gentle, here it goes,",
+        "Wipe it, toss it in the bin,",
+        "Wash my paws and grin, grin, grin!"
+      ],
+      "scene": "The bear gently blows his nose into the tissue with puffed cheeks, Mama Bear in her soft peach apron with tiny white flowers gives him a thumbs up, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Scrunch the tissue, squeeze it tight,",
+        "Into the bin, aim just right,",
+        "Step the pedal, lid goes clap,",
+        "Drop the tissue, close it, snap!"
+      ],
+      "scene": "The bear scrunches the used tissue into a little ball in his paw next to a small round pastel pedal bin."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Blow, blow, little nose,",
+        "Soft and gentle, here it goes,",
+        "Wipe it, toss it in the bin,",
+        "Wash my paws and grin, grin, grin!"
+      ],
+      "scene": "The bear steps on the pedal of the small round pastel bin and drops the tissue in, the lid is open."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "My toy lamb has sniffles too,",
+        "I show him what we always do,",
+        "Hold the tissue, soft and light,",
+        "Little lamb says, \"That feels right!\""
+      ],
+      "scene": "On the sofa, the bear holds a tiny tissue to the nose of his fluffy white toy lamb with a careful face, Mama Bear in her soft peach apron with tiny white flowers sits beside him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Blow, blow, little nose,",
+        "Soft and gentle, here it goes,",
+        "Wipe it, toss it in the bin,",
+        "Wash my paws and grin, grin, grin!"
+      ],
+      "scene": "In a bright bathroom with pastel-yellow tiles, the bear stands on a little step stool at the sink and washes his paws with soap bubbles, the toy lamb sits on a shelf, Mama Bear in her soft peach apron with tiny white flowers stands right beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

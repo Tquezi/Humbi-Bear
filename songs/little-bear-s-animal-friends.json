@@ -1,0 +1,78 @@
+{
+  "id": "little-bear-s-animal-friends",
+  "title": "Little Bear’s Animal Friends",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Identifying common animals",
+  "tags": [
+    "animals",
+    "friends",
+    "little bear",
+    "toddler songs",
+    "preschool",
+    "nature",
+    "learning",
+    "fun"
+  ],
+  "music_style": [
+    "cheerful guitar",
+    "playful",
+    "bright"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear sees a fluffy cat",
+        "Purring softly on the mat",
+        "Wags a tail, the dog is at",
+        "Happy friends all just like that"
+      ],
+      "scene": "Little Bear sitting in a cozy room with a fluffy cat on a mat and a wagging dog nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Cat and dog, bird and bee",
+        "Animals for you and me",
+        "Little Bear loves to see",
+        "Friends from land and sky and sea"
+      ],
+      "scene": "Little Bear outside petting a cat, dog, watching a bird fly, and a bee buzzing nearby."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Birds that chirp up in the tree",
+        "Bees that buzz so happily",
+        "Fish that swim so gracefully",
+        "Animals are friends to see"
+      ],
+      "scene": "Little Bear watching birds in a tree and bees flying near colorful flowers by a pond."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Frogs that jump on lilypad green",
+        "Little Bear's the kindest seen",
+        "Animals all big and lean",
+        "Friends the best that we have been"
+      ],
+      "scene": "Little Bear sitting by a pond smiling while frogs jump on lilypads around him."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

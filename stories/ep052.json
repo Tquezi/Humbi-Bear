@@ -1,0 +1,401 @@
+{
+  "id": "ep052",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 52,
+  "title": "Seeds for Tilly",
+  "theme_de": "Geduld",
+  "summary_de": "Die Freunde legen neben Tillys Winterbett einen kleinen Garten an: Mama Bear schenkt Klee- und Salatsamen, Benny zeigt gerade Reihen, Pip und Milo legen die Samen hinein, Hazel deckt sie sanft zu, Dot gießt. Dann warten sie. Tag für Tag gießen sie, aber nichts wächst, und Dot wird ungeduldig. Grandpa Owl sagt: Samen sind wie Schildkröten, langsam, aber sie schaffen es.",
+  "summary": "The friends plant a little garden for Tilly, with clover and lettuce, her favourite food. They water it every day. But nothing grows! Why are seeds so slow?",
+  "lesson": "Some things need time, and waiting patiently is part of the fun.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Benny the Beaver",
+    "Mama Bear",
+    "Grandpa Owl"
+  ],
+  "tags": [
+    "patience",
+    "gardening",
+    "seeds",
+    "spring"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Dot the little duck waters a small garden bed with a little watering can, while Little Bear and Pip the little grey bunny kneel next to it and look at the soil hopefully. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "dot",
+    "little_bear",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Seeds for Tilly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning by the stream: the friends stand next to Tilly's leaf bed with small cloth bags of seeds.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear found the first flower, and the friends wanted to make a special welcome for Tilly. Today, they have a plan."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A garden! Right next to Tilly's bed! So when she wakes up, breakfast is already there!"
+        },
+        {
+          "speaker": "dot",
+          "text": "A garden? With water? I'm in!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "We'll need a plan. And seeds."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear gives Little Bear two little cloth bags of seeds at the door of the round hut.",
+      "characters": [
+        "mama_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Clover seeds and lettuce seeds. Tilly's favourites."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Thank you, Mama!"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Plant them gently. And water them every day."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny draws straight little rows in the soft earth with a stick; Finn watches.",
+      "characters": [
+        "benny",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Straight rows. Not too deep. Seeds don't like to be too far from the sun."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny shows everyone how to make little rows in the soft, dark earth."
+        },
+        {
+          "speaker": "finn",
+          "text": "Why straight rows?"
+        },
+        {
+          "speaker": "benny",
+          "text": "So we know where the seeds are. And so we don't step on them."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip and Milo carefully drop tiny seeds into the rows, one by one.",
+      "characters": [
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "These seeds are even smaller than me!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Sleep well, little seeds.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "One seed. Two seeds. Three seeds. All in a row."
+        },
+        {
+          "speaker": "milo",
+          "text": "Seed number twenty-one... twenty-two... I'm losing count!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel gently pats the earth over the seeds with her little paws.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Gently. Seeds like a soft blanket of earth. Not too heavy."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pat, pat, pat."
+        },
+        {
+          "speaker": "hazel",
+          "text": "There. Cozy and warm."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot waters the garden bed with a little watering can.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Splish, splash! Water for the seeds!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot is the best at water. Of course."
+        },
+        {
+          "speaker": "dot",
+          "text": "Not too much, not too little. Just right!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "All the friends sit around the little garden and stare at it.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Now let's watch it grow!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone sits down and looks at the garden. They look. And look. And look."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot leans over the garden with her head tilted.",
+      "characters": [
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Is it growing yet?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Not yet, Dot. We only just planted it."
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot sits down. She waits. For about three seconds."
+        },
+        {
+          "speaker": "dot",
+          "text": "How about now?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The next day: the little garden bed is still just brown earth. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The next day, the friends come back. They water the garden. But there's only brown earth."
+        },
+        {
+          "speaker": "narrator",
+          "text": "And the next day. And the next. Water, wait. Water, wait."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn and Little Bear look down at the garden, puzzled.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Still nothing!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Maybe the seeds are still sleeping. Like Tilly."
+        },
+        {
+          "speaker": "finn",
+          "text": "Then they're very good sleepers."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo lies on his tummy with his nose right next to the earth.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "I'm looking very, very closely..."
+        },
+        {
+          "speaker": "milo",
+          "text": "Nope. Nothing."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot flaps her wings, a little bit grumpy.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "This is taking forever! Why are seeds so slow?"
+        },
+        {
+          "speaker": "dot",
+          "text": "I want to see them now!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot stamps her little orange foot."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl sits on a branch above the garden and smiles wisely.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. Seeds are like tortoises, little ones. They do things slowly. But they do them."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl has seen many, many springs."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "The best things in a garden can't be hurried."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel smiles at Dot; Dot sighs a big sigh.",
+      "characters": [
+        "hazel",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Patience, Dot. Good things take time."
+        },
+        {
+          "speaker": "dot",
+          "text": "Patience is very hard for a duck."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Even Dot."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Little Bear waters the garden one more time; Tilly's leaf bed is next to it.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Grow, little seeds. Tilly is waiting. And so are we.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Then he walks home over the stepping stones, one by one."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: the little garden next to Tilly's leaf bed under the moon. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And under the dark earth, something is happening. Very, very slowly. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

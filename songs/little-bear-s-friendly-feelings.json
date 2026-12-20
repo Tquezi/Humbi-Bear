@@ -1,0 +1,124 @@
+{
+  "id": "little-bear-s-friendly-feelings",
+  "title": "Little Bear’s Friendly Feelings",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "recognizing and naming basic feelings",
+  "tags": [
+    "feelings",
+    "emotions",
+    "toddlers",
+    "preschool",
+    "bear",
+    "kindness",
+    "sharing",
+    "playful",
+    "music"
+  ],
+  "music_style": [
+    "soft guitar",
+    "light percussion",
+    "upbeat",
+    "gentle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear feels happy, smile so wide",
+        "Jumping up and down with joy inside",
+        "Happy feelings make us play",
+        "Friends are smiling all the day"
+      ],
+      "scene": "Little Bear jumping joyfully with a big smile in a sunny park."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings come and feelings go",
+        "Little Bear learns as we all grow",
+        "Happy, sad, or feeling glad",
+        "Talking helps when we feel bad"
+      ],
+      "scene": "Little Bear sitting with friends, sharing feelings and listening."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Sometimes Little Bear feels sad",
+        "Quiet moments make him glad",
+        "Talking helps to feel okay",
+        "Friendship brightens up the day"
+      ],
+      "scene": "Little Bear sitting quietly with a thoughtful look; friend sits nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings come and feelings go",
+        "Little Bear learns as we all grow",
+        "Happy, sad, or feeling glad",
+        "Talking helps when we feel bad"
+      ],
+      "scene": "Little Bear and friend smiling and holding hands after talking."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear feels angry too",
+        "Take a breath, then say “I do”",
+        "Kind words help to calm and share",
+        "Friends show love and really care"
+      ],
+      "scene": "Little Bear taking a deep breath, calming down with friends around."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings come and feelings go",
+        "Little Bear learns as we all grow",
+        "Happy, sad, or feeling glad",
+        "Talking helps when we feel bad"
+      ],
+      "scene": "Little Bear smiling kindly and hugging a friend."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear feels proud today",
+        "Showing what he learned to play",
+        "Feelings help us grow and be",
+        "Happy, kind, and feeling free"
+      ],
+      "scene": "Little Bear holding a drawing and smiling proudly in a classroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings come and feelings go",
+        "Little Bear learns as we all grow",
+        "Happy, sad, or feeling glad",
+        "Talking helps when we feel bad"
+      ],
+      "scene": "Little Bear and friends dancing happily holding hands outside."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-21",
+  "written_by": "auto"
+}

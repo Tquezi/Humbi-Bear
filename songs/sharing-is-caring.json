@@ -1,0 +1,96 @@
+{
+  "id": "sharing-is-caring",
+  "title": "Sharing Is Caring",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Sharing toys and taking turns with friends",
+  "tags": [
+    "sharing song",
+    "kindness song for kids",
+    "taking turns",
+    "friendship song",
+    "social skills songs"
+  ],
+  "music_style": [
+    "warm acoustic pop",
+    "acoustic guitar, glockenspiel and soft claps",
+    "kind and gentle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has a big red ball,",
+        "Bunny has no ball at all,",
+        "Little Bear says, let's both play,",
+        "Rolling, rolling, all the day."
+      ],
+      "scene": "The bear holds a big red ball in a sunny park while a small bunny watches from behind a tree."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sharing is caring, caring is sharing,",
+        "Friends who play are friends who share,",
+        "Give a little, smile a lot,",
+        "Sharing is the best we've got!"
+      ],
+      "scene": "The bear and the bunny roll the ball back and forth on the green grass, laughing."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Little Fox would like a turn,",
+        "Taking turns is what we learn,",
+        "You go first and then it's me,",
+        "Sharing makes us all happy."
+      ],
+      "scene": "A little fox waits politely next to a swing while the bear swings; they smile at each other."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sharing is caring, caring is sharing,",
+        "Friends who play are friends who share,",
+        "Give a little, smile a lot,",
+        "Sharing is the best we've got!"
+      ],
+      "scene": "The bear pushes the fox gently on the swing, the bunny clapping."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "One big cookie, cut in two,",
+        "Half for me and half for you,",
+        "When we share, our hearts grow wide,",
+        "Friends together, side by side."
+      ],
+      "scene": "The bear breaks a big round cookie in half and gives one half to the bunny on a picnic blanket."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sharing is caring, caring is sharing,",
+        "Friends who play are friends who share,",
+        "Give a little, smile a lot,",
+        "Sharing is the best we've got!"
+      ],
+      "scene": "The bear, the bunny and the fox sit side by side on a bench, sharing toys and smiling."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

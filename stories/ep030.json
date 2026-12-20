@@ -1,0 +1,348 @@
+{
+  "id": "ep030",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 30,
+  "title": "Wishes Under the Stars",
+  "theme_de": "Wünsche und Ziele",
+  "summary_de": "Am letzten Abend des Jahres sitzen alle unter einer großen Decke auf dem Hügel, und Grandpa Owl lädt jeden ein, sich etwas für das neue Jahr zu wünschen. Dot will noch besser zuhören, Hazel will mehr umarmen, Finn wünscht sich, dass sich jeder Neue im Tal so willkommen fühlt wie er. Pip wünscht sich, mutiger zu werden, und Little Bear, im Dunkeln keine Angst mehr zu haben.",
+  "summary": "On the last evening of the year, the friends look up at the stars, and everyone makes a wish for the new year. What will Little Bear wish for? The last episode of chapter three.",
+  "lesson": "A wish can be the first step toward something new. And friends can help us get there.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Grandpa Owl",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "wishes",
+    "new year",
+    "stars",
+    "goals"
+  ],
+  "music_mood": "evening",
+  "thumbnail_image": "Little Bear, Finn the fox cub and Pip the little grey bunny snuggle under a big blanket on a snowy hill and look up at a sky full of stars with a shooting star, a glowing fox lantern beside them. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Wishes Under the Stars."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The last evening of the year: a snowy little hill behind the big oak under a clear sky full of stars. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends wrote a letter for Tilly. Tonight is the very last evening of the year. The sky is full of stars."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Papa Bear carry warm blankets and a jug of hot apple juice up the snowy hill; Little Bear walks between them.",
+      "characters": [
+        "mama_bear",
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone meets on the little hill behind the big oak. Mama Bear and Papa Bear bring warm blankets and hot apple juice."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Who wants hot apple juice?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone does!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip sit together under one big blanket; Finn's fox lantern glows beside them.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I brought my fox lantern!"
+        },
+        {
+          "speaker": "dot",
+          "text": "It's so cozy under here!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Careful, Dot. My spines!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Oops! Sorry, Hazel!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl sits on a snowy branch above them, looking at the stars.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. On the last evening of the year, we look at the stars, and everyone makes a wish for the new year. A wish for something you want to learn, or try, or become."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "And when you say a wish out loud, your friends can help it come true."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot raises her wing eagerly.",
+      "characters": [
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Ooh, me first! I wish... to be a really good listener. Even better than now!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "You're already much better, Dot."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel smiles shyly behind her round glasses.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "I wish... to give more hugs. Careful ones."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone smiles. Hazel's spines don't seem so pointy anymore."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks out over the snowy valley with a warm smile.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone remembers how Finn came to the valley, all alone, with a little bundle on his back."
+        },
+        {
+          "speaker": "finn",
+          "text": "I wish that every new animal who comes to Honey Hollow feels as welcome as I did."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip holds her paws together, ears trembling a little.",
+      "characters": [
+        "pip",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I wish... to be braver. Brave enough to sing in front of everyone. One day.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip's voice is very small. But everyone hears it."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "You'll do it, Pip. I know you will."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks up at the big, dark night sky, a little nervous.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then it's Little Bear's turn. It's very quiet on the hill. He looks up at the big, dark sky."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I wish... I wasn't scared of the dark anymore."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear puts his arm around Little Bear.",
+      "characters": [
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "That's a brave wish, Little Bear. Saying it out loud is the first step."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Will you help me?"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Always."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn and Pip lean close to Little Bear under the blanket.",
+      "characters": [
+        "finn",
+        "pip",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "We'll all help you!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Being brave is easier with friends.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A shooting star zooms across the starry sky above the snowy hill. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Just then, a shooting star zooms across the sky. Whoosh!"
+        },
+        {
+          "speaker": "dot",
+          "text": "A shooting star! Did you see it? Did you see it?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "All the friends look up at the sky with amazed faces.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. I think the stars heard your wishes."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone looks up, and nobody says a word."
+        },
+        {
+          "speaker": "finn",
+          "text": "I'm going to remember this night forever."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear yawns a big yawn; Mama Bear wraps the blanket around him.",
+      "characters": [
+        "little_bear",
+        "mama_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "It's late. Little Bear yawns a big yawn."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Goodnight, old year."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hello, new year!"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Time for bed, little one."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: Little Bear lies in his cozy bed and looks at the dark window, a little bit nervous but hopeful; next to his bed, his little paper lantern with a yellow sun glows softly.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, Little Bear lies in his bed and looks at the dark window. It's still a little bit scary. Next to his bed, his little sun lantern glows softly. His wish is waiting. And a new year full of adventures is coming. We'll find out what happens next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

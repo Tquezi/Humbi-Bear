@@ -1,0 +1,380 @@
+{
+  "id": "ep058",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 58,
+  "title": "Lost in the Tall Grass",
+  "theme_de": "Was tun, wenn man sich verirrt",
+  "summary_de": "Beim Versteckspielen im hohen Gras läuft Milo so weit hinein, dass er den Weg nicht mehr findet. Er erinnert sich an Doctor Badgers Tipp: stehen bleiben und laut rufen. Er ruft und läutet sein silbernes Glöckchen. Pip erkennt den Klang und führt die Freunde durch das Gras, denn dort ist sie zu Hause. Alle loben Milo, und das nächste Mal spielen sie, wo das Gras nicht so hoch ist.",
+  "summary": "The friends play hide-and-seek in the tall grass. But Milo runs so far that he can't find his way back! Does he remember what Doctor Badger told him?",
+  "lesson": "If you get lost, stay where you are and call out loud, so someone can find you.",
+  "cast": [
+    "Milo the Mouse",
+    "Little Bear",
+    "Pip the Bunny",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog"
+  ],
+  "tags": [
+    "getting lost",
+    "safety",
+    "hide and seek",
+    "milo the mouse"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Milo the tiny brown mouse stands in very tall green grass, ringing a tiny silver bell and calling out loud, while Pip the little grey bunny and Little Bear part the grass to find him. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "milo",
+    "pip",
+    "little_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Lost in the Tall Grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A sunny spring day at the edge of the tall grass; the friends stand together, ready to play.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Pip had her very first birthday party. Today, the friends are playing hide-and-seek in the tall grass."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I'll count! Close my eyes... one, two, three..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear covers his eyes with his paws. No peeking!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends run off to hide: Pip slips into the grass, Finn ducks behind a rock, Dot hides in a bush with her tail sticking out.",
+      "characters": [
+        "pip",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone runs to hide. Pip disappears into the grass. Finn hides behind a rock. And Dot hides in a bush. Well, most of Dot."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo runs deep into the very tall grass, excited.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "I'll find the best hiding place ever!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo runs and runs. The grass is very, very tall. Much taller than Milo."
+        },
+        {
+          "speaker": "milo",
+          "text": "Left... right... this way! No, that way!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear opens his eyes and spots a duck tail sticking out of a bush.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "...nine, ten! Ready or not, here I come!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I see a tail! Dot!"
+        },
+        {
+          "speaker": "dot",
+          "text": "How did you know?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Your tail was wiggling!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear finds Finn behind the rock and Hazel under a leaf; Pip pops out of the grass.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear finds Finn behind the rock. He finds Hazel under a big leaf. And Pip pops out by herself, giggling."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Now everyone is found! Wait... where's Milo?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Milo? Milo, you can come out now!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "But there's no answer."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Very tall green grass all around, seen from below, from a tiny mouse's view. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Meanwhile, Milo looks around. Grass. Grass. And more grass. Which way is home?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "All he can see is green, and a little piece of blue sky."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stands alone in the tall grass, worried, his ears down.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Uh-oh. I don't know where I am.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's heart beats fast. Thump, thump, thump. He wants to run. But which way?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Running the wrong way would only make it worse."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stops and remembers, his eyes wide.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Milo remembers something. Something Doctor Badger told him, on that dark winter night."
+        },
+        {
+          "speaker": "milo",
+          "text": "Stay where you are. And call out loud!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stands still, takes out his tiny silver bell and calls out as loudly as he can.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Hello! I'm here! It's Milo!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And he rings his little silver bell. Tinkle, tinkle, tinkle!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Hello! I'm here! Over here!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And he stays right where he is."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn and Pip listen with their ears up.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Did you hear that?"
+        },
+        {
+          "speaker": "pip",
+          "text": "It's Milo's bell! This way!",
+          "direction": "softly"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Milo! We're coming!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip leads the way through the tall grass; Little Bear and Finn follow her.",
+      "characters": [
+        "pip",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip knows the tall grass better than anyone. It's her home. Left, right, straight ahead..."
+        },
+        {
+          "speaker": "pip",
+          "text": "Milo! Keep ringing!",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip parts the tall grass and finds Milo; Milo jumps into Little Bear's paw.",
+      "characters": [
+        "pip",
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "You found me!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "You did exactly the right thing, Milo!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo hugs Little Bear's paw tightly. His heart slows down. Thump... thump."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn kneels down next to Milo, smiling proudly.",
+      "characters": [
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "You stayed where you were, and you called out loud. That was so smart."
+        },
+        {
+          "speaker": "milo",
+          "text": "Doctor Badger taught me. And my bell helped too!"
+        },
+        {
+          "speaker": "pip",
+          "text": "And I know the tall grass. It's my home.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Back at the edge of the tall grass, the friends sit together and laugh.",
+      "characters": [
+        "hazel",
+        "dot",
+        "little_bear",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Maybe next time, we play where the grass isn't so tall."
+        },
+        {
+          "speaker": "dot",
+          "text": "And maybe I'll hide my tail better!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Everyone is found!"
+        },
+        {
+          "speaker": "milo",
+          "text": "And now I'm hungry!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening in the round hut: an empty book with a soft cover lies on the table next to crayons. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That evening, there's something waiting for Little Bear in the round hut. An empty book. What could it be for? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

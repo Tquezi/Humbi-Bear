@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-animal-parade",
+  "title": "Little Bear’s Animal Parade",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "learning animal names and sounds",
+  "tags": [
+    "animals",
+    "sounds",
+    "toddlers",
+    "preschool",
+    "little bear",
+    "parade",
+    "learning",
+    "fun",
+    "wildlife"
+  ],
+  "music_style": [
+    "bouncy",
+    "accordion",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here comes the duck with a quack, quack, quack,",
+        "Here comes the cat with a meow, meow, meow,",
+        "Here comes the dog with a woof, woof, woof,",
+        "Little Bear smiles, here’s the proof!"
+      ],
+      "scene": "Little Bear watching a parade of animals: duck, cat, dog marching happily."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Quack, meow, woof, hooray!",
+        "Animal sounds are here to play,",
+        "Quack, meow, woof, let's say,",
+        "Little Bear loves animal day!"
+      ],
+      "scene": "Little Bear clapping hands with animals walking past, all making sounds."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here comes the cow with a moo, moo, moo,",
+        "Here comes the sheep with a baa, baa, baa,",
+        "Here comes the horse with a neigh, neigh, neigh,",
+        "Little Bear laughs, hip hooray!"
+      ],
+      "scene": "Little Bear watching farm animals: cow, sheep, and horse moving along happily."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Quack, meow, woof, hooray!",
+        "Animal sounds are here to play,",
+        "Quack, meow, woof, let's say,",
+        "Little Bear loves animal day!"
+      ],
+      "scene": "Little Bear jumping happily among the animals in the sunny meadow."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Here comes the frog with a ribbit, ribbit, ribbit,",
+        "Here comes the bird with a tweet, tweet, tweet,",
+        "Here comes the pig with an oink, oink, oink,",
+        "Little Bear winks, quick as a blink!"
+      ],
+      "scene": "Little Bear near a pond with frog, bird, and pig making sounds cheerfully."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Quack, meow, woof, hooray!",
+        "Animal sounds are here to play,",
+        "Quack, meow, woof, let's say,",
+        "Little Bear loves animal day!"
+      ],
+      "scene": "Little Bear waving with all animals around smiling in a sunny field."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Join the parade, come along,",
+        "Sing the animal sound song,",
+        "Little Bear and friends all cheer,",
+        "Animal fun is always near!"
+      ],
+      "scene": "Little Bear leading the animal parade down a country path with friends."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Quack, meow, woof, hooray!",
+        "Animal sounds are here to play,",
+        "Quack, meow, woof, let's say,",
+        "Little Bear loves animal day!"
+      ],
+      "scene": "Little Bear and animals waving goodbye together under a bright blue sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

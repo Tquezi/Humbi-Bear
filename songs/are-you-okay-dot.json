@@ -1,0 +1,119 @@
+{
+  "id": "are-you-okay-dot",
+  "not_before": "2026-12-17",
+  "title": "Are You Okay, Dot?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Empathy and kindness: when a friend falls, go to her, ask if she is okay, get a grown-up, offer a paw and play on together",
+  "tags": [
+    "empathy song for kids",
+    "kindness song for kids",
+    "helping friends song for toddlers",
+    "are you okay song for kids",
+    "friendship song for kids"
+  ],
+  "music_style": [
+    "warm, caring and bouncy, a gentle start that grows into a happy skipping beat",
+    "acoustic guitar, marimba, soft hand claps, shaker and bright piano"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Dot and I play tag and run,",
+        "Through the meadow, in the sun,",
+        "Oops! Her little foot slips, plop!",
+        "Dot sits down and has to stop."
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, the bear and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat play tag and run across the soft grass, Dot gently slips and sits down on the soft grass with a surprised face, she is not hurt, Papa Bear in his cozy sky-blue knitted sweater sits on a picnic blanket nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Are you okay, Dot? Are you okay?",
+        "Take my paw, I'm here to stay,",
+        "When a friend falls, walk, don't race,",
+        "Ask her kindly, face to face!"
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, the bear walks calmly over to Dot the Duck, a cheerful little yellow duck in a small sky-blue hat who sits on the soft grass, the bear holds out one paw with a kind worried face, Papa Bear in his cozy sky-blue knitted sweater on a picnic blanket nearby looks up, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "I walk over, close and near,",
+        "Bend down low so Dot can hear,",
+        "\"Does it hurt? Please show me where.\"",
+        "Dot points to her knee, right there."
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, the bear bends down close beside Dot the Duck, a cheerful little yellow duck in a small sky-blue hat who sits on the soft grass, Dot points to one knee, no hurt is visible, Papa Bear in his cozy sky-blue knitted sweater stands up from the picnic blanket nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Are you okay, Dot? Are you okay?",
+        "Take my paw, I'm here to stay,",
+        "When a friend falls, walk, don't race,",
+        "Ask her kindly, face to face!"
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, the bear crouches beside Dot the Duck, a cheerful little yellow duck in a small sky-blue hat on the soft grass and gently holds her wing, Dot gives a small brave smile, Papa Bear in his cozy sky-blue knitted sweater walks over, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "\"Papa, come and see her, please!\"",
+        "Papa kneels and checks her knees,",
+        "Here's my paw, she grips it tight,",
+        "Up she stands, and all is right!"
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, Papa Bear in his cozy sky-blue knitted sweater kneels on the soft grass beside Dot the Duck, a cheerful little yellow duck in a small sky-blue hat and gently looks at her knees with a calm kind smile, then Dot holds the bear's paw and stands up happily, she is not hurt, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Are you okay, Dot? Are you okay?",
+        "Take my paw, I'm here to stay,",
+        "When a friend falls, walk, don't race,",
+        "Ask her kindly, face to face!"
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, Papa Bear in his cozy sky-blue knitted sweater kneels on the soft grass beside Dot the Duck, a cheerful little yellow duck in a small sky-blue hat and gives her a gentle hug, Dot stands happily again, the bear stands close by holding Dot's wing, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Papa smiles and pats her back,",
+        "Dot says, \"Thanks!\" and \"Quack, quack, quack!\"",
+        "Dot flaps both her wings, all set,",
+        "\"Tag! You're it! We're not done yet!\""
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, Papa Bear in his cozy sky-blue knitted sweater kneels on the grass and gently pats Dot the Duck, a cheerful little yellow duck in a small sky-blue hat on the back, Dot gives a big thankful smile, the bear smiles beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Are you okay, Dot? Are you okay?",
+        "Take my paw, I'm here to stay,",
+        "When a friend falls, walk, don't race,",
+        "Ask her kindly, face to face!"
+      ],
+      "scene": "in a sunny flowery meadow with soft thick green grass and a few round bushes, the bear and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat run and play tag again on the soft grass, Dot flaps both wings and laughs, Papa Bear in his cozy sky-blue knitted sweater smiles from the picnic blanket nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

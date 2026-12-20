@@ -1,0 +1,96 @@
+{
+  "id": "five-red-apples",
+  "title": "Five Red Apples",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from one to five and back",
+  "tags": [
+    "counting song",
+    "numbers song for kids",
+    "count to five",
+    "apple song",
+    "math songs for toddlers"
+  ],
+  "music_style": [
+    "cheerful folk",
+    "acoustic guitar, xylophone and claps",
+    "bouncy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Five red apples on the tree,",
+        "Shiny as can be,",
+        "Little Bear reaches up so high,",
+        "Picks one, and five becomes four, oh my!"
+      ],
+      "scene": "Five shiny red apples hang on a small tree in a sunny garden, the bear standing on tiptoes."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One, two, three, four, five,",
+        "Counting makes me come alive,",
+        "Five, four, three, two, one,",
+        "Counting apples is so fun!"
+      ],
+      "scene": "The bear holds up five fingers, each paw-finger topped with a tiny sparkle, apples floating beside him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Four red apples, then three, then two,",
+        "One for me and one for you,",
+        "Counting down with Little Bear,",
+        "Apples, apples everywhere."
+      ],
+      "scene": "The bear gives an apple to a little rabbit friend, a basket at his feet."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One, two, three, four, five,",
+        "Counting makes me come alive,",
+        "Five, four, three, two, one,",
+        "Counting apples is so fun!"
+      ],
+      "scene": "The bear and his animal friends jump in a circle, apples tossed gently in the air."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "One last apple, round and red,",
+        "Into the basket, Little Bear said,",
+        "Let's count them all, it's time to share,",
+        "One, two, three, four, five, there!"
+      ],
+      "scene": "The bear places the last apple into a wicker basket full of apples."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One, two, three, four, five,",
+        "Counting makes me come alive,",
+        "Five, four, three, two, one,",
+        "Counting apples is so fun!"
+      ],
+      "scene": "The bear and friends share apple slices on a picnic blanket under the tree."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

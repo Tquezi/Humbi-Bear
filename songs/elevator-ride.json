@@ -1,0 +1,119 @@
+{
+  "id": "elevator-ride",
+  "not_before": "2026-11-20",
+  "title": "Elevator Ride",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Riding an elevator safely with a grown-up: press the button and wait, let others step out first, stand at the back holding hands, keep paws away from the doors and step out after the ding",
+  "tags": [
+    "elevator song for kids",
+    "elevator safety song for toddlers",
+    "going to town song for kids",
+    "patience song for preschool",
+    "everyday routine song for kids"
+  ],
+  "music_style": [
+    "sunny, groovy and bouncy, upbeat",
+    "electric piano, slap bass, finger snaps and a soft chime ding"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Into town with Papa Bear,",
+        "The music shop is way up there!",
+        "Two round buttons, side by side,",
+        "Up arrow takes us for a ride!"
+      ],
+      "scene": "In the bright lobby of a cozy little town building with pastel walls and potted plants, the bear holds the paw of Papa Bear in his cozy sky-blue knitted sweater and points at two round wall buttons with simple arrow pictures, no numbers and no letters, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, round and bright,",
+        "Doors slide open, hold on tight,",
+        "Paws in close, we ride up high,",
+        "Watching little lights blink by!"
+      ],
+      "scene": "The bear presses the round button with the up-arrow picture, it lights up softly, Papa Bear in his cozy sky-blue knitted sweater holds his other paw and smiles, the closed elevator doors are a few steps away, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Others step out, one by one,",
+        "Now it's our turn, this is fun!",
+        "In we step, right to the wall,",
+        "Holding paws, we're standing tall!"
+      ],
+      "scene": "The elevator doors stand open and Papa Bear in his cozy sky-blue knitted sweater and the bear wait a few steps aside, holding paws, while Mama Bear in her soft peach apron with tiny white flowers with a shopping basket steps out of a bright, clean elevator with soft cream walls, a mint-green handrail and simple round buttons that show only small pictures, an arrow and a star, no numbers and no letters and waves hello, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, round and bright,",
+        "Doors slide open, hold on tight,",
+        "Paws in close, we ride up high,",
+        "Watching little lights blink by!"
+      ],
+      "scene": "Inside a bright, clean elevator with soft cream walls, a mint-green handrail and simple round buttons that show only small pictures, an arrow and a star, no numbers and no letters, the bear stands at the back wall and holds the paw of Papa Bear in his cozy sky-blue knitted sweater, far away from the open doors, both smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Which one takes us to the shop?",
+        "Press the star, it's at the top!",
+        "Paws stay close, not on the door,",
+        "Tickly tummy, floor by floor!"
+      ],
+      "scene": "Inside a bright, clean elevator with soft cream walls, a mint-green handrail and simple round buttons that show only small pictures, an arrow and a star, no numbers and no letters, Papa Bear in his cozy sky-blue knitted sweater lifts the bear a little so he can press the round button with the star picture, the doors are already fully closed, the bear's other paw rests close to his tummy, far from the doors, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, round and bright,",
+        "Doors slide open, hold on tight,",
+        "Paws in close, we ride up high,",
+        "Watching little lights blink by!"
+      ],
+      "scene": "Inside a bright, clean elevator with soft cream walls, a mint-green handrail and simple round buttons that show only small pictures, an arrow and a star, no numbers and no letters, the bear stands next to Papa Bear in his cozy sky-blue knitted sweater holding paws, a small row of round lights above the doors glows softly, the bear giggles with a tickly tummy, his free paw rests on the mint-green handrail, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Ding! We're here, the doors slide wide,",
+        "Paw in paw, we step outside!",
+        "In the music shop, I drum,",
+        "Tap a beat and softly hum!"
+      ],
+      "scene": "The elevator doors slide wide open, the bear and Papa Bear in his cozy sky-blue knitted sweater step out paw in paw into a bright upstairs hallway with a cozy music shop full of drums, bells and ukuleles, no signs and no letters, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, round and bright,",
+        "Doors slide open, hold on tight,",
+        "Paws in close, we ride up high,",
+        "Watching little lights blink by!"
+      ],
+      "scene": "In the cozy music shop, the bear happily taps a small hand drum with both paws and hums, Papa Bear in his cozy sky-blue knitted sweater stands right beside him and smiles, colorful drums and bells sit on low shelves, no signs and no letters, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

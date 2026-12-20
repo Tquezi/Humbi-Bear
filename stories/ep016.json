@@ -1,0 +1,358 @@
+{
+  "id": "ep016",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 16,
+  "title": "A Slow New Friend",
+  "theme_de": "Jeder hat seine Stärken",
+  "summary_de": "Der runde grüne Stein ist Tilly, eine langsame, gemütliche Schildkröte. Sie hat den Schal gesehen: Er hängt an einem dünnen Ast über dem Wasser. Finn will sofort hinaufklettern, aber Hazel warnt ihn. Tilly lässt sich Zeit zum Nachdenken und hat eine kluge Idee: einen langen Stock mit einem Haken.",
+  "summary": "Is it a stone? No, it's Tilly the tortoise! Tilly is very, very slow, but she has seen Finn's scarf, and she has a clever idea.",
+  "lesson": "Everyone is good at something. Being slow can mean having time to think.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Tilly the Tortoise"
+  ],
+  "tags": [
+    "new friend",
+    "tortoise",
+    "everyone is special",
+    "thinking"
+  ],
+  "music_mood": "gentle",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Tilly the calm green tortoise smiles slowly by a sunny autumn stream, while Little Bear and Finn the fox cub crouch beside her, surprised and happy. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "tilly",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. A Slow New Friend."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip stand around a big round green shell among the reeds that looks just like a mossy stone.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Pip showed everyone the stepping stones, and they crossed the stream. Now they're on the other side, and there's a big round green stone. Or is it?"
+        },
+        {
+          "speaker": "dot",
+          "text": "What a funny round stone!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "It's very smooth. And it has a pattern on it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot gently taps the round green shell with her beak; Little Bear and Finn watch.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot taps it very gently with her beak. Tap, tap."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Then, slowly... very slowly... a head pops out. And four feet. And a little tail."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly the tortoise slowly blinks and looks up with a sleepy, gentle smile.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The creature blinks. Once. Twice. Very slowly."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Hello there... You woke me up from my nap."
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh! I'm so sorry! I thought you were a stone!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly chuckles kindly at Dot.",
+      "characters": [
+        "tilly",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "That's alright. Lots of people think that. My name is Tilly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear waves hello to Tilly, with Finn, Dot, Hazel and Pip beside him.",
+      "characters": [
+        "little_bear",
+        "tilly",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hello, Tilly. I'm Little Bear. This is Finn, Dot, Hazel, and Pip."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Hello... hello... hello... hello... and hello."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly says everything very, very slowly."
+        },
+        {
+          "speaker": "dot",
+          "text": "Do you always talk so slowly?"
+        },
+        {
+          "speaker": "tilly",
+          "text": "Always. Slow is... how I like it."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Slow is friendly!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn steps forward eagerly toward Tilly.",
+      "characters": [
+        "finn",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Tilly, did you see a scarf? A mint-green one, made of wool? The storm took it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly closes her eyes and thinks; Finn waits, his tail swishing impatiently.",
+      "characters": [
+        "tilly",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tilly thinks. And thinks. And thinks. Finn's tail goes swish, swish. He wants to hurry. But Tilly takes her time."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Yes... I did. This morning. Something green... hanging on a branch... right over the water."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A tree leans over the stream; on a thin branch high above the water hangs a mint-green knitted scarf, fluttering a little. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And there it is! Finn's scarf, hanging on a thin branch over the stream."
+        },
+        {
+          "speaker": "finn",
+          "text": "My scarf!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn runs toward the tree to climb it; Little Bear calls after him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'll climb up and get it!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Wait, Finn! That branch is very thin. And it's over the water."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel looks up at the thin branch through her round glasses, worried; Finn stands beside her.",
+      "characters": [
+        "hazel",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But Finn's paws are already on the tree trunk."
+        },
+        {
+          "speaker": "hazel",
+          "text": "If you climb out there, the branch might break."
+        },
+        {
+          "speaker": "finn",
+          "text": "But I have to get it!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly speaks calmly; Little Bear, Finn, Dot, Hazel and Pip sit down around her on the grass.",
+      "characters": [
+        "tilly",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "When we hurry, we miss things. Let's sit... and think... together."
+        },
+        {
+          "speaker": "narrator",
+          "text": "So everyone sits down next to Tilly. And they think."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly smiles a slow, clever smile with an idea.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "I have an idea. But first... we need a long stick. A strong one... with a little hook at the end."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear claps his paws; Finn's eyes light up.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! A stick with a hook! Tilly, that's so clever!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "When you're slow, you have lots of time to think."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear smiles at all his friends sitting together by the stream.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Everyone is good at something. Dot found the thread. Pip knew the way. Hazel is careful. And Tilly is good at thinking!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you, Tilly. I'm glad Dot tapped on your shell."
+        },
+        {
+          "speaker": "tilly",
+          "text": "So am I."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly smiles her slow, happy smile. She has new friends now."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Sunset over the stream: the mint-green scarf still hangs on the thin branch high above the water. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Goodnight, scarf. See you tomorrow."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The sun is going down. Tomorrow, they will try Tilly's plan. Will they get the scarf back? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

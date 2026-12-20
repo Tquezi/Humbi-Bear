@@ -1,0 +1,410 @@
+{
+  "id": "ep035",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 35,
+  "title": "The Sled Hill",
+  "theme_de": "Mut im eigenen Tempo",
+  "summary_de": "Die Freunde stapfen mit dem Schlitten auf den großen Hügel und sehen von oben die alte Mühle. Pip findet den Abhang erst zu steil, fährt dann aber zusammen mit Little Bear und jubelt laut. Hazel geht lieber zu Fuß, langsam auf ihren eigenen Füßen, und das ist auch in Ordnung. Unten steht die Mühle.",
+  "summary": "The friends climb the big hill with Papa Bear's sled. Pip has never dared to go sledding. Will she try it today? And Hazel has her own idea.",
+  "lesson": "Everyone can be brave in their own way and at their own speed.",
+  "cast": [
+    "Little Bear",
+    "Pip the Bunny",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Milo the Mouse"
+  ],
+  "tags": [
+    "courage",
+    "sledding",
+    "own pace",
+    "pip the bunny"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear and Pip the little grey bunny race down a snowy hill together on a wooden sled, Pip laughing with her long ears flying, snow spraying all around. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Sled Hill."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends stand at the bottom of the huge snowy hill; Little Bear holds the rope of the sled.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends took the long, safe way over the bridge. Now they're standing at the bottom of the biggest hill."
+        },
+        {
+          "speaker": "dot",
+          "text": "It's so big! It touches the sky!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Not quite, Dot. But almost."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn look up the hill and talk; Milo sits on Finn's head.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "The mill is on the other side. Walking around would take ages."
+        },
+        {
+          "speaker": "finn",
+          "text": "Then we go up and over the top... and slide down the other side!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Tune-tastic!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hey, that's my word!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Sorry! It's such a good word!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "You can borrow it. Just for today!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends climb the steep hill together, pulling the sled, out of breath.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Up, up, up they climb. Huff, puff. Huff, puff."
+        },
+        {
+          "speaker": "dot",
+          "text": "My feet... are so... tired!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Almost there! Just a few more steps!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear pulls the sled. Hazel walks slowly, but she never stops. Step, step, step."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "From the top of the hill, the friends see an old wooden mill with a big wheel far below in the snowy valley.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "From the top, they can see everything. And there it is. The old mill, down on the other side!"
+        },
+        {
+          "speaker": "milo",
+          "text": "The mill! I can see the mill!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo stands up tall on Finn's head and waves his tiny paw."
+        },
+        {
+          "speaker": "milo",
+          "text": "Mama! Papa! I'm coming!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds up the sled rope; Dot and Finn raise their wing and paw.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Who wants to slide down first?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Me!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Me!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip looks down the steep snowy slope, her long ears drooping.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "It's so steep...",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip has never been on a sled. Not once."
+        },
+        {
+          "speaker": "pip",
+          "text": "What if I fall off? What if it goes too fast?",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits down next to Pip in the snow and smiles kindly.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Pip, do you want to ride with me? We can go together. I'll hold on tight."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip thinks. Her nose twitches."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And if you don't want to, that's okay too. You can walk down with Hazel."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel smiles calmly and starts walking down the side of the hill on foot.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "I'll walk down. Slowly, on my own feet. I like it better that way."
+        },
+        {
+          "speaker": "narrator",
+          "text": "And that's okay too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip takes a deep breath and nods.",
+      "characters": [
+        "pip",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Okay. Together.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip's paws are shaking a little. But she climbs onto the sled."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the top of the hill, Pip sits at the front of the sled and Little Bear sits behind her, holding her tight.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip sits in front. Little Bear sits behind her and holds on tight. Ready... steady..."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Go!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Pip zoom down the snowy hill on the sled, snow spraying, Pip's ears flying.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Whoosh! Down, down, down they go!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Wheeeee!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The cold wind blows on their faces. The snow sparkles all around. Pip isn't scared anymore. She's flying!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the bottom, Little Bear and Pip tumble into the soft snow, laughing.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip is laughing so much, her ears flop up and down."
+        },
+        {
+          "speaker": "pip",
+          "text": "Again! Can we do it again?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Pip, you did it!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn and Dot slide down the snowy hill on their tummies, with Milo holding on to Finn's ear.",
+      "characters": [
+        "finn",
+        "dot",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Here we come! Tummy slide!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Hold on tight!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Wheee! Quack, quack, quack!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "They land in a big, soft pile of snow. Poof! Only Dot's tail feathers are sticking out."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel arrives at the bottom on foot, slowly and proudly.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "I made it! My own way."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Everyone got here in their own way."
+        },
+        {
+          "speaker": "pip",
+          "text": "I rode a sled! Me! Pip!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "You were very brave, Pip."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends stand in front of an old, quiet wooden mill with a big frozen wheel.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And now, the old mill is right in front of them. Is Milo's family inside? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "i-love-my-family",
+  "title": "My Family Loves Me",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Family members and showing love",
+  "tags": [
+    "family song for kids",
+    "i love my family",
+    "mommy and daddy song",
+    "love song for toddlers",
+    "family members song"
+  ],
+  "music_style": [
+    "gentle acoustic pop",
+    "piano, acoustic guitar and soft strings",
+    "warm and loving"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mommy gives me cuddles tight,",
+        "Reads a story every night,",
+        "Daddy lifts me way up high,",
+        "Like a bird up in the sky."
+      ],
+      "scene": "A mother bear reads a bedtime story to the little bear on a cozy sofa while a father bear smiles beside them."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My family loves me, yes they do,",
+        "And I love my family too,",
+        "Hugs and smiles for everyone,",
+        "Being together is so much fun!"
+      ],
+      "scene": "The whole bear family holds paws in a circle in a sunny garden, smiling."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Sister shares her crayons bright,",
+        "Brother laughs with all his might,",
+        "Grandma bakes a cake with me,",
+        "Grandpa plays a melody."
+      ],
+      "scene": "A sister bear and the little bear draw with crayons at a table, a brother bear laughing; grandma and grandpa bear bake and play a small accordion in the kitchen behind."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My family loves me, yes they do,",
+        "And I love my family too,",
+        "Hugs and smiles for everyone,",
+        "Being together is so much fun!"
+      ],
+      "scene": "A father bear lifts the little bear high in the air in a park, birds flying around them."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Big or small, near or far,",
+        "Family loves you as you are,",
+        "Every hug and every kiss,",
+        "Nothing feels as good as this."
+      ],
+      "scene": "The whole bear family, big and small, shares a warm group hug on the front porch."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My family loves me, yes they do,",
+        "And I love my family too,",
+        "Hugs and smiles for everyone,",
+        "Being together is so much fun!"
+      ],
+      "scene": "The whole bear family has a picnic under a big tree, the little bear in the middle."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

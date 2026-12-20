@@ -1,0 +1,311 @@
+{
+  "id": "ep002",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 2,
+  "title": "The Berry Mix-Up",
+  "theme_de": "Missverständnisse",
+  "summary_de": "Little Bear bringt dem Fuchs einen Korb Beeren als Willkommensgeschenk. Weil er zu schnell angerannt kommt, denkt der Fuchs, er will ihm seine Beeren wegnehmen, und läuft davon. Little Bear ist traurig; Mama Bear tröstet ihn.",
+  "summary": "Little Bear brings a basket of berries as a welcome present for the new fox. But he comes running so fast that the fox thinks he wants to take his berries! A gentle story about misunderstandings and big feelings.",
+  "lesson": "Misunderstandings happen, even when we mean well. It's okay to feel sad, and tomorrow is a new day.",
+  "cast": [
+    "Little Bear",
+    "Mama Bear",
+    "Papa Bear",
+    "a little fox"
+  ],
+  "tags": [
+    "misunderstanding",
+    "feelings",
+    "kindness",
+    "sharing"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear holds out a basket of berries with a small yellow flower on top, smiling, while the fox cub, surprised with big eyes and ears up, covers his own small pile of berries on a green leaf with his paws. Funny surprised faces, close framing, both characters large.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Berry Mix-Up."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning at the berry bushes: Little Bear fills his basket with the biggest berries.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear saw a little fox at the edge of the woods. He was too shy to say hello. But today, Little Bear has a plan."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "The biggest, juiciest berries... for our new neighbor!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear puts a small yellow flower on top of the full basket.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "And a flower on top. Tune-tastic!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear carries the basket very carefully. He doesn't want to drop a single berry."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear waves from the door of the hut as Little Bear sets off with the basket.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "That's a very kind idea, Little Bear. Be friendly, and be gentle."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I will, Mama!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear walks along the edge of the woods, looking around.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "He walks past the pond and over the little bridge, all the way to the edge of the woods. The trees are tall here, and the shade is cool. Where could the fox be?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hello? Little fox?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Under the roots of an old tree: a small new burrow, with the fox's bundle lying beside it.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Under the roots of an old tree, he finds a little burrow. Next to it lies the fox's bundle. This must be the fox's new home!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox, with his back to Little Bear, lays berries on a big green leaf, one by one.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And there is the fox! He's busy. He's putting berries on a big green leaf, one by one, and counting them quietly. One, two, three, four, five. It's his breakfast."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear hurries toward the fox, holding out the basket and calling.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear is so excited that he forgets to go slowly. He runs toward the fox with his basket."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Berries! Berries! I have—"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox spins around, startled, ears up, paws spread over his little pile of berries.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The fox jumps. He sees a big bear running toward him... and toward his berries."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hey! These are my berries! You can't have them!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox scoops up his leaf of berries and dashes into the burrow.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Quick as a flash, the fox grabs his berries and runs into his burrow."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Wait! I didn't want your berries! I..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands alone in front of the burrow, the basket in his paws, ears drooping.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hello? Are you in there? I brought you a present..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "But the fox doesn't come back out. Everything is very quiet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits on a mossy log with a little tear on his cheek, the basket beside him.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear sits down on a log. His ears droop. A little tear rolls down his cheek."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Why did he run away? I only wanted to be nice. Maybe he doesn't like bears."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: the yellow flower on the basket, a ladybug walking over it.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Sometimes we try to be kind, and something still goes wrong. And we don't know why. That can make us feel very sad."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear walks home slowly along the meadow, still carrying the full basket.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear walks home, still carrying all the berries. The basket feels heavy now. And his heart feels heavy, too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear sees Little Bear at the door with his sad face and the full basket.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Oh, Little Bear. Come here. You look so sad. What happened?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "The fox shouted at me. He thought I wanted his berries. Then he ran away."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Little Bear sit together on the steps of the hut, Mama's arm around him.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "You wanted to give him a present. That was very kind of you."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Then why did it go wrong?"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Hmm. I think the fox didn't understand what you wanted. Let's think about it together. Tomorrow is a new day."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Papa Bear tucks Little Bear into bed; Little Bear looks at the basket on the shelf, thinking.",
+      "characters": [
+        "little_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "Sleep well, Little Bear. Things often look brighter in the morning."
+        },
+        {
+          "speaker": "narrator",
+          "text": "That night, Little Bear thinks and thinks. What went wrong? And how can he make it right? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

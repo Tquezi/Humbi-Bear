@@ -1,0 +1,119 @@
+{
+  "id": "pip-comes-to-visit",
+  "not_before": "2026-12-06",
+  "title": "Pip Comes to Visit",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Being a kind host: open the door together with a grown-up, say hello, show where to put things, offer a seat and a snack, play together and say goodbye at the door",
+  "tags": [
+    "playdate song for kids",
+    "manners song for kids",
+    "friendship song for toddlers",
+    "having a guest song for preschool",
+    "kindness song for kids"
+  ],
+  "music_style": [
+    "warm, friendly and bouncy, with a little doorbell chime at the start",
+    "recorder, frame drum, chimes and accordion"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Ding-dong! Hear the doorbell chime,",
+        "Mama, come, it's visit time!",
+        "Open up the door and look,",
+        "Pip has brought a picture book!"
+      ],
+      "scene": "Inside the cozy round hut, the bear and Mama Bear in her soft peach apron with tiny white flowers walk together to the round wooden front door, Mama reaches for the handle, the bear stands beside her, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pip is here, come on in,",
+        "Wipe your feet, and let's begin,",
+        "Have a seat and share my toys,",
+        "Friends at home make happy noise!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers holds the front door open and the bear waves at Pip the Bunny, a tiny grey bunny girl with long soft ears who stands on the doorstep holding a picture book with no letters on the cover, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, Pip! I'm glad you came,",
+        "Pip waves back and says my name,",
+        "Book goes on the little shelf,",
+        "Pip can reach it by herself!"
+      ],
+      "scene": "In the cozy entryway Pip the Bunny, a tiny grey bunny girl with long soft ears wipes her feet on a little mat and waves at the bear, Mama Bear in her soft peach apron with tiny white flowers smiles behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pip is here, come on in,",
+        "Wipe your feet, and let's begin,",
+        "Have a seat and share my toys,",
+        "Friends at home make happy noise!"
+      ],
+      "scene": "The bear helps Pip the Bunny, a tiny grey bunny girl with long soft ears put her picture book on a low shelf in the entryway, Mama Bear in her soft peach apron with tiny white flowers smiles beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a cushion, soft and red,",
+        "Pip sits down and nods her head,",
+        "Mama brings us snacks to share,",
+        "Soft banana, juicy pear!"
+      ],
+      "scene": "In the cozy living room the bear pats a soft red cushion on the rug and Pip the Bunny, a tiny grey bunny girl with long soft ears sits down on it with a happy nod, the bear sits next to her, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pip is here, come on in,",
+        "Wipe your feet, and let's begin,",
+        "Have a seat and share my toys,",
+        "Friends at home make happy noise!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers sets down a small plate of soft banana slices and ripe pear pieces between the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears on a low table, both friends sit and nibble a soft banana slice and smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Show my blocks, we build a tower,",
+        "Play and laugh for one whole hour,",
+        "To the door, and there we stand,",
+        "Bye-bye, Pip! Up goes my hand!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears build a tall tower of plain colorful wooden blocks with no letters on the rug, both laughing, Mama Bear in her soft peach apron with tiny white flowers watches from the sofa, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pip is here, come on in,",
+        "Wipe your feet, and let's begin,",
+        "Have a seat and share my toys,",
+        "Friends at home make happy noise!"
+      ],
+      "scene": "At the open front door Pip the Bunny, a tiny grey bunny girl with long soft ears holds her picture book, the bear waves goodbye, Mama Bear in her soft peach apron with tiny white flowers stands ready to walk Pip home, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

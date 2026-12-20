@@ -1,0 +1,119 @@
+{
+  "id": "full-cup-empty-cup",
+  "not_before": "2026-12-16",
+  "title": "Full Cup, Empty Cup",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Opposites: full and empty, half full, big cup and little cup, learned by filling and pouring cups in the bath",
+  "tags": [
+    "bath song for kids",
+    "full and empty song for kids",
+    "opposites song for kids",
+    "bath time song for toddlers",
+    "water play song for kids"
+  ],
+  "music_style": [
+    "splashy, playful and cheerful, with little pouring sounds on the beat",
+    "marimba, ukulele, water-drop chimes and soft bongos"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Papa sits beside the tub,",
+        "Gives my back a soapy rub,",
+        "Stacking cups, all bright and new,",
+        "Yellow, orange, green and blue!"
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and gently soaps the bear's back, a stack of yellow, orange, green and blue plastic cups in different sizes waits on the tub edge, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Full cup, full cup, empty cup,",
+        "Dip it down and lift it up,",
+        "Tip it slowly, watch it pour,",
+        "Empty now? Let's fill some more!"
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, the bear dips a yellow cup into the low water and lifts it up full, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Dip it in and let it fill,",
+        "Up and up, now hold it still,",
+        "Full right up, so heavy, oh!",
+        "Two paws hold it, steady, slow."
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, the bear holds a blue cup in the low water and watches it fill right up to the top, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and points at the cup, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Full cup, full cup, empty cup,",
+        "Dip it down and lift it up,",
+        "Tip it slowly, watch it pour,",
+        "Empty now? Let's fill some more!"
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, the bear holds the full blue cup with both paws and it looks heavy, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and claps softly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Tilt it gently, here it goes,",
+        "Splishy, splashy, on my toes!",
+        "Empty cup, it's light and free,",
+        "Not a drop inside to see!"
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, the bear slowly tilts the blue cup and a little stream of water pours back into the tub near his toes, no water near his head or face, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and watches, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Full cup, full cup, empty cup,",
+        "Dip it down and lift it up,",
+        "Tip it slowly, watch it pour,",
+        "Empty now? Let's fill some more!"
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, the bear holds up the empty blue cup and peeks inside with a happy face, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Pour the little cup inside,",
+        "Big cup's open, round and wide!",
+        "Halfway full, not to the top,",
+        "Half a cup! And there I stop."
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, the bear pours water from a small yellow cup into a big orange cup until it is half full, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and holds the big cup steady on the tub edge, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Full cup, full cup, empty cup,",
+        "Dip it down and lift it up,",
+        "Tip it slowly, watch it pour,",
+        "Empty now? Let's fill some more!"
+      ],
+      "scene": "in a cozy bathroom with soft cream and mint tiles and a small round window, the bear sits in a low bathtub with only a little warm water and a few bubbles, a row of colorful cups stands on the tub edge, one full, one half full and one empty, the bear points at them proudly, Papa Bear in his cozy sky-blue knitted sweater sits on a low stool right beside the tub and laughs, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

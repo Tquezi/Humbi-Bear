@@ -1,0 +1,373 @@
+{
+  "id": "ep015",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 15,
+  "title": "Pip Knows the Way",
+  "theme_de": "Sich etwas trauen",
+  "summary_de": "Am Bach wissen die Freunde nicht weiter. Pip fasst all ihren Mut zusammen, kommt aus dem hohen Gras und spricht zum ersten Mal mit allen. Sie zeigt ihnen eine flache Stelle mit großen Trittsteinen, und alle kommen sicher hinüber. Auf der anderen Seite liegt etwas Rundes, Grünes.",
+  "summary": "The stream is too fast to cross, and the friends don't know what to do. Then someone very shy finds the courage to speak up for the very first time.",
+  "lesson": "Being brave doesn't mean we're not scared. It means we try anyway.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "being brave",
+    "shy",
+    "stepping stones",
+    "pip the bunny"
+  ],
+  "music_mood": "gentle",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Pip the shy little grey bunny hops onto a big flat stepping stone in a calm autumn stream and looks back with a brave little smile; Little Bear and Finn the fox cub follow her carefully. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "pip",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Pip Knows the Way."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot and Hazel sit on the bank of the rushing stream, thinking.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends followed a trail of green threads all the way to the stream. But the water is too fast to cross."
+        },
+        {
+          "speaker": "finn",
+          "text": "How can we get to the other side?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot flaps her wings with an idea; Hazel thinks with a paw on her chin; Little Bear scratches his head.",
+      "characters": [
+        "dot",
+        "hazel",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "We could build a boat! Or I could carry you all on my back!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Dot is much too small for that."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Or a bridge! But that would take a very long time."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hmm. Let's think."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "In the tall golden grass, Pip the little grey bunny holds a tiny purple flower to her chest, ears trembling.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "In the tall grass, Pip is holding a little purple flower. Her heart goes thump, thump, thump."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip knows a place where the water is low, with big flat stones. But talking to everyone feels so scary."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip closes her eyes and takes a deep breath, then hops one small hop out of the tall grass.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip remembers the picnic, and how kindly everyone waited for her."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip takes a deep breath. In... and out. Then she hops out of the grass. One small hop. Then another."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear notices Pip and stays very still with a gentle smile; Finn sits quietly beside him.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Look. It's Pip.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "finn",
+          "text": "Slow is friendly.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Nobody moves. Nobody makes a fuss. They just smile and wait."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: Pip, with her long ears a little bit down, speaks very softly and shyly.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I... I know a way across.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone is very quiet. Pip has never talked to them before."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear kneels down to Pip's height and smiles kindly.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "You do? Will you show us, Pip?",
+          "direction": "softly"
+        },
+        {
+          "speaker": "pip",
+          "text": "There's a shallow place, with flat stones. Follow me... very quietly.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip hops ahead along the stream bank, and Little Bear, Finn, Dot and Hazel follow her in a little line.",
+      "characters": [
+        "pip",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip hops along the bank, and the friends follow her in a little line. Hop, step, waddle, step."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Around a bend, the stream is wide, calm and low, with big flat stepping stones all the way across and golden autumn trees on the other side. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Around the bend, the stream is wide and calm. The water is low, and big flat stones go all the way across."
+        },
+        {
+          "speaker": "dot",
+          "text": "Stepping stones!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip hops onto the first flat stepping stone and looks back at the others.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "One stone at a time. Look where you step.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn and Hazel step carefully from stone to stone; Dot swims right beside them in the calm water.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "hazel",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear steps carefully. Finn steps carefully. Hazel takes tiny, careful steps. And Dot swims right beside them, just in case."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Careful, careful..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear's foot slips a little. Wobble, wobble! But Finn holds his paw."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Thanks, Finn!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "On the other side of the stream, Little Bear, Finn, Dot and Hazel cheer; Pip stands in the middle with a shy smile.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And then... everyone is on the other side!"
+        },
+        {
+          "speaker": "finn",
+          "text": "We did it! Thank you, Pip!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Pip, you showed us the way!"
+        },
+        {
+          "speaker": "dot",
+          "text": "You were so brave!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Pip, how do you know all these secret places?"
+        },
+        {
+          "speaker": "pip",
+          "text": "I like to explore... very quietly.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip looks down shyly; Finn kneels down beside her.",
+      "characters": [
+        "pip",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I was scared. But I wanted to help.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "You were scared, and you did it anyway. That's what brave means."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip smiles. A big, real smile."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds out his paw to Pip, inviting her to come along.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Pip, will you look for the scarf with us?"
+        },
+        {
+          "speaker": "pip",
+          "text": "Yes, please.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And for the first time, Pip walks right next to her friends."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "On the far side of the stream: tall reeds, mossy rocks and, among them, something big, round and green sitting very still, like a mossy stone; the friends look at it from a distance.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "On this side of the stream, everything looks new. Tall reeds, mossy rocks... and something big, round and green, sitting very, very still. Is it a stone? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

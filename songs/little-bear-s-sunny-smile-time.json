@@ -1,0 +1,122 @@
+{
+  "id": "little-bear-s-sunny-smile-time",
+  "title": "Little Bear’s Sunny Smile Time",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing and sharing happy feelings",
+  "tags": [
+    "feelings",
+    "happiness",
+    "sharing",
+    "emotions",
+    "toddlers",
+    "kindness",
+    "smile",
+    "learning"
+  ],
+  "music_style": [
+    "bright piano",
+    "acoustic guitar",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has a smile",
+        "Bright and warm all the while",
+        "He shares it with a friend",
+        "Happy times never end"
+      ],
+      "scene": "Little Bear is smiling warmly while sitting on a park bench, offering his smile to a nearby friend."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, share a happy face",
+        "Joy and love in every place",
+        "Little Bear’s sunny smile",
+        "Makes the world bright for a while"
+      ],
+      "scene": "Little Bear walks around the playground smiling at other animals, spreading happiness."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "When friends feel sad or blue",
+        "Little Bear knows what to do",
+        "He gives a smile wide",
+        "And joy is by their side"
+      ],
+      "scene": "Little Bear gently smiles at a sad bunny, who begins to smile back."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, share a happy face",
+        "Joy and love in every place",
+        "Little Bear’s sunny smile",
+        "Makes the world bright for a while"
+      ],
+      "scene": "Little Bear shares a bright smile with a family of squirrels playing nearby."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "A smile is a little light",
+        "Shining happy and bright",
+        "Little Bear loves to share",
+        "Showing he cares everywhere"
+      ],
+      "scene": "Little Bear waves happily, his big smile shining as he walks through a sunny meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, share a happy face",
+        "Joy and love in every place",
+        "Little Bear’s sunny smile",
+        "Makes the world bright for a while"
+      ],
+      "scene": "Little Bear sits by a tree, smiling brightly as butterflies flutter around."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "So let’s all smile today",
+        "In our own special way",
+        "Little Bear’s smile is true",
+        "And now it’s shining for you!"
+      ],
+      "scene": "Little Bear looks straight at the viewer with a big smile, holding out his paw in friendship."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Smile, smile, share a happy face",
+        "Joy and love in every place",
+        "Little Bear’s sunny smile",
+        "Makes the world bright for a while"
+      ],
+      "scene": "Little Bear waves goodbye with a happy smile as the sun sets warmly behind him."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

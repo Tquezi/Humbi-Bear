@@ -1,0 +1,356 @@
+{
+  "id": "ep037",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 37,
+  "title": "When It Gets Dark",
+  "theme_de": "Angst vor der Dunkelheit",
+  "summary_de": "Auf dem Heimweg wird es dunkel, und Little Bear hat große Angst. Milo kennt sich mit der Nacht aus: Er zeigt ihm, wie sich die Augen an die Dunkelheit gewöhnen, wie Mond und Schnee den Weg erhellen und wie man sich an einem hellen Stern orientiert. Little Bear merkt: Die Nacht ist voller Lichter. Dann kommt ein kleines Licht durch die Bäume.",
+  "summary": "It's getting dark, and the friends are still far from home. Little Bear is very scared. But tiny Milo knows all about the night, and he has something to show him.",
+  "lesson": "When we understand something better, it doesn't feel so scary anymore.",
+  "cast": [
+    "Little Bear",
+    "Milo the Mouse",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "fear of the dark",
+    "moon and stars",
+    "courage",
+    "night"
+  ],
+  "music_mood": "evening",
+  "thumbnail_image": "Little Bear and Milo the tiny brown mouse on his shoulder look up in wonder at a big friendly moon and twinkling stars over a softly glowing snowy landscape at night. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "milo"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. When It Gets Dark."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dusk: the friends walk through the snowy landscape as the sky turns dark blue.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends found a clue in the old mill. But now the sun has gone down, and they're still far from home."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The sky turns dark blue. Then darker. And darker."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stops on the path, frozen with fear.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "It's getting so dark. I can't see the path.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear's legs feel like jelly."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "What if we get lost? What if we can't find our way home?",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn holds Little Bear's paw tightly.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'm right here, Little Bear. We're all right here."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn's paw is warm. That helps a little."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo climbs up onto Little Bear's shoulder and speaks to him kindly.",
+      "characters": [
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Little Bear, don't worry. I know all about the night. Mice are out at night all the time!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Really? Aren't you scared?"
+        },
+        {
+          "speaker": "milo",
+          "text": "Not anymore. Because I know the night's secrets. Let me show you."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear closes his eyes; Milo sits on his shoulder.",
+      "characters": [
+        "little_bear",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Close your eyes for a moment. Now open them, slowly."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear opens his eyes. And slowly, slowly, the dark doesn't look so black anymore."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A peaceful snowy landscape under a big, round, friendly moon; the snow glows softly in the moonlight and the path is easy to see. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The moon is shining. And the snow catches the moonlight, like a soft white blanket. You can see the path!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo points up at the moon from Little Bear's shoulder.",
+      "characters": [
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "See? The moon is like a big lantern in the sky. And the snow helps it shine."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A lantern in the sky... like my little sun lantern!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A night sky full of twinkling stars, with one especially bright star. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "And that bright star always stays in the same place. My papa taught me. If you know where it is, you can find your way home."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Look! On Grandpa Owl's map, the big oak is that way. Right under the bright star!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks up at the stars with wonder.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "The dark is... full of lights."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear has never looked at the night like this before."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The stars twinkle like tiny lanterns. Hundreds and hundreds of them."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Hazel and Pip stand close together, listening to a soft sound in the night.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hoo, hoo. Somewhere far away, an owl is calling."
+        },
+        {
+          "speaker": "dot",
+          "text": "Is that Grandpa Owl?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Maybe it's his cousin!"
+        },
+        {
+          "speaker": "pip",
+          "text": "It sounds friendly.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Even the sounds of the night aren't so scary when you listen closely."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear talks to Milo on his shoulder; Finn walks beside them.",
+      "characters": [
+        "little_bear",
+        "milo",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Milo, you're very brave."
+        },
+        {
+          "speaker": "milo",
+          "text": "I'm brave because I know the night. When you know something, it's not so scary."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Then I want to know the night too."
+        },
+        {
+          "speaker": "milo",
+          "text": "I'll teach you everything!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear takes a deep breath and starts walking again, holding Finn's paw.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Okay. Let's go home. Together."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear hums a little tune. Hmm, hmm, hmm. Step by step."
+        },
+        {
+          "speaker": "finn",
+          "text": "That's a nice tune, Little Bear."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It helps me feel brave."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends walk in a line through the moonlit snow, holding paws; Little Bear pulls the sled.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The friends walk in a line, holding paws, through the moonlit snow. Crunch, crunch, crunch."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip hums very quietly to herself. A brand-new little tune."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Between the dark trees in the distance, a small warm light bobs and comes closer. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then they see something. A little warm light, bobbing between the trees. And it's coming closer."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn stop and look toward the light.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Who's there?",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Who could it be? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

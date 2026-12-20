@@ -1,0 +1,384 @@
+{
+  "id": "ep054",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 54,
+  "title": "Tilly Wakes Up!",
+  "theme_de": "Wiedersehen",
+  "summary_de": "Die Sonne ist warm, und das Laub bewegt sich: Tilly wacht auf. Sie findet die grüne Wollschleife und den Brief, und Little Bear liest ihn ihr vor. Finn holt alle anderen, und jeder umarmt Tilly vorsichtig. Dann entdeckt sie den Garten voller Klee und Salat und nimmt einen langen, langsamen Bissen. Am Ende sieht sie zwei unbekannte Gesichter.",
+  "summary": "The sun is warm, and the leaves are moving! Tilly the tortoise is waking up after her long winter sleep. And her friends have a big surprise for her.",
+  "lesson": "Seeing a friend again after a long time is one of the happiest feelings.",
+  "cast": [
+    "Tilly the Tortoise",
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Benny the Beaver"
+  ],
+  "tags": [
+    "reunion",
+    "spring",
+    "friendship",
+    "tilly the tortoise"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Tilly the little green tortoise peeks sleepily out of a pile of brown leaves in the spring sunshine, while Little Bear and Finn the fox cub kneel beside her with big, happy smiles. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "tilly",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Tilly Wakes Up!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: warm spring sunshine on Tilly's leaf bed next to the little green garden. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the little garden grew and grew. And this morning, the sun is warm. Really warm."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The friends have watered the garden every day. And today, the clover is big and green."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn arrive with a watering can and stop in surprise.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear... look! The leaves are moving!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The leaves wiggle. And rustle. And wiggle again."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Finn... do you think...?",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly slowly pokes her head out of the pile of leaves, blinking sleepily in the sunshine.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Slowly, slowly, a little head comes out of the leaves. And two sleepy eyes blink in the sunshine."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Hello... Is it... spring?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly speaks very slowly. Even slower than usual. She has been asleep for a very long time."
+        },
+        {
+          "speaker": "narrator",
+          "text": "And then she yawns. A big, slow yawn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn kneel next to Tilly, beaming.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tilly! You're awake! Yes, it's spring!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Welcome back, Tilly!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "Little Bear... Finn... I dreamed... about you."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn runs off toward the stepping stones as fast as he can.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'll get the others!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn runs faster than ever before. Whoosh!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Over the stepping stones, across the meadow, to everyone's homes."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly looks up at the green wool bow tied to the twig above her bed.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "My bow... Finn's green wool. It's still... here."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly smiles a slow, happy smile."
+        },
+        {
+          "speaker": "tilly",
+          "text": "I kept it... safe... all winter."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds up the folded letter for Tilly to see.",
+      "characters": [
+        "little_bear",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And next to her bed, there's the letter. With pictures of snow, and lanterns, and spring."
+        },
+        {
+          "speaker": "tilly",
+          "text": "A letter... for me?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "From all of us. I'll read it to you!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear unfolds the letter very carefully."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear reads the letter out loud; Tilly listens with her eyes half closed.",
+      "characters": [
+        "little_bear",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Dear Tilly. We had the Winter Lights Festival, and it was beautiful. We miss you. We can't wait for spring."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Oh... my heart... is so warm."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly looks at the pictures, one by one. Snow. Lanterns. Flowers."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Hazel, Pip, Milo and Benny come hurrying over the stepping stones.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip",
+        "milo",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Tilly! Tilly! Tilly!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Sorry. I mean... Tilly, Tilly, Tilly.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot remembers that Tilly is still a little sleepy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone hugs Tilly very carefully; Hazel hugs her the most carefully of all.",
+      "characters": [
+        "tilly",
+        "hazel",
+        "pip",
+        "dot",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone hugs Tilly. Very carefully. Hazel's hug is the most careful of all."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Welcome back, Tilly."
+        },
+        {
+          "speaker": "pip",
+          "text": "We missed you so much.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly closes her eyes for a moment. It's so good to be home."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly turns her head slowly toward the little garden.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "And what... is that... green?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Her nose twitches. Something smells delicious."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The little garden of clover and lettuce with a tiny stick fence next to Tilly's leaf bed, in the sunshine. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "It's the garden. Full of clover and lettuce. Just for her."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little round clover leaves. Crunchy lettuce. All green and fresh."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly takes a big, slow bite of clover; Little Bear and Finn watch, delighted.",
+      "characters": [
+        "tilly",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Clover... my favourite. Mmm... munch... munch."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! She likes it!"
+        },
+        {
+          "speaker": "finn",
+          "text": "We planted it for you, Tilly. And we waited and waited. Just like you would."
+        },
+        {
+          "speaker": "tilly",
+          "text": "You... waited... for me? Like... a tortoise?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Just like a tortoise!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly looks up and notices someone new, tilting her head.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "But wait... who are... those two?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh! You haven't met them yet!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo the tiny mouse and Benny the young beaver stand a little behind the others, smiling shyly.",
+      "characters": [
+        "milo",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Behind the friends stand a tiny mouse and a young beaver, smiling shyly. Tilly has never seen them before. We'll find out more next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

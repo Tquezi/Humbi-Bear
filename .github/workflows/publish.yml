@@ -1,0 +1,170 @@
+name: Publish Tiny Tune Bear
+
+on:
+  schedule:
+    # Alle 3 Stunden pruefen (1:35, 4:35, ... UTC). Make startet zusaetzlich
+    # alle 3 Stunden um :05 (song=auto). scripts/check_due.py entscheidet, ob
+    # ein Video faellig ist (Zeitfenster siehe config/settings.json -> schedule).
+    # Frueher stuendlich: jeder Lauf kostet mindestens 1 GitHub-Minute.
+    - cron: "35 1-22/3 * * *"
+  workflow_dispatch:
+    # Manueller Start ueber "Run workflow" auf GitHub
+    inputs:
+      task:
+        description: "Aufgabe"
+        type: choice
+        options:
+          - video
+          - casting
+          - brand-assets
+          - story
+        default: video
+      song:
+        description: "Nur diese Song-ID (leer = naechstes Lied; weekly-probe:compilation / weekly-probe:lullaby = langes Video nur bauen)"
+        required: false
+        default: ""
+      upload:
+        description: "Auf YouTube hochladen?"
+        type: boolean
+        default: true
+
+concurrency:
+  group: tiny-tunes-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150  # lange Videos (Sammel-/Schlaflied-Video) brauchen bis ca. 60 Min.
+    permissions:
+      contents: write
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Ist ein Video faellig?
+        id: due
+        run: |
+          TASK_IN="${{ github.event.inputs.task }}"
+          SONG_IN="${{ github.event.inputs.song }}"
+          # Make startet Lieder mit task=video und song=auto. Dann zuerst
+          # pruefen, ob etwas faellig ist, und nur dann ffmpeg usw. einrichten.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && \
+             ! { [ "${TASK_IN:-video}" = "video" ] && [ "$SONG_IN" = "auto" ]; }; then
+            echo "Manuell gestartet: ${{ github.event.inputs.task }}"
+            echo "due=true" >> "$GITHUB_OUTPUT"
+            echo "task=${{ github.event.inputs.task || 'video' }}" >> "$GITHUB_OUTPUT"
+          else
+            python3 scripts/check_due.py
+          fi
+
+      - name: Python einrichten
+        if: steps.due.outputs.due == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ffmpeg installieren
+        if: steps.due.outputs.due == 'true'
+        run: |
+          # Fertiges ffmpeg von GitHub laden (dauert Sekunden). Der Ubuntu-
+          # Spiegel war zeitweise sehr langsam (bis 27 Minuten pro Lauf).
+          # Klappt das nicht, wird ffmpeg wie frueher ueber apt installiert.
+          URL="https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz"
+          mkdir -p "$HOME/ffmpeg"
+          if curl -sSfL --retry 2 --max-time 300 -o /tmp/ffmpeg.tar.xz "$URL" \
+             && tar -xJf /tmp/ffmpeg.tar.xz -C "$HOME/ffmpeg" --strip-components=1 \
+             && "$HOME/ffmpeg/bin/ffmpeg" -hide_banner -version > /dev/null; then
+            echo "$HOME/ffmpeg/bin" >> "$GITHUB_PATH"
+            "$HOME/ffmpeg/bin/ffmpeg" -hide_banner -version | head -n 1
+          else
+            echo "Download fehlgeschlagen, ffmpeg kommt ueber apt."
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+
+      - name: Python-Abhaengigkeiten installieren
+        if: steps.due.outputs.due == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Schrift laden (Poppins, Open Font License)
+        if: steps.due.outputs.due == 'true'
+        run: |
+          mkdir -p assets/fonts
+          curl -sSfL -o assets/fonts/Poppins-Bold.ttf \
+            https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf \
+            || echo "Schrift nicht geladen, Ersatzschrift wird genutzt."
+
+      - name: Aufgabe ausfuehren
+        if: steps.due.outputs.due == 'true'
+        env:
+          # Jedes Secret einzeln und nur die, die der Code wirklich nutzt.
+          # Ein neues Secret muss hier zusaetzlich eingetragen werden.
+          TASK: ${{ steps.due.outputs.task || 'video' }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          IMAGE_API_KEY: ${{ secrets.IMAGE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COUNT: ${{ steps.due.outputs.count }}
+          SONG_ID: ${{ github.event.inputs.song }}
+          DO_UPLOAD: ${{ github.event.inputs.upload }}
+        run: |
+          # Neue Aufgaben werden in run_task.py eingetragen, nicht hier.
+          ARGS=""
+          if [ "$TASK" = "video" ]; then
+            if [ -n "$SONG_ID" ]; then ARGS="$ARGS --song $SONG_ID"; fi
+            if [ "$DO_UPLOAD" = "false" ]; then ARGS="$ARGS --no-upload"; fi
+            if [ -n "$COUNT" ]; then ARGS="$ARGS --count $COUNT"; fi
+          fi
+          python run_task.py "$TASK" $ARGS
+
+      - name: Status und neue Lieder speichern
+        if: always() && steps.due.outputs.due == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for p in config/published.json songs stories \
+                   assets/brand/candidates assets/casting assets/lullaby; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
+          if ! git diff --staged --quiet; then
+            git commit -m "Pipeline: Status aktualisiert"
+            git pull --rebase
+            git push
+          else
+            echo "Nichts zu speichern."
+          fi
+
+      # Sicherungen sind nur zur Kontrolle da. Schlaegt das Sichern fehl
+      # (z. B. Speicher voll), gilt der Lauf trotzdem als erfolgreich.
+      - name: Ergebnis zur Kontrolle sichern (2 Tage)
+        if: always() && steps.due.outputs.due == 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_id }}
+          path: |
+            assets/output/*/*.mp4
+            assets/output/*/*.jpg
+            assets/output/*/youtube.json
+          retention-days: 2
+          if-no-files-found: ignore
+
+      # Casting- und Logo-Dateien liegen ohnehin im Repository. Nur bei diesen
+      # Aufgaben zusaetzlich sichern (frueher bei jedem Lauf rund 27 MB).
+      - name: Casting/Logo-Kandidaten sichern (2 Tage)
+        if: always() && (steps.due.outputs.task == 'casting' || steps.due.outputs.task == 'brand-assets')
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: kandidaten-${{ github.run_id }}
+          path: |
+            assets/brand/candidates/*
+            assets/casting/**
+          retention-days: 2
+          if-no-files-found: ignore

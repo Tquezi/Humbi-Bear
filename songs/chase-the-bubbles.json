@@ -1,0 +1,119 @@
+{
+  "id": "chase-the-bubbles",
+  "not_before": "2026-12-25",
+  "title": "Chase the Bubbles",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Movement with bubbles: run after them, stretch up tall, gently touch them with one finger, and notice slow and fast, big and tiny bubbles",
+  "tags": [
+    "bubble song for kids",
+    "movement song for toddlers",
+    "action song for kids",
+    "bubbles song for toddlers",
+    "outdoor play song for kids"
+  ],
+  "music_style": [
+    "light, bubbly and bouncy, a quick happy chase beat",
+    "pizzicato strings, xylophone, soft drums and playful flute"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Papa blows, and out they fly,",
+        "Bubbles dancing in the sky,",
+        "Shiny bubbles drift and sway,",
+        "Humbi giggles, \"Bubble day!\""
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, Papa Bear in his cozy sky-blue knitted sweater holds a small bubble bottle himself, dips a small plain bubble wand into it and gently blows shiny bubbles up and away from everyone's faces, the bear looks up at them with big happy eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chase the bubbles, run, run, run,",
+        "Floating, sparkling in the sun,",
+        "Stretch your arms, then touch with care,",
+        "Pop! The bubble isn't there!"
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, the bear runs happily across the grass after a stream of shiny floating bubbles, Papa Bear in his cozy sky-blue knitted sweater holds the bubble wand and smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "One goes slowly, sinking down,",
+        "Drifting, twirling to the ground,",
+        "One goes zipping, whooshing past,",
+        "Run, run, Humbi, run so fast!"
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, one big shiny bubble drifts down slowly above the grass and the bear watches it with wide eyes while a few small bubbles zoom past in the breeze, Papa Bear in his cozy sky-blue knitted sweater stands close by with the bubble wand, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chase the bubbles, run, run, run,",
+        "Floating, sparkling in the sun,",
+        "Stretch your arms, then touch with care,",
+        "Pop! The bubble isn't there!"
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, the bear stretches up tall on his toes and touches a shiny bubble above his head with one fingertip, the bubble bursts into a tiny sparkle, Papa Bear in his cozy sky-blue knitted sweater laughs nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "One big bubble, sailing wide,",
+        "I can see the sky inside!",
+        "Then a tiny, tiny one,",
+        "Gentle finger, pop, it's done!"
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, one big round shiny bubble floats in front of the bear at arm's length with the soft blue sky and white clouds shimmering inside it, the bear gazes at it in wonder, Papa Bear in his cozy sky-blue knitted sweater holds the bubble wand nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chase the bubbles, run, run, run,",
+        "Floating, sparkling in the sun,",
+        "Stretch your arms, then touch with care,",
+        "Pop! The bubble isn't there!"
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, the bear gently touches a tiny bubble with one fingertip and it bursts into a little sparkle, many more small bubbles float around him, Papa Bear in his cozy sky-blue knitted sweater smiles nearby with the bubble wand, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Stretch up, stretch up, way up tall,",
+        "Touch the bubbles as they fall,",
+        "Papa blows, and blows again,",
+        "Bubbles, bubbles, more than ten!"
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, the bear stretches both arms up tall toward floating bubbles above his head, Papa Bear in his cozy sky-blue knitted sweater blows more shiny bubbles up and away from the bear's face, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chase the bubbles, run, run, run,",
+        "Floating, sparkling in the sun,",
+        "Stretch your arms, then touch with care,",
+        "Pop! The bubble isn't there!"
+      ],
+      "scene": "in a sunny garden of the bear family home with soft green grass, a low wooden fence and a few round bushes, no water anywhere, the bear runs and laughs in the middle of many shiny floating bubbles, Papa Bear in his cozy sky-blue knitted sweater sits on the grass with the bubble wand and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

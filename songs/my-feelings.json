@@ -1,0 +1,96 @@
+{
+  "id": "my-feelings",
+  "title": "How Do You Feel Today?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Naming feelings and calming down with a deep breath",
+  "tags": [
+    "feelings song",
+    "emotions song for kids",
+    "how do you feel",
+    "social emotional learning",
+    "toddler songs about feelings"
+  ],
+  "music_style": [
+    "gentle acoustic pop",
+    "piano, ukulele and soft strings",
+    "warm and caring"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "When I'm happy, I smile wide,",
+        "Happy feelings deep inside,",
+        "Clap my hands and jump up high,",
+        "Happy as the bright blue sky."
+      ],
+      "scene": "The bear smiles widely and jumps with arms up in a sunny meadow under a bright blue sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "How do you feel, how do you feel?",
+        "All our feelings are okay and real,",
+        "Happy, sad or cross today,",
+        "Little Bear will help find the way."
+      ],
+      "scene": "The bear sits in a circle with animal friends, each showing a different gentle facial expression."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "When I'm sad, I need a hug,",
+        "Snuggle close, all warm and snug,",
+        "It's okay to feel this way,",
+        "Hugs can help the sad away."
+      ],
+      "scene": "The bear gives a warm hug to a little bunny who looks a bit sad, both on a cozy sofa."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "How do you feel, how do you feel?",
+        "All our feelings are okay and real,",
+        "Happy, sad or cross today,",
+        "Little Bear will help find the way."
+      ],
+      "scene": "The bear and the bunny smile together holding hands, a soft heart shape in the sky."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "When I'm cross, I stomp my feet,",
+        "Then I find a quiet seat,",
+        "Take a breath in, slow and deep,",
+        "Calm as kittens fast asleep."
+      ],
+      "scene": "The bear sits on a cushion with eyes closed taking a slow deep breath, a sleeping kitten next to him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "How do you feel, how do you feel?",
+        "All our feelings are okay and real,",
+        "Happy, sad or cross today,",
+        "Little Bear will help find the way."
+      ],
+      "scene": "The bear and all his friends wave happily, calm and relaxed, under a pastel sunset."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-bedtime-hug",
+  "title": "Little Bear’s Bedtime Hug",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "bedtime routine and feelings of comfort",
+  "tags": [
+    "bedtime",
+    "hug",
+    "comfort",
+    "toddlers",
+    "preschool",
+    "little bear",
+    "nighttime",
+    "routine",
+    "calm"
+  ],
+  "music_style": [
+    "gentle",
+    "acoustic guitar",
+    "soft"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Stars are shining in the sky,",
+        "Little Bear is feeling shy,",
+        "Time for hugs, soft and tight,",
+        "Goodnight hugs before the night."
+      ],
+      "scene": "Little Bear in pajamas looking up at twinkling stars from the bedroom window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hug, hug, soft and warm,",
+        "Keep you safe through every storm,",
+        "Hug, hug, close and near,",
+        "Little Bear’s bedtime hug is here."
+      ],
+      "scene": "Little Bear hugging a soft teddy bear close on a cozy bed."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Moonlight glows, the room is bright,",
+        "Little Bear says, ‘Sleep tight, goodnight,’",
+        "Close your eyes, dreams take flight,",
+        "Hugs make everything just right."
+      ],
+      "scene": "Little Bear lying in bed hugging a pillow, eyes closing with moonlight glow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hug, hug, soft and warm,",
+        "Keep you safe through every storm,",
+        "Hug, hug, close and near,",
+        "Little Bear’s bedtime hug is here."
+      ],
+      "scene": "Little Bear hugging a parent bear gently as they say goodnight."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Every hug feels like a song,",
+        "Keeps you safe all night long,",
+        "Little Bear wraps up with care,",
+        "Dreams are waiting everywhere."
+      ],
+      "scene": "Little Bear tucked in bed smiling with a soft blanket and stuffed toys."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hug, hug, soft and warm,",
+        "Keep you safe through every storm,",
+        "Hug, hug, close and near,",
+        "Little Bear’s bedtime hug is here."
+      ],
+      "scene": "Little Bear blowing a kiss and waving goodnight with stars twinkling behind."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Rest your head, it’s time to sleep,",
+        "Hugs and dreams are yours to keep,",
+        "Little Bear will always be,",
+        "Here with hugs so tenderly."
+      ],
+      "scene": "Little Bear asleep with a peaceful smile, moon and stars shining outside."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hug, hug, soft and warm,",
+        "Keep you safe through every storm,",
+        "Hug, hug, close and near,",
+        "Little Bear’s bedtime hug is here."
+      ],
+      "scene": "Little Bear’s silhouette asleep in bed, night softly glowing outside the window."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

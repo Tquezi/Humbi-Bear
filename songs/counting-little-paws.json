@@ -1,0 +1,123 @@
+{
+  "id": "counting-little-paws",
+  "title": "Counting Little Paws",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "counting - counting animal paws up to five",
+  "tags": [
+    "counting",
+    "paws",
+    "animals",
+    "numbers",
+    "toddlers",
+    "preschool",
+    "little bear",
+    "learning",
+    "fun counting"
+  ],
+  "music_style": [
+    "bouncy",
+    "marimba",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "One little paw goes tap, tap, tap,",
+        "Two little paws go clap, clap, clap,",
+        "Three little paws go stomp, stomp, stomp,",
+        "Four little paws go jump, jump, jump!"
+      ],
+      "scene": "Little Bear tapping one paw on the floor, then clapping two paws."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the paws, one, two, three, four, five,",
+        "Little Bear’s paws come alive,",
+        "Counting paws is lots of fun,",
+        "Come and count with everyone!"
+      ],
+      "scene": "Little Bear showing his five paws happily to the audience."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Five little paws wave hello,",
+        "Wiggle, wiggle, to and fro,",
+        "Little Bear’s paws dance all day,",
+        "Come and count, let’s jump and play!"
+      ],
+      "scene": "Little Bear waving all paws excitedly in a sunny park."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the paws, one, two, three, four, five,",
+        "Little Bear’s paws come alive,",
+        "Counting paws is lots of fun,",
+        "Come and count with everyone!"
+      ],
+      "scene": "Little Bear hopping on one foot, counting paws with a joyful smile."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "One paw here and two paws there,",
+        "Three paws prance without a care,",
+        "Four paws climb up the tree,",
+        "Five paws dance so happily!"
+      ],
+      "scene": "Little Bear climbing a tree playfully, counting paws along the way."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the paws, one, two, three, four, five,",
+        "Little Bear’s paws come alive,",
+        "Counting paws is lots of fun,",
+        "Come and count with everyone!"
+      ],
+      "scene": "Little Bear dancing with little animal friends, all showing their paws."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Count your paws with Little Bear,",
+        "Big and small, they’re everywhere,",
+        "Paws that clap and paws that play,",
+        "Counting paws is fun today!"
+      ],
+      "scene": "Little Bear sitting happily surrounded by paw prints in the grass."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the paws, one, two, three, four, five,",
+        "Little Bear’s paws come alive,",
+        "Counting paws is lots of fun,",
+        "Come and count with everyone!"
+      ],
+      "scene": "Little Bear waving goodbye with all five paws, smiling warmly."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

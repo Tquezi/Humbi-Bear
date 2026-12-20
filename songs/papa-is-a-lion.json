@@ -1,0 +1,119 @@
+{
+  "id": "papa-is-a-lion",
+  "not_before": "2026-11-17",
+  "title": "Papa Is a Lion!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Pretend play and animal actions: a crab scuttling sideways, a bunny hopping, a slow turtle and a friendly lion roar",
+  "tags": [
+    "pretend play song for kids",
+    "animal sounds song for toddlers",
+    "dress up song for kids",
+    "animal actions song for kids",
+    "guessing game song for kids"
+  ],
+  "music_style": [
+    "playful and bouncy, with a funny guessing-game feel",
+    "congas, marimba, slide trombone and plucky double bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Oven mittens on his paws,",
+        "Snapping like a crab's big claws,",
+        "Scuttle sideways, click and clap,",
+        "Look! A crab is in my lap!"
+      ],
+      "scene": "In a sunny playroom with a pastel-yellow play mat and a low toy shelf, Papa Bear in his cozy sky-blue knitted sweater wears big soft oven mitts on both paws like crab claws and scuttles sideways on hands and knees, nothing in front of his face, his whole face clearly visible and smiling, he gently rests one mitten claw on the bear's lap, the bear sits on the play mat laughing with both paws up, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who is Papa now?",
+        "Look and take a guess,",
+        "Act it out together,",
+        "Did you get it? Yes!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater with soft oven mitts on his paws both scuttle sideways like crabs on the pastel-yellow play mat, opening and closing their paws like little claws, both grinning, the low toy shelf behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Two white washcloths on his head,",
+        "Standing up like ears instead,",
+        "Hopping, hopping on the rug,",
+        "Thump! Who wants a fluffy hug?"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater kneels on the pastel-yellow play mat in the sunny playroom with two small white washcloths standing up on top of his head like bunny ears, his face fully visible, the bear claps and giggles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who is Papa now?",
+        "Look and take a guess,",
+        "Act it out together,",
+        "Did you get it? Yes!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater with two white washcloth bunny ears on top of his head do little bunny hops side by side on the pastel-yellow play mat, then share a big warm hug, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Big green cushion, round and low,",
+        "Papa crawls, so slow, so slow,",
+        "Head goes in, comes out once more,",
+        "Someone creeping on the floor!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater crawls slowly on hands and knees across the pastel-yellow play mat in the sunny playroom with a big round mint-green cushion resting on his back like a turtle shell, his smiling face peeking out in front, the bear crawls slowly right behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who is Papa now?",
+        "Look and take a guess,",
+        "Act it out together,",
+        "Did you get it? Yes!"
+      ],
+      "scene": "The bear crawls on the pastel-yellow play mat with a small mint-green cushion on his back like a little turtle shell, next to Papa Bear in his cozy sky-blue knitted sweater with his big mint-green cushion shell, both peeking up and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Yellow scarf like lion hair,",
+        "Papa tiptoes round the chair,",
+        "Then a big and friendly roar,",
+        "Lion Papa, roar some more!"
+      ],
+      "scene": "In the sunny playroom with the low toy shelf, Papa Bear in his cozy sky-blue knitted sweater with a fluffy yellow scarf resting loosely on top of his head like a lion's mane, nothing around his neck, his face fully visible and smiling, tiptoes playfully around a big armchair while the bear peeks out from behind the other side, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who is Papa now?",
+        "Look and take a guess,",
+        "Act it out together,",
+        "Did you get it? Yes!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater with the fluffy yellow scarf resting loosely on top of his head like a mane gives a big friendly pretend roar, mouth in a soft round O, no teeth showing, eyes happy, the bear roars back with soft paws up, no claws, both laughing on the pastel-yellow play mat, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

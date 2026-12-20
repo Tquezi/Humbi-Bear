@@ -1,0 +1,119 @@
+{
+  "id": "scarf-toss-and-catch",
+  "not_before": "2026-11-24",
+  "title": "Toss and Catch the Scarf",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Movement and coordination: tossing, catching and balancing a light scarf with a paw, the head and a knee, then spinning",
+  "tags": [
+    "scarf dance for toddlers",
+    "music and movement song for kids",
+    "movement song for kids",
+    "dance song for preschool",
+    "gross motor song for kids"
+  ],
+  "music_style": [
+    "light, floaty and bouncy, with rising notes on each toss and a soft landing on each catch",
+    "flute, glockenspiel, harp and soft bongos"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little scarf, so thin and light,",
+        "Hold a corner, pinch it tight,",
+        "Toss it high, then watch it fall,",
+        "Catch it with one paw, that's all!"
+      ],
+      "scene": "In a bright sunny playroom with a soft pastel rug, the bear holds the corner of a light see-through pastel play scarf in peach and gets ready to toss it, Papa Bear in his cozy sky-blue knitted sweater stands nearby smiling, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Toss the scarf up, oh so high,",
+        "Watch it flutter, floating by,",
+        "Open paws and wait, then catch,",
+        "Scarf and bear, a perfect match!"
+      ],
+      "scene": "The bear tosses the light peach play scarf high above him and it floats down slowly, he waits with open paws, Papa Bear in his cozy sky-blue knitted sweater watches nearby, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Let it land upon my head,",
+        "Peachy scarf, a hat instead,",
+        "Tilt my head, it slips off fast,",
+        "Catch it in my paws at last!"
+      ],
+      "scene": "In the sunny playroom, the light peach play scarf rests on top of the bear's head like a soft little hat, his face fully uncovered and his dark grey headphones still clearly visible, he giggles, Papa Bear in his cozy sky-blue knitted sweater laughs nearby, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Toss the scarf up, oh so high,",
+        "Watch it flutter, floating by,",
+        "Open paws and wait, then catch,",
+        "Scarf and bear, a perfect match!"
+      ],
+      "scene": "The bear tilts his head and the light peach play scarf slides off the side of his head into his waiting paws, Papa Bear in his cozy sky-blue knitted sweater claps nearby, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Lift my knee and bounce it light,",
+        "Up it floats, a pretty sight,",
+        "Tilly lets hers drift and sway,",
+        "Slowly down, the Tilly way!"
+      ],
+      "scene": "In the sunny playroom, the bear lifts one knee and bounces the light peach play scarf up into the air, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell beside him lets her own light pastel-yellow play scarf drift down slowly, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Toss the scarf up, oh so high,",
+        "Watch it flutter, floating by,",
+        "Open paws and wait, then catch,",
+        "Scarf and bear, a perfect match!"
+      ],
+      "scene": "The bear and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell watch their light peach and pastel-yellow play scarves float gently down side by side, both smiling, Papa Bear in his cozy sky-blue knitted sweater nearby, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Spin around and let it swirl,",
+        "Watch the pastel colors curl,",
+        "Papa, Tilly, toss for fun,",
+        "Rainbow scarves in morning sun!"
+      ],
+      "scene": "In the sunny playroom, the bear spins on the spot and holds the light peach play scarf out so it swirls beside him, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell tosses her light pastel-yellow play scarf up for fun, Papa Bear in his cozy sky-blue knitted sweater tosses a light cream play scarf up too and smiles, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Toss the scarf up, oh so high,",
+        "Watch it flutter, floating by,",
+        "Open paws and wait, then catch,",
+        "Scarf and bear, a perfect match!"
+      ],
+      "scene": "The bear, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell and Papa Bear in his cozy sky-blue knitted sweater toss many light pastel play scarves high into the air together in the sunny playroom, the scarves float down like a soft rainbow, the scarves float freely in the air or rest loosely in paws, every face fully uncovered and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-14",
+  "written_by": "studio"
+}

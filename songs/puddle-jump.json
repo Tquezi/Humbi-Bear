@@ -1,0 +1,96 @@
+{
+  "id": "puddle-jump",
+  "title": "Puddle Jump",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Weather words: rain, clouds, sun and rainbow",
+  "tags": [
+    "rain song for kids",
+    "puddle song",
+    "weather song",
+    "rainy day songs",
+    "toddler action songs"
+  ],
+  "music_style": [
+    "playful",
+    "pizzicato strings, xylophone and soft drums",
+    "bouncy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Grey clouds rolling in the sky,",
+        "Little raindrops say hi,",
+        "Pitter patter on the ground,",
+        "What a happy rainy sound!"
+      ],
+      "scene": "Soft grey clouds with friendly faces drift over a little village; first raindrops fall around the bear."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump, jump, puddle jump,",
+        "Land with a splash and a bump,",
+        "Rain or shine, it's fun to play,",
+        "Jumping puddles all the day!"
+      ],
+      "scene": "The bear jumps into a puddle with both feet, a big splash of water drops around him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Yellow boots and coat so bright,",
+        "Little Bear is dressed just right,",
+        "Find a puddle, big and round,",
+        "Jump right in and splash around!"
+      ],
+      "scene": "The bear in a bright yellow raincoat and boots holds a small umbrella, a big round puddle in front of him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump, jump, puddle jump,",
+        "Land with a splash and a bump,",
+        "Rain or shine, it's fun to play,",
+        "Jumping puddles all the day!"
+      ],
+      "scene": "The bear and a duckling jump in puddles side by side, both laughing."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now the clouds have gone away,",
+        "Out comes sun to start the play,",
+        "Look up high and you will see,",
+        "A rainbow smiling down at me!"
+      ],
+      "scene": "The sun comes out from behind the clouds; a rainbow appears over the village."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump, jump, puddle jump,",
+        "Land with a splash and a bump,",
+        "Rain or shine, it's fun to play,",
+        "Jumping puddles all the day!"
+      ],
+      "scene": "The bear makes a final happy jump into a puddle that reflects the rainbow."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

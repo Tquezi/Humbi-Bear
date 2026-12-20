@@ -1,0 +1,63 @@
+{
+  "_hinweis": "Nur Texte/Melodien nutzen, die gemeinfrei (public domain) sind. Eigene Illustrationsstile und Aufnahmen von bestehenden Kanälen (z.B. Cocomelon) NICHT kopieren.",
+  "songs": [
+    {
+      "id": "twinkle_twinkle",
+      "title": "Twinkle Twinkle Little Star",
+      "language": "en",
+      "voice": "en_US-amy-medium",
+      "background_music": "assets/music/twinkle_instrumental.mp3",
+      "lines": [
+        {
+          "text": "Twinkle, twinkle, little star,",
+          "duration_hint": 3.0,
+          "scene_prompt": "cute cartoon night sky with one big smiling twinkling star, soft pastel colors, simple flat vector illustration, children's book style"
+        },
+        {
+          "text": "How I wonder what you are!",
+          "duration_hint": 3.0,
+          "scene_prompt": "cartoon child looking up at starry sky in wonder, pastel colors, flat vector illustration, children's book style"
+        },
+        {
+          "text": "Up above the world so high,",
+          "duration_hint": 3.0,
+          "scene_prompt": "cartoon star flying high above green rolling hills, pastel colors, flat vector illustration, children's book style"
+        },
+        {
+          "text": "Like a diamond in the sky.",
+          "duration_hint": 3.0,
+          "scene_prompt": "sparkling cartoon diamond shaped star in night sky, pastel colors, flat vector illustration, children's book style"
+        }
+      ]
+    },
+    {
+      "id": "row_row_row",
+      "title": "Row, Row, Row Your Boat",
+      "language": "en",
+      "voice": "en_US-amy-medium",
+      "background_music": "assets/music/row_instrumental.mp3",
+      "lines": [
+        {
+          "text": "Row, row, row your boat,",
+          "duration_hint": 2.5,
+          "scene_prompt": "cute cartoon boat with happy animal captain rowing on a blue river, flat vector illustration, pastel colors, children's book style"
+        },
+        {
+          "text": "Gently down the stream.",
+          "duration_hint": 2.5,
+          "scene_prompt": "gentle cartoon river stream with lily pads and ducks, flat vector illustration, pastel colors, children's book style"
+        },
+        {
+          "text": "Merrily, merrily, merrily, merrily,",
+          "duration_hint": 3.5,
+          "scene_prompt": "cheerful cartoon animals laughing on a boat, flat vector illustration, pastel colors, children's book style"
+        },
+        {
+          "text": "Life is but a dream.",
+          "duration_hint": 2.5,
+          "scene_prompt": "dreamy cartoon river scene with soft clouds and stars reflecting in water, flat vector illustration, pastel colors, children's book style"
+        }
+      ]
+    }
+  ]
+}

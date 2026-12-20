@@ -1,0 +1,119 @@
+{
+  "id": "one-more-slide-then-home",
+  "not_before": "2026-11-18",
+  "title": "One More Slide, Then Home",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Leaving the playground happily: a warning before it's time, one last turn, saying goodbye to each thing and walking home",
+  "tags": [
+    "leaving the playground song",
+    "transition song for toddlers",
+    "playground song for kids",
+    "goodbye song for kids",
+    "time to go home song for kids"
+  ],
+  "music_style": [
+    "sunny and bouncy, winding down into a happy walking beat",
+    "banjo, recorder, tambourine and light kick drum"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Up the steps and down the slide,",
+        "On the swing, a gentle ride,",
+        "Papa calls, \"Two minutes more,\"",
+        "Then we walk back to our door."
+      ],
+      "scene": "On a sunny park playground with a small low slide, a low swing and a sandbox, the bear slides down the slide with a happy face, Papa Bear in his cozy sky-blue knitted sweater stands close by and holds up two fingers with a kind smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One more slide, and then we're done,",
+        "Papa smiles, \"Last turn, little one,\"",
+        "Bye to slide and bye to swing,",
+        "Wave to every little thing!"
+      ],
+      "scene": "The bear stands at the foot of the small low slide and holds up one finger, Papa Bear in his cozy sky-blue knitted sweater stands right next to him and nods warmly, the sunny playground behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Up the little steps, oh my,",
+        "Down I slide and wave goodbye,",
+        "Feet in sand, a happy plop,",
+        "That's the last, and now we stop!"
+      ],
+      "scene": "The bear climbs the short steps of the small low slide while Papa Bear in his cozy sky-blue knitted sweater stands right beside the steps watching, golden afternoon light over the playground, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One more slide, and then we're done,",
+        "Papa smiles, \"Last turn, little one,\"",
+        "Bye to slide and bye to swing,",
+        "Wave to every little thing!"
+      ],
+      "scene": "The bear lands softly at the bottom of the small low slide with his feet in the sand and waves, Papa Bear in his cozy sky-blue knitted sweater smiles and holds out his paw right next to him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Bye to sandbox, bye to pail,",
+        "Bye to ladder, bye to rail,",
+        "Finn waves back across the way,",
+        "\"See you on another day!\""
+      ],
+      "scene": "The bear waves goodbye to the sandbox with a little red pail and to the small low slide, Papa Bear in his cozy sky-blue knitted sweater holds his other paw, Finn the Fox with orange fur and a mint-green scarf waves back from the sandbox where he keeps playing, friendly grown-ups sit on a bench close to the sandbox in the soft background, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One more slide, and then we're done,",
+        "Papa smiles, \"Last turn, little one,\"",
+        "Bye to slide and bye to swing,",
+        "Wave to every little thing!"
+      ],
+      "scene": "The bear holds the paw of Papa Bear in his cozy sky-blue knitted sweater, turns around on the playground path and waves to the slide and the swing, Finn the Fox with orange fur and a mint-green scarf waves back from the sandbox, friendly grown-ups sit on a bench close to the sandbox in the soft background, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Down the path, we skip along,",
+        "Papa hums a happy song,",
+        "Spot a bird and spot a bug,",
+        "Home! We wipe our feet on the rug!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater skip happily paw in paw along a quiet tree-lined park path away from the playground, Papa hums with a happy face, a small bird sits on a branch above, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One more slide, and then we're done,",
+        "Papa smiles, \"Last turn, little one,\"",
+        "Bye to slide and bye to swing,",
+        "Wave to every little thing!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater arrive at the round green front door of their cozy home and wipe their feet on a small soft doormat rug, both smiling, a little ladybug sits on a flower pot beside the door, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

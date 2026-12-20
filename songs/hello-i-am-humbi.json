@@ -1,0 +1,119 @@
+{
+  "id": "hello-i-am-humbi",
+  "not_before": "2026-12-21",
+  "title": "Hello, I Am Humbi",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Introducing yourself to a new child: waving and saying hi, saying your own name, asking the other child's name, saying nice to meet you and then playing together",
+  "tags": [
+    "introduce yourself song for kids",
+    "hello song for kids",
+    "making friends song for toddlers",
+    "social skills song for kids",
+    "preschool song for kids"
+  ],
+  "music_style": [
+    "friendly, sunny and upbeat, with a warm call-and-response feel",
+    "acoustic guitar, bright piano, hand claps and light tambourine"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Finn and I play let's-pretend,",
+        "Finn's the new kid, I'm the friend,",
+        "First I wave and look his way,",
+        "Big bright smile, and 'Hi!' I say!"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, Finn the Fox with orange fur and a mint-green scarf stands shyly by the small slide pretending to be a new kid, holding a little toy backpack, the bear stands on the soft grass and waves to him with a big friendly smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, I am Humbi Bear,",
+        "What's your name, my friend right there?",
+        "Nice to meet you, how are you?",
+        "Let's go play, there's lots to do!"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, the bear waves and points to himself with a proud smile, Finn the Fox with orange fur and a mint-green scarf waves back from beside the small slide, both happy, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Next I say my name out loud,",
+        "Paw on chest, I'm big and proud,",
+        "'I am Humbi, that's my name!'",
+        "Now it's time to ask the same!"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, the bear stands tall on the soft grass with one paw on his chest and a proud smile, no speech bubbles, Finn the Fox with orange fur and a mint-green scarf listens and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, I am Humbi Bear,",
+        "What's your name, my friend right there?",
+        "Nice to meet you, how are you?",
+        "Let's go play, there's lots to do!"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, the bear and Finn the Fox with orange fur and a mint-green scarf wave to each other on the soft grass, the little toy backpack sits by the small slide, both grinning, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Then I ask him, 'Who are you?'",
+        "'I am Finn, and I am new!'",
+        "'Nice to meet you!' Shake a paw,",
+        "'Want to play? Let's build or draw!'"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, the bear and Finn the Fox with orange fur and a mint-green scarf shake paws gently in the middle of the soft grass, both smiling warmly, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, I am Humbi Bear,",
+        "What's your name, my friend right there?",
+        "Nice to meet you, how are you?",
+        "Let's go play, there's lots to do!"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, the bear holds out his paw and Finn the Fox with orange fur and a mint-green scarf takes it, the bear points happily to the basket of sand toys, both beaming, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Saying hi was quick and fun,",
+        "Now our playtime has begun,",
+        "Finn's my friend now, hand in hand,",
+        "Building castles in the sand!"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, the bear and Finn the Fox with orange fur and a mint-green scarf sit together in the low wooden sandbox building a little sandcastle with small buckets and spades, both laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, I am Humbi Bear,",
+        "What's your name, my friend right there?",
+        "Nice to meet you, how are you?",
+        "Let's go play, there's lots to do!"
+      ],
+      "scene": "at a sunny little playground with soft green grass, a low wooden sandbox, a small slide and a basket of sand toys, Papa Bear in his cozy sky-blue knitted sweater sits on a wooden bench close by and watches with a warm smile, the bear and Finn the Fox with orange fur and a mint-green scarf play happily together on the soft grass at the bottom of the small slide, waving to each other, nobody climbs the slide, warm sunlight on the soft grass, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

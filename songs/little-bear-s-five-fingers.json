@@ -1,0 +1,101 @@
+{
+  "id": "little-bear-s-five-fingers",
+  "title": "Little Bear’s Five Fingers",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting to five using fingers",
+  "tags": [
+    "counting",
+    "numbers",
+    "fingers",
+    "toddler",
+    "preschool",
+    "learning",
+    "little bear",
+    "hands",
+    "fun"
+  ],
+  "music_style": [
+    "bright piano",
+    "clapping",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear holds up one finger",
+        "Counting starts, just begun",
+        "Two fingers now up high",
+        "Counting fingers, fun!"
+      ],
+      "scene": "Little Bear holding up one finger and smiling brightly."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One, two, three, four, five",
+        "Counting fingers come alive",
+        "Little Bear counts every day",
+        "Five fingers, hooray!"
+      ],
+      "scene": "Little Bear showing all five fingers with a happy face."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Three fingers wave hello",
+        "Four fingers say 'Let's play!'",
+        "Five fingers clap with glee",
+        "Counting fingers all day"
+      ],
+      "scene": "Little Bear waving three fingers, then four, then clapping five fingers."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One, two, three, four, five",
+        "Counting fingers come alive",
+        "Little Bear counts every day",
+        "Five fingers, hooray!"
+      ],
+      "scene": "Little Bear counting fingers in a bright room with toys."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Fingers wiggle, fingers tap",
+        "Counting fingers, fun never stops",
+        "Little Bear counts with joy",
+        "Counting fingers non-stop"
+      ],
+      "scene": "Little Bear wiggling fingers happily while smiling wide."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One, two, three, four, five",
+        "Counting fingers come alive",
+        "Little Bear counts every day",
+        "Five fingers, hooray!"
+      ],
+      "scene": "Little Bear waving goodbye with all five fingers raised."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

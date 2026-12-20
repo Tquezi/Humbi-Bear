@@ -1,0 +1,358 @@
+{
+  "id": "ep055",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 55,
+  "title": "Tilly Meets Milo and Benny",
+  "theme_de": "An alle denken",
+  "summary_de": "Milo und Benny stellen sich vor, und Tilly heißt sie willkommen, obwohl sie selbst die Neue nach dem Winter ist. Die Freunde erzählen ihr alles: Lichterfest, Milos Reise, Schlittenhügel, Baumhaus. Doch am Baumhaus merkt Tilly traurig: Schildkröten können keine Leitern hochklettern. Hazel sagt: Ein Haus für alle Freunde muss für alle Freunde sein. Benny baut mit Papa Bear eine flache Rampe, und Tilly geht ganz langsam hinauf.",
+  "summary": "Tilly meets Milo and Benny, and her friends tell her everything she missed. But when she sees the treehouse, there's a problem: tortoises can't climb ladders!",
+  "lesson": "A place for everyone should work for everyone, so we think about all our friends.",
+  "cast": [
+    "Tilly the Tortoise",
+    "Milo the Mouse",
+    "Benny the Beaver",
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Papa Bear"
+  ],
+  "tags": [
+    "inclusion",
+    "thinking of others",
+    "building",
+    "tilly the tortoise"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Tilly the little green tortoise walks slowly up a long, gentle wooden ramp to a treehouse in a big oak, while Benny the young beaver and Little Bear cheer her on. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "tilly",
+    "benny",
+    "little_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Tilly Meets Milo and Benny."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "By the stream, Milo and Benny step forward to greet Tilly.",
+      "characters": [
+        "milo",
+        "benny",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Tilly woke up and found her garden. Now she wants to know: who are these two?"
+        },
+        {
+          "speaker": "milo",
+          "text": "Hello, Tilly! I'm Milo! I'm a mouse! I came in the winter!"
+        },
+        {
+          "speaker": "benny",
+          "text": "And I'm Benny. I build things."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny holds out his paw. Tilly holds out her foot. Very, very slowly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly smiles slowly at Milo and Benny.",
+      "characters": [
+        "tilly",
+        "milo",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Hello... Milo. Hello... Benny. Welcome... to Honey Hollow."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly is the one who has been away. But she still says welcome."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit down next to Tilly, excited to tell her everything.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tilly, you missed so much!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Let's tell her everything. From the beginning!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "Tell me... everything. I have... lots of time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: glowing paper lanterns under the big oak in the snow. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "They tell her about the snow, and the Winter Lights Festival, with lanterns everywhere."
+        },
+        {
+          "speaker": "finn",
+          "text": "Little Bear made me a lantern that looks just like me!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: an old wooden mill behind a big snowy hill, with a wooden sled at the top. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "About Milo's long journey to the old mill. And the sled hill!"
+        },
+        {
+          "speaker": "pip",
+          "text": "I rode a sled! For the very first time!",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: a treehouse in the big oak with a red and yellow striped door. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And about the treehouse, with a red and yellow door."
+        },
+        {
+          "speaker": "dot",
+          "text": "The door was my idea! Well... half my idea!"
+        },
+        {
+          "speaker": "finn",
+          "text": "And the other half was mine!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly listens with wide, happy eyes.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "A treehouse... I would love... to see it."
+        },
+        {
+          "speaker": "benny",
+          "text": "It has a moss cushion just your size, Tilly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone walks slowly across the meadow toward the big oak, next to Tilly.",
+      "characters": [
+        "tilly",
+        "little_bear",
+        "finn",
+        "benny",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So everyone walks to the big oak. Slowly. At Tilly's speed."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Slow is friendly!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo rides on Tilly's shell. It's the slowest ride in the valley. He loves it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly stands at the bottom of the ladder under the treehouse and looks up, her head drooping.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Oh... I can't climb... ladders. Tortoises... can't climb."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly's head droops a little. Nobody thought about that."
+        },
+        {
+          "speaker": "pip",
+          "text": "Oh, Tilly...",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Hazel look at each other, worried.",
+      "characters": [
+        "little_bear",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Oh no. We didn't think about that."
+        },
+        {
+          "speaker": "hazel",
+          "text": "A treehouse for all the friends should be for all the friends."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny thinks hard, looking from the ground up to the treehouse branch.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Hmm. Hmm. I have an idea. A ramp! A long, gentle ramp, all the way up to the branch. Not steep at all."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny's tail goes thump, thump on the ground. That means he's excited."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny and Papa Bear lay long wooden planks to build a gentle ramp up to the treehouse; Finn and Dot help.",
+      "characters": [
+        "benny",
+        "papa_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Benny and Papa Bear build a long, gentle ramp, with little wooden steps so nobody slips. Everyone helps. Rule number one!"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Nice and slow. Nice and safe."
+        },
+        {
+          "speaker": "benny",
+          "text": "Measure twice... and build once!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly walks up the long, gentle ramp, step by slow step, toward the treehouse.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And then, step by slow step, Tilly walks up the ramp. All the way to the top."
+        },
+        {
+          "speaker": "tilly",
+          "text": "I'm... in a treehouse!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone cheers!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Hooray for Tilly! Hooray for the ramp!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the treehouse, Tilly sits on a soft moss cushion, with Little Bear, Milo and Pip around her.",
+      "characters": [
+        "tilly",
+        "little_bear",
+        "milo",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Now everybody can come in! Big and small, fast and slow!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "Thank you... Benny. Thank you... everyone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Outside, two little bluebirds carry twigs to a branch of the oak next to the treehouse. No other characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And outside, two little birds are carrying twigs into the big oak. What are they doing? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "id": "ep050",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 50,
+  "title": "The Treehouse Party",
+  "theme_de": "Danke sagen",
+  "summary_de": "Zur Einweihung kommen Grandpa Owl, Mama und Papa Bear, Doctor Badger und Milos Familie. Little Bear bedankt sich bei jedem Einzelnen: bei Benny fürs Bauen-Beibringen, bei Grandpa Owl für seinen Baum, bei Papa für die Leiter, bei Mama für Farbe und Honigkuchen und bei allen Freunden. Benny hat ein Schild geschnitzt: „Friends' House“. Papa und Benny hängen es über die gestreifte Tür. Ausblick: Bald wacht jemand aus dem Winterschlaf auf.",
+  "summary": "The treehouse is finished, and everyone is coming to the party! Little Bear has something important to say to each of his friends. The last episode of chapter five.",
+  "lesson": "Saying thank you shows our friends how much they mean to us.",
+  "cast": [
+    "Little Bear",
+    "Benny the Beaver",
+    "Grandpa Owl",
+    "Mama Bear",
+    "Papa Bear",
+    "Doctor Badger",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse"
+  ],
+  "tags": [
+    "thank you",
+    "party",
+    "friendship",
+    "treehouse"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "A cozy treehouse in a big oak with a striped red and yellow door and a wooden sign, decorated with a garland and lanterns, while Little Bear, Benny the young beaver and Finn the fox cub wave happily from the platform. All three characters clearly visible, no readable text.",
+  "thumbnail_characters": [
+    "little_bear",
+    "benny",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Treehouse Party."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The treehouse in the oak is decorated with a woven garland and glowing lanterns; the friends wait below, excited.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear hammered in the very last nail. Today is the treehouse party! Hazel's garland hangs on the oak, and the lanterns are glowing."
+        },
+        {
+          "speaker": "dot",
+          "text": "The guests are coming!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot has been waiting since breakfast."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Papa Bear arrive with a basket of honey cakes; Grandpa Owl sits on his branch.",
+      "characters": [
+        "mama_bear",
+        "papa_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Honey cakes for the builders!"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo! What a fine house in my old oak."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger arrives with his glowing lantern and waves.",
+      "characters": [
+        "doctor_badger"
+      ],
+      "lines": [
+        {
+          "speaker": "doctor_badger",
+          "text": "Hello, everyone! Thank you for inviting me again."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Doctor Badger brings his lantern, of course."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Doctor Badger! Come and see our treehouse!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A happy mouse family walks across the meadow toward the oak: a mama mouse, a papa mouse and three tiny sister mice, waving.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And here comes Milo's family. His three little sisters run straight to the tiny door."
+        },
+        {
+          "speaker": "milo",
+          "text": "Look! That door is just our size!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The three little sisters go in and out, in and out, giggling."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands up on a log under the oak and raises his paw; everyone goes quiet.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Before we eat honey cakes... I want to say thank you. To everyone."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone goes quiet and listens."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear smiles at Benny; Benny looks shy and happy.",
+      "characters": [
+        "little_bear",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Benny, thank you for teaching us how to build. You came to Honey Hollow, and you made our dream come true."
+        },
+        {
+          "speaker": "benny",
+          "text": "You all made it come true. I just held the plan."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny smiles a shy, happy smile."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks up at Grandpa Owl on his branch.",
+      "characters": [
+        "little_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Grandpa Owl, thank you for letting us build in your tree."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. My old oak has never been so happy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear hugs Papa Bear and Mama Bear.",
+      "characters": [
+        "little_bear",
+        "papa_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Papa, thank you for holding the ladder and keeping us safe. Mama, thank you for the paint. And the honey cakes!"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "You're welcome, my little builder."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "And I'm proud of all of you."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear smiles at Finn, Dot and Hazel.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Finn, for the high parts. Dot, for the water and the feather idea. Hazel, for every single nail."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Even the ones I dropped?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Especially those!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs, and Hazel laughs the loudest."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear smiles at Pip and Milo.",
+      "characters": [
+        "little_bear",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Pip and Milo, for the softest cushions in the world."
+        },
+        {
+          "speaker": "pip",
+          "text": "And thank you for the idea, Little Bear.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone claps for Little Bear too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny brings out a wooden sign he carved, holding it proudly. No readable text.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "I have a surprise. I carved a sign."
+        },
+        {
+          "speaker": "narrator",
+          "text": "On the sign, Benny carved two words. Friends' House."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear and Benny hang the wooden sign above the striped door of the treehouse, with Papa on the ladder.",
+      "characters": [
+        "papa_bear",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Papa Bear and Benny hang the sign over the striped door. Not too high. Just right."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "There. Now everyone knows whose house this is."
+        },
+        {
+          "speaker": "benny",
+          "text": "Friends' House. Because friends built it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone cheers under the oak; Little Bear and Pip start to sing.",
+      "characters": [
+        "little_bear",
+        "pip",
+        "finn",
+        "dot",
+        "milo",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Friends' House!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And then Little Bear starts to sing. Pip sings with him. And soon, everyone is singing under the big oak."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Even Grandpa Owl hoots along. Hoo-hoo, hoo-hoo!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: the treehouse glows with lanterns in the big oak under the first stars; Grandpa Owl looks on happily from his branch.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "A house built by friends, for friends. Hoo-hoo. That's the best kind of house."
+        },
+        {
+          "speaker": "doctor_badger",
+          "text": "The best kind of house indeed."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: a quiet meadow with the last little patches of snow and the first green shoots; far away, a little winter bed of leaves with a green wool bow. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Soon, spring will come to Honey Hollow. And someone who has been sleeping all winter long is going to wake up. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

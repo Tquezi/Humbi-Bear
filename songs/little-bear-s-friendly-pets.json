@@ -1,0 +1,101 @@
+{
+  "id": "little-bear-s-friendly-pets",
+  "title": "Little Bear’s Friendly Pets",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing common pets and animal sounds",
+  "tags": [
+    "pets",
+    "animals",
+    "sounds",
+    "toddlers",
+    "learning",
+    "preschool",
+    "little bear",
+    "kindness",
+    "animals"
+  ],
+  "music_style": [
+    "cheerful ukulele",
+    "whistles",
+    "fun"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear meets a little dog",
+        "Woof, woof, it says hello",
+        "Little cat says meow, meow",
+        "Pets are friends, you know"
+      ],
+      "scene": "Little Bear petting a small dog that wags its tail happily."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pets are friends, pets are fun",
+        "Dogs and cats, everyone",
+        "Little Bear loves all pets",
+        "Playing with them all day"
+      ],
+      "scene": "Little Bear playing happily with dog and cat in a sunny yard."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Little bird sings sweet songs",
+        "Chirp, chirp, up in the tree",
+        "Fish swim in water cool",
+        "Glub, glub, happily"
+      ],
+      "scene": "Little Bear watching a bird sing from a tree branch near a small pond."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pets are friends, pets are fun",
+        "Dogs and cats, everyone",
+        "Little Bear loves all pets",
+        "Playing with them all day"
+      ],
+      "scene": "Little Bear laughing with cat and dog around a little pond in the garden."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear pets a bunny soft",
+        "Hop, hop, it goes around",
+        "Pets make hearts feel so warm",
+        "Friends are all around"
+      ],
+      "scene": "Little Bear gently stroking a hopping bunny in a green field."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pets are friends, pets are fun",
+        "Dogs and cats, everyone",
+        "Little Bear loves all pets",
+        "Playing with them all day"
+      ],
+      "scene": "Little Bear sitting happily with all the pets nearby under blue sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

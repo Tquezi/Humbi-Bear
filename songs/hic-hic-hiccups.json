@@ -1,0 +1,118 @@
+{
+  "id": "hic-hic-hiccups",
+  "title": "My Silly Hiccups",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Hiccups are harmless: little sips of water with a grown-up, stretch up high, breathe slowly, wait and smile",
+  "tags": [
+    "hiccups song for kids",
+    "funny song for kids",
+    "silly song for toddlers",
+    "body song for kids",
+    "healthy habits song for kids"
+  ],
+  "music_style": [
+    "funny, bouncy and cheerful with little hiccup stops in the beat",
+    "pizzicato strings, bassoon, woodblock pops, clarinet and light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "I laughed so much at lunch today,",
+        "Now a hiccup comes to play,",
+        "Hic! It jumps, and hic! Once more,",
+        "Hic! I bounce up off the floor!"
+      ],
+      "scene": "On a wooden garden bench in front of the cozy cottage after lunch, the bear sits safely on the bench and laughs, then his shoulders give a little hiccup twitch and he makes a surprised face, small soft bubbles float up beside him, Mama Bear in her soft peach apron with tiny white flowers clears the little lunch plates nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hic! Hic! Hiccups, hic!",
+        "Bouncing in my tummy, quick!",
+        "Silly, silly, hic, hic, hop,",
+        "Hiccups, hiccups, time to stop!"
+      ],
+      "scene": "The bear stands on the garden path next to the wooden bench in front of the cottage and does a funny little hiccup bounce, eyes wide and a surprised smile, little soft bubbles float around him, Mama Bear in her soft peach apron with tiny white flowers smiles beside him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Mama holds the cup to my lips,",
+        "Little, little, tiny sips,",
+        "Slow and gentle, one by one,",
+        "Hic! Oh no, I'm still not done!"
+      ],
+      "scene": "On the wooden garden bench in front of the cottage, Mama Bear in her soft peach apron with tiny white flowers holds a small sky-blue cup of water to the bear's lips and helps him take little sips."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hic! Hic! Hiccups, hic!",
+        "Bouncing in my tummy, quick!",
+        "Silly, silly, hic, hic, hop,",
+        "Hiccups, hiccups, time to stop!"
+      ],
+      "scene": "The bear hiccups with a surprised giggle beside the wooden garden bench, Mama Bear in her soft peach apron with tiny white flowers smiles kindly next to him."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Finn says, \"Let's stretch, you and I,\"",
+        "Stretch your arms up way up high,",
+        "Breathe in slowly, breathe out slow,",
+        "Hic! A tiny one, oh no!"
+      ],
+      "scene": "In the cozy living room, the bear and Finn the Fox with orange fur and a mint-green scarf stretch their arms way up high together, the bear breathing in slowly."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hic! Hic! Hiccups, hic!",
+        "Bouncing in my tummy, quick!",
+        "Silly, silly, hic, hic, hop,",
+        "Hiccups, hiccups, time to stop!"
+      ],
+      "scene": "The bear makes a tiny hiccup face while stretching, Finn the Fox with orange fur and a mint-green scarf giggles beside him, both with arms up."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Wait a little, sit and smile,",
+        "Hiccups stop in just a while,",
+        "Hic... hic... hic... and then,",
+        "All gone! Hooray! I'm fine again!"
+      ],
+      "scene": "The bear sits calmly on a soft cushion with a gentle smile, Finn the Fox with orange fur and a mint-green scarf sits next to him, the little bubbles are fewer and smaller."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hic! Hic! Hiccups, hic!",
+        "Bouncing in my tummy, quick!",
+        "Silly, silly, hic, hic, hop,",
+        "Hiccups, hiccups, time to stop!"
+      ],
+      "scene": "The bear jumps up happily with both arms raised, the hiccups are gone, Finn the Fox with orange fur and a mint-green scarf and Mama Bear in her soft peach apron with tiny white flowers cheer, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

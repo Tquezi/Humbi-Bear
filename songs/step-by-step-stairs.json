@@ -1,0 +1,119 @@
+{
+  "id": "step-by-step-stairs",
+  "not_before": "2026-12-11",
+  "title": "Step by Step on the Stairs",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Stair safety: hold the railing, one foot after the other, no running, no toys on the steps, and going down backwards on all fours is fine",
+  "tags": [
+    "stairs safety song for kids",
+    "safety song for toddlers",
+    "home safety song for kids",
+    "climbing stairs song for kids",
+    "careful song for kids"
+  ],
+  "music_style": [
+    "steady and cheerful, a careful step-by-step beat with a tiny tap on every stair",
+    "pizzicato strings, marimba, soft woodblock taps and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama opens up the gate,",
+        "At the stairs, I stop and wait,",
+        "Paw on railing, wrap it tight,",
+        "Watch my feet and step just right!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers opens the soft safety gate at the bottom of a short wooden staircase inside the cozy home with a sturdy railing and a soft safety gate at the bottom, the bear waits patiently on the floor in front of the first step, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, I hold the rail,",
+        "Steady paws will never fail,",
+        "One foot, then the other one,",
+        "Climbing stairs is careful fun!"
+      ],
+      "scene": "The bear holds the sturdy railing with one paw and lifts one foot onto the first step, Mama Bear in her soft peach apron with tiny white flowers stands right beside him with a hand close to his back, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Stairs are not a place to race,",
+        "Little steps, a happy face,",
+        "Running feet might slip and fall,",
+        "Walking feet are best of all!"
+      ],
+      "scene": "The bear climbs carefully, one foot then the other, holding the railing, Mama Bear in her soft peach apron with tiny white flowers walks one step behind him on a short wooden staircase inside the cozy home with a sturdy railing and a soft safety gate at the bottom, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, I hold the rail,",
+        "Steady paws will never fail,",
+        "One foot, then the other one,",
+        "Climbing stairs is careful fun!"
+      ],
+      "scene": "The bear is halfway up the stairs, both feet on one step, paw on the railing, Mama Bear in her soft peach apron with tiny white flowers smiles close behind, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Uh-oh, look, a ball is there,",
+        "Sitting on the middle stair,",
+        "Toys can trip us, so I call,",
+        "\"Mama, please, pick up the ball!\""
+      ],
+      "scene": "On a step of a short wooden staircase inside the cozy home with a sturdy railing and a soft safety gate at the bottom a small red ball is lying, the bear stops, holds the railing with one paw and points at it with the other, Mama Bear in her soft peach apron with tiny white flowers stands right beside him and reaches for the ball, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, I hold the rail,",
+        "Steady paws will never fail,",
+        "One foot, then the other one,",
+        "Climbing stairs is careful fun!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers stands right beside the bear on the stairs and holds the red ball safely under her arm, the bear holds the railing with one paw and gives a happy thumbs up with the other, the steps are now clear, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Going down? I turn and crawl,",
+        "Backwards, slowly, paws and all,",
+        "Bottom step, and now the floor,",
+        "Mama smiles, \"Let's climb some more!\""
+      ],
+      "scene": "The bear turns around at the top of the short staircase and crawls down backwards on all fours, slowly, Mama Bear in her soft peach apron with tiny white flowers is right below him on the stairs with her paws ready, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, I hold the rail,",
+        "Steady paws will never fail,",
+        "One foot, then the other one,",
+        "Climbing stairs is careful fun!"
+      ],
+      "scene": "The bear reaches the floor at the bottom of a short wooden staircase inside the cozy home with a sturdy railing and a soft safety gate at the bottom and smiles proudly, Mama Bear in her soft peach apron with tiny white flowers smiles and holds the soft safety gate open, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

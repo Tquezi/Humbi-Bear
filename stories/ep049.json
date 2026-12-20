@@ -1,0 +1,420 @@
+{
+  "id": "ep049",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 49,
+  "title": "The Last Nail",
+  "theme_de": "Stolz auf gemeinsame Arbeit",
+  "summary_de": "Benny geht seinen Plan durch: Dach, Boden, gestreifte Tür, winzige Tür, Fenster mit Blumenkasten und Vogeltränke, Korb am Seil, alles fertig. Nur der letzte Nagel oben am Dach fehlt. Weil es Little Bears Idee war, darf er ihn einschlagen, mit Papa Bear direkt neben sich. Tap, tap, TAP! Alle stehen vor dem Baumhaus und erzählen stolz, was sie beigetragen haben. Es gehört allen.",
+  "summary": "The roof is fixed, the cushions are dry, and the striped door is hanging. There's only one nail left! And Little Bear gets to hammer it in.",
+  "lesson": "When we build something together, we can all be proud of it.",
+  "cast": [
+    "Little Bear",
+    "Benny the Beaver",
+    "Papa Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse"
+  ],
+  "tags": [
+    "pride",
+    "teamwork",
+    "finishing",
+    "treehouse"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear proudly holds a small hammer on the wooden platform of a finished treehouse in a big oak, with Papa Bear right beside him and Benny the young beaver cheering below. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "papa_bear",
+    "benny"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Last Nail."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: the treehouse in the oak with its striped red and yellow door, a little window and a basket on a rope. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Hazel had a hard day, and her friends helped her. Now the roof is fixed, the cushions are dry, and the striped door is hanging."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The flower box is full of moss. And the bird bath is full of fresh rain water."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny holds the plan and checks things off, while the friends listen.",
+      "characters": [
+        "benny",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Let's check the plan. Floor?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Done!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Roof, like Dot's feathers?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Done!"
+        },
+        {
+          "speaker": "benny",
+          "text": "A door with red and yellow stripes?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Done!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Done, done!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny checks more things on the plan; Milo stands next to the tiny door.",
+      "characters": [
+        "benny",
+        "milo",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "A tiny door for Milo?"
+        },
+        {
+          "speaker": "milo",
+          "text": "Done! And it fits me perfectly!"
+        },
+        {
+          "speaker": "benny",
+          "text": "A window with a shelf, a flower box and a bird bath?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Done, done and done."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn pulls the rope, and the basket goes up into the tree.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "And the whoosh basket?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Whoosh! Done!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The basket goes up. Whoosh! And down again. Whoosh!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Can I ride in it?"
+        },
+        {
+          "speaker": "benny",
+          "text": "Only the cushions ride in it, Milo. Safety first!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny points up at the very top of the treehouse roof.",
+      "characters": [
+        "benny",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "There's just one thing left. The last nail. Right at the very top of the roof."
+        },
+        {
+          "speaker": "benny",
+          "text": "Little Bear, the treehouse was your idea. You should do the last nail."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear points at himself, surprised.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Me? Really?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear's heart goes thump, thump. It's a big job."
+        },
+        {
+          "speaker": "benny",
+          "text": "Really. Every house needs one last nail. And every idea needs someone to start it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny holds the ladder steady while Little Bear climbs up to the treehouse platform, with Papa Bear right behind him; Finn puts a nail into the basket on the rope.",
+      "characters": [
+        "benny",
+        "little_bear",
+        "papa_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Benny holds the ladder steady. Little Bear climbs up, slowly. And Papa Bear climbs right behind him. Nobody climbs alone."
+        },
+        {
+          "speaker": "finn",
+          "text": "Here's the nail, Little Bear! In the whoosh basket!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Down below, everyone holds their breath."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "On the platform, Little Bear holds the hammer and the nail; Papa Bear kneels beside him.",
+      "characters": [
+        "little_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "What if I miss?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Slow and steady. Slow is friendly. Even for nails."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear holds the nail. He lifts the hammer. Ready... steady..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: a small hammer tapping a nail into the top of the wooden roof. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tap... tap... tap..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "TAP! The nail is in!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear looks at Papa. Papa looks at Little Bear. And they both smile the biggest smile."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Below the oak, the friends jump and cheer.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip",
+        "milo",
+        "benny",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone cheers. Hooray!"
+        },
+        {
+          "speaker": "dot",
+          "text": "He did it! The treehouse is finished!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny claps his paws. Clap, clap, clap!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends stand back and look at the finished treehouse in the oak, glowing in the late afternoon sun.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Look at it!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The friends stand back and look. A real house. In a real tree. And they built it."
+        },
+        {
+          "speaker": "milo",
+          "text": "It's the biggest house I've ever helped build!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn and Hazel smile proudly at the treehouse.",
+      "characters": [
+        "finn",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I helped with the high parts."
+        },
+        {
+          "speaker": "hazel",
+          "text": "And I sorted every single nail."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hazel pushes her glasses up. She's very proud."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip, Milo and Dot smile proudly too.",
+      "characters": [
+        "pip",
+        "milo",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Our cushions are so soft.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "milo",
+          "text": "I found the softest moss!"
+        },
+        {
+          "speaker": "dot",
+          "text": "And I brought the water! And the feather idea!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Dot's feather idea saved the whole roof."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear puts his arm around Benny's shoulder.",
+      "characters": [
+        "little_bear",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "And I drew the plan."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It's not my treehouse. And it's not Benny's treehouse. It's everybody's treehouse."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Then it needs a party."
+        },
+        {
+          "speaker": "dot",
+          "text": "A party! A party!"
+        },
+        {
+          "speaker": "pip",
+          "text": "With singing?",
+          "direction": "softly"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "With lots and lots of singing!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: the treehouse in the oak with a warm light in the little window. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tomorrow is the treehouse party. And everyone is invited. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

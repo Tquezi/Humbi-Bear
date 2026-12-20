@@ -1,0 +1,118 @@
+{
+  "id": "rocket-countdown",
+  "title": "Crouch Down, Blast Off!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting backwards from 10 to 1 with a crouch and a big jump at blast off",
+  "tags": [
+    "counting backwards song for kids",
+    "countdown song for kids",
+    "count down from 10",
+    "rocket song for kids",
+    "counting song with movement"
+  ],
+  "music_style": [
+    "exciting and upbeat, building up to each blast off",
+    "synth bells, bright brass, marimba and driving drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Big brown box and paint so bright,",
+        "Draw a window, round and white,",
+        "Paper wings on left and right,",
+        "Our rocket's shining in the light!"
+      ],
+      "scene": "In a sunny garden, the bear paints a big cardboard box pastel yellow with a round white window shape and small paper wings, making it into a play rocket with a pointy paper top, no logos, no flags, no letters on the rocket."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ten, nine, eight, seven,",
+        "Six, five, four, three,",
+        "Two, one, crouch down low,",
+        "Blast off! Up we go!"
+      ],
+      "scene": "The bear crouches low beside the painted rocket, then jumps high with both arms up; no flames or smoke, only a soft trail of little stars."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Finn climbs in, and so do I,",
+        "Rocket's pointing at the sky,",
+        "Bend your knees, get ready, Finn,",
+        "Count it backwards, let's begin!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf crouch inside the cardboard play rocket, no logos, no flags, no letters on the rocket, peeking out over the top edge and pointing up at the blue sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ten, nine, eight, seven,",
+        "Six, five, four, three,",
+        "Two, one, crouch down low,",
+        "Blast off! Up we go!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf climb out and leap up next to the rocket together with their arms raised high, a soft trail of little stars around them."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Sail past clouds and shiny stars,",
+        "Wave hello to rosy Mars,",
+        "Round and round and back we go,",
+        "Floating, floating, nice and slow!"
+      ],
+      "scene": "In a dreamy pretend-play sky, the bear and Finn the Fox with orange fur and a mint-green scarf float in their cardboard rocket, no logos, no flags, no letters on the rocket, past soft clouds, round rosy planets and a smiling pale moon."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ten, nine, eight, seven,",
+        "Six, five, four, three,",
+        "Two, one, crouch down low,",
+        "Blast off! Up we go!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf cheer and wave from the window of the floating rocket among the stars, no flames or smoke."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Coming home, we turn around,",
+        "Slowly drifting to the ground,",
+        "Bump! We land on soft green grass,",
+        "Let's count down for one more blast!"
+      ],
+      "scene": "The cardboard rocket, no logos, no flags, no letters on the rocket, rests on the soft green grass of the garden again; the bear and Finn the Fox with orange fur and a mint-green scarf climb out laughing, ready to play once more."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ten, nine, eight, seven,",
+        "Six, five, four, three,",
+        "Two, one, crouch down low,",
+        "Blast off! Up we go!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf jump high in the garden next to the cardboard rocket, arms up, big smiles."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

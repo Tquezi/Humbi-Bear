@@ -1,0 +1,100 @@
+{
+  "id": "little-bear-s-kindness-song",
+  "title": "Little Bear’s Kindness Song",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Teaching kindness and sharing",
+  "tags": [
+    "kindness",
+    "sharing",
+    "emotions",
+    "friends",
+    "toddlers",
+    "preschool",
+    "social skills",
+    "gentle"
+  ],
+  "music_style": [
+    "soft ukulele",
+    "warm",
+    "tender"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear shares his toys with friends",
+        "Helping kindness never ends",
+        "Smiles grow wide, hearts are bright",
+        "Kindness feels just right"
+      ],
+      "scene": "Little Bear shares a colorful toy truck with a small animal friend in a sunny park."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Kindness, kindness, share and care",
+        "Little Bear is always there",
+        "Helping friends and lending hands",
+        "Spreading love across the lands"
+      ],
+      "scene": "Little Bear hugs his friends in a circle outside under a big tree."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Say kind words and use your smile",
+        "Little Bear shares all the while",
+        "Helping others, big and small",
+        "Kindness makes us stand tall"
+      ],
+      "scene": "Little Bear and friends smile and talk happily while playing together on the grass."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Kindness, kindness, share and care",
+        "Little Bear is always there",
+        "Helping friends and lending hands",
+        "Spreading love across the lands"
+      ],
+      "scene": "Little Bear helps a small animal friend climb a gentle slope smiling warmly."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "When you share, the world’s so bright",
+        "Little Bear feels pure delight",
+        "Kindness grows with every day",
+        "Helping friends in every way"
+      ],
+      "scene": "Little Bear waves goodbye to friends at sunset after a happy day of sharing."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Kindness, kindness, share and care",
+        "Little Bear is always there",
+        "Helping friends and lending hands",
+        "Spreading love across the lands"
+      ],
+      "scene": "Little Bear hugs a group of animal friends under a starry sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

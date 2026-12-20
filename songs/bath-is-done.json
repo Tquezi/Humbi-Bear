@@ -1,0 +1,119 @@
+{
+  "id": "bath-is-done",
+  "not_before": "2026-12-04",
+  "title": "Bath Is Done, Toys Away",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Ending bath time calmly: put the bath toys in the net, step out with a grown-up's help, the grown-up pulls the plug, dry off in a towel cape and hang the towel on the hook",
+  "tags": [
+    "bath time song for kids",
+    "clean up song for kids",
+    "after bath song for toddlers",
+    "bath routine song for preschool",
+    "tidy up song for kids"
+  ],
+  "music_style": [
+    "splashy, light and cheerful, with a gurgly bass slide on the drain",
+    "recorder, chimes, upright bass and soft bongos"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Boat and fish and stacking ring,",
+        "Floating by, I grab each thing,",
+        "Every toy goes in the net,",
+        "Drip, drip, drip, it's soaking wet!"
+      ],
+      "scene": "In a cozy bathroom with pale yellow tiles and a small round window, the bear sits in a low bathtub with a little water and a few bubbles, he drops a toy boat, a toy fish and a stacking ring into a mesh toy net, Papa Bear in his cozy sky-blue knitted sweater kneels right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bath is done, toys away,",
+        "Net them up, they're done with play,",
+        "Out I step onto the mat,",
+        "Towel cape! How about that?"
+      ],
+      "scene": "The bear holds up the full mesh toy net dripping with water, Papa Bear in his cozy sky-blue knitted sweater kneels right beside the tub and hangs the net on a low suction hook on the tile wall, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Papa takes my paw, I stand,",
+        "One foot out, slow, hand in hand,",
+        "Little drips go plip and plop,",
+        "Both feet out, and here I stop!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater kneels beside the tub and holds the bear's paw as the bear stands up carefully in the low bathtub, a soft fluffy bath mat waits on the floor, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bath is done, toys away,",
+        "Net them up, they're done with play,",
+        "Out I step onto the mat,",
+        "Towel cape! How about that?"
+      ],
+      "scene": "The bear stands safely on the soft fluffy bath mat outside the tub, little water drops on his fur, Papa Bear in his cozy sky-blue knitted sweater holds his paw, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Papa reaches for the plug,",
+        "Gives the chain a gentle tug,",
+        "Swirly water, round and round,",
+        "Down the drain, a gurgly sound!"
+      ],
+      "scene": "The bear stands on the bath mat outside the tub while Papa Bear in his cozy sky-blue knitted sweater kneels and pulls the bath plug by its little chain, the bear watches with curious eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bath is done, toys away,",
+        "Net them up, they're done with play,",
+        "Out I step onto the mat,",
+        "Towel cape! How about that?"
+      ],
+      "scene": "The water swirls in a little spiral down the drain of the empty-looking tub, the bear stands on the bath mat wrapped in a big towel like a cape, Papa Bear in his cozy sky-blue knitted sweater smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Rub my fur, my ears, my feet,",
+        "Dry and fluffy, warm and sweet,",
+        "Hang my towel on the hook,",
+        "Tidy bathroom, take a look!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater gently rubs the bear dry with a soft towel from his ears down to his feet, the bear giggles on the bath mat, the tub is empty, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bath is done, toys away,",
+        "Net them up, they're done with play,",
+        "Out I step onto the mat,",
+        "Towel cape! How about that?"
+      ],
+      "scene": "The bear hangs his towel on a low round hook on the bathroom wall next to the toy net, Papa Bear in his cozy sky-blue knitted sweater gives him a thumbs up, the tidy bathroom sparkles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

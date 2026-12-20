@@ -1,0 +1,367 @@
+{
+  "id": "ep057",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 57,
+  "title": "Pip's Birthday",
+  "theme_de": "Sehen, wie weit man gekommen ist",
+  "summary_de": "Pip hat Geburtstag und will zum ersten Mal selbst ein Fest machen. Sie malt Einladungen mit lila Blumen und bringt sie allen selbst, klopft sogar allein an die Tür der runden Hütte. Bei ihrem Bau im hohen Gras steht sie an der Tür und begrüßt jeden Gast, ganz ohne sich zu verstecken. Alle bringen kleine Geschenke, Tilly kommt als Letzte, aber pünktlich. Little Bear erinnert sie daran, wie sie sich früher im Gras versteckt hat.",
+  "summary": "Today is Pip's birthday, and shy little Pip is having her very first party! Will she be brave enough to welcome every guest at the door?",
+  "lesson": "When we look back, we can see how much we have grown.",
+  "cast": [
+    "Pip the Bunny",
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Milo the Mouse",
+    "Benny the Beaver",
+    "Tilly the Tortoise"
+  ],
+  "tags": [
+    "birthday",
+    "growing up",
+    "courage",
+    "pip the bunny"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Pip the little grey bunny stands proudly in the doorway of her cozy home in the tall grass decorated with purple flowers, waving hello to Little Bear and Finn the fox cub. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "pip",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Pip's Birthday."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning in the tall grass: Pip sits in front of her cozy little home, smiling.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends found a nest with three blue eggs, and they promised to be quiet near the oak. Today is a very special day for Pip."
+        },
+        {
+          "speaker": "pip",
+          "text": "Today is my birthday.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Her nose twitches with excitement."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip holds her paws together and looks hopeful and a little nervous.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "And this year, I want to have a party. My very first party."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Last year, Pip only watched from the tall grass. She was too shy to come to anything."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip paints invitations on little cards, each with a purple flower. No readable text.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip makes the invitations herself. On each one, she paints a little purple flower."
+        },
+        {
+          "speaker": "pip",
+          "text": "One for Little Bear. One for Finn. One for Dot...",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip knocks on the round door of the bears' hut; Little Bear and Finn open it.",
+      "characters": [
+        "pip",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Little Bear, Finn... will you come to my birthday party?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Pip! Of course we'll come! Tune-tastic!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip knocked on the door all by herself."
+        },
+        {
+          "speaker": "finn",
+          "text": "Pip, you knocked! All by yourself!"
+        },
+        {
+          "speaker": "pip",
+          "text": "I did!",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip gives invitations to Dot at the pond and Hazel at the bramble hedge.",
+      "characters": [
+        "pip",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "A party? I love parties! I'll be there first!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "I'll be there. With a very careful hug."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot is so excited, she splashes the whole pond."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip gives invitations to Milo, Benny and Tilly by the stream.",
+      "characters": [
+        "pip",
+        "milo",
+        "benny",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "A birthday party! Can my sisters come too?"
+        },
+        {
+          "speaker": "pip",
+          "text": "Of course!",
+          "direction": "softly"
+        },
+        {
+          "speaker": "tilly",
+          "text": "I'll start... walking... now."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Tilly is always early, because she's so slow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip's home in the tall grass, decorated with spring flowers, mostly purple ones. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip's home is in the tall grass. Today, it's decorated with spring flowers. Purple ones, of course."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip stands in her doorway, a little nervous, her ears trembling.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "What if nobody comes?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip's ears tremble. But she doesn't hide. She stands right at the door."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Then she hears footsteps. Crunch, crunch, crunch."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn arrive at Pip's door; Pip welcomes them.",
+      "characters": [
+        "pip",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Welcome! Come in!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip says hello to every guest. Right at the door. No hiding at all."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Hazel, Milo and Benny arrive with little presents for Pip.",
+      "characters": [
+        "pip",
+        "dot",
+        "hazel",
+        "milo",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Happy birthday, Pip! I brought you a shiny pebble from the pond!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And I made you a little basket."
+        },
+        {
+          "speaker": "benny",
+          "text": "I carved you a little wooden bunny!"
+        },
+        {
+          "speaker": "milo",
+          "text": "And my sisters chewed you a flower! Well, most of a flower."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly arrives last, very slowly, with a clover flower in her mouth; Pip smiles at her.",
+      "characters": [
+        "tilly",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Happy... birthday... Pip. I'm not... late?"
+        },
+        {
+          "speaker": "pip",
+          "text": "You're just in time, Tilly.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "All the friends sit together in the tall grass around a little honey cake, singing.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone sings a birthday song for Pip. And Pip sings along. Loud and clear!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The baby birds are far away. So today, everyone can sing as loud as they like!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Pip sit side by side and talk.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Pip, do you remember when we first met? You were hiding in the grass."
+        },
+        {
+          "speaker": "pip",
+          "text": "I was scared of everything. And now... I'm having a party. With all my friends."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "You're so brave now, Pip."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip closes her eyes and makes a birthday wish, smiling.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip closes her eyes and makes a wish. What does she wish for? That's her secret."
+        },
+        {
+          "speaker": "narrator",
+          "text": "But she's smiling the biggest smile."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: the tall grass waves in the wind, very tall and very green. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tomorrow, the friends want to play hide-and-seek in the tall grass. But the grass is very, very tall. We'll find out what happens next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

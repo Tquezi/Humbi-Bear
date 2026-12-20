@@ -1,0 +1,119 @@
+{
+  "id": "what-goes-together",
+  "not_before": "2026-12-11",
+  "title": "What Goes Together?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Pairs that belong together: toothbrush and toothpaste, hat and scarf, bowl and spoon, pillow and blanket, putting each pair side by side",
+  "tags": [
+    "what goes together song for kids",
+    "pairs song for toddlers",
+    "matching pairs song for preschool",
+    "learning song for toddlers",
+    "everyday things song for kids"
+  ],
+  "music_style": [
+    "playful, bright and bouncy, with a little two-note ding each time a pair is made",
+    "marimba, ukulele, soft woodblock and light piano"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my toothbrush, red and small,",
+        "Toothpaste waiting by the wall,",
+        "Brush and paste, a perfect team,",
+        "Now my teeth will shine and gleam!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, in the tidy bathroom the bear holds up a small red toothbrush and points at a small plain white tube of toothpaste with no label or writing standing by the wall on the low counter, Mama Bear in her soft peach apron with tiny white flowers smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What goes together? Put them near,",
+        "Side by side, now both are here,",
+        "Together, together, ding, ding!",
+        "Pairs are such a happy thing!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, in the tidy bathroom the bear places the small red toothbrush and the small plain white tube of toothpaste with no label or writing side by side in a plain cup on the low counter, Mama Bear in her soft peach apron with tiny white flowers smiles and claps her paws, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Chilly day, I need my hat,",
+        "And my scarf goes after that,",
+        "Hat on head and scarf on neck,",
+        "Both are yellow, check, check, check!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, by the front door the bear puts on a soft yellow knitted hat with his dark grey headphones over it and reaches for a matching soft yellow scarf on a low hook, Mama Bear in her soft peach apron with tiny white flowers kneels beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What goes together? Put them near,",
+        "Side by side, now both are here,",
+        "Together, together, ding, ding!",
+        "Pairs are such a happy thing!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, by the front door the bear lays the soft yellow knitted hat and the soft yellow scarf side by side on a low bench, Mama Bear in her soft peach apron with tiny white flowers smiles and nods, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my bowl, it needs a spoon,",
+        "Yogurt snack this afternoon,",
+        "Bowl and spoon, I scoop and eat,",
+        "Yummy yogurt, cool and sweet!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, at the small kitchen table the bear holds a plain pastel bowl of yogurt and looks at a little spoon lying next to it, Mama Bear in her soft peach apron with tiny white flowers sits across from him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What goes together? Put them near,",
+        "Side by side, now both are here,",
+        "Together, together, ding, ding!",
+        "Pairs are such a happy thing!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, at the small kitchen table the bear puts the little spoon right next to the plain pastel bowl, ready to eat, Mama Bear in her soft peach apron with tiny white flowers smiles warmly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my pillow, soft and white,",
+        "And my blanket for the night,",
+        "Pillow, blanket, on my bed,",
+        "Cozy spot to rest my head!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, in the bear's bedroom the bear holds a small soft white pillow and looks at a soft pastel-yellow blanket folded at the foot of his little bed, Mama Bear in her soft peach apron with tiny white flowers watches nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What goes together? Put them near,",
+        "Side by side, now both are here,",
+        "Together, together, ding, ding!",
+        "Pairs are such a happy thing!"
+      ],
+      "scene": "in the cozy sunny home of the bear family, in the bear's bedroom the bear lays the soft white pillow and the soft pastel-yellow blanket side by side on his little bed and pats them proudly, Mama Bear in her soft peach apron with tiny white flowers claps, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

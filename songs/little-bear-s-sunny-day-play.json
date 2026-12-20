@@ -1,0 +1,122 @@
+{
+  "id": "little-bear-s-sunny-day-play",
+  "title": "Little Bear’s Sunny Day Play",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Encouraging outdoor play on sunny days",
+  "tags": [
+    "sunny day",
+    "play",
+    "outdoors",
+    "toddlers",
+    "fun",
+    "exercise",
+    "nature",
+    "preschool"
+  ],
+  "music_style": [
+    "bright pop",
+    "acoustic guitar",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sun is shining in the sky",
+        "Little Bear waves hi",
+        "Puts on shoes, ready to run",
+        "Playing outside is fun!"
+      ],
+      "scene": "Little Bear puts on shoes by the door while sunshine streams in."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Play, play, in the sun",
+        "Running, jumping, having fun",
+        "Little Bear loves to play",
+        "On a bright and sunny day"
+      ],
+      "scene": "Little Bear runs happily through a sunlit park with green grass."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Jumping high and climbing trees",
+        "Laughing with the buzzing bees",
+        "Little Bear spins around",
+        "Happy fun is found"
+      ],
+      "scene": "Little Bear climbs a small tree branch and laughs as bees buzz nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Play, play, in the sun",
+        "Running, jumping, having fun",
+        "Little Bear loves to play",
+        "On a bright and sunny day"
+      ],
+      "scene": "Little Bear jumps over a small puddle in the sunny playground."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Playing ball with friends so dear",
+        "Smiles and laughter everywhere",
+        "Little Bear runs with glee",
+        "Outdoors is the key!"
+      ],
+      "scene": "Little Bear throws a ball with a group of animal friends on a sunny field."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Play, play, in the sun",
+        "Running, jumping, having fun",
+        "Little Bear loves to play",
+        "On a bright and sunny day"
+      ],
+      "scene": "Little Bear sits on the grass catching his breath, smiling at the sunshine."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Sun will set but day was bright",
+        "Little Bear hugs friends tight",
+        "Daytime play is done",
+        "Tomorrow brings more fun!"
+      ],
+      "scene": "Little Bear and friends watch the sunset, holding hands happily."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Play, play, in the sun",
+        "Running, jumping, having fun",
+        "Little Bear loves to play",
+        "On a bright and sunny day"
+      ],
+      "scene": "Little Bear waves goodnight with the evening sun glowing behind him."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "zigzag-curvy-straight",
+  "not_before": "2026-12-21",
+  "title": "Zigzag, Curvy, Straight",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Balance and early pre-writing shapes: walking heel to toe along a straight line, a zigzag line, a wavy line and a spiral into the middle, with arms out for balance",
+  "tags": [
+    "movement song for kids",
+    "lines song for preschool",
+    "balance song for toddlers",
+    "pre writing shapes for kids",
+    "indoor activity song for kids"
+  ],
+  "music_style": [
+    "playful, light-footed and upbeat, with a little slide whistle on the curvy line",
+    "marimba, pizzicato strings, woodblock and soft snare"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Blue tape on the playroom floor,",
+        "Long and straight, right to the door,",
+        "One foot, next foot, walking through,",
+        "Tilly follows, Pip comes too!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, a long straight line of sky-blue tape runs across the floor toward the door, the bear walks carefully heel to toe along it with his arms stretched out wide, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, and Pip the Bunny, a tiny grey bunny girl with long soft ears, line up behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Zigzag, curvy, straight and round,",
+        "Lines are taped along the ground,",
+        "Arms stretched out, I'm nice and steady,",
+        "Heel to toe, and ready, ready!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, colourful tape lines on the floor, a straight blue line, a yellow zigzag line, a mint-green wavy line and a pink spiral, the bear, Pip the Bunny, a tiny grey bunny girl with long soft ears, and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, each balance on a line with their arms out wide, all smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Next, a zigzag, yellow tape,",
+        "Pointy corners, what a shape!",
+        "Zig to this side, zag to that,",
+        "Pip hops on it, pit-a-pat!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, the bear walks along a pastel-yellow zigzag tape line on the floor, stepping to one side and then the other at each pointy corner, Pip the Bunny, a tiny grey bunny girl with long soft ears, hops along the zigzag behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Zigzag, curvy, straight and round,",
+        "Lines are taped along the ground,",
+        "Arms stretched out, I'm nice and steady,",
+        "Heel to toe, and ready, ready!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, Pip the Bunny, a tiny grey bunny girl with long soft ears, hops happily from corner to corner of the pastel-yellow zigzag tape line while the bear and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, cheer with their arms out wide, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Curvy line goes swish and sway,",
+        "Like a river on its way,",
+        "Bend like water, curve and swerve,",
+        "Tilly glides around the curve!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, a mint-green wavy tape line curves across the floor like a gentle river, the bear follows it with his arms out, swaying softly, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, walks slowly right behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Zigzag, curvy, straight and round,",
+        "Lines are taped along the ground,",
+        "Arms stretched out, I'm nice and steady,",
+        "Heel to toe, and ready, ready!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, sways gently on the mint-green wavy tape line, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears, sway along with their arms out like gentle waves, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a spiral, turning in,",
+        "Round and round, a snail-shell spin,",
+        "To the middle, here's the end,",
+        "Give a high-five to each friend!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, a big pastel-pink spiral of tape on the floor curls toward its middle, the bear walks round and round along the spiral, Pip the Bunny, a tiny grey bunny girl with long soft ears, and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, follow in a little line, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Zigzag, curvy, straight and round,",
+        "Lines are taped along the ground,",
+        "Arms stretched out, I'm nice and steady,",
+        "Heel to toe, and ready, ready!"
+      ],
+      "scene": "in a bright cozy playroom with a smooth light wooden floor and big windows, the bear, Pip the Bunny, a tiny grey bunny girl with long soft ears, and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, stand together in the very middle of the pastel-pink tape spiral, and give each other happy high-fives, all laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "float-or-sink",
+  "title": "Float or Sink?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bath play science: which bath toys float and which sink (duck, sponge, spoon, shell), then sort them",
+  "tags": [
+    "bath song for kids",
+    "float or sink for kids",
+    "sink or float song",
+    "bath time song for toddlers",
+    "science song for kids"
+  ],
+  "music_style": [
+    "playful, bubbly and curious, bouncy and quick",
+    "marimba, plucky upright bass, bubbly glockenspiel and soft shakers"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama fills the tub with care,",
+        "Bath toys waiting over there,",
+        "Let's play a game, just you and I,",
+        "Pick a toy and give it a try!"
+      ],
+      "scene": "In a bright bathroom with sky-blue and cream tiles and a round window, Mama Bear in her soft peach apron with tiny white flowers kneels beside a round sunny-yellow bathtub with shallow warm water, while the bear sits in the tub looking at a little row of bath toys on the tub edge: a rubber duck, a sponge, a spoon and a seashell."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Float or sink? Float or sink?",
+        "Drop it in, what do you think?",
+        "Bob, bob, bobbing, will it stop?",
+        "Or down, down, down it goes, plop!"
+      ],
+      "scene": "The bear holds a rubber duck above the shallow bath water with a curious face, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub smiling."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "In goes duck, it bobs around,",
+        "Floating, floating, safe and sound,",
+        "Squishy sponge goes floating too,",
+        "Bob, bob, bob, hello to you!"
+      ],
+      "scene": "The bear claps happily in the shallow bath water as a yellow rubber duck and a soft mint sponge float on top, Mama Bear in her soft peach apron with tiny white flowers kneels beside the tub."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Float or sink? Float or sink?",
+        "Drop it in, what do you think?",
+        "Bob, bob, bobbing, will it stop?",
+        "Or down, down, down it goes, plop!"
+      ],
+      "scene": "The bear points at the floating rubber duck and sponge with a big smile, Mama Bear in her soft peach apron with tiny white flowers kneels beside the yellow tub and points too."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Shiny spoon goes in, plop, plop,",
+        "Down it goes, it doesn't stop,",
+        "Little shell, now in you go,",
+        "Sink, sink, sinking, down below!"
+      ],
+      "scene": "The bear looks down at the clear shallow bath water where a shiny spoon and a pink seashell rest on the bottom of the yellow tub, Mama Bear in her soft peach apron with tiny white flowers kneels beside the tub."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Float or sink? Float or sink?",
+        "Drop it in, what do you think?",
+        "Bob, bob, bobbing, will it stop?",
+        "Or down, down, down it goes, plop!"
+      ],
+      "scene": "The bear gently drops a little seashell into the shallow water with a small ripple, Mama Bear in her soft peach apron with tiny white flowers kneels beside the yellow tub cheering."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Toys that float and toys that sink,",
+        "Bath is over, wink, wink, wink!",
+        "Duck and sponge go in one pile,",
+        "Spoon and shell, I sort and smile!"
+      ],
+      "scene": "On a soft round bath mat next to the tub, the bear in a fluffy peach hooded bathrobe sorts the bath toys into two little piles, the duck and sponge in one, the spoon and shell in the other, Mama Bear in her soft peach apron with tiny white flowers kneels beside him smiling."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Float or sink? Float or sink?",
+        "Drop it in, what do you think?",
+        "Bob, bob, bobbing, will it stop?",
+        "Or down, down, down it goes, plop!"
+      ],
+      "scene": "The bear in his fluffy peach hooded bathrobe sits on the bath mat and proudly holds up the rubber duck in one paw and the spoon in the other next to the two little piles, Mama Bear in her soft peach apron with tiny white flowers claps beside him."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

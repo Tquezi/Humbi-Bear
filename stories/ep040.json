@@ -1,0 +1,357 @@
+{
+  "id": "ep040",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 40,
+  "title": "Pip's Brave Song",
+  "theme_de": "Über sich hinauswachsen",
+  "summary_de": "Unter der großen Eiche feiern alle das Willkommensfest für Milos Familie, auch Doctor Badger ist da. Dann traut sich Pip, zum ersten Mal vor allen zu singen: Ihre Stimme zittert erst und wird dann fest. Little Bear erzählt, dass er im Dunkeln jetzt viel weniger Angst hat. Drei Wünsche vom Jahresende sind wahr geworden: Pips, Little Bears und Finns.",
+  "summary": "It's a welcome party for Milo's family! And today, shy little Pip has something very brave to do. The last episode of chapter four.",
+  "lesson": "When we're brave and our friends cheer us on, we can grow beyond what we thought we could do.",
+  "cast": [
+    "Pip the Bunny",
+    "Little Bear",
+    "Finn the Fox",
+    "Milo the Mouse",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Doctor Badger",
+    "Grandpa Owl",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "being brave",
+    "singing",
+    "party",
+    "pip the bunny"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Pip the little grey bunny sings bravely with her eyes closed under a big snowy oak decorated with a garland and lanterns, while Little Bear and Milo the tiny mouse cheer for her. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "pip",
+    "little_bear",
+    "milo"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Pip's Brave Song."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Under the big snowy oak: a woven garland on the branches, glowing lanterns, a blanket and plates of honey cakes; the friends gather happily.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Milo found his family in the old tree stump. Today, everyone is having a welcome party under the big oak."
+        },
+        {
+          "speaker": "hazel",
+          "text": "The garland is finished!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's little sisters helped too. They chewed the string into pieces of just the right size!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Papa Bear bring a basket of honey cakes; Grandpa Owl watches from his branch.",
+      "characters": [
+        "mama_bear",
+        "papa_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Honey cakes for everyone! And tiny ones for the mice!"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo! What a fine party."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "And a big honey cake for me, I hope!"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Oh, Papa!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger arrives with his glowing lantern; Little Bear runs to greet him.",
+      "characters": [
+        "doctor_badger",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "doctor_badger",
+          "text": "Thank you for inviting me."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "You helped us get home! Of course we invited you!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A happy mouse family sits on a log next to a plate of tiny honey cakes: a mama mouse, a papa mouse, three tiny sister mice and a small brown mouse boy with a red backpack.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Milo's three little sisters can't stop looking at everything. The garland. The lanterns. The tiny honey cakes!"
+        },
+        {
+          "speaker": "milo",
+          "text": "I told you Honey Hollow was the best!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's papa nibbles a tiny honey cake. Mmm. Now his whiskers are all sticky."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands up on a tree stump and looks at everyone.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! And now... a song! Who wants to sing?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Me! Me! Oh, wait... my songs are mostly quacking."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone giggles. Then, very slowly, someone raises a paw."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip steps forward, trembling a little, her paws held together.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I... I'd like to sing.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone goes very, very quiet. Pip has never sung in front of anyone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip closes her eyes; her ears tremble.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip takes a deep breath. Her first notes are tiny. And a little bit wobbly."
+        },
+        {
+          "speaker": "pip",
+          "text": "Little light, little light...",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "She stops. The whole forest is so quiet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear smiles encouragingly at Pip, and Finn nods.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear smiles at her. Finn nods. Milo gives her a tiny thumbs-up."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip opens her eyes and sings with a clear, strong voice, standing tall.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And then, Pip's voice gets stronger. And stronger. Clear and sweet, all across the snowy valley."
+        },
+        {
+          "speaker": "pip",
+          "text": "When the night is dark and deep, friends will help you find your feet. Little light, little light, we can shine through any night!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone listens with amazed, happy faces: Little Bear, Finn, Dot, Hazel and Milo.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Nobody moves. Nobody even blinks."
+        },
+        {
+          "speaker": "milo",
+          "text": "Wow.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone cheers and claps for Pip; Hazel gives her a careful hug.",
+      "characters": [
+        "pip",
+        "hazel",
+        "dot",
+        "little_bear",
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "When the song ends, everyone cheers. Hooray for Pip!"
+        },
+        {
+          "speaker": "dot",
+          "text": "That was the most beautiful song ever!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And Hazel gives Pip a hug. A very careful one."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip smiles the biggest smile, her ears standing straight up.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I was so scared. But I did it!"
+        },
+        {
+          "speaker": "finn",
+          "text": "You were scared, and you did it anyway. That's brave!"
+        },
+        {
+          "speaker": "doctor_badger",
+          "text": "Bravo, Pip! Bravo!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip's cheeks turn pink. But she keeps on smiling."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits next to Papa Bear and talks to him happily.",
+      "characters": [
+        "little_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Papa, guess what? I'm not so scared of the dark anymore. When it's dark, I look for the moon and the stars. Just like Milo showed me."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Two wishes came true this winter."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Three, Papa! Finn wished that every new animal would feel welcome here. And Milo does!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl looks down at everyone from his branch, wise and happy.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. Pip found her voice. Little Bear found his courage. And Milo found his family. What a wonderful new year."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Late afternoon: icicles dripping from the oak branches in the sun, the first drops of melting snow. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Drip, drip. The icicles are starting to melt. Winter won't last forever. And soon, someone with a big, flat tail is coming to Honey Hollow. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

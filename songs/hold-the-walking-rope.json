@@ -1,0 +1,119 @@
+{
+  "id": "hold-the-walking-rope",
+  "not_before": "2026-12-06",
+  "title": "Hold the Walking Rope",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Group walk safety: everyone holds the walking rope, walks together with grown-ups at the front and back, stops at the corner, waits until the grown-ups look and say it is time to cross",
+  "tags": [
+    "daycare walk song for kids",
+    "safety song for kids",
+    "walking song for toddlers",
+    "preschool field trip song",
+    "road safety song for kids"
+  ],
+  "music_style": [
+    "steady, happy and cheerful, a light walking beat with a short stop on every corner",
+    "frame drum marching beat, recorder, acoustic guitar and triangle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Grown-ups at the front and back,",
+        "Keeping us right on the track,",
+        "Everybody grabs a loop,",
+        "One long line, a friendly group!"
+      ],
+      "scene": "On a wide calm sidewalk outside a cozy little playhouse with no signs or letters, Mama Bear in her soft peach apron with tiny white flowers holds the front end of a long soft walking rope with colorful loops and Papa Bear in his cozy sky-blue knitted sweater holds the back end, the bear grabs a loop in the middle, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hold the walking rope, hold tight,",
+        "Every paw in line just right,",
+        "Step along, step along,",
+        "Friends together, sing this song!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears, Dot the Duck, a cheerful little yellow duck in a small sky-blue hat and Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack each hold a colorful loop on the long walking rope and walk in a neat line on the wide sidewalk, Mama Bear in her soft peach apron with tiny white flowers leads at the front and Papa Bear in his cozy sky-blue knitted sweater walks at the back, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Finn walks first, then Pip, then Dot,",
+        "Milo, me, and on we trot!",
+        "Little steps, a walking tune,",
+        "Park is coming very soon!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf walks first behind Mama Bear in her soft peach apron with tiny white flowers, then Pip the Bunny, a tiny grey bunny girl with long soft ears, then Dot the Duck, a cheerful little yellow duck in a small sky-blue hat, then Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack, then the bear, all holding loops on the walking rope, Papa Bear in his cozy sky-blue knitted sweater at the back end, pastel houses with no signs behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hold the walking rope, hold tight,",
+        "Every paw in line just right,",
+        "Step along, step along,",
+        "Friends together, sing this song!"
+      ],
+      "scene": "The little group walks in step along the sidewalk holding the walking rope and singing with open mouths, autumn leaves on the ground, Mama Bear in her soft peach apron with tiny white flowers in front and Papa Bear in his cozy sky-blue knitted sweater at the back, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "At the corner, all stand still,",
+        "Rope in paws, we wait until",
+        "Mama looks, and Papa too,",
+        "\"Now we cross,\" they say. \"Come through!\""
+      ],
+      "scene": "At a quiet street corner the whole group stands still on the sidewalk well back from the curb, everyone holding the walking rope, Mama Bear in her soft peach apron with tiny white flowers at the front looks along the empty street, Papa Bear in his cozy sky-blue knitted sweater stands at the back, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hold the walking rope, hold tight,",
+        "Every paw in line just right,",
+        "Step along, step along,",
+        "Friends together, sing this song!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers leads the group holding the walking rope across a white-striped crosswalk on a quiet street, cars are stopped far away with no license plates and no letters, Papa Bear in his cozy sky-blue knitted sweater walks at the back of the line, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Here's the park, the grass is wide,",
+        "Through the gate, we're all inside,",
+        "Rope goes down, a happy hop,",
+        "Walking friends, our final stop!"
+      ],
+      "scene": "The group walks through an open low wooden gate into a sunny green park with trees and a small slide in the distance, still holding the walking rope, Mama Bear in her soft peach apron with tiny white flowers in front and Papa Bear in his cozy sky-blue knitted sweater at the back, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hold the walking rope, hold tight,",
+        "Every paw in line just right,",
+        "Step along, step along,",
+        "Friends together, sing this song!"
+      ],
+      "scene": "Inside the fenced park on the soft grass, Mama Bear in her soft peach apron with tiny white flowers and Papa Bear in his cozy sky-blue knitted sweater lay the walking rope down, the bear, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears, Dot the Duck, a cheerful little yellow duck in a small sky-blue hat and Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack do a happy little hop and cheer together, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

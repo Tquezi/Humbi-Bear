@@ -1,0 +1,355 @@
+{
+  "id": "ep036",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 36,
+  "title": "The Empty Mill",
+  "theme_de": "Hoffnung nicht aufgeben",
+  "summary_de": "In der alten Mühle ist niemand. Milo ist enttäuscht und weint, und die Freunde trösten ihn. Dann entdeckt Pip frische Krümel und einen kleinen Zettel mit Mamas Pfotenabdruck: Die Familie war gerade noch hier. Milo gibt nicht auf. Aber über der Suche ist es spät geworden, und die Sonne geht unter.",
+  "summary": "The friends reach the old mill at last. But is Milo's family inside? A story about hope, little clues, and not giving up.",
+  "lesson": "Even when things don't go the way we hoped, we can keep looking and keep hoping.",
+  "cast": [
+    "Milo the Mouse",
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "hope",
+    "not giving up",
+    "clues",
+    "friendship"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Inside a dusty old mill with big wooden gears and soft sunbeams, Milo the tiny brown mouse holds up a little piece of paper with a mouse paw print, while Pip the little grey bunny and Little Bear look at it hopefully. All three characters clearly visible, no readable text.",
+  "thumbnail_characters": [
+    "milo",
+    "pip",
+    "little_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Empty Mill."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends stand at the big wooden door of the old mill; Milo stands at the front, holding his tiny bell.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends climbed the big hill, and Pip went sledding for the very first time. Now they're at the old mill."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo rings his tiny silver bell and calls out.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Mama? Papa? It's me, Milo!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tinkle, tinkle, goes Milo's little bell."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone listens. Shhh. But there's no answer. Only the wind."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the old mill: dusty sacks, big old wooden gears and soft sunbeams, quiet and empty. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Inside, it's quiet. Dusty sacks. Big old wooden wheels. Sunbeams full of floating dust. But nobody answers."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends search the mill: Dot looks behind sacks, Hazel checks the corners, Finn looks up at the beams.",
+      "characters": [
+        "dot",
+        "hazel",
+        "finn",
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "They look everywhere. Behind the sacks. In the corners. Up on the beams."
+        },
+        {
+          "speaker": "dot",
+          "text": "Hello? Any mice in here?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Nobody in this corner."
+        },
+        {
+          "speaker": "finn",
+          "text": "Nobody up here either. Only an old spider web."
+        },
+        {
+          "speaker": "pip",
+          "text": "And an old sack with a hole in it.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo sits down on the dusty floor and cries.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "They're not here. I was so sure they would be here.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's tears fall onto the dusty floor. Drip, drip."
+        },
+        {
+          "speaker": "milo",
+          "text": "What if I never find them?",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits down quietly next to Milo.",
+      "characters": [
+        "little_bear",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear doesn't say anything. He just sits with Milo, the way he once sat with Finn."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Sometimes, the best thing a friend can do is just be there."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn kneels down next to Milo and Little Bear.",
+      "characters": [
+        "finn",
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "When I lost my scarf, I thought I'd never find it again. But we did. Because we didn't give up."
+        },
+        {
+          "speaker": "milo",
+          "text": "You lost your scarf?"
+        },
+        {
+          "speaker": "finn",
+          "text": "In the big autumn storm. My friends helped me find it."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo sniffs. He wipes his nose with his tiny paw."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip looks closely at the floor near a sack, her nose twitching.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Look... crumbs. Fresh crumbs.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip notices things that others miss."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip's little nose goes sniff, sniff, sniff."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up on the dusty floor: fresh bread crumbs, sunflower seed shells and a tiny piece of paper with a little mouse paw print on it. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little crumbs. Seed shells. And a tiny piece of paper, with a little mouse paw print on it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo holds up the tiny paper with both paws, his eyes shining.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "That's my mama's paw print! She always leaves one, so I know she was here!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo holds the little note close to his heart."
+        },
+        {
+          "speaker": "milo",
+          "text": "Mama was here. She was really here!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel looks at the crumbs through her round glasses; Dot flaps excitedly.",
+      "characters": [
+        "hazel",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "The crumbs are fresh. That means they were here, not long ago."
+        },
+        {
+          "speaker": "dot",
+          "text": "Then they can't be far away!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "But where did they go?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Maybe somewhere even warmer. Somewhere with lots of food."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo wipes his tears and stands up tall with his little backpack.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Then I won't give up. Not ever."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo stands up as tall as a tiny mouse can."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And we won't give up either, Milo. Not ever."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks out of the dusty mill window, worried.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Oh no. Look at the sun."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone runs to the window."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Outside the mill window: the sun sinks behind the snowy hills, the sky turns orange and the shadows grow long. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The sun is going down. They spent so long looking in the mill... and now it's getting dark."
+        },
+        {
+          "speaker": "hazel",
+          "text": "We were supposed to be home before dark."
+        },
+        {
+          "speaker": "dot",
+          "text": "Uh-oh.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands at the mill door, looking out at the darkening sky, his eyes wide.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And Little Bear's tummy feels very, very wobbly. We'll find out what happens next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

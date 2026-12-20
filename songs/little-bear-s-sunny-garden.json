@@ -1,0 +1,101 @@
+{
+  "id": "little-bear-s-sunny-garden",
+  "title": "Little Bear’s Sunny Garden",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Learning about colors in flowers",
+  "tags": [
+    "colors",
+    "flowers",
+    "nature",
+    "learning",
+    "toddler",
+    "preschool",
+    "little bear",
+    "garden",
+    "outdoors"
+  ],
+  "music_style": [
+    "bright acoustic guitar",
+    "cheerful",
+    "light percussion"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear sees flowers bright",
+        "Red and yellow, what a sight",
+        "Colors shining in the sun",
+        "Playing, having fun"
+      ],
+      "scene": "Little Bear in a sunny garden admiring bright red and yellow flowers."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Red and yellow, blue and green",
+        "Colors everywhere to be seen",
+        "Little Bear loves colors bright",
+        "Flowers shining in the light"
+      ],
+      "scene": "Little Bear holding a bouquet of colorful flowers smiling happily."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Blue flowers sway in the breeze",
+        "Green leaves dance with ease",
+        "Orange petals open wide",
+        "Colors far and wide"
+      ],
+      "scene": "Little Bear walking through garden with blue, green, and orange flowers around."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Red and yellow, blue and green",
+        "Colors everywhere to be seen",
+        "Little Bear loves colors bright",
+        "Flowers shining in the light"
+      ],
+      "scene": "Little Bear smelling flowers with butterflies flying nearby."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pink and purple, soft and sweet",
+        "Colors making hearts beat",
+        "Little Bear smiles with cheer",
+        "Colors all appear"
+      ],
+      "scene": "Little Bear sitting on grass with pink and purple flowers blooming close by."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Red and yellow, blue and green",
+        "Colors everywhere to be seen",
+        "Little Bear loves colors bright",
+        "Flowers shining in the light"
+      ],
+      "scene": "Little Bear waving happily in colorful flower garden under sunny sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

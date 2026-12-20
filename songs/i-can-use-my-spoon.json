@@ -1,0 +1,119 @@
+{
+  "id": "i-can-use-my-spoon",
+  "not_before": "2026-12-06",
+  "title": "I Can Use My Spoon",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Self-feeding with a spoon: hold the handle, dip and scoop a little, keep the spoon level, bring it to the mouth, and try again after a small spill",
+  "tags": [
+    "self feeding song for toddlers",
+    "spoon song for kids",
+    "eating song for toddlers",
+    "mealtime song for kids",
+    "table manners song for preschool"
+  ],
+  "music_style": [
+    "sunny, warm and bouncy, with a little plop sound on every scoop",
+    "ukulele, soft brushed drums, melodica and xylophone"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my spoon, I hold it right,",
+        "Wrap my paw around it tight,",
+        "Spoon is like a tiny cup,",
+        "Now I'm ready, fill it up!"
+      ],
+      "scene": "in a bright cozy kitchen at a low wooden table, the bear sits upright on a sturdy booster chair wearing a plain pastel-yellow bib with no pictures or writing, he holds a small rounded children's spoon in his paw and looks at it proudly, Papa Bear in his cozy sky-blue knitted sweater sits beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I can use my spoon, all mine,",
+        "Dip and lift in one straight line,",
+        "Hold it flat and bring it near,",
+        "Open wide, my mouth is here!"
+      ],
+      "scene": "The bear sits upright at the low wooden table and holds his small spoon up with a proud smile, the mint bowl of oatmeal in front of him, Papa Bear in his cozy sky-blue knitted sweater nods warmly beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Soft, warm oatmeal in my dish,",
+        "Dip the spoon in, swoosh and swish,",
+        "Scoop a little, not too much,",
+        "Just a spoonful, just a touch!"
+      ],
+      "scene": "The bear dips his small spoon into a round pastel-mint bowl of soft warm oatmeal on the low wooden table, sitting upright in his booster chair with his bib on, Papa Bear in his cozy sky-blue knitted sweater sits close beside him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I can use my spoon, all mine,",
+        "Dip and lift in one straight line,",
+        "Hold it flat and bring it near,",
+        "Open wide, my mouth is here!"
+      ],
+      "scene": "The bear brings a small level spoonful of soft oatmeal to his open mouth while sitting upright, Papa Bear in his cozy sky-blue knitted sweater sits beside him and smiles, warm morning light in the cozy kitchen, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Lift it gently, keep it straight,",
+        "Steady paw, I'm doing great!",
+        "Up it travels, nearly there,",
+        "Not a drop falls anywhere!"
+      ],
+      "scene": "The bear sits upright and carefully lifts a small spoonful of soft oatmeal, holding the spoon level above the bowl, his eyes on the spoon, Papa Bear in his cozy sky-blue knitted sweater sits beside him and watches warmly, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I can use my spoon, all mine,",
+        "Dip and lift in one straight line,",
+        "Hold it flat and bring it near,",
+        "Open wide, my mouth is here!"
+      ],
+      "scene": "The bear happily chews a bite of soft oatmeal sitting upright in his booster chair with the spoon in his paw, Papa Bear in his cozy sky-blue knitted sweater nods proudly beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Oops! A drip slides down my chin,",
+        "Papa smiles, \"Just dip back in!\"",
+        "Tummy's full, and I am done,",
+        "Eating by myself is fun!"
+      ],
+      "scene": "The bear sits upright in his booster chair with a tiny drip of oatmeal on his chin and laughs, Papa Bear in his cozy sky-blue knitted sweater sits close beside him with a soft napkin, the mint bowl with a little oatmeal left on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I can use my spoon, all mine,",
+        "Dip and lift in one straight line,",
+        "Hold it flat and bring it near,",
+        "Open wide, my mouth is here!"
+      ],
+      "scene": "The bear holds up his small spoon proudly and beams, his pastel-mint bowl pushed gently aside with a little oatmeal left in it, Papa Bear in his cozy sky-blue knitted sweater cheers with his paws in the air beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "loud-voice-quiet-voice",
+  "title": "Loud Voice, Quiet Voice",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Choosing the right voice: loud voice outside on the playground, quiet whisper voice when someone naps and in the reading corner, loud and soft at music time",
+  "tags": [
+    "indoor voice song for kids",
+    "loud and quiet song for toddlers",
+    "whisper song for kids",
+    "quiet voice song for kids",
+    "listening song for kids"
+  ],
+  "music_style": [
+    "playful, with big loud parts and tiny soft parts",
+    "full brass band for the loud parts, solo music box for the quiet parts, light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "On the playground, off we run,",
+        "Loud voice, cheering, so much fun,",
+        "Call to Finn across the sand,",
+        "\"Over here!\" I wave my hand!"
+      ],
+      "scene": "On a sunny playground with a small low slide and a sandbox, the bear calls out happily with one paw by his mouth and waves to Finn the Fox with orange fur and a mint-green scarf across the sand, Papa Bear in his cozy sky-blue knitted sweater stands nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Loud voice, quiet voice,",
+        "Which one should I use?",
+        "Loud outside and soft inside,",
+        "It's up to me to choose!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf cheer loudly with arms up on the playground, Papa Bear in his cozy sky-blue knitted sweater smiles at the edge, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Shh, shh, Grandpa Owl's asleep,",
+        "Tiptoe, tiptoe, not a peep,",
+        "Quiet voice, a whisper small,",
+        "Softly, softly, down the hall."
+      ],
+      "scene": "Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses naps in a big cozy armchair with a blanket, the bear tiptoes past with one finger at his lips, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Loud voice, quiet voice,",
+        "Which one should I use?",
+        "Loud outside and soft inside,",
+        "It's up to me to choose!"
+      ],
+      "scene": "The bear whispers with a paw at his mouth while tiptoeing down a softly lit hallway, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses naps peacefully in the armchair behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "In the cozy reading nook,",
+        "Quiet voice, I read my book,",
+        "Turn the page and point and share,",
+        "Whisper words to Pip right there."
+      ],
+      "scene": "In a cozy reading nook with soft cushions and picture books without letters, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears sit close together with an open picture book, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Loud voice, quiet voice,",
+        "Which one should I use?",
+        "Loud outside and soft inside,",
+        "It's up to me to choose!"
+      ],
+      "scene": "The bear whispers into the long ear of Pip the Bunny, a tiny grey bunny girl with long soft ears and points at a picture of a duck in the open picture book, both smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Music time, we sing a song,",
+        "Loud, then quiet, all along,",
+        "Soft for books and loud for play,",
+        "Both my voices, every day!"
+      ],
+      "scene": "At music time on a mint rug, the bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears sing with big open mouths and arms wide, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Loud voice, quiet voice,",
+        "Which one should I use?",
+        "Loud outside and soft inside,",
+        "It's up to me to choose!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears sing softly with tiny voices and paws held close, a small music box sits on the rug, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

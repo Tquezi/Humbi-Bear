@@ -1,0 +1,124 @@
+{
+  "id": "shapes-in-motion",
+  "title": "Shapes in Motion",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing basic shapes with movement and dancing",
+  "tags": [
+    "shapes",
+    "movement",
+    "dance",
+    "toddlers",
+    "preschool",
+    "learning",
+    "fun",
+    "bear",
+    "active",
+    "shapes song"
+  ],
+  "music_style": [
+    "funky",
+    "marimba",
+    "dance"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Circle spins and goes round",
+        "Little Bear jumps on the ground",
+        "Square stands so tall and wide",
+        "Jump and dance with shapes beside"
+      ],
+      "scene": "Little Bear happily spinning a big colorful circle and jumping near squares."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes in motion, dance and play",
+        "Shapes around us every day",
+        "Circle, square, and triangle fun",
+        "Move with shapes, everyone!"
+      ],
+      "scene": "Little Bear dancing among floating colorful shapes circle, square, triangle."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Triangle points up high",
+        "Little Bear reaches the sky",
+        "Rectangle lays so long and flat",
+        "Jump and dance just like that!"
+      ],
+      "scene": "Little Bear stretching hands to a triangle shape in the air and jumping near rectangles."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes in motion, dance and play",
+        "Shapes around us every day",
+        "Circle, square, and triangle fun",
+        "Move with shapes, everyone!"
+      ],
+      "scene": "Little Bear hopping between shapes drawn on the floor in bright colors."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Circle, square, and triangle too",
+        "Shapes are fun for me and you",
+        "Move your body, jump and glide",
+        "Shapes and motion side by side"
+      ],
+      "scene": "Little Bear gliding smooth and jumping lightly among colorful shapes outdoors."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes in motion, dance and play",
+        "Shapes around us every day",
+        "Circle, square, and triangle fun",
+        "Move with shapes, everyone!"
+      ],
+      "scene": "Little Bear dancing happily with toddlers holding big shape balloons."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Spin the circle, jump the square",
+        "Touch the triangle in the air",
+        "Shapes are friends for me and you",
+        "Dance with shapes, the fun is true!"
+      ],
+      "scene": "Little Bear spinning, jumping, and reaching for shapes in a bright playground."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes in motion, dance and play",
+        "Shapes around us every day",
+        "Circle, square, and triangle fun",
+        "Move with shapes, everyone!"
+      ],
+      "scene": "Little Bear sitting, smiling with colorful shape toys after dancing."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-10",
+  "written_by": "auto"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "try-a-little-bite",
+  "title": "Try a Little Bite",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Trying new vegetables without pressure: look, sniff, lick, take a little bite; saying no thank you is okay",
+  "tags": [
+    "picky eater song for kids",
+    "vegetable song for kids",
+    "healthy eating song for toddlers",
+    "try new foods song"
+  ],
+  "music_style": [
+    "cheerful and bouncy",
+    "acoustic guitar, xylophone, shaker and soft trumpet"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "On my plate is something new,",
+        "Long and orange, peekaboo!",
+        "Little carrot, how are you?",
+        "Sniff, sniff, sniff! Can you sniff too?"
+      ],
+      "scene": "At a cozy kitchen table, the bear looks curiously at a small plate with soft cooked carrot sticks and leans in to sniff one, his nose close to the plate."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try a little bite today,",
+        "Just a little, that's the way,",
+        "Yummy? Clap your hands, hooray!",
+        "Not today? That's still okay!"
+      ],
+      "scene": "The bear sits at the kitchen table and claps his paws happily, a little plate of colorful vegetables in front of him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Broccoli, a tiny tree,",
+        "Green and bumpy, touch and see,",
+        "Give a little lick, oh my!",
+        "Little Bear says, \"I can try!\""
+      ],
+      "scene": "The bear holds a small soft steamed broccoli floret like a tiny tree and gives it a careful little lick, eyes wide with curiosity."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try a little bite today,",
+        "Just a little, that's the way,",
+        "Yummy? Clap your hands, hooray!",
+        "Not today? That's still okay!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater sits beside the bear at the table; both smile and each holds up a little broccoli tree."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little peas go roll, roll, roll,",
+        "In a tiny yellow bowl,",
+        "Scoop them up and chew, chew, chew,",
+        "Mmm! A taste that's nice and new!"
+      ],
+      "scene": "The bear sits upright at the table and eats a small spoonful of soft green peas from a tiny yellow bowl, chewing happily with a delighted face."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try a little bite today,",
+        "Just a little, that's the way,",
+        "Yummy? Clap your hands, hooray!",
+        "Not today? That's still okay!"
+      ],
+      "scene": "The bear raises a spoonful of peas with a happy cheer while Papa Bear gives him a thumbs-up."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Spinach leaves? Hmm, let me see,",
+        "Just one taste... not yet for me.",
+        "\"No, thank you,\" he says, and then,",
+        "\"Maybe I will try again!\""
+      ],
+      "scene": "The bear calmly pushes a small bowl of spinach leaves aside with one paw and a polite smile, while Mama Bear in her peach apron with tiny white flowers smiles kindly beside him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try a little bite today,",
+        "Just a little, that's the way,",
+        "Yummy? Clap your hands, hooray!",
+        "Not today? That's still okay!"
+      ],
+      "scene": "The bear, Mama Bear and Papa Bear sit together at the kitchen table with a colorful plate of vegetables, all smiling."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

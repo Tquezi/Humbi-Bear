@@ -1,0 +1,382 @@
+{
+  "id": "ep010",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 10,
+  "title": "The Welcome Picnic",
+  "theme_de": "Freundschaft",
+  "summary_de": "Unter der großen Eiche feiern alle das Willkommensfest. Dot schmückt mit Blättern, Mama und Papa Bear bringen Honigkuchen, und Hazel kommt doch, mit einer selbst gebastelten Girlande. Ganz am Ende sitzt auch Pip am Rand der Decke. Am Abend versprechen sich Little Bear und Finn, beste Freunde zu sein. Ein Herbststurm kündigt sich an.",
+  "summary": "Today is the big welcome picnic under the old oak tree! Dot brings leaves, Mama and Papa Bear bring honey cakes, and Finn wonders: will Hazel and Pip come too? The last episode of chapter one.",
+  "lesson": "Friendship grows when everyone is welcome.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Grandpa Owl",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "picnic",
+    "friendship",
+    "best friends",
+    "welcome"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "A cozy autumn picnic under a big old oak tree: Little Bear and Finn the fox cub sit on a checkered blanket with honey cakes, next to Dot the little yellow duck with a blue hat and Hazel the little hedgehog with round glasses, colourful leaves everywhere. All four characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "dot",
+    "hazel"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Welcome Picnic."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A sunny autumn afternoon under the big oak: Little Bear and Finn spread a big red-and-white checkered blanket on the grass.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Finn brought invitations to everyone. Today is the big day: the welcome picnic under the big oak!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A little bit to the left... perfect!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot arrives with her wings full of red, orange and yellow leaves and decorates the blanket.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "I brought leaves! Red ones, orange ones, yellow ones! Where should I put them?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Everywhere!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot decorates the blanket and the low branches. Soon, everything glows in autumn colours."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Papa Bear arrive with a basket of honey cakes and a jug of apple juice; Little Bear runs to meet them.",
+      "characters": [
+        "mama_bear",
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Honey cakes, fresh from the oven!"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "And apple juice from the orchard."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl sits on a low branch above the decorated picnic blanket and smiles down.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo! What a beautiful picnic. My old oak has never looked so colourful."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits at the edge of the blanket and looks down the path, waiting.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But Finn keeps looking down the path. He is waiting."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hazel said maybe. Do you think she'll come?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Along the path comes Hazel the little hedgehog, carrying a long garland woven from grass and little autumn flowers.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And then, along the path, comes someone small and round, carrying something long and colourful."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It's Hazel!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel holds up her woven garland; Little Bear, Finn and Dot admire it.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "I made a garland. For the picnic. I wasn't sure... but I really wanted to come."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hazel! It's beautiful!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We're so happy you came, Hazel."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear hangs Hazel's garland between two low branches of the oak; Hazel watches proudly.",
+      "characters": [
+        "papa_bear",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "Let's hang it right here, where everyone can see it."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hazel sits down at the end of the blanket. Nobody comes too close, and everybody waves. Hazel smiles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone eats honey cakes on the blanket and laughs; Dot talks with Hazel.",
+      "characters": [
+        "dot",
+        "hazel",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone eats honey cakes. Dot tells funny stories. And this time, she also asks questions and listens."
+        },
+        {
+          "speaker": "dot",
+          "text": "Hazel, how do you make such pretty things?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "I'll show you, if you like."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the very edge of the blanket, next to the tall grass, Pip the tiny grey bunny sits quietly, holding a painted invitation card and a tiny purple flower; Little Bear notices her.",
+      "characters": [
+        "pip",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Little Bear notices something. At the very edge of the blanket sits someone small and grey. In her paws, she holds an invitation... and a little purple flower."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Look, Finn. Pip came.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn wants to jump up, then remembers and sits very still, smiling gently.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Slow is friendly.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Nobody rushes. Nobody makes a fuss."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear slowly slides a honey cake across the blanket toward Pip, who nibbles it and smiles.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear slowly slides a honey cake toward her. Pip looks at it. Her nose twitches. And then... nibble, nibble. Pip smiles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear hums and taps a happy rhythm on a tree stump; Finn, Dot and Hazel clap and sway along.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Who wants to hear a song?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear hums a happy tune, and everyone claps along. Dot quacks the beat. Hazel taps her foot. And at the edge of the blanket, two long grey ears bob up and down."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl looks down at the happy picnic from his branch, wise and content.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Look at all of you. Once, everyone here was new. And now, nobody is alone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Sunset: Dot, Hazel and Pip head home along the path, waving goodbye.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "When the sun goes down, everyone says goodbye. Dot waves her wing. Hazel waves her little paw. And Pip waves too, just for a second, before she hops into the grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Little Bear and Finn sit side by side on the hill under the big oak and look at the first stars.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear? When I came to Honey Hollow, I didn't know anyone. Now I know everyone."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And you know me."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn hold paws and smile at each other under the starry sky.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear, will you be my best friend?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes! Best friends. For ever and ever."
+        },
+        {
+          "speaker": "finn",
+          "text": "Best friends."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: the wind blows harder through the oak branches, autumn leaves swirl into the dark sky, and a mint-green scarf flutters in the wind. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, the wind begins to blow harder and harder. Whoo-oo-oosh. The leaves swirl through the dark sky. A big autumn storm is coming. What will happen? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

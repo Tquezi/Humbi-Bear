@@ -1,0 +1,119 @@
+{
+  "id": "wipe-up-the-spill",
+  "not_before": "2026-11-19",
+  "title": "Wipe Up the Spill",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Spills happen: say oops, stay calm, fetch a cloth, wipe the table and floor, then pour a little with help and hold the cup with both paws",
+  "tags": [
+    "oops song for kids",
+    "accidents happen song for toddlers",
+    "spilled milk song for kids",
+    "cleaning up song for preschool",
+    "kitchen helper song for kids"
+  ],
+  "music_style": [
+    "light, cheerful and bouncy, mid-tempo",
+    "kazoo, honky-tonk piano, tuba and light snare"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Reaching out to grab my bread,",
+        "Bump! My cup tips on its head!",
+        "Splash! The milk runs here and there,",
+        "Puddles on the floor and chair!"
+      ],
+      "scene": "In a sunny kitchen with a round wooden table and pastel-yellow chairs, the bear sits at breakfast and reaches across the table for a slice of bread, his elbow bumps a yellow plastic cup and white milk splashes onto the table, a chair and the floor, Mama Bear in her soft peach apron with tiny white flowers sits across the table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Oops! A spill! Oh dear, oh dear,",
+        "Little spills can happen here,",
+        "Grab a cloth and wipe it up,",
+        "Then we fill my little cup!"
+      ],
+      "scene": "The bear looks at the little milk puddle on the table with a surprised round mouth and then smiles, the yellow plastic cup lies on its side, Mama Bear in her soft peach apron with tiny white flowers sits next to him and smiles kindly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "For a moment, I feel sad,",
+        "Mama smiles, \"It's not so bad,\"",
+        "Take a breath, I've got a plan,",
+        "Get the cloth, I know I can!"
+      ],
+      "scene": "In a sunny kitchen with a round wooden table and pastel-yellow chairs, the bear looks a little sad at the spilled milk while Mama Bear in her soft peach apron with tiny white flowers sits beside him and smiles warmly, a soft blue cloth hangs on a low hook by the kitchen door, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Oops! A spill! Oh dear, oh dear,",
+        "Little spills can happen here,",
+        "Grab a cloth and wipe it up,",
+        "Then we fill my little cup!"
+      ],
+      "scene": "The bear takes the soft blue cloth from the low hook by the kitchen door and holds it up proudly, Mama Bear in her soft peach apron with tiny white flowers gives him a thumbs-up from the table, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Wipe the table, side to side,",
+        "Wipe the floor, my arms stretch wide,",
+        "Squeeze the cloth into the sink,",
+        "Clean and shiny, quick as a wink!"
+      ],
+      "scene": "In a sunny kitchen with a round wooden table and pastel-yellow chairs, the bear wipes the milk off the table with the soft blue cloth in big side-to-side swipes, then kneels and wipes the floor, Mama Bear in her soft peach apron with tiny white flowers stands nearby with a smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Oops! A spill! Oh dear, oh dear,",
+        "Little spills can happen here,",
+        "Grab a cloth and wipe it up,",
+        "Then we fill my little cup!"
+      ],
+      "scene": "The bear stands on a sturdy wooden step stool at the low kitchen sink and squeezes the soft blue cloth, Mama Bear in her soft peach apron with tiny white flowers stands right beside him, the table behind them is clean and shiny, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Mama holds the jug, I pour,",
+        "Just a little, not much more,",
+        "Both paws on my cup, I sip,",
+        "Not a single splash or drip!"
+      ],
+      "scene": "In a sunny kitchen with a round wooden table and pastel-yellow chairs, Mama Bear in her soft peach apron with tiny white flowers holds a small plastic milk jug steady while the bear helps her pour a little milk into his yellow plastic cup, which stands safely in the middle of the table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Oops! A spill! Oh dear, oh dear,",
+        "Little spills can happen here,",
+        "Grab a cloth and wipe it up,",
+        "Then we fill my little cup!"
+      ],
+      "scene": "The bear sits at the clean table and holds his yellow plastic cup with both paws, sipping happily, Mama Bear in her soft peach apron with tiny white flowers sits beside him and smiles, the morning sun shines through the window, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

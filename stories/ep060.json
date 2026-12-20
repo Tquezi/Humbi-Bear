@@ -1,0 +1,404 @@
+{
+  "id": "ep060",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 60,
+  "title": "The Friendship Festival",
+  "theme_de": "Freundschaft feiern",
+  "summary_de": "Großes Frühlingsfest unter der Eiche für das ganze Tal: Mama und Papa Bear, Grandpa Owl, Doctor Badger mit Tilly, Milos Familie, Benny. Im Nest sind drei Küken geschlüpft. Little Bear und Finn erneuern ihr Versprechen vom Willkommensfest („Best friends. For ever and ever.“), und alle anderen machen mit. Am Abend sieht Little Bear vom Baumhaus aus ein kleines Floß den großen Fluss herunterkommen: Jemand Neues kommt nach Honey Hollow.",
+  "summary": "It's the big Spring Friendship Festival under the oak, and everyone in Honey Hollow is there! Little Bear and Finn make a very special promise. The last episode of this season!",
+  "lesson": "Friendship grows when we keep our promises and welcome everyone.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Benny the Beaver",
+    "Tilly the Tortoise",
+    "Grandpa Owl",
+    "Mama Bear",
+    "Papa Bear",
+    "Doctor Badger"
+  ],
+  "tags": [
+    "friendship",
+    "festival",
+    "promise",
+    "spring"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Under a big blossoming oak with a treehouse, Little Bear and Finn the fox cub hold paws and smile while Dot the little duck cheers next to them, with spring flowers and a garland all around. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "dot"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Friendship Festival."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A sunny spring festival under the big oak: flowers everywhere, a garland in the branches, a blanket with honey cakes; the friends gather happily.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Finn made a memory book. Today is the big Spring Friendship Festival! Everyone in Honey Hollow is here."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Look at all the flowers!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The big oak has little white blossoms. And the treehouse is decorated with flowers."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Papa Bear bring honey cakes; Grandpa Owl sits on his branch above them.",
+      "characters": [
+        "mama_bear",
+        "papa_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Honey cakes for everyone!"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "And fresh apple juice."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo! What a beautiful spring day."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Doctor Badger and Tilly arrive together, walking slowly side by side.",
+      "characters": [
+        "doctor_badger",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "doctor_badger",
+          "text": "We walked here together. Very slowly. It was lovely."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Doctor Badger... is a very good... slow walker."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Even Doctor Badger."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny arrives, and a happy mouse family runs across the meadow behind him: a mama mouse, a papa mouse and three tiny sister mice.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Benny comes too. And Milo's whole family. His three little sisters run straight to the tiny door of the treehouse."
+        },
+        {
+          "speaker": "benny",
+          "text": "My mama sent crunchy willow cookies for everyone!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: three fluffy baby bluebirds peek out of the nest in the oak, beaks wide open; the mama bird sits beside them. No other characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And in the oak, three baby birds peek out of their nest. Peep, peep, peep! They hatched this morning!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Hello, little babies.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot jumps with joy but then covers her beak with her wing.",
+      "characters": [
+        "dot",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "The babies are here! Now we can be loud again!"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. A little bit loud. Not too loud."
+        },
+        {
+          "speaker": "dot",
+          "text": "A little bit loud. I can do that!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn stand together under the oak and look at each other.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Finn, do you remember what we said? Right here, under this oak?"
+        },
+        {
+          "speaker": "finn",
+          "text": "At the welcome picnic. When everything was new."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear remembers. The evening. The stars. The very first promise."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn hold paws under the big oak and smile at each other.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear, will you be my best friend?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes! Best friends. For ever and ever."
+        },
+        {
+          "speaker": "finn",
+          "text": "Best friends."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Just like the very first time. Only now, everyone is watching. And everyone is smiling."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear turns to everyone and waves them closer.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "hazel",
+        "pip",
+        "milo",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Everyone, will you come and join us?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Join what?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Our promise!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone puts their paws and wings together in a big circle under the oak; Tilly slowly adds her foot too.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone puts their paws, and wings, and tiny paws together. And Tilly, very slowly, too."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We promise to be friends. To help each other. To listen. And to always say welcome."
+        },
+        {
+          "speaker": "dot",
+          "text": "Promise!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Promise."
+        },
+        {
+          "speaker": "pip",
+          "text": "Promise.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo and Benny join the promise, Milo standing on Benny's tail.",
+      "characters": [
+        "milo",
+        "benny",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Promise! A tiny promise, but a real one!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Promise."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Pro... mise."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Tilly is always the last. But she's always there."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl looks down at everyone from his branch, wise and happy.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. In all my years in this old oak, I have never seen so many good friends."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear starts to sing, and everyone sings along under the blossoming oak.",
+      "characters": [
+        "little_bear",
+        "pip",
+        "finn",
+        "dot",
+        "milo",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "And now, a song for everyone!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear starts to sing, and everyone sings along. Even the baby birds go peep, peep, peep!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Even Grandpa Owl hoots along. Hoo-hoo!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Little Bear and Finn sit on the treehouse platform and look out over the valley in the golden sunset.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear? This was the best year ever."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic. The very best."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The sun goes down, all golden and pink."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Far away beyond the valley, a little wooden raft floats down a big river in the golden sunset light. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Little Bear sees something. Far, far away, on the big river... a little wooden raft, floating toward Honey Hollow."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Finn, look! Who could that be?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Someone new?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Someone new is coming to Honey Hollow. But that's a story for another time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

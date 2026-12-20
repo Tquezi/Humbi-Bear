@@ -1,0 +1,118 @@
+{
+  "id": "little-bear-rows-his-boat",
+  "title": "Little Bear Rows His Boat",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Rhythm, gentle movement and animals that live by the water",
+  "tags": [
+    "boat song for kids",
+    "river song",
+    "animal songs for toddlers",
+    "action songs",
+    "water songs for kids"
+  ],
+  "music_style": [
+    "gentle waltz feel",
+    "acoustic guitar and accordion",
+    "rocking like a boat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "In a boat of wood and blue,",
+        "Little Bear sets off for you,",
+        "Paddle left and paddle right,",
+        "On the river shining bright."
+      ],
+      "scene": "The bear rows a little blue wooden boat on a calm sparkling river, sunlight and green trees on the banks."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splish, splash, row along,",
+        "Sing a happy river song,",
+        "Up and down and side to side,",
+        "What a lovely river ride!"
+      ],
+      "scene": "The bear laughs as gentle little waves rock his boat, water drops sparkling around the oars."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Five little ducklings in a line,",
+        "Swimming by so neat and fine,",
+        "Quack, quack, quack, they sing along,",
+        "Little Bear joins in the song."
+      ],
+      "scene": "Five fluffy yellow ducklings swim in a neat row behind the bear's boat, beaks open as if singing."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splish, splash, row along,",
+        "Sing a happy river song,",
+        "Up and down and side to side,",
+        "What a lovely river ride!"
+      ],
+      "scene": "The bear's boat glides under a small arched stone bridge covered with flowers."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Fishes jump and splash and play,",
+        "Frogs hop out to say g'day,",
+        "Turtles wave from sunny stones,",
+        "Every friend has found a home."
+      ],
+      "scene": "Round colourful fish jump in little arcs around the boat, a frog on a lily pad and a turtle on a warm stone waving."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splish, splash, row along,",
+        "Sing a happy river song,",
+        "Up and down and side to side,",
+        "What a lovely river ride!"
+      ],
+      "scene": "The bear raises his paddle high like a hero, a dragonfly resting on its tip."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now the sun is sinking low,",
+        "Back to shore we slowly go,",
+        "Tie the boat and wave goodbye,",
+        "See the moon up in the sky."
+      ],
+      "scene": "Sunset over the river; the bear ties his boat to a small wooden dock with a glowing lantern."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splish, splash, row along,",
+        "Sing a happy river song,",
+        "Up and down and side to side,",
+        "What a lovely river ride!"
+      ],
+      "scene": "The bear waves goodnight from the dock as a big friendly moon rises over the water."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "mittens-on-boots-on",
+  "title": "Bundle Up for Snow!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Dressing for snow in order: snowsuit, hat, scarf, mittens, boots; then stomp and play outside",
+  "tags": [
+    "winter clothes song for kids",
+    "getting dressed for winter",
+    "snow song for kids",
+    "winter song for toddlers",
+    "bundle up song"
+  ],
+  "music_style": [
+    "bright and bouncy winter fun",
+    "light chimes, pizzicato strings, glockenspiel and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Look outside, the world is white,",
+        "Snow came falling in the night,",
+        "Grab my snowsuit, legs go in,",
+        "Zip it up right to my chin!"
+      ],
+      "scene": "Inside the cozy round hut, by a round window showing soft white snow on the hills, the bear steps into a puffy mint-green snowsuit next to a row of wooden coat hooks, while Finn the Fox with orange fur and a mint-green scarf pulls on his own orange snowsuit beside him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mittens on, boots on,",
+        "Zip it up, we're ready to go,",
+        "Mittens on, boots on,",
+        "Stomp, stomp, out in the snow!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf, both in zipped-up snowsuits, cheer beside the wooden coat hooks."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Woolly hat goes on my head,",
+        "Fluffy pompom, bright and red,",
+        "Wrap my scarf around so snug,",
+        "Warm as Mama's cozy hug!"
+      ],
+      "scene": "At the coat hooks, the bear wears a woolly hat with a red pompom on top of his head between his ears and his dark grey headphones, while Mama Bear in her peach apron with tiny white flowers loosely wraps a soft pastel-yellow scarf around his neck with the ends tucked into his snowsuit."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mittens on, boots on,",
+        "Zip it up, we're ready to go,",
+        "Mittens on, boots on,",
+        "Stomp, stomp, out in the snow!"
+      ],
+      "scene": "The bear, all bundled in his snowsuit, hat and scarf, spreads his arms wide in front of the window full of soft snowflakes."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Thumb goes here and fingers there,",
+        "Mittens on for chilly air,",
+        "Tug my boots on, pull them high,",
+        "Red and chunky, warm and dry!"
+      ],
+      "scene": "Standing by the coat hooks, the bear holds up two sky-blue mittens and tugs on a chunky red snow boot, racing Finn the Fox with orange fur and a mint-green scarf to be ready first, both laughing."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mittens on, boots on,",
+        "Zip it up, we're ready to go,",
+        "Mittens on, boots on,",
+        "Stomp, stomp, out in the snow!"
+      ],
+      "scene": "Just outside the hut, the bear and Finn the Fox with orange fur and a mint-green scarf clap their mittened paws together and stomp in the fresh snow."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Out we go, crunch, crunch, crunch,",
+        "Footprints in a happy bunch,",
+        "Roll a snowball, round and fat,",
+        "Wave to Finn and tip my hat!"
+      ],
+      "scene": "Outside on a gentle snowy hill, the bear rolls a big round snowball, leaving a trail of little footprints, and waves to Finn the Fox with orange fur and a mint-green scarf, while Mama Bear in her peach apron with tiny white flowers watches and smiles from the open door of the hut."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mittens on, boots on,",
+        "Zip it up, we're ready to go,",
+        "Mittens on, boots on,",
+        "Stomp, stomp, out in the snow!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf stomp side by side through soft snow, leaving rows of footprints under a pale blue sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "rubber-duck-rescue",
+  "not_before": "2026-11-26",
+  "title": "Rubber Duck Rescue",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bath time washing in a playful rescue game: washing arms, tummy, legs and paws while bringing the floating rubber ducks back",
+  "tags": [
+    "bath song for kids",
+    "rubber duck song for toddlers",
+    "bath time song for kids",
+    "washing song for preschool",
+    "healthy habits song for kids"
+  ],
+  "music_style": [
+    "splashy, bright and bouncy, with a little heroic trumpet call on each rescue",
+    "bouncy bass, glockenspiel, muted trumpet and soft water-drop percussion"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Yellow duck has drifted past,",
+        "Scoop! My cup has caught it fast,",
+        "Splash and wash my arm with care,",
+        "Soapy bubbles here and there!"
+      ],
+      "scene": "In a bright bathroom with soft mint tiles, the bear sits in a shallow warm bubble bath with the water only up to his tummy and his head well above the water, a yellow rubber duck floats away toward the far end of the tub, the bear scoops it up with a small plastic cup and then gently washes his arm with soft soapy bubbles, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rubber ducks are floating out,",
+        "Rescue time! I splash about,",
+        "Catch them all and bring them back,",
+        "Wash a bit with every quack!"
+      ],
+      "scene": "The bear holds the yellow rubber duck up in the shallow bubble bath with the water only up to his tummy and splashes softly, soft white bubbles around him, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Two blue ducks are bobbing near,",
+        "On my sponge, come over here!",
+        "Then my tummy, scrub and rub,",
+        "Bubbles popping in the tub!"
+      ],
+      "scene": "In a bright bathroom with soft mint tiles, the bear sits in a shallow warm bubble bath with the water only up to his tummy and his head well above the water, two blue rubber ducks bob nearby and the bear lets them climb onto a soft yellow sponge and guides them closer, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rubber ducks are floating out,",
+        "Rescue time! I splash about,",
+        "Catch them all and bring them back,",
+        "Wash a bit with every quack!"
+      ],
+      "scene": "The bear gently washes his tummy with the soft yellow sponge in the shallow bubble bath, two blue rubber ducks ride on a second soft yellow sponge next to him, his head well above the water, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Green duck hiding by my knees,",
+        "Washcloth net, come out now, please!",
+        "Scrub my legs and paws and heels,",
+        "Warm and bubbly, how it feels!"
+      ],
+      "scene": "In a bright bathroom with soft mint tiles, the bear sits in a shallow warm bubble bath with the water only up to his tummy and his head well above the water, a green rubber duck hides near his knees and the bear gently scoops it with a soft washcloth like a little net, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rubber ducks are floating out,",
+        "Rescue time! I splash about,",
+        "Catch them all and bring them back,",
+        "Wash a bit with every quack!"
+      ],
+      "scene": "The bear gently scrubs his legs, paws and heels with the soft washcloth, warm little bubbles all around, in the shallow bubble bath, the green rubber duck bobs beside him, his head well above the water, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "All my ducks sit in a line,",
+        "Rescue hero, feeling fine!",
+        "Mama holds the towel wide,",
+        "Snuggle up, all warm inside!"
+      ],
+      "scene": "In the bright bathroom with soft mint tiles, four rubber ducks in yellow, blue and green sit in a tidy little line on the edge of the tub, the bear sits in the shallow bath and waves happily at the ducks, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rubber ducks are floating out,",
+        "Rescue time! I splash about,",
+        "Catch them all and bring them back,",
+        "Wash a bit with every quack!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers holds a big soft cream towel wide open and wraps the bear in it as he stands on a soft bath mat beside the bathtub, the bear snuggles in and smiles, the four rubber ducks lined up on the tub edge, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-14",
+  "written_by": "studio"
+}

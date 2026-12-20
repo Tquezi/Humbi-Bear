@@ -1,0 +1,119 @@
+{
+  "id": "guess-the-tail",
+  "not_before": "2026-11-27",
+  "title": "Guess the Tail",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Describing and matching animal tails (bushy, fluffy, short, feathery, long and thin) and guessing which friend is hiding",
+  "tags": [
+    "animal tails song for kids",
+    "guess the animal song for toddlers",
+    "animal song for kids",
+    "guessing game song for preschool",
+    "animal friends song for kids"
+  ],
+  "music_style": [
+    "playful and bouncy, with a little curious pause before each friend pops out",
+    "pizzicato strings, xylophone, bassoon and soft bongos"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Bushy, orange, swishing wide,",
+        "Someone's tail is on this side,",
+        "Mint-green scarf and pointy ears,",
+        "It is Finn! My friend appears!"
+      ],
+      "scene": "In a sunny meadow with soft green grass, the bear crouches curiously in front of a big round green hedge, a bushy orange fox tail sticks out from one side of the hedge and swishes, Papa Bear in his cozy sky-blue knitted sweater stands nearby smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Guess the tail behind the hedge,",
+        "Peeking out along the edge,",
+        "Look and think and make a guess,",
+        "Out they pop! A friend, oh yes!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf jumps out from behind the big round green hedge and waves, the bear laughs and points at Finn's bushy orange tail, sunny meadow with little daisies, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny tail, a cotton ball,",
+        "Fluffy white and very small,",
+        "Long grey ears pop up so high,",
+        "It is Pip, a little shy!"
+      ],
+      "scene": "In the sunny meadow, a tiny fluffy white cotton tail peeks out from the bottom of the big round green hedge, the bear kneels on the grass and looks closely, Finn the Fox with orange fur and a mint-green scarf sits beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Guess the tail behind the hedge,",
+        "Peeking out along the edge,",
+        "Look and think and make a guess,",
+        "Out they pop! A friend, oh yes!"
+      ],
+      "scene": "Pip the Bunny, a tiny grey bunny girl with long soft ears and a fluffy white cotton tail peeks out shyly from behind the big round green hedge with her ears up, the bear and Finn the Fox with orange fur and a mint-green scarf smile and wave gently at her in the sunny meadow, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little tail below a shell,",
+        "Golden patterns, I can tell,",
+        "Slowly, gently, out she peeks,",
+        "Tilly smiles and softly speaks!"
+      ],
+      "scene": "In the sunny meadow, the edge of a golden-brown patterned shell and a very short little green tail show below the shell at the side of the big round green hedge, the bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears lean in curiously, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Guess the tail behind the hedge,",
+        "Peeking out along the edge,",
+        "Look and think and make a guess,",
+        "Out they pop! A friend, oh yes!"
+      ],
+      "scene": "Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell slowly steps out from behind the big round green hedge with a gentle smile and softly says hello, the bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears cheer softly around her in the sunny meadow, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Yellow feathers wag and flick,",
+        "Dot the duck comes out so quick!",
+        "Long thin tail, a twitchy nose,",
+        "Milo mouse on tippy-toes!"
+      ],
+      "scene": "In the sunny meadow, a few yellow tail feathers and then a long thin brown mouse tail and a little twitchy pink nose peek out from the big round green hedge, the bear points and laughs with Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Guess the tail behind the hedge,",
+        "Peeking out along the edge,",
+        "Look and think and make a guess,",
+        "Out they pop! A friend, oh yes!"
+      ],
+      "scene": "Dot the Duck, a cheerful little yellow duck in a small sky-blue hat and Milo the Mouse, a tiny brown mouse boy with big round ears, a long thin tail and a small red backpack pop out from behind the big round green hedge, Milo tiptoeing out on his tippy-toes, everyone laughs together in a happy little group with the bear, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell in the sunny meadow, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-14",
+  "written_by": "studio"
+}

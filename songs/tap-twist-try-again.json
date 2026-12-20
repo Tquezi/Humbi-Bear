@@ -1,0 +1,119 @@
+{
+  "id": "tap-twist-try-again",
+  "not_before": "2026-12-05",
+  "title": "Tap, Twist, Try Again!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Perseverance: when something does not work the first time, take a breath and try again step by step (find it, push it on, twist it, tap it)",
+  "tags": [
+    "never give up song for kids",
+    "try again song for toddlers",
+    "growth mindset song for kids",
+    "perseverance song for preschool",
+    "friendship song for kids"
+  ],
+  "music_style": [
+    "upbeat, warm and encouraging, a little click sound when the wheel snaps on",
+    "acoustic guitar, marimba, hand claps and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Pulling my red wagon fast,",
+        "Pop! A wheel goes rolling past,",
+        "Bump! It tips and stops right here,",
+        "\"Finn!\" I call, and Finn comes near."
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, the bear pulls a small red wooden toy wagon with big round yellow wheels by its handle, one yellow wheel has popped off and rolls away across the rug, the wagon tips a little, Finn the Fox with orange fur and a mint-green scarf turns around and hurries over to help, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "If it slips off, Finn, my friend,",
+        "Tap it, twist it, try again!",
+        "Try once more and turn by turn,",
+        "Every try's a way to learn!"
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, the bear and Finn the Fox with orange fur and a mint-green scarf kneel side by side next to a small red wooden toy wagon with big round yellow wheels that is missing one wheel, both hold up their paws ready to try, they look at each other with brave smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "There's the wheel, beside the chair,",
+        "On the peg it goes, right there,",
+        "Not quite on, and off it slips,",
+        "Oops! A wobble and it flips!"
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, the bear finds the round yellow toy wheel next to a little wooden chair and carefully pushes it onto the short wooden peg of a small red wooden toy wagon with big round yellow wheels, Finn the Fox with orange fur and a mint-green scarf watches closely, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "If it slips off, Finn, my friend,",
+        "Tap it, twist it, try again!",
+        "Try once more and turn by turn,",
+        "Every try's a way to learn!"
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, the yellow wheel has slipped off again and lies on the rug, the bear takes a calm deep breath and smiles, Finn the Fox with orange fur and a mint-green scarf gives him an encouraging pat on the shoulder, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Finn holds tight and keeps it still,",
+        "Twist it, turn it, yes we will!",
+        "Gentle taps, then one more spin,",
+        "Click! The wheel is snuggled in!"
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, Finn the Fox with orange fur and a mint-green scarf holds a small red wooden toy wagon with big round yellow wheels steady with both paws while the bear twists the yellow wheel onto the peg and gently taps it with his paw, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "If it slips off, Finn, my friend,",
+        "Tap it, twist it, try again!",
+        "Try once more and turn by turn,",
+        "Every try's a way to learn!"
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, the bear and Finn the Fox with orange fur and a mint-green scarf both tap and twist the air with their paws in a happy rhythm next to a small red wooden toy wagon with big round yellow wheels, the wheel sits firmly on the peg, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Grab the handle, pull it near,",
+        "Every wheel rolls on, we cheer!",
+        "Finn and I gave one more try,",
+        "Now our blocks go riding by!"
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, the bear pulls a small red wooden toy wagon with big round yellow wheels with all four wheels on, a few plain soft colourful toy blocks with no letters or numbers ride inside, Finn the Fox with orange fur and a mint-green scarf cheers and walks beside it, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "If it slips off, Finn, my friend,",
+        "Tap it, twist it, try again!",
+        "Try once more and turn by turn,",
+        "Every try's a way to learn!"
+      ],
+      "scene": "In a sunny playroom with a soft cream rug and low wooden toy shelves, the bear and Finn the Fox with orange fur and a mint-green scarf give each other a gentle high five beside a small red wooden toy wagon with big round yellow wheels full of plain soft colourful toy blocks with no letters or numbers, all four yellow wheels are on and rolling, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

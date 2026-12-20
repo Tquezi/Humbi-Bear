@@ -1,0 +1,352 @@
+{
+  "id": "ep009",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 9,
+  "title": "Invitations for Everyone",
+  "theme_de": "Andere einbeziehen",
+  "summary_de": "Little Bear und Finn malen Einladungen für das Willkommensfest und bringen sie zu Dot, Hazel und Pip. Dot will sofort helfen und übt sich im Zuhören, Hazel sagt nur „vielleicht“, und Pip ist nicht zu Hause. Die beiden legen die Einladung mit einer kleinen lila Blume vor ihren Bau. Finn hat Angst, dass niemand kommt.",
+  "summary": "Little Bear and Finn paint invitations for their welcome picnic and bring one to each of their new neighbours. Dot is excited, Hazel says maybe, and Pip isn't home. Will anyone come?",
+  "lesson": "When we invite everyone, nobody has to feel left out.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Mama Bear",
+    "Dot the Duck",
+    "Hazel the Hedgehog"
+  ],
+  "tags": [
+    "invitations",
+    "including others",
+    "painting",
+    "picnic"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear and Finn the fox cub proudly hold up colourful painted invitation cards with a sun and an oak tree on them, paint on their paws, at a wooden table full of paint pots. Both characters clearly visible, no readable text.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Invitations for Everyone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the round hut: Little Bear and Finn sit at a wooden table with paper, paint pots and brushes; Mama Bear brings more paper.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Grandpa Owl told a story, and Finn had a big idea: a welcome picnic for everyone! Today, Little Bear and Finn are making invitations."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Here's some more paper. And don't forget the yellow paint."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear paints a big yellow sun on a card; there is yellow paint on his paws and on his nose.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "I'm painting a sun on mine. Because a picnic needs sunshine!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear has yellow paint on his paws. And on his nose."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Oh, Little Bear. Now you have a sunny nose!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn concentrates, painting a big oak tree on his card, the tip of his tongue sticking out.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "And I'm painting the big oak. So everyone knows where to come."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear helps Little Bear and Finn fold three colourful painted invitation cards; no readable text.",
+      "characters": [
+        "mama_bear",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Mama Bear helps them write the words: Welcome Picnic, under the big oak, tomorrow afternoon. Three invitations. One for Dot, one for Hazel, and one for Pip."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Done! Tune-tastic!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "They put the invitations by the window to dry. Drip, drip, goes the paint."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn arrive at the round pond holding their invitations; Dot paddles toward them, excited.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "First stop: the pond."
+        },
+        {
+          "speaker": "dot",
+          "text": "Hello, hello! What's that? Is it for me? It's so colourful!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot holds the invitation in her wings and hops up and down with joy.",
+      "characters": [
+        "dot",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "It's an invitation to our welcome picnic. Tomorrow, under the big oak."
+        },
+        {
+          "speaker": "dot",
+          "text": "A picnic? I love picnics! Can I help? I can collect pretty leaves! Red ones, orange ones, yellow ones, and the brown ones with little spots, and..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot stops herself, takes a deep breath and holds a wing over her beak, listening to Finn.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Dot stops. She takes a deep breath. And she listens."
+        },
+        {
+          "speaker": "dot",
+          "text": "Sorry. What would you like help with?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Pretty leaves would be perfect, Dot!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Then I'll bring the prettiest leaves in the whole valley!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the big bramble hedge: Hazel sits weaving; Little Bear and Finn wave to her from a few steps away.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Next stop: the big bramble hedge. Little Bear and Finn don't come too close. They wave hello."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Hello, you two."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn lays an invitation on a flat stone in front of Hazel; Hazel looks at it over her round glasses.",
+      "characters": [
+        "finn",
+        "hazel",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "We made an invitation for you. For our picnic."
+        },
+        {
+          "speaker": "hazel",
+          "text": "A picnic? With lots of others?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes! Will you come?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel looks unsure, her spines a little bit up, thinking.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hazel looks at her pointy spines. She thinks for a long, long time."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Maybe."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "That's okay, Hazel. You're always welcome."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Then Hazel goes back to her weaving. But every now and then, she peeks at the invitation on the stone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn walk through the tall golden grass toward a small round burrow entrance.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last stop: the tall grass, where Pip lives. Finn knocks very softly next to her little burrow."
+        },
+        {
+          "speaker": "finn",
+          "text": "Pip? Are you there?",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A small round burrow entrance in the tall golden grass, quiet and empty. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But nobody answers. Pip isn't home."
+        },
+        {
+          "speaker": "finn",
+          "text": "Maybe she's out looking for flowers.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear places the invitation under a small stone in front of the burrow and puts a tiny purple flower on top; Finn watches.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Let's leave it here, under this stone. And look... I'll put a flower on top. Just like the one she left for us."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits on a log looking worried; Little Bear sits close beside him.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear... what if nobody comes? Hazel said maybe. And Pip wasn't even home."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We invited everyone. That's what matters. And Dot is coming!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn smiles a little; Little Bear puts an arm around his shoulders.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "You're right. And you're coming."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Of course I'm coming! It's our picnic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening in the tall grass: from a small burrow, a little grey paw reaches out and takes the invitation card and the tiny purple flower. Only the paw is visible.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That evening, in the tall grass, a little grey paw reaches out of the burrow. It takes the invitation. And the purple flower. Will everyone come to the picnic? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

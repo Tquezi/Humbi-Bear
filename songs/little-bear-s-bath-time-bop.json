@@ -1,0 +1,122 @@
+{
+  "id": "little-bear-s-bath-time-bop",
+  "title": "Little Bear’s Bath Time Bop",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Daily routine: bath time fun",
+  "tags": [
+    "bath time",
+    "routine",
+    "toddlers",
+    "bubbles",
+    "fun",
+    "water",
+    "kidssong",
+    "preschool"
+  ],
+  "music_style": [
+    "bouncy pop",
+    "light drums",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear loves bath time",
+        "Splashing water so fine",
+        "Bubbles floating all around",
+        "Happy sounds are found!"
+      ],
+      "scene": "Little Bear smiles in a big bathtub full of bubbles, happily splashing water."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splash, splash, bubbles pop",
+        "Rub and scrub, never stop",
+        "Little Bear’s bath time song",
+        "Sing and splash all day long"
+      ],
+      "scene": "Little Bear splashes bubbles with his paws, water droplets sparkling around."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Soap is bubbly and bright",
+        "Little Bear’s arms so white",
+        "Scrub the arms, scrub the feet",
+        "Bath time’s really neat!"
+      ],
+      "scene": "Little Bear uses a soft sponge to gently wash his arms and feet in the bath."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splash, splash, bubbles pop",
+        "Rub and scrub, never stop",
+        "Little Bear’s bath time song",
+        "Sing and splash all day long"
+      ],
+      "scene": "Little Bear giggles while bubbles float up as he splashes in the bathtub."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Rinse and wipe so clean",
+        "Shiny face and gleam",
+        "Little Bear dries with care",
+        "Bath time fun to share!"
+      ],
+      "scene": "Little Bear is wrapped in a fluffy towel, drying off with a happy smile."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splash, splash, bubbles pop",
+        "Rub and scrub, never stop",
+        "Little Bear’s bath time song",
+        "Sing and splash all day long"
+      ],
+      "scene": "Little Bear waves goodbye from the bathroom, still with wet hair and a big smile."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Clean and fresh, feeling great",
+        "Bath time is oh so late",
+        "Ready now to play and run",
+        "Bath time’s so much fun!"
+      ],
+      "scene": "Little Bear puts on his pajamas with a towel wrapped around, eager to play."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splash, splash, bubbles pop",
+        "Rub and scrub, never stop",
+        "Little Bear’s bath time song",
+        "Sing and splash all day long"
+      ],
+      "scene": "Little Bear waddles happily to his cozy bedroom after bath time."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

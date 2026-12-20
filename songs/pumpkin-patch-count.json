@@ -1,0 +1,118 @@
+{
+  "id": "pumpkin-patch-count",
+  "title": "Pumpkin Patch Count",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from 1 to 5 with pumpkins; words big and small",
+  "tags": [
+    "counting song for kids",
+    "pumpkin song for toddlers",
+    "count to 5",
+    "autumn song for kids",
+    "halloween song for toddlers not scary"
+  ],
+  "music_style": [
+    "cheerful",
+    "plucked ukulele, xylophone, soft hand claps and gentle shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear goes out to play,",
+        "Look, he finds pumpkin one!",
+        "Resting on the crunchy leaves,",
+        "Glowing in the autumn sun."
+      ],
+      "scene": "A sunny autumn garden with red and yellow leaves; the bear kneels beside one bright orange pumpkin on a soft pile of leaves and points at it happily."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, from one to five,",
+        "Orange pumpkins, round and tall,",
+        "Big ones, tiny ones, in a row,",
+        "Little Bear can count them all!"
+      ],
+      "scene": "The bear holds up one paw with fingers spread, smiling, with one pumpkin beside him in the autumn garden."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here comes pumpkin number two,",
+        "Hiding by the wooden shed,",
+        "Pumpkin three is right beside,",
+        "With a curly stem on its head."
+      ],
+      "scene": "Next to a small wooden garden shed, the bear peeks around the corner and finds two pumpkins side by side, one with a curly green stem."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, from one to five,",
+        "Orange pumpkins, round and tall,",
+        "Big ones, tiny ones, in a row,",
+        "Little Bear can count them all!"
+      ],
+      "scene": "The bear claps his paws in front of three pumpkins in a row, falling leaves drifting around him."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pumpkin four is very big,",
+        "Little Bear can hardly lift!",
+        "Pumpkin five is just this small,",
+        "Like a tiny autumn gift."
+      ],
+      "scene": "The bear tries to lift a very big round pumpkin with both arms and a surprised happy face; a tiny pumpkin sits in the grass next to him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, from one to five,",
+        "Orange pumpkins, round and tall,",
+        "Big ones, tiny ones, in a row,",
+        "Little Bear can count them all!"
+      ],
+      "scene": "The bear sits in the grass between a big pumpkin and a tiny pumpkin, comparing them with a curious smile."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Line them up and count again,",
+        "One, two, three, four, five, hooray!",
+        "Little Bear says thank you, garden,",
+        "For our happy pumpkin day."
+      ],
+      "scene": "Five pumpkins stand in a neat row from biggest to smallest on a garden path; the bear stands at the end, arms up in a happy cheer."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, from one to five,",
+        "Orange pumpkins, round and tall,",
+        "Big ones, tiny ones, in a row,",
+        "Little Bear can count them all!"
+      ],
+      "scene": "The bear dances in front of all five pumpkins in a row under a soft blue sky with a few leaves floating down."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

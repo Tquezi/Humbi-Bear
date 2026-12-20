@@ -1,0 +1,119 @@
+{
+  "id": "cheer-for-pip",
+  "not_before": "2026-12-10",
+  "title": "Cheer for Pip!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Kindness: encouraging a friend who tries something new, cheering for her and being happy together when she does it",
+  "tags": [
+    "encouragement song for kids",
+    "kindness song for kids",
+    "friendship song for toddlers",
+    "you can do it song for kids",
+    "brave song for kids"
+  ],
+  "music_style": [
+    "upbeat, warm and joyful, a bright marching beat with a big happy lift in the chorus",
+    "ukulele, xylophone, hand claps, tambourine and bouncy bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a log so low and flat,",
+        "Pip's long ears go down like that,",
+        "\"Can I do it?\" Pip feels small,",
+        "\"Will I wobble? Will I fall?\""
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, Pip the Bunny, a tiny grey bunny girl with long soft ears stands at one end of the very low log and looks at it a little unsure, her long soft ears hang down a little, the bear and Finn the Fox with orange fur and a mint-green scarf stand nearby on the grass, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Cheer for Pip, she's on her way,",
+        "\"You can do it!\" we all say,",
+        "Clap our paws, then wave them, too,",
+        "Pip, we're proud, so proud of you!"
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, the bear and Finn the Fox with orange fur and a mint-green scarf stand on the grass beside the very low log and clap their paws for Pip the Bunny, a tiny grey bunny girl with long soft ears, who gives a small brave smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Grandpa Owl comes very near,",
+        "\"I'm right here,\" he says, \"my dear.\"",
+        "Pip puts one paw on the wood,",
+        "Then the other, feeling good!"
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes stands on the grass right beside the very low log with one soft wing held out close to Pip the Bunny, a tiny grey bunny girl with long soft ears, who puts her first paw on the log, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Cheer for Pip, she's on her way,",
+        "\"You can do it!\" we all say,",
+        "Clap our paws, then wave them, too,",
+        "Pip, we're proud, so proud of you!"
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, Pip the Bunny, a tiny grey bunny girl with long soft ears stands with both feet on the very low log and smiles, the bear and Finn the Fox with orange fur and a mint-green scarf clap on the grass beside it, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes stays right next to her, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Halfway there, her arms stretch wide,",
+        "Finn and I walk at her side,",
+        "Little wobble, tiny dip,",
+        "On and on goes little Pip!"
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, Pip the Bunny, a tiny grey bunny girl with long soft ears walks along the middle of the very low log with her arms stretched out wide, the bear and Finn the Fox with orange fur and a mint-green scarf walk slowly beside the log on the grass, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes walks along close to her, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Cheer for Pip, she's on her way,",
+        "\"You can do it!\" we all say,",
+        "Clap our paws, then wave them, too,",
+        "Pip, we're proud, so proud of you!"
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, Pip the Bunny, a tiny grey bunny girl with long soft ears wobbles a tiny bit on the very low log and laughs, the bear and Finn the Fox with orange fur and a mint-green scarf cheer with their paws in the air on the grass, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes stays right beside her, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Last small step, and down she hops,",
+        "All our cheering never stops,",
+        "Pip smiles big and calls out clear,",
+        "\"Now it's your turn! I will cheer!\""
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, Pip the Bunny, a tiny grey bunny girl with long soft ears hops down from the end of the very low log onto the soft grass with a huge smile, the bear and Finn the Fox with orange fur and a mint-green scarf cheer, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes claps his wings, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Cheer for Pip, she's on her way,",
+        "\"You can do it!\" we all say,",
+        "Clap our paws, then wave them, too,",
+        "Pip, we're proud, so proud of you!"
+      ],
+      "scene": "in a sunny flowery meadow with a very low, wide fallen log lying flat on soft green grass, the bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears hug in a happy group on the soft grass next to the very low log, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes smiles kindly beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

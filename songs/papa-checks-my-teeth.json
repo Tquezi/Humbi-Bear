@@ -1,0 +1,119 @@
+{
+  "id": "papa-checks-my-teeth",
+  "not_before": "2026-12-21",
+  "title": "Papa Checks My Teeth",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Toothbrushing with a grown-up: brushing alone first with a pea-sized dab of toothpaste, then opening wide so Papa can brush again and find every back corner, spitting out and a mirror smile",
+  "tags": [
+    "toothbrushing song for toddlers",
+    "brush your teeth song for kids",
+    "bedtime routine song for kids",
+    "healthy habits song for kids",
+    "daddy song for kids"
+  ],
+  "music_style": [
+    "bright, bouncy and cheerful, with a little twinkle sound for every corner Papa finds",
+    "acoustic guitar, xylophone, soft bongos and a whistled melody"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Toothbrush time, I hold it tight,",
+        "Just a pea of paste, just right,",
+        "Front and back, I brush along,",
+        "Humming my own toothbrush song!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, the bear stands on the step stool at the sink and brushes his teeth by himself with a small pastel-yellow toothbrush that has a tiny pea-sized dab of white toothpaste, Papa Bear in his cozy sky-blue knitted sweater smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa checks my teeth for me,",
+        "Open wide as wide can be,",
+        "Papa brushes, I count too,",
+        "One more corner, shiny-new!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, the bear sits on the little wooden step stool with his mouth open wide while Papa Bear in his cozy sky-blue knitted sweater kneels in front of him and gently brushes his teeth with the small pastel-yellow toothbrush, the bear holds up one finger to count, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Brush goes up to Papa's paw,",
+        "Open up my lion jaw!",
+        "Lean back on his comfy knee,",
+        "Lots of teeth for him to see!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, the bear happily hands his small pastel-yellow toothbrush up to Papa Bear in his cozy sky-blue knitted sweater, the bear opens his mouth very wide like a friendly roaring lion cub, both grinning, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa checks my teeth for me,",
+        "Open wide as wide can be,",
+        "Papa brushes, I count too,",
+        "One more corner, shiny-new!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, the bear leans back comfortably on the knee of Papa Bear in his cozy sky-blue knitted sweater, who sits on a low stool and carefully brushes the bear's teeth with the small pastel-yellow toothbrush, the bear holds up two fingers to count, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Way in back, behind my cheek,",
+        "Papa takes another peek,",
+        "Corner one and corner two,",
+        "Then a third one! Wow, woo-hoo!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, Papa Bear in his cozy sky-blue knitted sweater peeks into the bear's wide open mouth and gently brushes a back tooth with the small pastel-yellow toothbrush, the bear's eyes are bright and curious, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa checks my teeth for me,",
+        "Open wide as wide can be,",
+        "Papa brushes, I count too,",
+        "One more corner, shiny-new!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, the bear proudly holds up three fingers while Papa Bear in his cozy sky-blue knitted sweater laughs and holds the small pastel-yellow toothbrush, a few soft white toothpaste bubbles on the bear's lips, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Swish and spit, then rinse the cup,",
+        "Tap the brush and stand it up!",
+        "Look! Two smiles, so clean and white,",
+        "Papa's big and mine is bright!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, the bear stands on the step stool and spits a little white foam into the small white sink, Papa Bear in his cozy sky-blue knitted sweater stands right beside him with a little cup of water, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa checks my teeth for me,",
+        "Open wide as wide can be,",
+        "Papa brushes, I count too,",
+        "One more corner, shiny-new!"
+      ],
+      "scene": "in a bright cozy bathroom with mint-green tiles, a small white sink, a round mirror and a little wooden step stool, the bear and Papa Bear in his cozy sky-blue knitted sweater stand side by side in front of the round mirror and show their big clean smiles, tiny sparkles twinkle on the bear's shiny teeth, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

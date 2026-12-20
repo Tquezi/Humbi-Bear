@@ -1,0 +1,352 @@
+{
+  "id": "ep013",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 13,
+  "title": "Finn Is Grumpy",
+  "theme_de": "Gefühle benennen und sich entschuldigen",
+  "summary_de": "Finn wacht schlecht gelaunt auf und fährt Dot an, als sie ihm helfen will. Little Bear hilft ihm herauszufinden, was er fühlt: Er ist nicht wütend, sondern traurig und vermisst sein altes Zuhause und seine Mama. Danach entschuldigt sich Finn bei Dot mit einem schönen Blatt, und die beiden sind wieder Freunde.",
+  "summary": "Finn wakes up in a very grumpy mood and shouts at Dot. With Little Bear's help, he finds out what he is really feeling, and learns how to say sorry.",
+  "lesson": "Naming our feelings helps us understand them. And when we hurt someone, we can say sorry.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck"
+  ],
+  "tags": [
+    "feelings",
+    "saying sorry",
+    "grumpy",
+    "friendship"
+  ],
+  "music_mood": "gentle",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Finn the fox cub stands with crossed arms and a big grumpy frown on the autumn meadow, while Little Bear looks at him kindly and a little worried. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "finn",
+    "little_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Finn Is Grumpy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning at the edge of the woods: Finn comes out of his burrow with a big frown and crossed arms.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends searched the whole valley for Finn's scarf. They found lots of things, but not the scarf. This morning, Finn wakes up with a frown."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hmph."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear waves cheerfully; Finn kicks a pile of leaves.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Good morning, Finn! Shall we look for your scarf again?"
+        },
+        {
+          "speaker": "finn",
+          "text": "What's the point? We'll never find it."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn kicks a pile of leaves. Swish."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot comes waddling quickly along the path, flapping her wings and chattering happily.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Good morning! Good morning! I had an idea! Maybe the scarf is in a tree! Or on a roof! Or maybe a bird took it for her nest! Or..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn shouts with his eyes squeezed shut; Dot steps back, startled.",
+      "characters": [
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Stop it, Dot! You talk too much! Just be quiet!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot stops. Her eyes fill with tears."
+        },
+        {
+          "speaker": "dot",
+          "text": "I... I just wanted to help.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot waddles away along the path toward the pond, her head down.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot turns around and waddles back to the pond, all alone. She doesn't feel like splashing today."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks down at his paws; Little Bear stands next to him, quiet.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn looks at his paws. His tummy feels funny. All twisty and tight."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Finn... are you angry?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Yes! No... I don't know."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit side by side on a fallen log.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Mama says feelings live in our bodies. Where do you feel it?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Here, in my tummy. And in my throat. Like a big lump."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear puts his paw gently on Finn's shoulder.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "When I'm angry, my paws want to stomp. When I'm scared, my tummy feels wobbly. And when I'm sad, I get a lump in my throat."
+        },
+        {
+          "speaker": "finn",
+          "text": "A lump in my throat... Then maybe I'm not angry. Maybe I'm sad."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks toward the faraway woods with tears in his eyes.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I miss my scarf. And I miss my old forest. And my mama. Sometimes I miss everything."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn cries. And Little Bear just stays with him."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear gives Finn a big, warm hug on the log.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "It's okay to be sad, Finn. I'm here."
+        },
+        {
+          "speaker": "narrator",
+          "text": "After a while, the big lump in Finn's throat gets a little smaller."
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you, Little Bear. It helps to say it out loud."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Feelings get smaller when we share them."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn wipes his eyes and looks toward the pond, worried.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Oh no. I was mean to Dot. And she was only trying to help."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "What can you do?"
+        },
+        {
+          "speaker": "finn",
+          "text": "I can say sorry."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn picks up a beautiful bright orange leaf from the path; Little Bear walks beside him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "On the way to the pond, Finn picks up the prettiest orange leaf he can find. Dot loves pretty leaves."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the pond, Dot sits sadly on a flat stone; Finn holds out the orange leaf to her.",
+      "characters": [
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Dot, I'm sorry I shouted at you. I wasn't really angry with you. I was sad about my scarf. But shouting wasn't kind."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot takes the orange leaf in her wing and smiles.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Thank you for saying sorry, Finn. And I'm sorry I talked so much. Sometimes my words just run and run!"
+        },
+        {
+          "speaker": "finn",
+          "text": "I like your words, Dot. Just... maybe not all at once."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot laughs. Quack-quack-quack!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Finn and Little Bear smile together at the edge of the pond.",
+      "characters": [
+        "dot",
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Friends again?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Friends again."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And Dot is so happy, she splashes everyone with pond water. Splish! Splash!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Early morning after a night of rain: a big puddle on the path shines in the sun, and a tiny mint-green woolly thread lies in it. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, it rains. And in the morning, in a puddle on the path, something small and green is waiting. What could it be? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

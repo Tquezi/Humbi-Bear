@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-sharing-picnic",
+  "title": "Little Bear’s Sharing Picnic",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "sharing and kindness",
+  "tags": [
+    "sharing",
+    "kindness",
+    "picnic",
+    "toddlers",
+    "preschool",
+    "little bear",
+    "friends",
+    "outdoor play",
+    "fun"
+  ],
+  "music_style": [
+    "bouncy",
+    "acoustic guitar",
+    "friendly"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has a picnic today,",
+        "Friends all come to laugh and play,",
+        "Share your toys and share your cheer,",
+        "Kindness grows when friends are near."
+      ],
+      "scene": "Little Bear spreading a picnic blanket in the park with friends arriving."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, give and care,",
+        "Kindness spreads everywhere,",
+        "Share, share, fun to do,",
+        "Little Bear shares with you!"
+      ],
+      "scene": "Little Bear handing a toy to a friend with a happy smile outdoors."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Pass the ball, and share the kite,",
+        "Play together, what a sight,",
+        "Little Bear loves to share today,",
+        "Friends feel happy, come what may."
+      ],
+      "scene": "Little Bear and friends passing a ball and flying a kite on a sunny field."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, give and care,",
+        "Kindness spreads everywhere,",
+        "Share, share, fun to do,",
+        "Little Bear shares with you!"
+      ],
+      "scene": "Little Bear and friends sitting in a circle, sharing snacks and toys happily."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "If a friend feels sad or blue,",
+        "Share a smile to help them through,",
+        "Kindness makes the heart grow bright,",
+        "Sharing makes the world just right."
+      ],
+      "scene": "Little Bear giving a friend a gentle hug with others smiling nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, give and care,",
+        "Kindness spreads everywhere,",
+        "Share, share, fun to do,",
+        "Little Bear shares with you!"
+      ],
+      "scene": "Little Bear and friends holding hands under a sunny sky with flowers."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Every day and every night,",
+        "Share your love and share your light,",
+        "Little Bear and friends agree,",
+        "Sharing makes us happy and free."
+      ],
+      "scene": "Little Bear waving goodbye as friends leave the park, all smiling happily."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, give and care,",
+        "Kindness spreads everywhere,",
+        "Share, share, fun to do,",
+        "Little Bear shares with you!"
+      ],
+      "scene": "Little Bear blowing kisses with a bright sunset behind, smiling warmly."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

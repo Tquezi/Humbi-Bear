@@ -1,0 +1,151 @@
+{
+  "id": "floppy-sleepy-bear",
+  "title": "Floppy, Sleepy Bear",
+  "category": "lullaby",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Relaxing the body before sleep: tensing and softening the toes, legs, tummy, arms and face one after another until the whole body feels heavy and calm",
+  "tags": [
+    "relaxation song for toddlers",
+    "bedtime song for kids",
+    "calm body song for sleep",
+    "mindfulness lullaby",
+    "lullaby"
+  ],
+  "music_style": [
+    "very slow gentle lullaby, about 60 beats per minute, in a soft 3/4 sway",
+    "soft hushed warm female vocal, singing quietly and tenderly",
+    "music box, soft piano and harp, no drums, no percussion",
+    "calm, dreamy and sleepy, quiet from start to end"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 4,
+      "styles": [
+        "very soft music box intro, slow and quiet"
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Wiggle toes, then let them rest,",
+        "Floppy toes are floppy best,",
+        "Legs go heavy, like warm bread,",
+        "Sinking softly in my bed."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies on his back in his little bed on a soft quilt, a small warm bedside lamp glowing low, the bear wiggles his toes under the quilt and then lets them rest, smiling softly, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Floppy, floppy, soft like dough,",
+        "Sleepy body, let it go,",
+        "Heavy, heavy, warm and deep,",
+        "Floppy bear is falling asleep."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies on his back in his little bed on a soft quilt, a small warm bedside lamp glowing low, the bear lies completely relaxed with his arms beside him, his eyes softly closed, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Tummy rises, up and down,",
+        "Like a balloon, soft and round,",
+        "Breathe in slow and breathe out too,",
+        "Tummy knows just what to do."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies on his back in his little bed on a soft quilt, a small warm bedside lamp glowing low, the bear rests one paw on his round tummy and watches it rise and fall slowly as he breathes, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Floppy, floppy, soft like dough,",
+        "Sleepy body, let it go,",
+        "Heavy, heavy, warm and deep,",
+        "Floppy bear is falling asleep."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies on his back in his little bed on a soft quilt, a small warm bedside lamp glowing low, close view of the bear's calm face, eyes closed, a peaceful smile, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Squeeze my paws, then let them go,",
+        "Floppy arms, now soft and slow,",
+        "Shoulders down and face so still,",
+        "Calm as snow upon a hill."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies on his back in his little bed on a soft quilt, a small warm bedside lamp glowing low, the bear gently squeezes his paws into fists and then lets them open, his arms flop softly onto the quilt, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Floppy, floppy, soft like dough,",
+        "Sleepy body, let it go,",
+        "Heavy, heavy, warm and deep,",
+        "Floppy bear is falling asleep."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies on his back in his little bed on a soft quilt, a small warm bedside lamp glowing low, Papa Bear in his cozy sky-blue knitted sweater sits quietly on the edge of the bed and pulls the quilt up gently, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Every bit of me is sleepy,",
+        "Soft and warm and floppy-deepy,",
+        "Close my eyes and float away,",
+        "Floppy dreams till break of day."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies on his back in his little bed on a soft quilt, a small warm bedside lamp glowing low, the bear sleeps deeply, completely relaxed, Papa Bear in his cozy sky-blue knitted sweater turns the lamp very low, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Floppy, floppy, soft like dough,",
+        "Sleepy body, let it go,",
+        "Heavy, heavy, warm and deep,",
+        "Floppy bear is falling asleep."
+      ],
+      "scene": "in the bear's cozy bedroom at night, wide calm view of the bear sleeping peacefully under his quilt, soft stars in the window, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 10,
+      "styles": [
+        "very soft music box ending, slowing down, fading to silence"
+      ]
+    }
+  ],
+  "created": "2026-12-03",
+  "written_by": "studio"
+}

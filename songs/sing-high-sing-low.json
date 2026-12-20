@@ -1,0 +1,119 @@
+{
+  "id": "sing-high-sing-low",
+  "not_before": "2026-11-29",
+  "title": "Sing High, Sing Low",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Music: hearing and singing high and low notes, reaching up for high and crouching down for low",
+  "tags": [
+    "high and low song for kids",
+    "music for toddlers",
+    "music and movement for preschool",
+    "singing song for kids",
+    "pitch song for kids"
+  ],
+  "music_style": [
+    "joyful and playful, with the melody jumping clearly up for high and down for low",
+    "piano, flute, tuba and soft brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Milo sings a squeaky note,",
+        "Up and up I watch it float,",
+        "Arms up high, I stretch up tall,",
+        "Peep! A happy, high-up call!"
+      ],
+      "scene": "In a sunny garden behind the bear family home with soft green grass, round pastel flowers and a low wooden bench, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack stands on his tiptoes and sings a tiny squeaky note, the bear stands beside him and stretches both arms up to sing high too, soft colourful sound swirls float up into the air, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sing high! Arms up, flap a wing,",
+        "Peep like birdies in the spring!",
+        "Sing low! Crouch down, little bear,",
+        "Rumble, rumble, deep down there!"
+      ],
+      "scene": "The bear stretches both paws up toward the sky and sings high with a happy face, while Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack crouches down low on the soft grass beside him and sings low, soft colourful sound swirls float around them in the sunny garden, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's voice, a rumble deep,",
+        "Like a drum that's half asleep!",
+        "Down I crouch, my knees bent wide,",
+        "Low notes rumble from inside!"
+      ],
+      "scene": "In a sunny garden behind the bear family home with soft green grass, round pastel flowers and a low wooden bench, Papa Bear in his cozy sky-blue knitted sweater sits on the low wooden bench and sings a deep rumbly note with a warm smile, the bear crouches down low on the grass beside him with his knees bent wide, soft round sound swirls ripple along the grass, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sing high! Arms up, flap a wing,",
+        "Peep like birdies in the spring!",
+        "Sing low! Crouch down, little bear,",
+        "Rumble, rumble, deep down there!"
+      ],
+      "scene": "The bear crouches down low and sings a deep note while Papa Bear in his cozy sky-blue knitted sweater rumbles along on the low wooden bench, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack stretches up high beside them in the sunny garden, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now my voice is on a swing,",
+        "Up and down, I sway and sing,",
+        "High I zoom, then low I drop,",
+        "Swing back up, and then I stop!"
+      ],
+      "scene": "In a sunny garden behind the bear family home with soft green grass, round pastel flowers and a low wooden bench, the bear leans gently to one side as he sings, with one paw raised up high and the other paw pointing down low, a soft ribbon of colourful sound swirls loops up and down around him like a swing, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sing high! Arms up, flap a wing,",
+        "Peep like birdies in the spring!",
+        "Sing low! Crouch down, little bear,",
+        "Rumble, rumble, deep down there!"
+      ],
+      "scene": "The bear and Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack reach up high on their tiptoes while Papa Bear in his cozy sky-blue knitted sweater spreads his arms wide and sings along in the sunny garden, soft sound swirls rise and fall around them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "All my friends now sing along,",
+        "High and low make one big song,",
+        "Milo peeps and Papa hums,",
+        "Finn goes tap on tiny drums!"
+      ],
+      "scene": "In a sunny garden behind the bear family home with soft green grass, round pastel flowers and a low wooden bench, Finn the Fox with orange fur and a mint-green scarf taps a beat on two small plain wooden hand drums, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack peeps a high note, Papa Bear in his cozy sky-blue knitted sweater hums a deep note on the low wooden bench, and the bear sings in the middle with a big smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sing high! Arms up, flap a wing,",
+        "Peep like birdies in the spring!",
+        "Sing low! Crouch down, little bear,",
+        "Rumble, rumble, deep down there!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack and Papa Bear in his cozy sky-blue knitted sweater sing and sway together in a happy little circle in the sunny garden, soft colourful sound swirls float up high and ripple down low around them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

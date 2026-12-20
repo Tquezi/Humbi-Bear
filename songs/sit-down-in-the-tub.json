@@ -1,0 +1,119 @@
+{
+  "id": "sit-down-in-the-tub",
+  "not_before": "2026-12-24",
+  "title": "Sit Down in the Tub",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bath safety: stay sitting in the tub, keep the water inside, hold on tight to stand up, and a grown-up stays right beside the tub the whole time",
+  "tags": [
+    "bath song for kids",
+    "bath safety song for kids",
+    "bath time song for toddlers",
+    "bathtub song for kids",
+    "healthy habits song for kids"
+  ],
+  "music_style": [
+    "cheerful, splashy and bouncy, a playful bath-time beat",
+    "marimba, ukulele, soft hand claps and bubbly synth plucks"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama dips her paw to test,",
+        "Warm, not hot, that feels the best,",
+        "In I climb and down I sit,",
+        "Bubbles float around a bit."
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub and dips her paw into the shallow water to test it, the bear sits down in the tub and smiles at a few floating bubbles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sit down, sit down in the tub,",
+        "Tiny splashes, glub, glub, glub,",
+        "Bottom down and paws can play,",
+        "Mama's close and here she'll stay!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, the bear sits happily in the tub and makes tiny splashes with both paws low on the water, Mama Bear in her soft peach apron with tiny white flowers kneels right beside the tub and claps along, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Splash it low and keep it in,",
+        "Little ripples make me grin,",
+        "Floor stays dry, no puddle there,",
+        "Water stays in, I take care!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, the bear sits in the tub and makes small ripples with one paw, every drop stays inside the tub and the bath mat on the floor is dry, Mama Bear in her soft peach apron with tiny white flowers sits on a low stool right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sit down, sit down in the tub,",
+        "Tiny splashes, glub, glub, glub,",
+        "Bottom down and paws can play,",
+        "Mama's close and here she'll stay!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, the bear sits in the tub with a little yellow rubber duck floating beside him, Mama Bear in her soft peach apron with tiny white flowers kneels at the edge of the tub and smiles, a fluffy towel hangs on a hook nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Time to stand? I hold the side,",
+        "Mama's paw is open wide,",
+        "Gently, steady, up I stand,",
+        "Slow and careful, paw in hand."
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, the bear holds the rim of the tub with one paw and Mama's open paw with the other and stands up slowly and carefully, Mama Bear in her soft peach apron with tiny white flowers kneels close beside the tub and holds him steady, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sit down, sit down in the tub,",
+        "Tiny splashes, glub, glub, glub,",
+        "Bottom down and paws can play,",
+        "Mama's close and here she'll stay!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, the bear sits back down in the tub with a proud grin, Mama Bear in her soft peach apron with tiny white flowers gives him a gentle thumbs up from right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Mama never walks away,",
+        "She stays close so I can play,",
+        "Every splash and every scrub,",
+        "Mama's right beside the tub!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, the bear sits in the tub and rinses his tummy with water from a small cup, Mama Bear in her soft peach apron with tiny white flowers sits right beside the tub and watches him with a warm smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sit down, sit down in the tub,",
+        "Tiny splashes, glub, glub, glub,",
+        "Bottom down and paws can play,",
+        "Mama's close and here she'll stay!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a round sky-blue bathtub with only a little warm water up to the bear's tummy and a soft non-slip mat inside the tub, Mama Bear in her soft peach apron with tiny white flowers wraps the bear in a big fluffy pastel-yellow towel right next to the tub, the bear snuggles in and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

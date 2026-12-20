@@ -1,0 +1,119 @@
+{
+  "id": "wash-every-finger-clean",
+  "not_before": "2026-12-26",
+  "title": "Wash Every Finger Clean",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Thorough hand washing before eating: soap up the palms, both thumbs, every single finger, in between and the backs of the paws, then rinse and dry",
+  "tags": [
+    "hand washing song for toddlers",
+    "wash your hands song for kids",
+    "healthy habits song for kids",
+    "before eating song for kids",
+    "fingers song for kids"
+  ],
+  "music_style": [
+    "bright, bubbly and upbeat, a clean splashy pop beat",
+    "ukulele, glockenspiel, soft hand claps and bouncy bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Snack is waiting on the plate,",
+        "Wash my paws first, snack can wait!",
+        "Step up on my little stool,",
+        "Papa's near me, that's the rule."
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small sink and a low wooden step stool at the sink, the bear climbs onto the low wooden step stool at the sink, Papa Bear in his cozy sky-blue knitted sweater stands right beside him and turns on the warm water, a small plain soap pump stands on the sink, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash every finger, every one,",
+        "Bubbles, bubbles, scrubbing fun,",
+        "Thumbs and backs and in between,",
+        "Wash every finger clean, so clean!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small sink and a low wooden step stool at the sink, the bear rubs his soapy paws together over the sink with fluffy white bubbles between his fingers, Papa Bear in his cozy sky-blue knitted sweater stands right beside him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "One small pump of soap, then swirl,",
+        "Palms together, scrub and whirl,",
+        "Hug each thumb and twist around,",
+        "Squishy bubbles, soft and round!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small sink and a low wooden step stool at the sink, Papa Bear in his cozy sky-blue knitted sweater presses the small plain soap pump once onto the bear's paws, the bear rubs his palms together and wraps one paw around his other thumb, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash every finger, every one,",
+        "Bubbles, bubbles, scrubbing fun,",
+        "Thumbs and backs and in between,",
+        "Wash every finger clean, so clean!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small sink and a low wooden step stool at the sink, the bear holds up both round paws covered in soft white bubbles and giggles, Papa Bear in his cozy sky-blue knitted sweater shows his own foamy paws beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pointer finger, middle too,",
+        "Ring and pinky, wash them through,",
+        "Every finger, one by one,",
+        "Ten clean fingers, look, all done!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small sink and a low wooden step stool at the sink, the bear looks closely at his round foamy paws and scrubs them carefully with a focused little smile, Papa Bear in his cozy sky-blue knitted sweater washes his own paws next to him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash every finger, every one,",
+        "Bubbles, bubbles, scrubbing fun,",
+        "Thumbs and backs and in between,",
+        "Wash every finger clean, so clean!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small sink and a low wooden step stool at the sink, the bear rubs his two round foamy paws together over the sink while fluffy bubbles float up around him, Papa Bear in his cozy sky-blue knitted sweater nods proudly beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Flip my paws and wash the backs,",
+        "Rinse them off, then time for snacks!",
+        "Pat-pat dry, I find my seat,",
+        "Clean paws ready, now we eat!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small sink and a low wooden step stool at the sink, the bear flips his paws and rubs foam on the backs of them, then rinses them under the warm water, Papa Bear in his cozy sky-blue knitted sweater stands close beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash every finger, every one,",
+        "Bubbles, bubbles, scrubbing fun,",
+        "Thumbs and backs and in between,",
+        "Wash every finger clean, so clean!"
+      ],
+      "scene": "in the cozy kitchen of the bear family home with a small round wooden table, the bear sits at the table in front of a plate of apple slices and proudly shows his clean dry paws, Papa Bear in his cozy sky-blue knitted sweater sits next to him with a fluffy towel over his shoulder, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

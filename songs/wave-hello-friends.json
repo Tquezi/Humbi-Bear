@@ -1,0 +1,118 @@
+{
+  "id": "wave-hello-friends",
+  "title": "Wave Hello, Friends!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Greeting friends in different ways: wave, high five, small shy wave, finger wiggle, slow wave, tail thump",
+  "tags": [
+    "hello song for kids",
+    "good morning song for preschool",
+    "circle time song",
+    "greeting song for toddlers",
+    "friendship song for kids"
+  ],
+  "music_style": [
+    "friendly, bright and bouncy",
+    "ukulele, handclaps, glockenspiel, light bass and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Morning circle on the mat,",
+        "Who is here? Look at that!",
+        "Finn is here and Pip is near,",
+        "Wave hello, I'm glad you're here!"
+      ],
+      "scene": "In a cozy round playroom in Honey Hollow with a soft mint circle rug, the bear sits on the rug and waves to Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears, who sit beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, hello, wave hello,",
+        "Waving to the friends I know,",
+        "Hello high and hello low,",
+        "Hello, hello, wave hello!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears sit in a circle on the mint rug and wave with one paw high and one paw low, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "High five, Finn, up in the air,",
+        "Pip waves softly from her chair,",
+        "Big hellos and small ones too,",
+        "Every hello says, \"I like you!\""
+      ],
+      "scene": "The bear gives Finn the Fox with orange fur and a mint-green scarf a high five in the air, while Pip the Bunny, a tiny grey bunny girl with long soft ears gives a tiny shy wave from a small wooden chair, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, hello, wave hello,",
+        "Waving to the friends I know,",
+        "Hello high and hello low,",
+        "Hello, hello, wave hello!"
+      ],
+      "scene": "On the mint circle rug, the bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears wave with both paws high above their heads, Pip's long ears bounce, everyone is smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Milo's fingers wiggle, wiggle,",
+        "Hazel waves and gives a giggle,",
+        "Tilly waves, so calm and slow,",
+        "Every wave a warm hello!"
+      ],
+      "scene": "On the circle rug, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack wiggles his fingers, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses waves and giggles, and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell waves very slowly, the bear waves back to each of them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, hello, wave hello,",
+        "Waving to the friends I know,",
+        "Hello high and hello low,",
+        "Hello, hello, wave hello!"
+      ],
+      "scene": "On the circle rug, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses and Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell wave one after another like a little wave going around the circle, the bear waves along at the end of the wave, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Benny thumps his tail, thump, thump,",
+        "Now we all stand up and jump,",
+        "Hello, friends, let's start the day,",
+        "Hello, hello, let's go and play!"
+      ],
+      "scene": "Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer thumps his flat tail on the rug and the bear jumps up happily, the other friends jump up too, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hello, hello, wave hello,",
+        "Waving to the friends I know,",
+        "Hello high and hello low,",
+        "Hello, hello, wave hello!"
+      ],
+      "scene": "In front, the bear, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer stand on the mint rug and wave hello, while Milo the Mouse, Hazel the Hedgehog and Tilly the Tortoise wave small in the background of the big circle, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

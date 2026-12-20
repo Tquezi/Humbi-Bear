@@ -1,0 +1,124 @@
+{
+  "id": "kindness-everywhere",
+  "title": "Kindness Everywhere",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Learning about simple acts of kindness",
+  "tags": [
+    "kindness",
+    "sharing",
+    "feelings",
+    "friendship",
+    "toddlers",
+    "preschool",
+    "gentle",
+    "sharing",
+    "happy",
+    "bear"
+  ],
+  "music_style": [
+    "warm",
+    "acoustic guitar",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear says, \"Be kind today\"",
+        "Share a smile and laugh and play",
+        "Helping friends is lots of fun",
+        "Kindness shines for everyone"
+      ],
+      "scene": "Little Bear smiling and sharing toys with a friend in a sunny park."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Kindness everywhere we go",
+        "Helping friends and letting know",
+        "Kindness makes our hearts so bright",
+        "Spread the love and feel the light"
+      ],
+      "scene": "Little Bear giving a flower to a friend while walking in a garden."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "If a friend feels sad or blue",
+        "Little Bear will hug them too",
+        "Gentle words can cheer the day",
+        "Kindness shows a bright way"
+      ],
+      "scene": "Little Bear hugging a friend who looks a little sad under a tree."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Kindness everywhere we go",
+        "Helping friends and letting know",
+        "Kindness makes our hearts so bright",
+        "Spread the love and feel the light"
+      ],
+      "scene": "Little Bear gently holding a friend’s hand while walking by a pond."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Sharing toys is really neat",
+        "Kindness makes the day complete",
+        "Helping others feels so good",
+        "Kind and caring understood"
+      ],
+      "scene": "Little Bear giving a toy to a friend smiling happily indoors."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Kindness everywhere we go",
+        "Helping friends and letting know",
+        "Kindness makes our hearts so bright",
+        "Spread the love and feel the light"
+      ],
+      "scene": "Little Bear and friends holding hands and smiling in a circle outside."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear, he loves to share",
+        "Kindness shows how much we care",
+        "Every day, in big or small",
+        "Kindness helps and welcomes all"
+      ],
+      "scene": "Little Bear waving goodbye happily as friends wave back in a playground."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Kindness everywhere we go",
+        "Helping friends and letting know",
+        "Kindness makes our hearts so bright",
+        "Spread the love and feel the light"
+      ],
+      "scene": "Little Bear resting under a tree, smiling with a heart-shaped balloon floating above."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-10",
+  "written_by": "auto"
+}

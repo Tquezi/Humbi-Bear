@@ -1,0 +1,349 @@
+{
+  "id": "ep043",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 43,
+  "title": "Everyone Draws a Plan",
+  "theme_de": "Kompromisse finden",
+  "summary_de": "Benny sagt: Jedes Haus beginnt mit einem Plan. Jeder malt sein Traum-Baumhaus: Dot mit einem Teich auf dem Dach, Finn mit einer langen Rutsche, Milo mit einer winzigen Tür, Hazel mit Regal und Fenster, Pip mit Blumenkasten, Little Bear mit einem runden Raum zum Singen. Sieben Häuser kann man nicht bauen. Benny zeigt, wie man aus allen Ideen einen gemeinsamen Plan macht: eine Vogeltränke statt Teich, ein Korb am Seil statt Rutsche.",
+  "summary": "Everyone draws their dream treehouse: with a pond, a slide, a tiny door and more! But you can't build seven treehouses. How can they make one plan for everyone?",
+  "lesson": "When we put our ideas together, we can find something that makes everyone happy.",
+  "cast": [
+    "Benny the Beaver",
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse"
+  ],
+  "tags": [
+    "compromise",
+    "drawing",
+    "planning",
+    "treehouse"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Benny the young beaver holds up a big drawing of a treehouse with a tiny door, a window with flowers and a basket on a rope, while Dot the little duck and Finn the fox cub look at it happily. All three characters clearly visible, no readable text.",
+  "thumbnail_characters": [
+    "benny",
+    "dot",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Everyone Draws a Plan."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Under the big oak, the friends sit on a blanket with paper and crayons; Benny stands in front of them.",
+      "characters": [
+        "benny",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Grandpa Owl said yes to the treehouse. Today, everyone meets under the big oak with paper and crayons."
+        },
+        {
+          "speaker": "benny",
+          "text": "Every house starts with a plan. Let's each draw our dream treehouse!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Mama Bear gave them the paper. And Hazel brought the crayons, all neatly sorted by colour."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone draws busily on their papers; crayons everywhere.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Scribble, scribble. Everyone draws and draws."
+        },
+        {
+          "speaker": "milo",
+          "text": "I need a very small crayon!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip breaks a crayon in half for him. Now it's just right."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot proudly holds up a drawing of a treehouse with a little blue pond on the roof. No readable text.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "My treehouse has a pond on the roof! For splashing!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "She drew little waves, and a little duck splashing in them. That's Dot, of course."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn holds up a drawing of a treehouse with a long, curly slide down to the ground. No readable text.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Mine has a long, curly slide! Wheee, all the way down!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Wheee! Can I go down your slide?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Only if I can splash in your pond!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo holds up a tiny drawing of a treehouse with a very small round door. No readable text.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Mine has a tiny door. Just my size. So I don't have to squeeze through the big one!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel, Pip and Little Bear show their drawings: a neat window with a shelf, a flower box, and a big round room. No readable text.",
+      "characters": [
+        "hazel",
+        "pip",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Mine has a window and a little shelf. Very tidy."
+        },
+        {
+          "speaker": "pip",
+          "text": "Mine has a flower box.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And mine has a big round room, where everyone can sit together and sing!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny looks at all the drawings spread out on the blanket and scratches his head.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "These are wonderful. But... we can't build seven treehouses."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Oh. Everyone goes quiet."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Then which one do we build?",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot and Finn both hold their drawings tightly, looking stubborn.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "But I really want my pond!"
+        },
+        {
+          "speaker": "finn",
+          "text": "And I really want my slide!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot holds her drawing very tight. Finn holds his drawing even tighter."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny takes a big new piece of paper and smiles.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Let's find the best part of every idea. And put them all together."
+        },
+        {
+          "speaker": "hazel",
+          "text": "That's very clever, Benny."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny talks kindly to Dot; Dot listens with her head tilted.",
+      "characters": [
+        "benny",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Dot, a pond on the roof would be very heavy. But what about a little water bowl by the window? For the birds to splash in!"
+        },
+        {
+          "speaker": "dot",
+          "text": "A bird bath! The birds can splash with me! Yes!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny talks to Finn; Finn thinks, then grins.",
+      "characters": [
+        "benny",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Finn, a slide is too big for our branch. But we could have a basket on a rope. To send things up and down. Whoosh!"
+        },
+        {
+          "speaker": "finn",
+          "text": "A whoosh basket! I love it!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn makes whooshing sounds. Whoosh, whoosh! Everyone giggles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny draws busily on the big paper while Milo, Hazel and Pip watch.",
+      "characters": [
+        "benny",
+        "milo",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Benny draws. A tiny door for Milo, right next to the big door. A window with Hazel's shelf. Pip's flower box under the window. And one big round room for everyone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A big drawing of one treehouse in an oak: a big door and a tiny door, a window with a flower box and a bird bath, and a basket on a rope. No readable text, no characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And there it is. One plan, with a little bit of everyone in it."
+        },
+        {
+          "speaker": "milo",
+          "text": "And there's my tiny door!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends look at the plan together and smile.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Look. My shelf, Pip's flowers, Milo's door... and Dot's bird bath."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! It's not my plan or your plan. It's our plan!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And everyone likes it even better than their own."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: a stack of wooden planks and a ladder lean against the big oak. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tomorrow, the building begins. And everyone will get a job. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

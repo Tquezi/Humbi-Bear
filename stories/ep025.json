@@ -1,0 +1,328 @@
+{
+  "id": "ep025",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 25,
+  "title": "Finn Feels Left Out",
+  "theme_de": "Sich ausgeschlossen fühlen",
+  "summary_de": "Finn sieht Little Bear und Dot schon wieder flüstern, und als er kommt, hören sie auf. Er glaubt, sie wollen nicht mehr mit ihm spielen, und zieht sich traurig in seinen Bau zurück. Little Bear und Dot merken nichts, nur Pip hat alles gesehen. Sie erinnert sich, wie es sich anfühlt, allein zu sein, und hat eine warme Idee.",
+  "summary": "Finn sees Little Bear and Dot whispering again, and they won't tell him why. He feels left out and goes home all alone. But someone quiet has noticed.",
+  "lesson": "Everyone feels left out sometimes. It helps when someone notices.",
+  "cast": [
+    "Finn the Fox",
+    "Little Bear",
+    "Dot the Duck",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "feeling left out",
+    "feelings",
+    "noticing others",
+    "kindness"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Finn the fox cub sits alone in the snow with his ears down, looking sad, while Pip the shy little grey bunny peeks at him kindly from behind snowy grass. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "finn",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Finn Feels Left Out."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning at the snowy edge of the woods: Finn peeks out of his burrow.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Dot made a secret surprise for Finn. But Finn doesn't know that. This morning, he goes to find his friends."
+        },
+        {
+          "speaker": "finn",
+          "text": "Good morning, snow! Good morning, sky!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn hops happily through the snow.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Maybe today we can go sledding!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hop, hop, hop. Finn's tail swishes happily from side to side."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "On the snowy shore of the frozen pond, Little Bear and Dot have their heads close together, whispering.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the frozen pond, Finn sees Little Bear and Dot. They have their heads close together. They're whispering."
+        },
+        {
+          "speaker": "dot",
+          "text": "...and then we'll put it right under the big...",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn walks up; Little Bear and Dot stop whispering at once and look startled.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Hi! What are you talking about?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Oh! Um... nothing, Finn!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Nothing! Just... snow. We're talking about snow!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn's ears droop.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn's ears go down. Nothing again. Always nothing. Why won't they tell him?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn asks to play; Little Bear looks distracted, thinking about something else.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Can I play with you?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Not right now, Finn. Maybe later?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear is busy thinking about the secret. He doesn't notice Finn's sad face."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn walks away across the snow with his head down, leaving a line of footprints.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "They don't want to play with me anymore.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn's footprints in the snow look very small and very lonely."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn crawls into his cozy burrow and curls up into a little ball.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn goes back to his burrow. He crawls inside and curls up into a little ball. It's quiet in the burrow. Much too quiet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the burrow, Finn hugs his mint-green scarf, looking sad.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Maybe they have a new best friend now. Maybe they don't need me."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn holds his scarf close. It feels warm. But Finn feels cold inside."
+        },
+        {
+          "speaker": "finn",
+          "text": "Mama, I wish you were here.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the pond, Little Bear and Dot keep planning happily, not knowing that Finn is sad.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the pond, Little Bear and Dot are still planning. They don't know that Finn is sad."
+        },
+        {
+          "speaker": "dot",
+          "text": "He's going to be so happy!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And then we'll hold it up high, so everyone can see!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "In the snowy tall grass, Pip the little grey bunny has seen everything; she looks toward Finn's burrow.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But someone saw everything. Pip. Pip is quiet, and she notices things that others miss."
+        },
+        {
+          "speaker": "narrator",
+          "text": "She saw Little Bear and Dot whispering. She saw Finn's ears go down. And she saw him walk away, all alone."
+        },
+        {
+          "speaker": "pip",
+          "text": "Finn looked so sad.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip sits alone in the snow, remembering; her ears are down.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip remembers how it feels to be alone. She has felt like that many, many times. Back then, she watched the others play from the tall grass, and nobody knew she was there."
+        },
+        {
+          "speaker": "pip",
+          "text": "Nobody should feel like that.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip stands up straight in the snow, looking determined.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I have to do something.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "But what can a small, shy bunny do?"
+        },
+        {
+          "speaker": "pip",
+          "text": "Maybe I can't fix everything. But I can be his friend.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside Pip's cozy burrow, a small pot of carrot soup steams on a tiny stove; Pip sniffs it.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip hops home to her burrow. Something smells warm and good. Bubble, bubble, goes the soup. It smells like carrots and a little bit of honey."
+        },
+        {
+          "speaker": "pip",
+          "text": "When I'm sad, warm soup always helps. Carrot soup!",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A small pot of warm carrot soup with a lid and a little ribbon stands ready by the door of a burrow. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip has an idea. A warm, cozy idea. Will it help Finn? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

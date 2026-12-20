@@ -1,0 +1,119 @@
+{
+  "id": "sip-sip-water",
+  "not_before": "2026-12-19",
+  "title": "Sip, Sip, Water",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Healthy habit: after active play, drink water from your own cup with small sips, put the cup back and keep playing",
+  "tags": [
+    "drink water song for kids",
+    "healthy habits song for kids",
+    "water song for toddlers",
+    "thirsty song for preschool",
+    "healthy kids song"
+  ],
+  "music_style": [
+    "bright, fresh and upbeat, with a soft water-drop plink sound on every sip",
+    "ukulele, glockenspiel, plucked bass and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Run and chase and hop with Finn,",
+        "Round the garden, out and in,",
+        "Phew! My mouth is dry. Let's stop,",
+        "Water helps me, drop by drop!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear and Finn the Fox with orange fur and a mint-green scarf run and chase each other across the grass with rosy cheeks, a small yellow plastic cup and a small green plastic cup filled with clear water stand on the low wooden table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sip, sip, water, cool and clear,",
+        "My own cup is waiting here,",
+        "Little sips, then take a rest,",
+        "Water makes me feel my best!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear smiles and holds up his small yellow plastic cup filled with clear water, Finn the Fox with orange fur and a mint-green scarf raises his small green plastic cup beside him, glittering water drops shine softly in the sun, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Which cup's mine? The yellow one!",
+        "Finn's is green like leaves in sun,",
+        "Both my paws, a steady grip,",
+        "Lift it slowly, sip, sip, sip!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear holds a small yellow plastic cup filled with clear water with both paws and Finn the Fox with orange fur and a mint-green scarf holds a small green plastic cup filled with clear water, both cups plain with no pictures or letters, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sip, sip, water, cool and clear,",
+        "My own cup is waiting here,",
+        "Little sips, then take a rest,",
+        "Water makes me feel my best!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear and Finn the Fox with orange fur and a mint-green scarf sit together on the soft grass and sip water from their own small plastic cups, yellow and green, looking happy and calm, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "One small sip, no need to rush,",
+        "Not a gulp and not a gush!",
+        "Cool and fresh, it tastes so good,",
+        "Sip, then breathe, just like I should!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear sits on the grass and takes a tiny careful sip from his small yellow plastic cup of clear water, Finn the Fox with orange fur and a mint-green scarf sits beside him sipping from his small green plastic cup, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sip, sip, water, cool and clear,",
+        "My own cup is waiting here,",
+        "Little sips, then take a rest,",
+        "Water makes me feel my best!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear lowers his small yellow plastic cup and takes a deep happy breath with a refreshed smile while Finn the Fox with orange fur and a mint-green scarf sips beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Cup goes back up on the shelf,",
+        "I can put it there myself,",
+        "Now my tummy says, \"All done!\"",
+        "Back to play, back in the sun!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear stands on his tiptoes and puts his small yellow plastic cup back on a low wooden shelf next to the table, Finn the Fox with orange fur and a mint-green scarf puts his small green plastic cup beside it, a bright red ball waits on the grass, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sip, sip, water, cool and clear,",
+        "My own cup is waiting here,",
+        "Little sips, then take a rest,",
+        "Water makes me feel my best!"
+      ],
+      "scene": "in a sunny garden with soft green grass, a low wooden fence and a small low wooden table in the shade of a tree, the bear and Finn the Fox with orange fur and a mint-green scarf run happily back onto the grass toward a bright red ball, their small yellow and green plastic cups wait side by side on the low wooden shelf, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

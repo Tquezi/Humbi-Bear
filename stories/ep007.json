@@ -1,0 +1,363 @@
+{
+  "id": "ep007",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 7,
+  "title": "Hazel's Prickly Hello",
+  "theme_de": "Nicht nach dem ersten Eindruck urteilen",
+  "summary_de": "An der Brombeerhecke treffen Little Bear und Finn die Igelin Hazel. Sie wirkt brummig und schickt die beiden weg. Finn erinnert sich, dass er selbst einmal aus Angst weggelaufen ist. Sie gehen langsam zurück, und Hazel erzählt, dass sie Angst hat, mit ihren Stacheln jemandem wehzutun. Mit einem Winken statt einer Umarmung wird aus dem stacheligen Hallo ein warmes.",
+  "summary": "At the big bramble hedge, Little Bear and Finn meet Hazel the hedgehog. She seems grumpy and tells them to go away. But is Hazel really grumpy? A gentle story about first impressions.",
+  "lesson": "Sometimes the first hello is prickly. If we try again gently, we may find a warm heart.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Hazel the Hedgehog"
+  ],
+  "tags": [
+    "first impressions",
+    "kindness",
+    "blackberries",
+    "hazel the hedgehog"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear and Finn the fox cub wave hello to Hazel, a small hedgehog girl with soft brown spines and round glasses, who smiles and holds a tiny woven grass basket in front of a bramble hedge full of blackberries. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "hazel"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Hazel's Prickly Hello."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn walk along the reed path with an empty basket; autumn leaves lie on the ground.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Dot showed Little Bear and Finn a secret path to the stream. Today, they take the path again, with a basket for blackberries."
+        },
+        {
+          "speaker": "finn",
+          "text": "Your mama said the best blackberries grow at the big hedge."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Blackberry pancakes tonight!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the big bramble hedge full of dark blackberries, Hazel, a small hedgehog girl with soft brown spines and round glasses, sits in the leaves and weaves a tiny basket out of grass.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the big bramble hedge, someone is sitting in the leaves. It's a little hedgehog with round glasses. She is weaving a tiny basket out of grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear steps closer and waves; Hazel looks up, startled.",
+      "characters": [
+        "little_bear",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hello! I'm Little Bear. What are you making?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel frowns, her spines standing up straight and pointy.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Stop! Don't come any closer. Please go away."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The hedgehog's spines stand up, sharp and pointy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn step back in surprise.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Okay... sorry."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear and Finn walk away quickly. They pick blackberries at the other end of the hedge."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "One for the basket... and one for my tummy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn picks blackberries and frowns; Little Bear looks thoughtful.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "She's so grumpy. I don't think she likes us."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hmm. Finn... do you remember the day I brought you berries?"
+        },
+        {
+          "speaker": "finn",
+          "text": "When I ran away?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I thought you were grumpy too. But you were just scared."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn stops with a blackberry in his paw, thinking hard.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Oh. Maybe she's not grumpy. Maybe she's scared, like I was."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Let's go back and try again. Slowly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn walk back slowly and stop a few steps away from Hazel.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So the two friends go back. Slowly. And they stop a few steps away."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We're sorry if we scared you. We'll stay right here."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel lowers her spines a little and looks at them over her round glasses.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "You didn't scare me. I... I was scared for you."
+        },
+        {
+          "speaker": "finn",
+          "text": "For us?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel looks down at her own spines, a little sad.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "My spines are very pointy. Once, I hugged a friend, and my spines poked her. It made her cry. So now I tell everyone to stay away."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The little hedgehog looks very sad."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits down in the grass and thinks, one paw on his chin.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Then we can say hello a different way. One that doesn't need any hugging."
+        },
+        {
+          "speaker": "hazel",
+          "text": "What way?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear waves his paw with a big smile; Finn wags his bushy tail like a wave.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Like this! A wave hello."
+        },
+        {
+          "speaker": "finn",
+          "text": "And like this! A tail-wave hello!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn wiggles his bushy tail, and the hedgehog giggles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel waves back with a small paw, smiling for the first time.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "My name is Hazel. Hello, Little Bear. Hello, Finn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel shows Little Bear and Finn her little woven grass basket.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hazel, your basket is so pretty. Did you make it yourself?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Yes. I like making things. Grass baskets, leaf hats, little boats made of bark. Here, you can have it. For your blackberries."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hazel holds the basket out as far as her little arm can reach, so her spines stay far away. Little Bear takes it very carefully."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds the tiny grass basket with a few blackberries in it; Finn and Hazel smile.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Thank you, Hazel! Tune-tastic!"
+        },
+        {
+          "speaker": "finn",
+          "text": "You're not grumpy at all. You're kind."
+        },
+        {
+          "speaker": "hazel",
+          "text": "And you two aren't scary at all."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel smiles, her spines soft and relaxed, in front of the bramble hedge.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Will you come back tomorrow?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Yes! And we'll wave from right here."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Sometimes, the first hello is prickly. But the second hello can be soft and warm."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Big grey rain clouds roll over Honey Hollow; the first raindrops fall on the meadow. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "On the way home, big grey clouds roll over the valley. Plip, plop. The first raindrops begin to fall. Where can the two friends find a dry place? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

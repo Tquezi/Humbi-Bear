@@ -1,0 +1,96 @@
+{
+  "id": "shapes-all-around",
+  "title": "Shapes All Around",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognising circles, squares, triangles, rectangles and stars",
+  "tags": [
+    "shapes song",
+    "learn shapes",
+    "circle square triangle",
+    "preschool shapes song",
+    "toddler learning songs"
+  ],
+  "music_style": [
+    "bright electronic kids pop",
+    "synth bells, ukulele and soft beat",
+    "curious and happy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "A circle is round like a ball,",
+        "Like the clock up on the wall,",
+        "Round and round without an end,",
+        "A circle is a rolling friend."
+      ],
+      "scene": "The bear rolls a big round ball in a park, a round clock tower in the background."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes, shapes, all around,",
+        "In the sky and on the ground,",
+        "Point and say them, one by one,",
+        "Finding shapes is so much fun!"
+      ],
+      "scene": "The bear walks through a park where clouds, bushes and balloons have simple shapes."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "A square has four sides just the same,",
+        "Like a window, like a frame,",
+        "A triangle has three, you see,",
+        "Like a slice of pizza for me."
+      ],
+      "scene": "The bear looks through a square window and holds a triangle-shaped sandwich."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes, shapes, all around,",
+        "In the sky and on the ground,",
+        "Point and say them, one by one,",
+        "Finding shapes is so much fun!"
+      ],
+      "scene": "The bear builds a little house from colourful square and triangle blocks."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "A rectangle is long like a door,",
+        "A star has points, five or more,",
+        "Little Bear looks up and down,",
+        "Finding shapes all over town."
+      ],
+      "scene": "The bear opens a tall rectangular red door while star shapes sparkle in the sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes, shapes, all around,",
+        "In the sky and on the ground,",
+        "Point and say them, one by one,",
+        "Finding shapes is so much fun!"
+      ],
+      "scene": "The bear stands on a hill pointing at shapes hidden in a cheerful little town."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

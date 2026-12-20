@@ -1,0 +1,371 @@
+{
+  "id": "ep020",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 20,
+  "title": "Goodnight, Tilly",
+  "theme_de": "Abschied auf Zeit",
+  "summary_de": "An einem frostigen Morgen verabschiedet sich Tilly in den Winterschlaf. Little Bear ist traurig, aber Grandpa Owl erklärt, dass Tilly im Frühling wieder aufwacht. Pip schenkt ihr ihre letzte lila Blume, Finn bindet das Stück grüne Wolle über ihr Bett, damit sie weiß, dass ihre Freunde warten, und Little Bear singt ein Schlaflied. Am Abend fällt der erste Schnee.",
+  "summary": "It's a frosty morning, and it's time for Tilly's long winter sleep. Little Bear doesn't want to say goodbye, but Grandpa Owl explains something important. The last episode of chapter two.",
+  "lesson": "Some goodbyes are only for a little while. Missing someone shows how much we love them.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Tilly the Tortoise",
+    "Grandpa Owl"
+  ],
+  "tags": [
+    "goodbye",
+    "winter sleep",
+    "lullaby",
+    "first snow"
+  ],
+  "music_mood": "evening",
+  "thumbnail_image": "Tilly the green tortoise sleeps peacefully in a cozy bed of autumn leaves and moss under tree roots, a little mint-green woolly bow tied above her, while Little Bear and Finn the fox cub wave goodnight softly. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "tilly",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Goodnight, Tilly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A frosty morning: the meadow sparkles white with frost under a pale blue sky. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends built Tilly a warm bed for her long winter sleep. This morning, the meadow is sparkly with frost."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip cross the frosty stepping stones; Finn wears his mint-green scarf.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The friends cross the stepping stones to visit Tilly."
+        },
+        {
+          "speaker": "dot",
+          "text": "Brrr! My feet are cold!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And my nose!"
+        },
+        {
+          "speaker": "pip",
+          "text": "But everything sparkles.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly sits next to her cozy bed under the tree roots, with sleepy eyes.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Good morning... my friends. Today is the day. It's time for my long winter sleep."
+        },
+        {
+          "speaker": "tilly",
+          "text": "I wanted to see you all one more time before I sleep."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks at Tilly with tears in his eyes.",
+      "characters": [
+        "little_bear",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "But... I don't want you to go, Tilly. We only just met you."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear feels a lump in his throat. Just like Finn did."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl comes flying across the stream and lands on a big root next to Little Bear.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Just then, Grandpa Owl comes flying across the stream."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. I thought I might find you here."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl talks gently to Little Bear, with Tilly nearby.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Tilly isn't going away, Little Bear. She's just sleeping. All winter, she'll be right here, safe and warm. And when spring comes, she'll wake up again."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Many animals rest in winter. It's how they stay safe and strong."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "In spring? Really?"
+        },
+        {
+          "speaker": "tilly",
+          "text": "Really. When the first flowers bloom."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip gives Tilly a tiny purple flower.",
+      "characters": [
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "This is for you, Tilly. My very last purple flower.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "tilly",
+          "text": "Thank you, Pip. I'll dream about flowers all winter."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot flaps her wings excitedly and Hazel waves to Tilly.",
+      "characters": [
+        "dot",
+        "hazel",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "When you wake up, I'll tell you everything that happened! Everything!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "I'm sure you will, Dot."
+        },
+        {
+          "speaker": "dot",
+          "text": "About the snow! And the stars! And the..."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Dot."
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh. Sorry. I'll tell you in spring."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Sleep well, Tilly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn holds up the small piece of mint-green wool in his paw.",
+      "characters": [
+        "finn",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Tilly, I have something for you too."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn has brought the little piece of green wool from his scarf."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn ties the little piece of mint-green wool into a bow on a root above Tilly's bed.",
+      "characters": [
+        "finn",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'm tying it right here, above your bed. So when you wake up, you'll know your friends are waiting for you."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Thank you, Finn. That's the best present of all."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits beside Tilly's bed; Tilly snuggles into the soft grass.",
+      "characters": [
+        "little_bear",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Can I sing you a lullaby, Tilly?"
+        },
+        {
+          "speaker": "tilly",
+          "text": "I would like that... very much."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear hums a soft lullaby; Finn, Dot, Hazel and Pip sway gently while Tilly closes her eyes in her bed.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear hums a soft, sleepy lullaby, slow and gentle, like falling leaves. Everyone sways. And Tilly's eyes close, slowly... slowly..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly fast asleep in her cozy bed of leaves, moss and grass, the little mint-green wool bow above her.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tilly is asleep. Snug and warm, in the coziest bed in the valley."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Goodnight, Tilly.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "finn",
+          "text": "Goodnight, Tilly.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl and Little Bear by the stream; Little Bear looks a little sad, Grandpa Owl smiles kindly.",
+      "characters": [
+        "little_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "I'm still a little bit sad."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "That's alright. Missing someone shows how much you love them. And spring will come. It always does."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Then I'll wait for spring."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening in the round hut: Little Bear and Finn look out of the window as the very first snowflakes float down from the dark sky.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That evening, Little Bear and Finn look out of the window. Something soft and white is floating down from the sky."
+        },
+        {
+          "speaker": "finn",
+          "text": "Little Bear! Is that...?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Snow! Tune-tastic!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Winter has come to Honey Hollow. What will the friends discover in the snow? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

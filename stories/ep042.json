@@ -1,0 +1,369 @@
+{
+  "id": "ep042",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 42,
+  "title": "A House in the Tree?",
+  "theme_de": "Ideen teilen und Regeln",
+  "summary_de": "Little Bear erzählt seine Idee: ein Baumhaus in der großen Eiche, in dem sich alle treffen können. Hazel erinnert daran, dass es Grandpa Owls Baum ist. Grandpa Owl erlaubt es unter zwei Bedingungen: Alle helfen mit, und niemand klettert ohne Hilfe nach oben, auch Finn nicht. Papa Bear verspricht, die Leiter zu halten und bei den hohen Stellen zu helfen.",
+  "summary": "Little Bear has a big idea: a treehouse for all the friends! But the big oak is Grandpa Owl's home. Will he say yes? And what rules will there be?",
+  "lesson": "Good ideas grow when we share them, and good rules keep everyone safe.",
+  "cast": [
+    "Little Bear",
+    "Benny the Beaver",
+    "Grandpa Owl",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Papa Bear"
+  ],
+  "tags": [
+    "ideas",
+    "rules",
+    "safety",
+    "treehouse"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Under the big old oak tree, Little Bear points excitedly up at a wide branch while Grandpa Owl listens on the branch and Benny the young beaver looks up thoughtfully. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "grandpa_owl",
+    "benny"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. A House in the Tree?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning under the big old oak tree; Little Bear stands in front of his friends, full of excitement.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Benny the beaver built a lodge in the stream. And Little Bear got a big idea."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Everyone, listen! I have an idea!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone sits down on the grass. Even Benny puts down his branch."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear spreads his arms wide and looks up into the big oak.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "A treehouse! A little house up in the big oak. A place where all of us can meet, and play, and sing!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot flaps her wings, Finn jumps, and Milo throws his tiny paws in the air.",
+      "characters": [
+        "dot",
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "A treehouse! A treehouse!"
+        },
+        {
+          "speaker": "finn",
+          "text": "We could see the whole valley from up there!"
+        },
+        {
+          "speaker": "milo",
+          "text": "A house in a tree! That's even better than a tree stump!"
+        },
+        {
+          "speaker": "benny",
+          "text": "A treehouse needs a strong tree. And a good plan."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel raises her paw thoughtfully, adjusting her round glasses.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Wait. The big oak is Grandpa Owl's home. We have to ask him first."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone nods. Hazel is right."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip looks up at the high branches of the oak, her ears a little low.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "And it's very, very high.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We'll be very careful, Pip. I promise."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip nods. Her nose twitches."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear calls up into the tree; Grandpa Owl opens one sleepy eye on his branch.",
+      "characters": [
+        "little_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Grandpa Owl! Can we ask you something?"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo... who's calling so early? Ah, Little Bear. What is it?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl yawns a big, sleepy yawn. Owls like to sleep in the morning."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear explains with big gestures; Grandpa Owl listens with his eyes half closed.",
+      "characters": [
+        "little_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear tells him everything. The treehouse. Benny the builder. A place for all the friends."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl closes his eyes. He thinks for a long, long time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl opens his eyes and smiles warmly.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "A house for friends... in my old oak. Hoo-hoo. I like that idea very much."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone cheers. Hooray!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Thank you, Grandpa Owl!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Thank you, thank you!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl lifts one wing seriously, like a teacher.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "But there are two rules. Rule number one: everyone helps. Rule number two: nobody climbs up without help. Ever."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny nods seriously; Finn looks a little surprised.",
+      "characters": [
+        "benny",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "That's a good rule. Builders always keep each other safe."
+        },
+        {
+          "speaker": "finn",
+          "text": "Not even me? I'm a really good climber!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl looks kindly at Finn.",
+      "characters": [
+        "grandpa_owl",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Not even you, Finn. Even the best climbers need someone to help them."
+        },
+        {
+          "speaker": "finn",
+          "text": "Okay. Safe is better than fast."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl nods. That's a very wise thing to say, even for a fox."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the round hut, Little Bear tells Papa Bear about the plan; Papa Bear smiles.",
+      "characters": [
+        "little_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Papa, will you help us? With the high parts?"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Of course. I'll hold the ladder, and I'll do the high parts with you. Slow and safe."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Thank you, Papa!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A wide, strong, low branch of the big oak, perfect for a small house, with the meadow below. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl shows them the perfect place. A wide, strong branch, not too high. Just right for a little house."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny looks at the branch from every side. He knocks on the wood. Knock, knock."
+        },
+        {
+          "speaker": "benny",
+          "text": "Strong and wide. Perfect."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends put their paws together in a circle under the oak, making a promise.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The friends put their paws together. One promise for everyone."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Everyone helps. Nobody climbs alone."
+        },
+        {
+          "speaker": "dot",
+          "text": "Promise!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Promise."
+        },
+        {
+          "speaker": "pip",
+          "text": "Promise.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "milo",
+          "text": "Promise! A tiny promise, but a real one!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Afternoon: the empty wide branch of the oak waits in the sun. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But what should the treehouse look like? Everyone has a different idea. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

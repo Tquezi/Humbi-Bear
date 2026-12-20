@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-rainbow-parade",
+  "title": "Little Bear’s Rainbow Parade",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "learning colours of the rainbow",
+  "tags": [
+    "rainbow",
+    "colours",
+    "toddlers",
+    "preschool",
+    "learning colours",
+    "little bear",
+    "fun",
+    "bright",
+    "nature"
+  ],
+  "music_style": [
+    "bouncy",
+    "xylophone",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Red and orange, bright and bold,",
+        "Yellow shines like sunshine gold,",
+        "Green and blue and purple too,",
+        "Rainbows bring a joyful view!"
+      ],
+      "scene": "Little Bear looking up at a bright rainbow after rain in a field."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours bright all in a row,",
+        "Watch the colours glow and glow,",
+        "Red, orange, yellow, green, and blue,",
+        "Purple shines just for you!"
+      ],
+      "scene": "Little Bear marching in a parade with colourful balloons matching the rainbow."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "See a red rose, orange carrot,",
+        "Yellow duck and green leaf carpet,",
+        "Blue sky high and purple flower,",
+        "Colours bloom with happy power!"
+      ],
+      "scene": "Little Bear picking colourful flowers and vegetables in a garden."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours bright all in a row,",
+        "Watch the colours glow and glow,",
+        "Red, orange, yellow, green, and blue,",
+        "Purple shines just for you!"
+      ],
+      "scene": "Little Bear painting a big colourful rainbow on a wall with a big brush."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Colours sparkle in the sun,",
+        "Dancing, shining, lots of fun,",
+        "Every colour is a prize,",
+        "Like magic in your eyes!"
+      ],
+      "scene": "Little Bear dancing under a sparkling rainbow in a sunny park."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours bright all in a row,",
+        "Watch the colours glow and glow,",
+        "Red, orange, yellow, green, and blue,",
+        "Purple shines just for you!"
+      ],
+      "scene": "Little Bear waving at the rainbow, surrounded by colourful butterflies."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Colours make the world so bright,",
+        "Every day and every night,",
+        "Sing with colours, sing with cheer,",
+        "Little Bear’s rainbow’s here!"
+      ],
+      "scene": "Little Bear smiling while holding a bright rainbow flag on a sunny hilltop."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours bright all in a row,",
+        "Watch the colours glow and glow,",
+        "Red, orange, yellow, green, and blue,",
+        "Purple shines just for you!"
+      ],
+      "scene": "Little Bear waving goodbye with colourful balloons against a rainbow sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

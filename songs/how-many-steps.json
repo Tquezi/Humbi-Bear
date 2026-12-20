@@ -1,0 +1,119 @@
+{
+  "id": "how-many-steps",
+  "not_before": "2026-11-22",
+  "title": "How Many Steps?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting to ten and measuring with steps: four giant steps or ten tiny mouse steps cover the same distance",
+  "tags": [
+    "counting song for kids",
+    "big steps small steps song",
+    "counting to 10 song for toddlers",
+    "measuring song for preschool",
+    "movement song for kids"
+  ],
+  "music_style": [
+    "cheerful and bouncy, with long stretched notes for giant steps and quick light notes for mouse steps",
+    "tuba, xylophone, pizzicato strings and soft woodblock"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Finn is waving, far away,",
+        "Let's count steps, a game to play,",
+        "Stand up tall and look ahead,",
+        "Point my toes and nod my head!"
+      ],
+      "scene": "In a sunny garden with soft short grass, the bear stands tall at a little flat stone and looks across the lawn to Finn the Fox with orange fur and a mint-green scarf, who waves from beside a round green bush, Mama Bear in her soft peach apron with tiny white flowers smiles from a garden bench, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "How many steps to reach my friend?",
+        "Count each step from start to end,",
+        "Giant steps and mouse steps too,",
+        "Count them all till I reach you!"
+      ],
+      "scene": "The bear points across the sunny lawn at Finn the Fox with orange fur and a mint-green scarf and taps his chin as if guessing the distance, Finn the Fox with orange fur and a mint-green scarf waves back from beside the round green bush, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Giant steps, I stretch out long,",
+        "One and two, my legs are strong,",
+        "Three and four, I'm next to Finn,",
+        "Four big steps! He gives a grin!"
+      ],
+      "scene": "The bear takes a huge stretched-out giant step across the soft grass with his arms swinging, Finn the Fox with orange fur and a mint-green scarf laughs and waits beside the round green bush, Mama Bear in her soft peach apron with tiny white flowers watches from the garden bench, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "How many steps to reach my friend?",
+        "Count each step from start to end,",
+        "Giant steps and mouse steps too,",
+        "Count them all till I reach you!"
+      ],
+      "scene": "The bear stands right next to Finn the Fox with orange fur and a mint-green scarf beside the round green bush after his giant steps, both grinning and giving a high five, four big soft footprints in the grass behind him, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Back to start, now small and light,",
+        "Mouse steps, tiptoe, left and right,",
+        "One and two and three and four,",
+        "Five and six, and there are more!"
+      ],
+      "scene": "Back at the little flat stone, the bear tiptoes with tiny mouse steps across the lawn, paws held up like little mouse paws, Finn the Fox with orange fur and a mint-green scarf cheers from beside the round green bush, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "How many steps to reach my friend?",
+        "Count each step from start to end,",
+        "Giant steps and mouse steps too,",
+        "Count them all till I reach you!"
+      ],
+      "scene": "The bear tiptoes in tiny steps across the sunny grass toward Finn the Fox with orange fur and a mint-green scarf, a short trail of many small soft footprints behind him, Mama Bear in her soft peach apron with tiny white flowers claps from the garden bench, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Seven, eight, I'm getting near,",
+        "Nine and ten, and Finn is here!",
+        "Giant steps were only four,",
+        "Mouse steps ten, so many more!"
+      ],
+      "scene": "The bear takes his last tiny tiptoe steps and arrives next to Finn the Fox with orange fur and a mint-green scarf beside the round green bush, both laughing, a row of many small footprints behind the bear, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "How many steps to reach my friend?",
+        "Count each step from start to end,",
+        "Giant steps and mouse steps too,",
+        "Count them all till I reach you!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf take giant steps side by side across the sunny lawn, then tiny tiptoe steps, both laughing, Mama Bear in her soft peach apron with tiny white flowers smiles from the garden bench, no numbers or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-13",
+  "written_by": "studio"
+}

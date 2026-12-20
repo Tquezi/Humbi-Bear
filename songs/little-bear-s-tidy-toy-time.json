@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-tidy-toy-time",
+  "title": "Little Bear’s Tidy Toy Time",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "tidying up daily routine",
+  "tags": [
+    "tidying up",
+    "toys",
+    "daily routine",
+    "little bear",
+    "preschool",
+    "clean up",
+    "organization",
+    "fun",
+    "playroom"
+  ],
+  "music_style": [
+    "bouncy",
+    "acoustic guitar",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Toys all scattered on the floor,",
+        "Little Bear wants to clean some more,",
+        "Pick them up and put away,",
+        "Tidy toy time, hip hooray!"
+      ],
+      "scene": "Little Bear in a playroom picking up blocks and stuffed toys from the floor."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away,",
+        "Make your room bright and gay,",
+        "Tidy up, it’s fun to do,",
+        "Little Bear cleans with you!"
+      ],
+      "scene": "Little Bear putting toys neatly into a toy chest with a big smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Cars go zoom into the box,",
+        "Blocks click clack like little clocks,",
+        "Stuffed bears cuddle in a row,",
+        "Tidy toy time watch it go!"
+      ],
+      "scene": "Little Bear placing toy cars into a box and stacking blocks carefully."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away,",
+        "Make your room bright and gay,",
+        "Tidy up, it’s fun to do,",
+        "Little Bear cleans with you!"
+      ],
+      "scene": "Little Bear closing the toy chest lid happily after tidying."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Books on shelves stand neat and tall,",
+        "Puzzles placed against the wall,",
+        "Little Bear taps and says ‘well done’,",
+        "Tidy toy time is really fun!"
+      ],
+      "scene": "Little Bear arranging books and puzzles on shelves in a sunny room."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away,",
+        "Make your room bright and gay,",
+        "Tidy up, it’s fun to do,",
+        "Little Bear cleans with you!"
+      ],
+      "scene": "Little Bear giving a thumbs up next to a tidy, bright playroom."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now the room is clean and bright,",
+        "Little Bear feels just right,",
+        "Tidy toys and happy face,",
+        "Clean up time is the best place!"
+      ],
+      "scene": "Little Bear smiling proudly in a clean, bright room with toys neatly stored."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away,",
+        "Make your room bright and gay,",
+        "Tidy up, it’s fun to do,",
+        "Little Bear cleans with you!"
+      ],
+      "scene": "Little Bear waving goodbye from the tidy playroom, ready for new playtime."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

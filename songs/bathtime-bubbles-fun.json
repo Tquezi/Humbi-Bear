@@ -1,0 +1,100 @@
+{
+  "id": "bathtime-bubbles-fun",
+  "title": "Bathtime Bubbles Fun",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Daily routine: bath time",
+  "tags": [
+    "bath",
+    "bubbles",
+    "routine",
+    "toddlers",
+    "preschool",
+    "hygiene",
+    "fun",
+    "water"
+  ],
+  "music_style": [
+    "gentle piano",
+    "soft drums",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear splashes in the tub",
+        "Bubbles bounce and giggle up",
+        "Wash your hands and scrub-a-dub",
+        "Bathtime’s full of bubbly fun"
+      ],
+      "scene": "Little Bear sits happily in a small bathtub full of bubbles, splashing water gently."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bubbles, bubbles, float and gleam",
+        "Bathtime’s fun, a happy dream",
+        "Splash and wash from head to toe",
+        "Clean and fresh, watch us go!"
+      ],
+      "scene": "Little Bear plays with floating bubbles in the bathroom with a big smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Rub the soap and wash your face",
+        "Little Bear loves the bubbly place",
+        "Rinse with water, now so clean",
+        "Bathtime’s bright and fresh and green"
+      ],
+      "scene": "Little Bear uses a sponge to wash his face with soap foam in the bath."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bubbles, bubbles, float and gleam",
+        "Bathtime’s fun, a happy dream",
+        "Splash and wash from head to toe",
+        "Clean and fresh, watch us go!"
+      ],
+      "scene": "Little Bear splashes water while bubbles float in the air around the tub."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Dry with towel, soft and white",
+        "Little Bear hugs it tight",
+        "Bathtime done, all clean and bright",
+        "Ready now for goodnight light"
+      ],
+      "scene": "Little Bear wrapped in a warm towel standing by the bathroom door smiling."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bubbles, bubbles, float and gleam",
+        "Bathtime’s fun, a happy dream",
+        "Splash and wash from head to toe",
+        "Clean and fresh, watch us go!"
+      ],
+      "scene": "Little Bear waves goodnight from his cozy bedroom after bath time."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

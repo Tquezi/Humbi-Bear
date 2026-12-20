@@ -1,0 +1,118 @@
+{
+  "id": "my-turn-your-turn",
+  "title": "My Turn, Your Turn",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Taking turns on the swing, the slide and with a toy drum; waiting kindly and asking for a turn",
+  "tags": [
+    "taking turns song for kids",
+    "taking turns for kids",
+    "waiting song for toddlers",
+    "playground song for kids",
+    "friendship song for kids"
+  ],
+  "music_style": [
+    "sunny and friendly",
+    "acoustic guitar, xylophone, soft hand claps and light tambourine"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "One red swing and two of us,",
+        "Finn and I, no need to fuss,",
+        "You go first, I'll count to ten,",
+        "Then I swing, and you again!"
+      ],
+      "scene": "At a sunny playground, Finn the Fox with orange fur and a mint-green scarf swings gently on a single red swing while the bear waits a few safe steps away from the swing, counting on his fingers with a patient smile."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My turn, your turn,",
+        "Wait a little while,",
+        "My turn, your turn,",
+        "Taking turns, we smile!"
+      ],
+      "scene": "The bear now swings on the red swing while Finn the Fox with orange fur and a mint-green scarf cheers from a few safe steps away."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "At the slide we stand in line,",
+        "Finn goes first and then it's mine,",
+        "Climb the ladder, one, two, three,",
+        "Whee! And now Finn waits for me!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf slides down a pastel-yellow slide while the bear starts up the ladder, Papa Bear in his cozy sky-blue knitted sweater standing right at the ladder to help."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My turn, your turn,",
+        "Wait a little while,",
+        "My turn, your turn,",
+        "Taking turns, we smile!"
+      ],
+      "scene": "The bear whooshes down the slide while Finn the Fox with orange fur and a mint-green scarf claps from beside the slide."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Finn is playing on his drum,",
+        "Boom, boom, boom, and tum, tum, tum,",
+        "\"Can I have a turn?\" I say,",
+        "\"After this one, then you may!\""
+      ],
+      "scene": "On a picnic blanket, Finn the Fox with orange fur and a mint-green scarf plays a small round toy drum while the bear asks politely with an open paw, both smiling."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My turn, your turn,",
+        "Wait a little while,",
+        "My turn, your turn,",
+        "Taking turns, we smile!"
+      ],
+      "scene": "The bear happily drums on the little toy drum while Finn the Fox with orange fur and a mint-green scarf sways along."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Waiting can be hard, it's true,",
+        "Hum a tune and wiggle too,",
+        "Soon your turn will come, you'll see,",
+        "Taking turns with you and me!"
+      ],
+      "scene": "The bear sits on a little bench humming with a happy wiggle while Finn the Fox with orange fur and a mint-green scarf finishes on the drum, then holds the drum out to him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My turn, your turn,",
+        "Wait a little while,",
+        "My turn, your turn,",
+        "Taking turns, we smile!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf sit side by side on a bench, laughing in the golden afternoon light."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

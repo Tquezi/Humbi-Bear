@@ -1,0 +1,356 @@
+{
+  "id": "ep023",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 23,
+  "title": "Lantern Workshop",
+  "theme_de": "Nicht aufgeben",
+  "summary_de": "Hazel zeigt allen, wie man Laternen baut. Little Bears erste Laterne fällt auseinander, weil er zu schnell ist, die zweite reißt beim Falten. Hazel erzählt, dass ihre ersten Laternen auch kaputtgingen. Beim dritten Mal arbeitet Little Bear langsam und vorsichtig, und es klappt. Am Ende flüstert er Dot ein Geheimnis zu.",
+  "summary": "Hazel shows everyone how to make paper lanterns! But Little Bear's lantern falls apart. And then it tears. Will he give up, or try one more time?",
+  "lesson": "When something doesn't work, we can learn from it and try again.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "don't give up",
+    "crafts",
+    "lanterns",
+    "trying again"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear proudly holds up a little paper lantern with a yellow sun painted on it, while Hazel the little hedgehog with round glasses smiles next to him, paper and sticks around them in the snow. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "hazel"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Lantern Workshop."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A cozy sheltered spot under the snowy bramble hedge: Little Bear, Finn, Dot and Pip sit around a flat stone with paper, little sticks and string; Hazel stands in front like a teacher.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "finn",
+        "dot",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Grandpa Owl told everyone about the Winter Lights Festival. Today, Hazel is showing her friends how to make lanterns."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Welcome to the lantern workshop!"
+        },
+        {
+          "speaker": "dot",
+          "text": "I brought the biggest piece of paper I could find!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel ties four little sticks together into a small box shape.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "First, we take four little sticks and tie them together, like a little box. Not too tight, not too loose."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hazel's little paws are very quick and very careful."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel wraps paper around the stick frame and folds the edges; Pip watches closely.",
+      "characters": [
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Then we wrap the paper around it and fold the edges. Gently, gently."
+        },
+        {
+          "speaker": "pip",
+          "text": "That's so clever, Hazel.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear works very fast on his lantern, the tip of his tongue sticking out.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear wants his lantern to be ready right away. He works fast. Very, very fast."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Done! Look!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear's lantern falls apart: the sticks tumble into the snow and the paper flutters away.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But then... clatter! The sticks fall apart, and the paper flutters away."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Oh no!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot holds up a very big, wobbly lantern; Finn hurries to help her hold it.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot's lantern is very, very big. And very, very wobbly."
+        },
+        {
+          "speaker": "dot",
+          "text": "It's wobbling! It's wobbling!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Hold it still, Dot! I'll help you."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear tries again, but the paper tears as he folds it too hard.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear tries again. This time, he ties the sticks. But when he folds the paper... rrrrip! It tears."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It broke again! I can't do it!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear pushes the paper away. His tummy feels hot and grumpy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits sadly with his arms crossed; Hazel sits down beside him, not too close.",
+      "characters": [
+        "little_bear",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "My first lantern broke too. And my second one."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Really?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Really. Every time it breaks, you learn something new."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear thinks hard, looking at the broken pieces; Hazel smiles encouragingly.",
+      "characters": [
+        "little_bear",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "The first time, I went too fast. The second time, I folded too hard."
+        },
+        {
+          "speaker": "hazel",
+          "text": "So this time..."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "...I go slowly, and I fold gently!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn laughs and gives Little Bear a thumbs-up with his paw.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Slow is friendly. Even for lanterns! That's what your papa says, remember?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear laughs too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear carefully ties the sticks and wraps the paper, slowly and gently, humming.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So Little Bear tries a third time. He ties the sticks slowly. He wraps the paper carefully. He folds the edges gently. Hmm, hmm, hmm, he hums while he works."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds up a finished little paper lantern with a yellow sun painted on it, beaming.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And this time... it works! A little paper lantern, with a yellow sun painted on it."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I did it! Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone shows their finished lanterns: Finn's has stars, Pip's has little purple flowers, Hazel's has a woven pattern, and Dot's is very big.",
+      "characters": [
+        "finn",
+        "pip",
+        "hazel",
+        "dot",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn's lantern has stars on it. Pip's has little purple flowers. Hazel's has a pretty woven pattern. And Dot's lantern is still very, very big... but now it stands up straight."
+        },
+        {
+          "speaker": "dot",
+          "text": "Thank you for helping, Finn!"
+        },
+        {
+          "speaker": "pip",
+          "text": "They're all different. And they're all beautiful.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear thanks Hazel; Hazel smiles proudly behind her round glasses.",
+      "characters": [
+        "little_bear",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Thank you, Hazel. You're a great teacher."
+        },
+        {
+          "speaker": "hazel",
+          "text": "And you're a great learner. You didn't give up."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hazel's cheeks turn a little pink. Being a teacher feels nice."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "While the others pack up, Little Bear whispers into Dot's ear; Dot's eyes go wide.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "When everyone is packing up, Little Bear whispers something to Dot. Dot's eyes go wide."
+        },
+        {
+          "speaker": "dot",
+          "text": "Ooh! A secret!",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Shhh!",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "What is Little Bear's secret? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

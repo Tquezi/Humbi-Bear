@@ -1,0 +1,119 @@
+{
+  "id": "join-the-little-band",
+  "not_before": "2026-11-20",
+  "title": "Join the Little Band",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Musical instruments and movement: the drum means march, the horn means reach up high, the triangle means tiptoe, the shaker means shake, then everyone plays together as a little band",
+  "tags": [
+    "instruments song for kids",
+    "music and movement song for kids",
+    "marching band song for toddlers",
+    "action song for kids",
+    "dance song for toddlers"
+  ],
+  "music_style": [
+    "lively, proud and playful, like a tiny parade, each instrument stepping forward in turn",
+    "floor tom drum, toy horn toots, bright triangle and maracas"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Boom! The big drum calls my feet,",
+        "March along to every beat,",
+        "March and march, with knees up high,",
+        "Marching like a band goes by!"
+      ],
+      "scene": "In a bright cozy music corner with a soft pastel-peach rug, the bear taps a big round mint-green drum with a soft padded beater and marches with his knees up high, Papa Bear in his cozy sky-blue knitted sweater claps along from a chair nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boom, toot, ting, and shake, shake, shake,",
+        "Hear the music that we make,",
+        "Little players, find your move,",
+        "Join the band and feel the groove!"
+      ],
+      "scene": "The bear marches proudly around the pastel-peach rug, Papa Bear in his cozy sky-blue knitted sweater keeps the beat on the big round mint-green drum, small soft music notes float in the air, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Toot! The horn calls, loud and proud,",
+        "Arms reach up to touch a cloud,",
+        "Reach up tall and stretch out wide,",
+        "Toot! I lean from side to side!"
+      ],
+      "scene": "On the pastel-peach rug, Finn the Fox with orange fur and a mint-green scarf blows a small shiny toy horn with a happy toot while the bear stretches both arms up high as if touching a cloud, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boom, toot, ting, and shake, shake, shake,",
+        "Hear the music that we make,",
+        "Little players, find your move,",
+        "Join the band and feel the groove!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf lean from side to side like two tall trees on a windy day with their arms up high, the small shiny toy horn in Finn's paw, both laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Ting! The little triangle rings,",
+        "Up on tiptoes, light as wings,",
+        "Tiny steps, without a peep,",
+        "Quiet as a mouse asleep!"
+      ],
+      "scene": "Pip the Bunny, a tiny grey bunny girl with long soft ears gently taps a small silver triangle hanging from a string while the bear tiptoes across the pastel-peach rug on the tips of his toes with his paws lifted like little wings, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boom, toot, ting, and shake, shake, shake,",
+        "Hear the music that we make,",
+        "Little players, find your move,",
+        "Join the band and feel the groove!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears tiptoe one behind the other in a quiet little line across the rug, the silver triangle twinkling softly in Pip's paw, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now the shaker, shake it fast,",
+        "All the sounds join in at last,",
+        "Shake it, shake it in my hand,",
+        "Look, we're all a little band!"
+      ],
+      "scene": "Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses shakes two round pastel-yellow maracas, the bear shakes a little egg-shaped shaker and his whole body, Finn the Fox with orange fur and a mint-green scarf holds the toy horn and Pip the Bunny, a tiny grey bunny girl with long soft ears holds the triangle, Papa Bear in his cozy sky-blue knitted sweater smiles at the drum nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boom, toot, ting, and shake, shake, shake,",
+        "Hear the music that we make,",
+        "Little players, find your move,",
+        "Join the band and feel the groove!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses stand in a happy row as a tiny band, drum, horn, triangle and maracas all playing at once, Papa Bear in his cozy sky-blue knitted sweater claps nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

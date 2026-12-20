@@ -1,0 +1,100 @@
+{
+  "id": "brushing-teeth-with-little-bear",
+  "title": "Brushing Teeth with Little Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Daily routine: brushing teeth",
+  "tags": [
+    "brushing teeth",
+    "routine",
+    "hygiene",
+    "toddlers",
+    "preschool",
+    "health",
+    "smile",
+    "clean"
+  ],
+  "music_style": [
+    "gentle guitar",
+    "soft rhythm",
+    "happy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear grabs his brush",
+        "Wants his teeth so clean and lush",
+        "Up and down and all around",
+        "Brushing teeth without a sound"
+      ],
+      "scene": "Little Bear stands by a sink holding a toothbrush, smiling at a bathroom mirror."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush your teeth",
+        "Make them clean and bright beneath",
+        "Morning, night or after play",
+        "Brush your teeth the healthy way"
+      ],
+      "scene": "Little Bear brushes teeth happily in the bathroom with bubbles and smiles."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Front and back and every side",
+        "Little Bear brushes with great pride",
+        "Keep your teeth so strong and white",
+        "Brush and smile with all your might"
+      ],
+      "scene": "Little Bear carefully brushes the back teeth looking focused and happy."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush your teeth",
+        "Make them clean and bright beneath",
+        "Morning, night or after play",
+        "Brush your teeth the healthy way"
+      ],
+      "scene": "Little Bear rinses mouth happily over the sink."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Rinse and spit, now they gleam",
+        "Little Bear’s teeth like a dream",
+        "Brush your teeth each single day",
+        "Keep your smile bright and gay"
+      ],
+      "scene": "Little Bear smiles in the mirror showing clean sparkling teeth with a thumbs up."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush your teeth",
+        "Make them clean and bright beneath",
+        "Morning, night or after play",
+        "Brush your teeth the healthy way"
+      ],
+      "scene": "Little Bear waves goodnight from the bathroom after brushing his teeth."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

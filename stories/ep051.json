@@ -1,0 +1,363 @@
+{
+  "id": "ep051",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 51,
+  "title": "The First Flower",
+  "theme_de": "Jahreszeiten bemerken",
+  "summary_de": "Der letzte Schnee schmilzt, und Little Bear findet die erste Blume des Frühlings, ein kleines Schneeglöckchen. Finn fällt ein: Wenn es warm wird, wacht Tilly auf. Die beiden schleichen über die Trittsteine zu ihrem Winterbett mit der grünen Wollschleife und dem Brief. Tilly schläft noch. Die Freunde wollen sie mit etwas ganz Besonderem begrüßen, und Finn weiß, was sie am liebsten isst: Klee und Salat.",
+  "summary": "The snow is melting, and Little Bear finds the very first flower of spring! And Finn remembers something important: when it gets warm, Tilly will wake up!",
+  "lesson": "When we look closely, we can see the seasons change all around us.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Benny the Beaver"
+  ],
+  "tags": [
+    "spring",
+    "seasons",
+    "flowers",
+    "tilly the tortoise"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear kneels in the melting snow and smiles at a tiny white snowdrop flower, while Finn the fox cub looks over his shoulder with bright eyes. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The First Flower."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Early spring morning in Honey Hollow: the meadow is brown and green, only small patches of snow are left, and the sun is warm. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends had a party in their new treehouse. Now spring is coming to Honey Hollow. The last snow is melting, and the air smells fresh and new."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear steps out of the round hut and sniffs the air happily.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Mmm! It smells different today. It smells like... green!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear walks across the meadow. Squish, squish, goes the soft, wet ground."
+        },
+        {
+          "speaker": "narrator",
+          "text": "A little bird sings in the oak. Tweet, tweet! It sounds like spring."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: a tiny white snowdrop flower peeking out of the very last patch of snow. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And then he sees it. A tiny white flower, peeking out of the very last bit of snow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear kneels down and looks closely at the little white flower, smiling.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hello, little flower! You're the very first one!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear doesn't pick it. He just looks. It's so small, and so brave."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Don't worry, little flower. I won't step on you.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn runs across the meadow toward Little Bear, curious.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear! What are you looking at?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "The first flower of spring! Look!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic, isn't it?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn's ears go straight up; he has just remembered something.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Spring! Little Bear, do you know what happens in spring?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Flowers? Birds? Puddles?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Tilly wakes up!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn cross the stream carefully on the flat stepping stones.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So the two friends cross the stream on the stepping stones. One stone, two stones, three stones. Very carefully."
+        },
+        {
+          "speaker": "finn",
+          "text": "Pip showed us these stones, remember? When we looked for my scarf."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I remember!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A cozy pile of brown leaves under a bush on the other side of the stream, with a green wool bow tied to a twig and a little folded letter tucked beside it. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "There it is. Tilly's winter bed of leaves. Finn's green wool bow is still on the twig. And the letter from the friends is still right beside it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn kneel next to the leaf bed and whisper.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Is she still sleeping?",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "finn",
+          "text": "Shhh. Yes. Look, the leaves go up and down. Very slowly.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly breathes so slowly. In... and out. In... and out."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear and Finn sit very still. They don't want to wake her too early."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit next to the leaf bed and talk quietly.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "When will she wake up?",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "finn",
+          "text": "Grandpa Owl says tortoises wake up when the ground gets warm. Maybe very soon!",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Hazel, Pip and Milo come over the stepping stones, curious.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "What are you two whispering about?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tilly is going to wake up soon!",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh! Oh! Oh! I mean... oh, oh, oh.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot is trying very hard to be quiet. Everyone giggles."
+        },
+        {
+          "speaker": "pip",
+          "text": "Shhh, Dot.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "dot",
+          "text": "I'm shhh-ing!",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel and Pip look at the sleeping leaf bed with soft faces.",
+      "characters": [
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "She'll be so hungry after sleeping all winter."
+        },
+        {
+          "speaker": "pip",
+          "text": "And she missed everything that happened. The snow. The lanterns. Milo and Benny.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "hazel",
+          "text": "We'll have to tell her everything."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands up with a big idea, his eyes shining.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Let's give her a special welcome. Something wonderful, for when she opens her eyes!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone nods. A special welcome. But what?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny and Milo listen; Finn counts on his paw.",
+      "characters": [
+        "benny",
+        "milo",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "I've never met a tortoise. Is she nice?"
+        },
+        {
+          "speaker": "finn",
+          "text": "The nicest. And the slowest!"
+        },
+        {
+          "speaker": "milo",
+          "text": "What does she like best?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Clover. And lettuce. She told me so."
+        },
+        {
+          "speaker": "benny",
+          "text": "Then she'll get the best clover in the whole valley."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Tilly's leaf bed under the bush in golden evening light, with one tiny green sprout of grass next to it. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Clover and lettuce... What will the friends make for Tilly? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

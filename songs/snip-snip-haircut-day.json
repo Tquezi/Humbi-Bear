@@ -1,0 +1,118 @@
+{
+  "id": "snip-snip-haircut-day",
+  "title": "Snip, Snip, Haircut Day",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "What happens at a haircut: cape on, sit still, water spray, comb, the snip sound, tickly hair, mirror and brushing off; only the grown-up holds the scissors",
+  "tags": [
+    "haircut song for kids",
+    "first haircut song for toddlers",
+    "haircut day song",
+    "getting a haircut for kids",
+    "barber song for toddlers"
+  ],
+  "music_style": [
+    "light, ticklish and bouncy",
+    "pizzicato violins, celesta, woodblock snips and soft bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama brings a comfy chair,",
+        "Time to trim my fuzzy hair,",
+        "A cape goes on, it's soft and blue,",
+        "Just like a superhero, too!"
+      ],
+      "scene": "In a sunny kitchen with a big round mirror on the wall, the bear sits on a comfy chair with a booster cushion, Mama Bear in her soft peach apron with tiny white flowers ties a soft sky-blue cape around his shoulders, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Snip, snip, haircut day,",
+        "Sit so still and smile away,",
+        "Little tufts go floating down,",
+        "Fluffy fur upon the ground!"
+      ],
+      "scene": "The bear sits happily in the sky-blue cape, Mama Bear in her soft peach apron with tiny white flowers stands behind him holding a comb, the round mirror shows his smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Spritz, spritz, water, cool and light,",
+        "Comb it, comb it, left and right,",
+        "Mama holds the scissors near,",
+        "Snip, snip, snip, a sound I hear!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers gently sprays a fine mist of water over the fluffy fur on top of the bear's head with a small spray bottle, the bear giggles with eyes closed, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Snip, snip, haircut day,",
+        "Sit so still and smile away,",
+        "Little tufts go floating down,",
+        "Fluffy fur upon the ground!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers carefully trims a tiny tuft of fur on top of the bear's head with small round-tipped scissors pointing away from his face, the bear sits still and listens with a curious face, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Tickly bits land on my nose,",
+        "Puff! Away the tickle goes,",
+        "Sitting still is what I do,",
+        "Teddy's sitting still there too!"
+      ],
+      "scene": "A tiny tuft of fluffy fur lands on the bear's nose and he puffs it away with a funny face, Mama Bear in her soft peach apron with tiny white flowers smiles behind him with the comb, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Snip, snip, haircut day,",
+        "Sit so still and smile away,",
+        "Little tufts go floating down,",
+        "Fluffy fur upon the ground!"
+      ],
+      "scene": "The bear sits very still in the cape holding a small cream-coloured plush teddy toy without headphones on his lap, clearly a stuffed toy, the teddy also wears a tiny cape, Mama Bear in her soft peach apron with tiny white flowers combs behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Look, look, the mirror, wow!",
+        "Who's that bear? It's me right now!",
+        "Mama brushes off the fluff,",
+        "Fresh and fuzzy, sure enough!"
+      ],
+      "scene": "The bear looks into the big round mirror and admires his neat new haircut with a big happy smile, Mama Bear in her soft peach apron with tiny white flowers holds the cape, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Snip, snip, haircut day,",
+        "Sit so still and smile away,",
+        "Little tufts go floating down,",
+        "Fluffy fur upon the ground!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers brushes soft fluff off the bear's shoulders with a soft brush, the scissors are put away on a high shelf, little tufts of fur lie on the floor, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

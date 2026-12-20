@@ -1,0 +1,118 @@
+{
+  "id": "freeze-and-wiggle",
+  "title": "Freeze and Wiggle",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Listening and self-control: dance, then freeze on the cue; movements shake, hop, twirl and wiggle",
+  "tags": [
+    "freeze dance song for kids",
+    "kids dance song",
+    "movement song for toddlers",
+    "stop and go song for kids",
+    "brain break for kids"
+  ],
+  "music_style": [
+    "bouncy and energetic",
+    "electric piano, slap bass, bongos and a cheerful whistle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Shake your hands up in the air,",
+        "Shake them here and shake them there,",
+        "Freeze just like a statue now,",
+        "Can you hold it? Wow, wow, wow!"
+      ],
+      "scene": "In a bright playroom with a soft round rug, the bear and Finn the Fox with orange fur and a mint-green scarf stand frozen like statues with their paws raised high, trying not to giggle."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wiggle, wiggle, here we go,",
+        "Dance it fast and dance it slow,",
+        "Ready, steady... FREEZE! Don't move!",
+        "Now let's wiggle, find the groove!"
+      ],
+      "scene": "The bear dances happily on the soft round rug, one paw up high and one knee lifted, with a big smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Hop like bunnies, one, two, three,",
+        "Hop as high as high can be,",
+        "Freeze on one foot, just like me,",
+        "Wobble like a little tree!"
+      ],
+      "scene": "The bear balances on one foot with his arms out, wobbling and smiling, while Dot, a little yellow duck in a small sky-blue hat hops beside him on the rug."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wiggle, wiggle, here we go,",
+        "Dance it fast and dance it slow,",
+        "Ready, steady... FREEZE! Don't move!",
+        "Now let's wiggle, find the groove!"
+      ],
+      "scene": "The bear and Dot hop together on the rug, both with their feet off the ground in mid-jump."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Twirl and twirl just like the breeze,",
+        "Bend down low and touch your knees,",
+        "Freeze! Your arms out like a star,",
+        "Stretch them wide, so wide, so far!"
+      ],
+      "scene": "The bear stands perfectly still in the middle of the rug with his arms and legs stretched wide like a star, a big proud smile on his face."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wiggle, wiggle, here we go,",
+        "Dance it fast and dance it slow,",
+        "Ready, steady... FREEZE! Don't move!",
+        "Now let's wiggle, find the groove!"
+      ],
+      "scene": "The bear, Finn and Dot each hold a different frozen pose on the rug, all trying hard not to laugh."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny wiggles, small, small, small,",
+        "Giant wiggles, big and tall,",
+        "Freeze! A funny face for me,",
+        "Hold it, hold it... hee, hee, hee!"
+      ],
+      "scene": "The bear freezes with a silly face and puffed-up round cheeks, his paws on his knees, in the bright playroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wiggle, wiggle, here we go,",
+        "Dance it fast and dance it slow,",
+        "Ready, steady... FREEZE! Don't move!",
+        "Now let's wiggle, find the groove!"
+      ],
+      "scene": "The bear, Finn and Dot dance in a happy circle on the rug, paws in the air, laughing together."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

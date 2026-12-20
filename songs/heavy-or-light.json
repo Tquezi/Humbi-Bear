@@ -1,0 +1,119 @@
+{
+  "id": "heavy-or-light",
+  "not_before": "2026-11-28",
+  "title": "Heavy or Light?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Heavy and light: lifting things and feeling their weight, and learning that big things are not always heavy",
+  "tags": [
+    "heavy and light song for kids",
+    "opposites song for toddlers",
+    "science song for preschool",
+    "weight song for kids",
+    "seesaw song for kids"
+  ],
+  "music_style": [
+    "curious and bouncy, with low heavy steps and light tinkly tiptoe sounds",
+    "tuba, xylophone, light flute and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a feather, big and white,",
+        "Hold it up, it's very light!",
+        "Up on tiptoe, stand up tall,",
+        "Feather? Not heavy at all!"
+      ],
+      "scene": "in a sunny garden with soft green grass behind the cozy bear family home, the bear stands on tiptoes and holds up a big soft white feather on his open paw, Finn the Fox with orange fur and a mint-green scarf watches with a smile, Papa Bear in his cozy sky-blue knitted sweater sits on the garden steps nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Heavy? Bend my knees, then puff!",
+        "Light? Like dandelion fluff!",
+        "Lift it up and try it, Finn,",
+        "Heavy, light, we lift and grin!"
+      ],
+      "scene": "in a sunny garden with soft green grass behind the cozy bear family home, the bear bends his knees low like he is lifting something heavy while Finn the Fox with orange fur and a mint-green scarf stands on tiptoes with his arms up light as fluff, both laughing, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Orange pumpkin, round and wide,",
+        "Finn and I lift side by side,",
+        "Bend our knees, it's heavy, phew!",
+        "Lifting is a job for two!"
+      ],
+      "scene": "in a sunny garden with soft green grass behind the cozy bear family home, the bear and Finn the Fox with orange fur and a mint-green scarf lift a small round plain orange pumpkin with no carved face together side by side, bending their knees, Papa Bear in his cozy sky-blue knitted sweater kneels close by ready to help, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Heavy? Bend my knees, then puff!",
+        "Light? Like dandelion fluff!",
+        "Lift it up and try it, Finn,",
+        "Heavy, light, we lift and grin!"
+      ],
+      "scene": "in a sunny garden with soft green grass behind the cozy bear family home, the bear and Finn the Fox with orange fur and a mint-green scarf have set the small plain orange pumpkin with no carved face down on the grass and puff out their cheeks with big smiles, Papa Bear in his cozy sky-blue knitted sweater laughs nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a pillow, big and plump,",
+        "Light! I lift it with a jump!",
+        "Tiny stone, so hard and round,",
+        "Small but heavy, on the ground!"
+      ],
+      "scene": "in a sunny garden with soft green grass behind the cozy bear family home, the bear easily holds a big fluffy cream pillow above his head and hops, a small smooth grey stone about the size of his paw lies on the grass beside him, Finn the Fox with orange fur and a mint-green scarf giggles, Papa Bear in his cozy sky-blue knitted sweater watches nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Heavy? Bend my knees, then puff!",
+        "Light? Like dandelion fluff!",
+        "Lift it up and try it, Finn,",
+        "Heavy, light, we lift and grin!"
+      ],
+      "scene": "in a sunny garden with soft green grass behind the cozy bear family home, the bear holds a small smooth grey stone about the size of his paw with both paws close to his tummy and bends his knees, Finn the Fox with orange fur and a mint-green scarf holds the big fluffy pillow up easily, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Finn sits on the seesaw end,",
+        "Down it dips, my little friend!",
+        "Now I sit, and up he swings,",
+        "Heavy, light, the seesaw sings!"
+      ],
+      "scene": "In a sunny playground with soft sand and a low wooden seesaw, Finn the Fox with orange fur and a mint-green scarf sits on one end of the seesaw and his end dips down close to the sand, the bear walks to the other end, Papa Bear in his cozy sky-blue knitted sweater stands right beside the middle of the seesaw with one paw resting on it, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Heavy? Bend my knees, then puff!",
+        "Light? Like dandelion fluff!",
+        "Lift it up and try it, Finn,",
+        "Heavy, light, we lift and grin!"
+      ],
+      "scene": "In a sunny playground with soft sand, the bear and Finn the Fox with orange fur and a mint-green scarf sit on a low wooden seesaw that gently tips up and down, both holding the handles and laughing, Papa Bear in his cozy sky-blue knitted sweater stands right beside the middle of the seesaw with one paw gently steadying it, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "one-more-cookie",
+  "not_before": "2026-12-17",
+  "title": "One More Cookie on the Plate",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting to five by adding one more each time, and sharing cookies with friends",
+  "tags": [
+    "counting song for kids",
+    "winter song for kids",
+    "cookie song for kids",
+    "sharing song for kids",
+    "counting to five song"
+  ],
+  "music_style": [
+    "cozy, bright and bouncy, a cheerful winter sing-along that steps up with each new number",
+    "glockenspiel, sleigh bells, ukulele, soft brass and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Warm and fresh and sugar-sweet,",
+        "One goes on the plate, a treat,",
+        "One more cookie, now there's two,",
+        "Shiny icing, pink and blue!"
+      ],
+      "scene": "in a warm cozy kitchen with a low wooden table and a frosty window, the bear puts one of the plain round butter cookies with soft pastel icing and no nuts or raisins on a big round plate on the table, then a second one next to it, Mama Bear in her soft peach apron with tiny white flowers smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pop one more upon the plate,",
+        "Count them up and line them straight,",
+        "Add one more, then add one more,",
+        "Then we share, that's what they're for!"
+      ],
+      "scene": "in a warm cozy kitchen with a low wooden table and a frosty window, the bear points at two plain round butter cookies with soft pastel icing and no nuts or raisins on the big round plate and holds up two fingers, Mama Bear in her soft peach apron with tiny white flowers smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Add one more, now three in all,",
+        "Star and heart and snowy ball,",
+        "One more cookie, four, then stop?",
+        "No! One more makes five on top!"
+      ],
+      "scene": "in a warm cozy kitchen with a low wooden table and a frosty window, the bear adds a third, a fourth and a fifth of the plain round butter cookies with soft pastel icing and no nuts or raisins to the big round plate, star, heart and round shapes, Mama Bear in her soft peach apron with tiny white flowers watches and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pop one more upon the plate,",
+        "Count them up and line them straight,",
+        "Add one more, then add one more,",
+        "Then we share, that's what they're for!"
+      ],
+      "scene": "in a warm cozy kitchen with a low wooden table and a frosty window, the bear holds up one open paw with five fingers next to the big round plate with five plain round butter cookies with soft pastel icing and no nuts or raisins, Mama Bear in her soft peach apron with tiny white flowers claps, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Coats and boots, the path is clear,",
+        "Hazel's little door is here,",
+        "Tap, tap, tap, \"This one's for you!\"",
+        "Hazel smiles, \"A star! Woo-hoo!\""
+      ],
+      "scene": "on a snowy garden path in friendly Honey Hollow, soft snow on the bushes, no ice, the bear in a cozy pastel-yellow snowsuit and mittens walks beside Mama Bear in her soft peach apron with tiny white flowers with a warm open winter coat over it who carries the big round plate, they stand at the small round door of Hazel's cozy hedge home where Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses takes a star cookie and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pop one more upon the plate,",
+        "Count them up and line them straight,",
+        "Add one more, then add one more,",
+        "Then we share, that's what they're for!"
+      ],
+      "scene": "on a snowy garden path in friendly Honey Hollow, soft snow on the bushes, no ice, the bear and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses wave happily at the small round door of Hazel's hedge home, Mama Bear in her soft peach apron with tiny white flowers with a warm open winter coat over it holds the plate with four cookies left, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Tilly picks the heart, so pink,",
+        "Finn's is round, he gives a wink,",
+        "Back at home, two cookies wait,",
+        "One for each, we celebrate!"
+      ],
+      "scene": "on a snowy garden path in friendly Honey Hollow, soft snow on the bushes, no ice, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell and Finn the Fox with orange fur, a mint-green scarf and a small mint-green knitted beanie with a white pompom sitting between his pointy ears stand together in front of one small round wooden door of a cozy little home and each hold one cookie and smile, the bear in a cozy pastel-yellow snowsuit and mittens points at the plate with two cookies left, Mama Bear in her soft peach apron with tiny white flowers with a warm open winter coat over it holds the plate and smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pop one more upon the plate,",
+        "Count them up and line them straight,",
+        "Add one more, then add one more,",
+        "Then we share, that's what they're for!"
+      ],
+      "scene": "in the warm cozy kitchen with a frosty window, the bear and Mama Bear in her soft peach apron with tiny white flowers each hold one cookie from the now empty plate and smile at each other, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

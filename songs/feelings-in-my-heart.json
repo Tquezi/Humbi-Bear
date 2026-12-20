@@ -1,0 +1,125 @@
+{
+  "id": "feelings-in-my-heart",
+  "title": "Feelings in My Heart",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Identifying and naming basic feelings",
+  "tags": [
+    "feelings",
+    "emotions",
+    "kindness",
+    "toddlers",
+    "preschool",
+    "friendly",
+    "learning",
+    "happy",
+    "sad",
+    "sharing"
+  ],
+  "music_style": [
+    "gentle",
+    "acoustic guitar",
+    "warm",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear feels happy",
+        "Smiles big and bright",
+        "Sunshine in his heart",
+        "Makes his day so light"
+      ],
+      "scene": "Little Bear smiling widely in a sunny meadow with flowers."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings in my heart today",
+        "Happy, sad, love and play",
+        "Feelings in my heart today",
+        "Share with friends along the way"
+      ],
+      "scene": "Little Bear sitting in a circle with friends, sharing feelings with smiles."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Sometimes Little Bear feels sad",
+        "Tears may come and fall",
+        "That is okay to share",
+        "Friends help through it all"
+      ],
+      "scene": "Little Bear gently wiping a tear as a caring friend hugs him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings in my heart today",
+        "Happy, sad, love and play",
+        "Feelings in my heart today",
+        "Share with friends along the way"
+      ],
+      "scene": "Little Bear and friends holding hands and smiling in a playground."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear feels love",
+        "Hugs are warm and bright",
+        "Kindness is the key",
+        "Makes the world feel right"
+      ],
+      "scene": "Little Bear hugging a big plush heart with a gentle smile."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings in my heart today",
+        "Happy, sad, love and play",
+        "Feelings in my heart today",
+        "Share with friends along the way"
+      ],
+      "scene": "Little Bear and friends laughing and playing on a picnic blanket."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings come and go",
+        "Learning every day",
+        "Little Bear knows this",
+        "Sharing helps us stay"
+      ],
+      "scene": "Little Bear waving goodbye happily with friends nearby in a garden."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Feelings in my heart today",
+        "Happy, sad, love and play",
+        "Feelings in my heart today",
+        "Share with friends along the way"
+      ],
+      "scene": "Little Bear waving from a sunny hilltop as the sun sets gently."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-09",
+  "written_by": "auto"
+}

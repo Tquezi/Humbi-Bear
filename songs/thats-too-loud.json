@@ -1,0 +1,119 @@
+{
+  "id": "thats-too-loud",
+  "not_before": "2026-11-16",
+  "title": "That's Too Loud!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Coping with sudden loud noises: cover your ears, tell a grown-up, breathe deeply and learn that everyday sounds like the vacuum, the blender and the hand dryer are loud but harmless",
+  "tags": [
+    "loud noises song for toddlers",
+    "scared of the vacuum song for kids",
+    "feelings song for toddlers",
+    "calm down song for kids",
+    "deep breathing song for kids"
+  ],
+  "music_style": [
+    "bright and reassuring, with short playful sound effects that turn into a calm, steady groove",
+    "kalimba, steel pan, soft fretless bass and gentle hand drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama turns the vacuum on,",
+        "Whirr! The quiet room is gone!",
+        "Up I jump and shut my eyes,",
+        "What a noisy, big surprise!"
+      ],
+      "scene": "In a bright entrance hall with a row of coat hooks and a cream runner, Mama Bear in her soft peach apron with tiny white flowers pushes a round pastel-mint vacuum cleaner along the runner, the bear sits on a low cushion a few steps away and jumps in surprise with his eyes squeezed shut, small soft swirl lines around the vacuum, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "That's too loud! Paws on my ears,",
+        "Mama's close, and Mama hears,",
+        "Sniff a flower, blow the fluff,",
+        "Loud is just big noisy stuff!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers kneels next to the bear on the cream runner in the bright entrance hall, the vacuum cleaner stands switched off in the corner, the bear rests both paws lightly over his dark grey headphones, the headphones stay on and clearly visible, and looks up at her, she smiles kindly with one paw on his shoulder, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Mama blends a berry drink,",
+        "Buzz! It rattles by the sink,",
+        "Paws on ears, I say, \"Too much!\"",
+        "Mama gives a gentle touch."
+      ],
+      "scene": "In a bright cozy kitchen with plain jars without labels, Mama Bear in her soft peach apron with tiny white flowers holds the lid of a small blender with pink berry juice on the counter, the bear stands back near the table with both paws resting over his dark grey headphones, the headphones clearly visible, and his mouth in a little surprised O, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "That's too loud! Paws on my ears,",
+        "Mama's close, and Mama hears,",
+        "Sniff a flower, blow the fluff,",
+        "Loud is just big noisy stuff!"
+      ],
+      "scene": "The bear and Mama Bear in her soft peach apron with tiny white flowers sit together at the kitchen table, the blender is quiet and pushed to the back of the counter, the bear takes a big deep breath with puffed cheeks and Mama breathes along with him, two cups of pink berry juice in front of them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Wash and rinse, then shake and dry,",
+        "Fwoosh! The dryer roars nearby!",
+        "Mama says, \"It's only air,",
+        "Wind to dry you, I'm right there.\""
+      ],
+      "scene": "In a bright clean little washroom of a shop with plain pastel tiles and no signs or letters, the bear holds his wet paws under a low round hand dryer on the wall, little soft swirls of warm air puff out, Mama Bear in her soft peach apron with tiny white flowers stands right beside him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "That's too loud! Paws on my ears,",
+        "Mama's close, and Mama hears,",
+        "Sniff a flower, blow the fluff,",
+        "Loud is just big noisy stuff!"
+      ],
+      "scene": "Outside the shop on a quiet sunny sidewalk, the bear holds the paw of Mama Bear in her soft peach apron with tiny white flowers and shows his dry fluffy paws with a proud grin, she nods happily, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Big loud sounds can make me jump,",
+        "Heart goes thumpy, bump, bump, bump,",
+        "Paws come down, I sit up tall,",
+        "Not so scary after all!"
+      ],
+      "scene": "Back in the bright entrance hall, the bear sits up tall on the cream runner with both paws resting in his lap and a calm small smile, little heart shapes drift softly above him, Mama Bear in her soft peach apron with tiny white flowers sits close beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "That's too loud! Paws on my ears,",
+        "Mama's close, and Mama hears,",
+        "Sniff a flower, blow the fluff,",
+        "Loud is just big noisy stuff!"
+      ],
+      "scene": "In the bright entrance hall, the bear sniffs a small flower in a pot on the low windowsill, then gently blows a dandelion puff, Mama Bear in her soft peach apron with tiny white flowers claps gently next to him, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

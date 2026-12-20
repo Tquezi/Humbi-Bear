@@ -1,0 +1,119 @@
+{
+  "id": "twinkle-lights-on",
+  "not_before": "2026-11-25",
+  "title": "Twinkle Lights, On!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Colors in the Christmas lights: red, green, blue and gold; a grown-up plugs the lights in, the child only presses the button",
+  "tags": [
+    "christmas songs for kids",
+    "christmas lights song for kids",
+    "colors song for toddlers",
+    "christmas tree song for preschool",
+    "holiday song for kids"
+  ],
+  "music_style": [
+    "festive, sparkly and bouncy, own lively melody, not a lullaby",
+    "sleigh bells, celesta, bright strings and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Papa holds the string of lights,",
+        "Ready for the winter nights,",
+        "Papa plugs them in with care,",
+        "I press the button over there!"
+      ],
+      "scene": "In a cozy living room in the evening, Papa Bear in his cozy sky-blue knitted sweater kneels at the wall and plugs in a string of unlit lights, the bear stands at a little round switch box on the floor a few steps away, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, lights, on!",
+        "Click, and colors glow,",
+        "Red and green and gold and blue,",
+        "Shining in a row!"
+      ],
+      "scene": "The bear presses the big round button on the little switch box and a string of red, green, gold and blue lights glows along the window, Papa Bear in his cozy sky-blue knitted sweater kneels right beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Red lights glow like apples sweet,",
+        "Green like grass beneath my feet,",
+        "Red and green, they blink, blink, blink,",
+        "Quicker than my eyes can wink!"
+      ],
+      "scene": "The bear points at the glowing red and green lights along the window, his cheeks rosy in the soft glow, Papa Bear in his cozy sky-blue knitted sweater sits nearby, the lights glow softly and steadily, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, lights, on!",
+        "Click, and colors glow,",
+        "Red and green and gold and blue,",
+        "Shining in a row!"
+      ],
+      "scene": "The bear smiles as the red and green lights glow softly, a warm rosy glow on his face, Papa Bear in his cozy sky-blue knitted sweater sits on the sofa nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Blue lights glow like sky at night,",
+        "Gold like honey, warm and bright,",
+        "Blue and gold, now slow, now quick,",
+        "Every light goes flick, flick, flick!"
+      ],
+      "scene": "The bear looks up at glowing blue and gold lights around the window frame, his eyes sparkling, Papa Bear in his cozy sky-blue knitted sweater sits nearby, the lights glow softly and steadily, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, lights, on!",
+        "Click, and colors glow,",
+        "Red and green and gold and blue,",
+        "Shining in a row!"
+      ],
+      "scene": "The bear claps as the blue and gold lights glow warm and steady, Papa Bear in his cozy sky-blue knitted sweater holds the switch box at the sofa, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Papa hangs them tall and wide,",
+        "I hang paper hearts beside,",
+        "Now our room is all aglow,",
+        "Cozy, cozy, lights, hello!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater hangs the colorful lights high on a small fir tree in the corner, the bear hangs pastel paper hearts on the low branches, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Press the button, lights, on!",
+        "Click, and colors glow,",
+        "Red and green and gold and blue,",
+        "Shining in a row!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater sit together on the sofa and look at the small fir tree glowing with red, green, gold and blue lights and paper hearts, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

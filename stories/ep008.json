@@ -1,0 +1,343 @@
+{
+  "id": "ep008",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 8,
+  "title": "Grandpa Owl's Story",
+  "theme_de": "Von Älteren lernen",
+  "summary_de": "Es regnet, und Little Bear und Finn flüchten sich zwischen die Wurzeln der großen Eiche. Grandpa Owl erzählt, wie er als junge Eule neu ins Tal kam und wie eine kleine Bärin, Little Bears Mama, für ihn gesungen hat. Finn merkt, dass alle irgendwann neu waren, und hat eine Idee: ein Willkommensfest für alle.",
+  "summary": "It's raining in Honey Hollow, so Little Bear and Finn find shelter under the big oak tree. Grandpa Owl tells them a story from long, long ago, and Finn has a wonderful idea.",
+  "lesson": "Everyone is new somewhere, sometime. A little kindness can make someone feel at home.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Grandpa Owl",
+    "Mama Bear"
+  ],
+  "tags": [
+    "rainy day",
+    "stories",
+    "being new",
+    "grandpa owl"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Grandpa Owl sits cozily in a dry hollow between the roots of a big oak tree and tells a story; Little Bear and Finn the fox cub snuggle under a soft moss blanket and listen with big eyes, rain falling outside. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "grandpa_owl"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Grandpa Owl's Story."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Rain pours down on the meadow; Little Bear and Finn run toward the big oak tree, holding big leaves over their heads like umbrellas.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Finn met Hazel the hedgehog. On the way home, it started to rain. And now it's raining harder and harder!"
+        },
+        {
+          "speaker": "finn",
+          "text": "We're getting soaked!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Quick! To the big oak!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A cozy, dry hollow between the big roots of the oak; Little Bear and Finn sit inside and shake the water from their fur, rain falling outside.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Between the big roots of the oak tree, there is a little hollow. Inside, it's dry and cozy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl flutters down from his hole in the trunk and lands at the entrance of the hollow, smiling.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. It looks like I have visitors. Come in, come in, out of the rain."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl tucks a soft green moss blanket around Little Bear and Finn inside the hollow.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Thank you, Grandpa Owl."
+        },
+        {
+          "speaker": "finn",
+          "text": "It's so cozy in here."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl tucks a soft blanket of moss around them. Outside, the rain goes pitter-patter, pitter-patter."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks out at the rain, quiet and thoughtful, with Grandpa Owl beside him.",
+      "characters": [
+        "finn",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Grandpa Owl, have you always lived in Honey Hollow?"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Oh, no. That is a story for a rainy day. And today is a rainy day. Shall I tell you?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl's big round eyes twinkle behind his golden glasses."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes, please!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy picture from long ago: a young, small brown owl with fluffy feathers flies alone over green forests and hills under a cloudy sky.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "A long, long time ago, when I was a young owl, a big storm blew away my old home. I flew and flew, over forests and hills, until I came to this valley."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy picture from long ago: the young brown owl sits all alone on a branch of a much smaller oak tree, looking shy.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "I didn't know anyone here. I sat in a little oak tree, all alone. I was too shy to say hello."
+        },
+        {
+          "speaker": "finn",
+          "text": "Just like me.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy picture from long ago: a little bear cub girl with a daisy behind her ear stands under the small oak tree and sings up to the young owl.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Then one morning, a little bear cub came by. She stood under my tree and sang a song. Just for me."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A bear cub? Who was it?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl smiles warmly at Little Bear inside the hollow.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "It was your mama, Little Bear. She was just as small as you are now."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "My mama? Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy picture from long ago: the young owl and the little bear cub girl share honey bread under the small oak tree and laugh together.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "She brought me honey bread, and she showed me the whole valley. After that, I wasn't new anymore. I was home."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits with his paw on his chin, eyes wide, thinking hard.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "So you were new once. And I was new. And maybe Pip and Dot and Hazel were new once too."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Everyone is new somewhere, sometime."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn jumps up with an excited idea, his tail high; Little Bear claps his paws.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I have an idea! What if we have a party? A welcome party for everyone! So nobody ever feels alone here."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A welcome picnic! With honey cakes and music!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl spreads his big wings wide toward the open space under the oak; Little Bear and Finn look up at him.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "What a wonderful idea. You can have it right here, under my branches."
+        },
+        {
+          "speaker": "finn",
+          "text": "And we can sing for everyone, like your mama did, Little Bear!"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "A song, a smile, or a little gift. Sometimes that's all it takes to make someone feel at home."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The rain stops; sunlight breaks through and a rainbow shines over the wet meadow, seen from the oak.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Just then, the rain stops. The sun comes out, and a rainbow shines over the meadow."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Look! A rainbow!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn run home across the sparkling wet meadow under the rainbow.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Let's go and tell your mama!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening at the round hut: Little Bear hugs Mama Bear in the doorway, Finn waving beside them.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Mama, Grandpa Owl told us how you sang for him when he was new!"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "He remembers that? Oh, that was a long, long time ago."
+        },
+        {
+          "speaker": "finn",
+          "text": "And now we want to have a welcome picnic for everyone!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A wooden table inside the cozy hut with paper, paint pots and brushes ready for crafting. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But how will everyone know about the picnic? Little Bear has an idea. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "ep022",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 22,
+  "title": "Grandpa Owl's Announcement",
+  "theme_de": "Vorfreude",
+  "summary_de": "Grandpa Owl erzählt vom Winterlichterfest: In der längsten Nacht des Jahres stellt jeder eine Laterne unter die große Eiche. Alle wollen mitmachen, aber niemand weiß, wie man eine Laterne baut, bis Hazel anbietet, es allen zu zeigen. Auf dem Heimweg verrät Little Bear Finn, dass er ein bisschen Angst im Dunkeln hat.",
+  "summary": "Grandpa Owl has big news: soon it's the Winter Lights Festival, when everyone brings a lantern to the big oak tree! There's just one problem. Nobody knows how to make a lantern.",
+  "lesson": "Looking forward to something together makes it even more special.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Grandpa Owl",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Papa Bear"
+  ],
+  "tags": [
+    "looking forward",
+    "lanterns",
+    "festival",
+    "winter"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Grandpa Owl spreads his wings on a snowy branch of the big oak tree, while Little Bear and Finn the fox cub look up at him with big, excited eyes, snowflakes all around. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "grandpa_owl",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Grandpa Owl's Announcement."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends gather in the snow under the big oak: Little Bear, Finn, Dot, Hazel and Pip look up at the branches.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Finn played in the first snow. Today, Grandpa Owl has asked everyone to come to the big oak."
+        },
+        {
+          "speaker": "dot",
+          "text": "What is it? What is it? I can't wait!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Patience, Dot. Grandpa Owl will tell us."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Snow falls softly from the branches. Plip, plop."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl sits on a low, snowy branch with his wings spread wide.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. Gather round, my friends. Soon, it will be the longest night of the whole year."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds Finn's paw a little tighter and looks worried.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "The longest night? That sounds very dark."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear holds Finn's paw a little tighter. He doesn't like the dark very much."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl smiles kindly down at the friends.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "It is dark. And that is why, every year, we have the Winter Lights Festival. On the longest night, everyone brings a lantern and puts it under my oak tree."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "We've had this festival for as long as I can remember. Even when I was a young owl."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A dreamy picture: many glowing paper lanterns in the snow under the big oak at night, warm golden light, snowflakes sparkling. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "And all the little lights together make the night warm and bright. So bright, you can see every single snowflake."
+        },
+        {
+          "speaker": "pip",
+          "text": "Oh... how beautiful.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear's eyes light up; Finn smiles next to him.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! With so many lights, the night won't be so scary!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Can everyone come? Even me?"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Everyone. That's the most important part."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot flaps her wings excitedly; Finn jumps up and down in the snow.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "I'll make the biggest lantern in the whole valley!"
+        },
+        {
+          "speaker": "finn",
+          "text": "And I'll make the brightest one!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip wants to paint little flowers on hers. Everyone is so excited, they hop up and down in the snow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear scratches his head; Dot, Finn and Pip stop and look at each other.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Um... how do you make a lantern?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone stops. They look at each other."
+        },
+        {
+          "speaker": "dot",
+          "text": "I... don't know."
+        },
+        {
+          "speaker": "finn",
+          "text": "Me neither."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Nobody knows how to make a lantern."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl chuckles on his branch.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. Don't worry. Someone here is very good at making things with her paws."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone turns to look at Hazel, who blushes behind her round glasses.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone turns to look at Hazel."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Me? Well... I do like making things. I could show you."
+        },
+        {
+          "speaker": "dot",
+          "text": "Yes, please! Yes, please!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel stands proudly and counts on her little paw.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Come to my hedge tomorrow. Bring paper, little sticks and string. And lots and lots of patience."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dusk: Little Bear and Finn walk home through the snow under a dark-blue sky with the first stars.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "On the way home, the sky turns dark blue. The first stars come out."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Finn, can I tell you a secret? I'm a little bit scared of the dark."
+        },
+        {
+          "speaker": "finn",
+          "text": "Really? You're never scared of anything!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Only of the dark. Just a little."
+        },
+        {
+          "speaker": "finn",
+          "text": "When I was new here, I was scared of everything. Even of you!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Of me?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Remember the berries?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And both of them laugh."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn takes Little Bear's paw and smiles at him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Then we'll make really bright lanterns. The brightest ones ever."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Thanks, Finn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At home by the fire, Papa Bear laughs warmly as Little Bear tells him about the festival.",
+      "characters": [
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Papa, did you make a lantern when you were little?"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Oh yes. My first one fell apart. And my second one too!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Really?"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Making things takes practice."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: paper, little sticks and string lie ready on the table by the window, snow falling outside. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tomorrow is the lantern workshop. Will Little Bear's lantern work? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

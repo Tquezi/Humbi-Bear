@@ -1,0 +1,119 @@
+{
+  "id": "potty-before-we-go",
+  "not_before": "2026-12-14",
+  "title": "Try the Potty Before We Go",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Potty routine: try the potty before going out, before a nap and before a bath, even if nothing comes; then wash and dry the paws",
+  "tags": [
+    "potty training song for kids",
+    "potty song for toddlers",
+    "toilet training song for kids",
+    "bathroom routine song for kids",
+    "wash your hands song for toddlers"
+  ],
+  "music_style": [
+    "bright, bouncy and playful, a quick marching step that feels like getting ready to go out",
+    "ukulele, glockenspiel, light snare and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Coat and hat and boots are on,",
+        "Off to play out on the lawn,",
+        "Papa smiles, \"Just one more stop,",
+        "Potty first, then out we hop!\""
+      ],
+      "scene": "by the sunny front door of the bear family home with a coat hook, a little wooden bench and small rain boots on the mat, the bear stands in a little coat and hat holding a red ball, Papa Bear in his cozy sky-blue knitted sweater crouches beside him and kindly points down the hallway toward the open bathroom door, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try the potty before we go,",
+        "Potty time, just have a try,",
+        "Maybe something, maybe not,",
+        "Soapy paws, then rub them dry!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small white potty in the corner and a low wooden step stool at the sink, the bear in his little coat stands next to the small white potty and gives a cheerful thumbs up, Papa Bear in his cozy sky-blue knitted sweater waits by the open door with a calm smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Nothing came, but I still tried,",
+        "Papa's high five, full of pride!",
+        "Grab my ball and Papa's hand,",
+        "Off we skip to dig the sand!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small white potty in the corner and a low wooden step stool at the sink, the bear stands beside the small white potty with an easy little shrug and a smile, Papa Bear in his cozy sky-blue knitted sweater kneels down and gives him a gentle high five, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try the potty before we go,",
+        "Potty time, just have a try,",
+        "Maybe something, maybe not,",
+        "Soapy paws, then rub them dry!"
+      ],
+      "scene": "in a sunny little park with a wooden sandbox and soft green grass, the bear holds his red ball in one paw and the paw of Papa Bear in his cozy sky-blue knitted sweater in the other and skips happily toward the sandbox, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Nap time's coming, Teddy's near,",
+        "Curtains closed and quiet here,",
+        "First the potty, then I nap,",
+        "Teddy snuggles on my lap."
+      ],
+      "scene": "in the cozy bedroom of the bear family home in soft afternoon light with the curtains closed, a little bed and a soft yellow blanket, the bear yawns and holds his teddy on his lap as he sits on the edge of the little bed, Papa Bear in his cozy sky-blue knitted sweater stands in the doorway and points toward the bathroom with a gentle smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try the potty before we go,",
+        "Potty time, just have a try,",
+        "Maybe something, maybe not,",
+        "Soapy paws, then rub them dry!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small white potty in the corner and a low wooden step stool at the sink, the bear stands on the low wooden step stool and washes his paws with soft white bubbles at the sink, Papa Bear in his cozy sky-blue knitted sweater holds his teddy and a fluffy towel ready, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Bath is ready, ducky floats,",
+        "Bubbles drift like tiny boats,",
+        "Potty first, I take a seat,",
+        "Then the bath, a cozy treat!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small white potty in the corner and a low wooden step stool at the sink, a low bathtub with only a little warm water, a few bubbles and a yellow rubber duck waits nearby, the bear stands beside the small white potty and smiles, Papa Bear in his cozy sky-blue knitted sweater kneels by the tub and tests the water with his paw, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Try the potty before we go,",
+        "Potty time, just have a try,",
+        "Maybe something, maybe not,",
+        "Soapy paws, then rub them dry!"
+      ],
+      "scene": "in the bright little bathroom of the bear family home with pale mint tiles, a small white potty in the corner and a low wooden step stool at the sink, the bear sits happily in the low bathtub with only a little warm water and a few bubbles and pats the yellow rubber duck, Papa Bear in his cozy sky-blue knitted sweater kneels right beside the tub, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

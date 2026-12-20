@@ -1,0 +1,119 @@
+{
+  "id": "make-a-face-in-the-mirror",
+  "not_before": "2026-12-20",
+  "title": "Make a Face in the Mirror",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Feelings: recognising and naming happy, sad, surprised and sleepy faces by copying them in a mirror with a friend",
+  "tags": [
+    "emotions song for kids",
+    "feelings faces song",
+    "feelings song for toddlers",
+    "mirror song for kids",
+    "emotions song for toddlers"
+  ],
+  "music_style": [
+    "playful and bouncy, a cheerful sing-along beat with a funny little musical twist for every face",
+    "ukulele, glockenspiel, kazoo, finger snaps and bouncy bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Pip and I, a funny pair,",
+        "Two more faces, over there!",
+        "Mouth goes up, a happy smile,",
+        "Happy faces, stay a while!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears stand together in front of the mirror and both make a big happy smile, their happy reflections smile back, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Make a face in the mirror, now,",
+        "Make a face and show me how,",
+        "Make a face and name it, too,",
+        "I make one, and so do you!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears point at their own faces in the mirror and laugh, the reflections point back, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Mouth goes down, the eyes look sad,",
+        "Droopy ears, not very glad,",
+        "Sad face says, \"I need a hug,\"",
+        "Pip comes close, a cuddle-bug!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears make gentle sad faces in the mirror with mouths turned down and droopy ears, nothing bad has happened, it is only a game, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Make a face in the mirror, now,",
+        "Make a face and show me how,",
+        "Make a face and name it, too,",
+        "I make one, and so do you!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, Pip the Bunny, a tiny grey bunny girl with long soft ears leans in and gives the bear a soft friendly hug in front of the mirror, both smile again, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Eyebrows up and eyes go round,",
+        "Mouth a circle, what a sound!",
+        "That's surprised, we gasp and hop,",
+        "Up her ears go, pop, pop, pop!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears make big surprised faces in the mirror with eyebrows up, round eyes and round open mouths, Pip's long ears stand straight up, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Make a face in the mirror, now,",
+        "Make a face and show me how,",
+        "Make a face and name it, too,",
+        "I make one, and so do you!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears do a small happy hop on the soft cream rug in front of the mirror, both giggling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Sleepy face, a yawn, a blink,",
+        "Heavy eyelids start to sink,",
+        "Then we laugh and laugh some more,",
+        "Giggles roll across the floor!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears make sleepy faces in the mirror with a big yawn and half-closed eyes, a soft pillow lies on the bed behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Make a face in the mirror, now,",
+        "Make a face and show me how,",
+        "Make a face and name it, too,",
+        "I make one, and so do you!"
+      ],
+      "scene": "in a bright cozy bedroom with a soft cream rug, a big round mirror with a smooth rounded wooden frame is fixed safely low on the wall at child height, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears sit on the soft cream rug in front of the mirror laughing together with the widest happy smiles, their happy reflections laugh back, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

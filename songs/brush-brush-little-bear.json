@@ -1,0 +1,96 @@
+{
+  "id": "brush-brush-little-bear",
+  "title": "Brush, Brush, Little Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Daily routine: brushing teeth in the morning and at night",
+  "tags": [
+    "brushing teeth song",
+    "tooth brushing song for kids",
+    "healthy habits song",
+    "morning routine song",
+    "toddler routine songs"
+  ],
+  "music_style": [
+    "bouncy ukulele pop",
+    "marimba and claps",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear wakes up and grins,",
+        "Time to make the day begin,",
+        "Grab the brush and squeeze the paste,",
+        "Just a tiny pea-sized taste."
+      ],
+      "scene": "The bear wakes up in a cozy bedroom, stretching and grinning, morning sun through the window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush your teeth,",
+        "Up above and underneath,",
+        "Swish and swoosh and give a smile,",
+        "Sparkly teeth all the while!"
+      ],
+      "scene": "The bear stands on a little stool at a pastel bathroom sink, holding a toothbrush up high like a microphone."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Brush the top and brush the bottom,",
+        "Every tooth, oh yes, we've got 'em,",
+        "Front and back and round we go,",
+        "Gentle circles, nice and slow."
+      ],
+      "scene": "Close-up of the bear gently brushing his teeth with tiny bubbles floating around."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush your teeth,",
+        "Up above and underneath,",
+        "Swish and swoosh and give a smile,",
+        "Sparkly teeth all the while!"
+      ],
+      "scene": "The bear dances with his toothbrush while friendly soap bubbles float in the bathroom."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Spit it out and rinse it clean,",
+        "Shiniest smile you've ever seen,",
+        "Morning, night, we do it right,",
+        "Brushing makes our smile so bright."
+      ],
+      "scene": "The bear smiles into a round mirror showing sparkling white teeth with a little shine star."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush your teeth,",
+        "Up above and underneath,",
+        "Swish and swoosh and give a smile,",
+        "Sparkly teeth all the while!"
+      ],
+      "scene": "The bear in pyjamas brushes his teeth at night, a small moon visible through the bathroom window."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

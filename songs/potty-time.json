@@ -1,0 +1,117 @@
+{
+  "id": "potty-time",
+  "title": "Clap for Potty Time",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Potty steps: notice and tell a grown-up, sit and wait, flush and wash hands; little accidents are okay",
+  "tags": [
+    "potty training song for kids",
+    "potty song for toddlers",
+    "toilet training song",
+    "healthy habits for kids"
+  ],
+  "music_style": [
+    "cheerful and encouraging",
+    "soft ukulele, glockenspiel, light hand claps and bouncy bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear is busy playing,",
+        "Then he feels he needs to go,",
+        "Tells his mama, \"Potty time!\"",
+        "Mama's proud he told her so."
+      ],
+      "scene": "In a cozy playroom, the bear sits on a soft rug beside a small tower of wooden blocks and raises one paw to call Mama Bear in her peach apron with tiny white flowers, who smiles warmly in the doorway."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Potty time, potty time,",
+        "Sit and wait, you're doing fine,",
+        "Flush, wave bye-bye, wash your hands,",
+        "Clap, clap, clap for potty time!"
+      ],
+      "scene": "In the bright bathroom with mint-green tiles, the bear gives a cheerful thumbs-up next to a little wooden step stool, soft bubbles floating in the air."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Up the step and on the seat,",
+        "Sit and wait a little while,",
+        "Turn the pages of my book,",
+        "One, two, three, four, five... a smile!"
+      ],
+      "scene": "In a clean bathroom with mint-green tiles, the bear sits on a small mint-green child seat on top of the toilet, seen from the front at a gentle distance, a big picture book with only a yellow duck picture and no words open on his lap, feet resting on a little wooden step stool."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Potty time, potty time,",
+        "Sit and wait, you're doing fine,",
+        "Flush, wave bye-bye, wash your hands,",
+        "Clap, clap, clap for potty time!"
+      ],
+      "scene": "In the bathroom with mint-green tiles, the bear sits on the mint-green child seat, seen from the front, picture book on his lap, smiling proudly and holding up five fingers."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "All done! Flush and wave bye-bye,",
+        "Step down to the sink, and then",
+        "Soap and bubbles, rub, rub, rub,",
+        "Rinse and dry, all clean again!"
+      ],
+      "scene": "The bear stands on the little wooden step stool at the sink, rubbing his paws together in fluffy soap bubbles; a soft peach towel hangs nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Potty time, potty time,",
+        "Sit and wait, you're doing fine,",
+        "Flush, wave bye-bye, wash your hands,",
+        "Clap, clap, clap for potty time!"
+      ],
+      "scene": "The bear dries his paws on the soft peach towel and holds them up to show they are clean, beaming."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Oops, too late? It's all okay,",
+        "Mama hugs him, nice and tight,",
+        "Every day we try again,",
+        "Little steps, and that's alright!"
+      ],
+      "scene": "In the sunny hallway, Mama Bear in her peach apron with tiny white flowers kneels down and gives the bear a gentle warm hug; both smile softly."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Potty time, potty time,",
+        "Sit and wait, you're doing fine,",
+        "Flush, wave bye-bye, wash your hands,",
+        "Clap, clap, clap for potty time!"
+      ],
+      "scene": "The bear and Mama Bear in her peach apron with tiny white flowers do a happy little dance together in the sunny hallway, clapping their paws."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

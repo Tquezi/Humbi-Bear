@@ -1,0 +1,344 @@
+{
+  "id": "ep026",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 26,
+  "title": "Pip Brings Soup",
+  "theme_de": "Trösten",
+  "summary_de": "Pip fasst Mut und bringt Finn warme Karottensuppe. Sie stellt keine vielen Fragen, sondern hört einfach zu. Finn erzählt, dass er sich ausgeschlossen fühlt, und Pip erzählt, dass sie früher oft allein war. Sie rät ihm, Little Bear einfach zu fragen. An diesem Abend werden Finn und Pip Freunde.",
+  "summary": "Pip brings Finn a pot of warm carrot soup and sits with him while he talks. A gentle story about comforting a friend, and the start of a new friendship.",
+  "lesson": "Sometimes the best way to comfort a friend is just to be there and listen.",
+  "cast": [
+    "Pip the Bunny",
+    "Finn the Fox"
+  ],
+  "tags": [
+    "comforting",
+    "listening",
+    "friendship",
+    "soup"
+  ],
+  "music_mood": "evening",
+  "thumbnail_image": "Finn the fox cub and Pip the little grey bunny sit together in a cozy burrow with a small pot of warm carrot soup, both smiling. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "finn",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Pip Brings Soup."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Afternoon: Pip carries a small covered pot through the snow toward the edge of the woods.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Finn felt left out, and he went home all alone. But Pip noticed. Now she's carrying a little pot of warm carrot soup through the snow."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The pot is warm in her paws. Crunch, crunch, go her little feet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip stands in front of Finn's burrow, hesitating, holding the pot.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip stops in front of Finn's burrow. Her heart goes thump, thump. Knocking on someone's door is scary."
+        },
+        {
+          "speaker": "pip",
+          "text": "Be brave, Pip.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip knocks very softly next to the burrow entrance.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Knock, knock. Very softly."
+        },
+        {
+          "speaker": "pip",
+          "text": "Finn? It's me, Pip. I brought you some soup.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn peeks out of his burrow, surprised to see Pip.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Pip? You came all the way here? For me?"
+        },
+        {
+          "speaker": "pip",
+          "text": "You looked sad today.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the cozy burrow, Finn sips warm soup from a little bowl; Pip sits beside him.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Inside the burrow, Finn sips the warm soup. Slurp, slurp. His tummy feels warm."
+        },
+        {
+          "speaker": "finn",
+          "text": "Mmm. It's really good, Pip."
+        },
+        {
+          "speaker": "pip",
+          "text": "I put a little honey in it. That's my secret.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip sits quietly next to Finn, just being there.",
+      "characters": [
+        "pip",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Outside, the snow falls softly. Inside, it's warm and still."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip doesn't ask lots of questions. She just sits with him, quietly. And after a while, Finn starts to talk."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks down at his bowl as he talks.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear and Dot keep whispering. And every time I come, they stop. They don't want to play with me anymore."
+        },
+        {
+          "speaker": "finn",
+          "text": "I think they don't need me."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip listens and nods gently.",
+      "characters": [
+        "pip",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "That sounds really lonely.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "It is."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip looks down at her paws and tells her story.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I know how that feels. Before I met all of you, I was alone a lot. I watched everyone play, from the tall grass. I wanted to join in... but I was too scared.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "pip",
+          "text": "Sometimes I thought nobody even knew I was there.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks at Pip, surprised and touched.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I didn't know that, Pip."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip has never told anyone that before."
+        },
+        {
+          "speaker": "pip",
+          "text": "But then you and Little Bear left me a flower. And you waited for me. You never rushed me.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip looks up at Finn with a small, wise smile.",
+      "characters": [
+        "pip",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Little Bear doesn't forget his friends. Maybe there's another reason for the whispering.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "Another reason? Like what?"
+        },
+        {
+          "speaker": "pip",
+          "text": "I don't know. But you could ask him.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn thinks, holding his scarf.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Ask him? But what if he says he doesn't want to be my friend?"
+        },
+        {
+          "speaker": "pip",
+          "text": "Then you will still have me.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn smiles warmly at Pip for the first time that day.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn looks at Pip. And for the first time today, he smiles. Talking about it has made the heavy feeling a little lighter."
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you, Pip. You're a really good friend."
+        },
+        {
+          "speaker": "pip",
+          "text": "You're my friend too, Finn.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Finn walks Pip home through the snow under the stars, carrying the empty soup pot.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "When the stars come out, Finn walks Pip home through the snow. He carries the empty soup pot. Their footprints go side by side, a fox and a bunny."
+        },
+        {
+          "speaker": "finn",
+          "text": "Goodnight, Pip."
+        },
+        {
+          "speaker": "pip",
+          "text": "Goodnight, Finn.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn stands alone in the snow and looks toward the warm, glowing window of Little Bear's round hut in the distance.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Tomorrow, I'll talk to Little Bear."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The little light in the window seems to wink at him. Will Finn be brave enough? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

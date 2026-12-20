@@ -1,0 +1,344 @@
+{
+  "id": "ep028",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 28,
+  "title": "The Longest Night",
+  "theme_de": "Gemeinschaft feiern",
+  "summary_de": "In der längsten Nacht des Jahres stellen alle ihre Laternen unter die große Eiche, und die Nacht wird warm und hell. Little Bear hat mit so vielen Lichtern weniger Angst. Dann schenken Little Bear und Dot Finn die Fuchs-Laterne. Jetzt versteht Finn das Geflüster und muss lachen. Alle singen zusammen.",
+  "summary": "It's the longest night of the year, and everyone brings their lantern to the big oak tree for the Winter Lights Festival. And finally, Finn finds out the secret!",
+  "lesson": "Together, we can make even the darkest night bright.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Grandpa Owl",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "festival",
+    "lanterns",
+    "surprise",
+    "community"
+  ],
+  "music_mood": "evening",
+  "thumbnail_image": "At night under a big snowy oak tree full of glowing paper lanterns, Finn the fox cub holds a glowing fox-shaped lantern with a tiny green scarf and laughs with Little Bear and Dot the little duck. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "finn",
+    "little_bear",
+    "dot"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Longest Night."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Late afternoon: the sun sets early behind snowy hills, and the sky glows orange and pink. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Finn and Little Bear talked about their feelings and hugged. Today is the longest night of the year. The sun goes down very early."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "In the hut, Little Bear holds his sun lantern and looks at the dark window; Mama Bear and Papa Bear stand beside him with their own lanterns.",
+      "characters": [
+        "little_bear",
+        "mama_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "It's getting so dark, Mama."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "That's why we bring lanterns. Every little light helps."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "And we'll be right next to you."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Mama Bear puts a little warm light inside each lantern. One by one, they begin to glow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Mama Bear and Papa Bear walk across the dark snowy meadow toward the big oak, their lanterns glowing warm and golden.",
+      "characters": [
+        "little_bear",
+        "mama_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear, Mama Bear and Papa Bear walk across the snowy meadow. Their lanterns glow, warm and golden. Crunch, crunch, go their feet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl sits on a low branch of the big oak, a little lantern hanging beside him, welcoming everyone.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Welcome, welcome! Put your lanterns here, under my branches."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Hazel and Pip place their glowing lanterns in the snow under the oak.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot brings her big lantern. Hazel brings her woven one. And Pip brings her lantern with little purple flowers."
+        },
+        {
+          "speaker": "pip",
+          "text": "Hello, everyone!",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn arrives with his glowing star lantern; Little Bear waves to him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Look! I made mine extra bright! Pip helped me find the shiniest paper."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! It's beautiful, Finn!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Under the snowy oak, dozens of glowing paper lanterns stand in the snow, making the night warm and bright; snowflakes sparkle. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "One by one, all the lanterns are put under the big oak. And the dark night becomes warm and bright. You can see every snowflake."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks around at all the lights with wonder.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "With all these lights, I'm not so scared anymore. It's like the stars came down to visit us."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear takes a deep breath. The night feels friendly tonight."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl speaks to everyone from his branch, his golden glasses shining in the lantern light.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "On the longest night, we remember: even when it's dark, we can make light together. And from tomorrow on, the days get longer again."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Dot step forward, holding something hidden under a soft cloth; Finn looks curious.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Finn, Dot and I have something for you."
+        },
+        {
+          "speaker": "dot",
+          "text": "It's the secret! The secret!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn lifts the cloth and finds a glowing paper lantern shaped like a little fox with a tiny green scarf.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn lifts the cloth. And there's a lantern shaped like a little fox. With orange ears, a bushy tail... and a tiny green scarf."
+        },
+        {
+          "speaker": "finn",
+          "text": "A fox lantern? It's... it's me!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The little fox lantern glows warm and orange in the snow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn laughs happily; Little Bear and Dot grin.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "So this was the secret! That's why you were whispering!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We wanted to surprise you."
+        },
+        {
+          "speaker": "dot",
+          "text": "And I didn't tell! Not even once! It was so hard!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn laughs and laughs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn, Little Bear and Dot share a big hug in the lantern light.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Thank you! It's the best lantern in the whole world."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Because it's for the best friend in the whole world."
+        },
+        {
+          "speaker": "dot",
+          "text": "Group hug! Group hug!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone stands around the glowing lanterns and sings; Little Bear hums with his eyes closed.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Little Bear starts to hum, and everyone sings along. Dot quacks the beat. And Grandpa Owl hoots the low notes. Hoo, hoo."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hazel sways. Pip claps her little paws. And Finn sings the loudest of all."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn places his fox lantern right next to Pip's lantern with purple flowers.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'll put my fox lantern right next to yours, Pip."
+        },
+        {
+          "speaker": "pip",
+          "text": "Look. They look like friends.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "Just like us."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: the glowing lanterns under the big oak, and far away across the stream, dark snowy tree roots. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "It's a wonderful night. But Little Bear thinks of someone who isn't here. Someone sleeping under the tree roots, across the stream. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

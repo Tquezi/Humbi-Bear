@@ -1,0 +1,330 @@
+{
+  "id": "ep027",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 27,
+  "title": "Talking With Little Bear",
+  "theme_de": "Gefühle ansprechen",
+  "summary_de": "Finn fasst Mut und sagt Little Bear, dass er sich ausgeschlossen gefühlt hat. Little Bear hatte es nicht bemerkt und entschuldigt sich. Er verrät die Überraschung nicht, versichert Finn aber, dass es ein fröhliches Geheimnis ist und Finn sein bester Freund bleibt. Danach fahren alle zusammen Schlitten.",
+  "summary": "Finn is brave and tells Little Bear how he really feels. Little Bear can't tell him the secret yet, but he has something very important to say.",
+  "lesson": "When we tell our friends how we feel, they can understand us better.",
+  "cast": [
+    "Finn the Fox",
+    "Little Bear",
+    "Dot the Duck",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "talking about feelings",
+    "best friends",
+    "sledding",
+    "secrets"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear and Finn the fox cub give each other a big warm hug in the snow in front of a cozy round hut, both smiling. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Talking With Little Bear."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: Finn walks through the snow toward the round hut, looking nervous.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Pip brought Finn warm soup and listened to him. Today, Finn wants to talk to Little Bear."
+        },
+        {
+          "speaker": "finn",
+          "text": "Okay, Finn. You can do this."
+        },
+        {
+          "speaker": "narrator",
+          "text": "His tummy feels wobbly. But he remembers what Pip said. You could ask him."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear comes out of the hut and waves happily to Finn.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Finn! Good morning! I was just coming to get you!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Little Bear... can I talk to you? About something important?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit down on a snowy wooden bench in front of the hut.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "They sit down on the bench in front of the hut. It's cold, but Finn doesn't notice. His heart is beating fast. He takes a deep breath."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn talks, looking at his paws; Little Bear listens.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "You and Dot keep whispering. And when I come, you stop. And you didn't want to play with me."
+        },
+        {
+          "speaker": "finn",
+          "text": "I felt left out. I felt like you didn't want to be my friend anymore."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear's eyes go wide and sad.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear's mouth falls open. He didn't know Finn felt like that."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Oh, Finn. I'm so sorry. I didn't see that you were sad."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I was so busy thinking about something else, I forgot to look at my best friend's face."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear thinks hard, with his paw on his chin.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear wants to tell Finn everything. But then the surprise would be spoiled. What can he do?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear turns to Finn and speaks kindly.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Finn, we were whispering about a secret. A good secret. A happy one. I can't tell you yet... but I promise, it's not a bad secret."
+        },
+        {
+          "speaker": "finn",
+          "text": "A happy secret?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds both of Finn's paws.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "And you are my best friend. You were my best friend yesterday. You're my best friend today. And you'll be my best friend tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn's eyes shine; he smiles.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Really?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Really. For ever and ever. Remember?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn give each other a big hug in the snow.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The two friends hug. A big, warm bear hug."
+        },
+        {
+          "speaker": "finn",
+          "text": "I feel much better now."
+        },
+        {
+          "speaker": "narrator",
+          "text": "And Finn's tail wags so hard that it sweeps the snow off the bench."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit side by side on the bench, smiling.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "That was really brave, Finn. Thank you for telling me how you felt. Next time, I'll pay more attention."
+        },
+        {
+          "speaker": "finn",
+          "text": "And next time, I'll ask right away. Instead of hiding in my burrow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot comes waddling through the snow toward them.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Hello! Hello! What are you doing?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Talking. And now... sledding! All of us together! Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn and Dot slide down a gentle snowy hill together on a wooden sled, laughing; Pip waits at the bottom of the hill and cheers.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Whoosh! Down the hill they go on Papa Bear's old wooden sled. Little Bear, Finn and Dot!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Wheee!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Faster! Faster!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "At the bottom, they all tumble into the soft snow, laughing. Pip isn't ready for the sled yet. But she cheers the loudest of all."
+        },
+        {
+          "speaker": "pip",
+          "text": "Again! Again!",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the bottom of the hill, Finn whispers to Pip; Pip smiles.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Pip, you were right. I asked, and it helped. Thank you for the soup. And for listening.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "pip",
+          "text": "I'm glad, Finn.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Dot share a secret smile behind the sled.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And Little Bear and Dot share a secret smile. Because tomorrow is the longest night of the year. The Winter Lights Festival! We'll find out what happens next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

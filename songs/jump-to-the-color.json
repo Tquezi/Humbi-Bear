@@ -1,0 +1,119 @@
+{
+  "id": "jump-to-the-color",
+  "not_before": "2026-12-10",
+  "title": "Jump to the Color",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Colors and listening: hearing a color word (red, blue, yellow, green), finding the matching mat and jumping onto it",
+  "tags": [
+    "color game song for kids",
+    "colors song for toddlers",
+    "jumping song for kids",
+    "movement song for preschool",
+    "listening game song for kids"
+  ],
+  "music_style": [
+    "energetic, jumpy and fun, with a short musical pause before each jump",
+    "bright synth bells, electric piano, slap bass and punchy kick drum"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "\"Jump to red!\" Now where is red?",
+        "By the toy box, straight ahead,",
+        "Knees bent down, I jump, ka-thump,",
+        "Landing softly, bump, bump, bump!"
+      ],
+      "scene": "In a bright cozy playroom, four big soft round foam play mats in plain red, blue, yellow and green with no letters or numbers lie spread out on the soft carpet, the bear bends his knees and jumps with both feet onto the red mat near a low wooden toy box, arms swinging forward, the window is far away on the other side of the room, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump to the color, hear the call,",
+        "Red, blue, yellow, green, jump them all,",
+        "Find the color, bend your knees,",
+        "Jump! And land with soft feet, please!"
+      ],
+      "scene": "The bear stands happily on the red mat in the bright playroom with his knees bent, ready for the next jump, the other plain colored mats lie around him on the soft carpet, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "\"Hop to blue!\" I spin and look,",
+        "Blue just like my picture book,",
+        "One small hop, like bunnies would,",
+        "Blue mat! Yes, that feels so good!"
+      ],
+      "scene": "In the bright playroom, four big soft round foam play mats in plain red, blue, yellow and green with no letters or numbers lie spread out on the soft carpet, the bear turns around and does one small hop onto the blue mat, a plain blue picture book with no letters lies on a low shelf nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump to the color, hear the call,",
+        "Red, blue, yellow, green, jump them all,",
+        "Find the color, bend your knees,",
+        "Jump! And land with soft feet, please!"
+      ],
+      "scene": "The bear lands softly on the blue mat with a big smile, the plain red, yellow and green mats wait nearby on the soft carpet of the bright playroom, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "\"Leap to yellow!\" Yellow's bright,",
+        "Like the sunshine's golden light,",
+        "Pip comes leaping, ears up straight,",
+        "Both of us land, feeling great!"
+      ],
+      "scene": "In the bright playroom, four big soft round foam play mats in plain red, blue, yellow and green with no letters or numbers lie spread out on the soft carpet, Pip the Bunny, a tiny grey bunny girl with long soft ears leaps onto the yellow mat next to the bear, both land side by side and laugh, soft warm sunlight falls across the playroom, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump to the color, hear the call,",
+        "Red, blue, yellow, green, jump them all,",
+        "Find the color, bend your knees,",
+        "Jump! And land with soft feet, please!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears bend their knees together on the yellow mat, ready to jump again, the plain red, blue and green mats lie around them on the soft carpet, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now Finn calls, and we all hear:",
+        "\"Jump to green!\" It's over here,",
+        "Green like grass where froggies sit,",
+        "Jump! I landed right on it!"
+      ],
+      "scene": "In the bright playroom, four big soft round foam play mats in plain red, blue, yellow and green with no letters or numbers lie spread out on the soft carpet, Finn the Fox with orange fur and a mint-green scarf stands by the wall and points at the green mat, the bear lands on the green mat with both feet and throws his arms out happily, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump to the color, hear the call,",
+        "Red, blue, yellow, green, jump them all,",
+        "Find the color, bend your knees,",
+        "Jump! And land with soft feet, please!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears each stand on a different plain colored mat in the bright playroom and jump at the same time, all three laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

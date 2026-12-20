@@ -1,0 +1,118 @@
+{
+  "id": "we-built-it-together",
+  "title": "We Built It Together!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Teamwork: everyone brings a piece, we hold it steady, each friend paints a part, then we march around our cardboard castle",
+  "tags": [
+    "teamwork song for kids",
+    "working together song for kids",
+    "helping song for kids",
+    "friendship song for kids",
+    "cardboard castle for kids"
+  ],
+  "music_style": [
+    "happy, busy and marching",
+    "ukulele, bright brass, woodblocks, glockenspiel and a marching snare"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Benny brings a box so wide,",
+        "Finn brings tubes, one on each side,",
+        "I bring crayons, red and blue,",
+        "Now let's build, there's work to do!"
+      ],
+      "scene": "In a sunny playroom, Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer carries a big plain cardboard box, Finn the Fox with orange fur and a mint-green scarf brings cardboard tubes, and the bear holds a handful of crayons, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "We built it together, we stack and we play,",
+        "Your paws and my paws, working away,",
+        "Big box castle, tall and wide,",
+        "Come on, friends, let's march inside!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer stand proudly in front of a cardboard box castle with tube towers, cheering, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Hold it steady, hold it tight,",
+        "Finn sticks tape on, strips of white,",
+        "Benny folds the bridge down, down,",
+        "Best box castle in the town!"
+      ],
+      "scene": "The bear holds a cardboard tube tower steady with both paws while Finn the Fox with orange fur and a mint-green scarf sticks it on with strips of white tape and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer folds down a cardboard drawbridge, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "We built it together, we stack and we play,",
+        "Your paws and my paws, working away,",
+        "Big box castle, tall and wide,",
+        "Come on, friends, let's march inside!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer high-five beside the cardboard castle with its drawbridge open, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "I paint windows, Finn paints doors,",
+        "Benny paints some stripes and more,",
+        "Dab and swish and dot, dot, dot,",
+        "Look at all the help we've got!"
+      ],
+      "scene": "The bear paints round windows, Finn the Fox with orange fur and a mint-green scarf paints little doors and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer paints pastel stripes on the cardboard castle, plain pastel triangle banners without any symbols on top, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "We built it together, we stack and we play,",
+        "Your paws and my paws, working away,",
+        "Big box castle, tall and wide,",
+        "Come on, friends, let's march inside!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer with paint on their paws smile at their colorful cardboard castle, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now we march around the wall,",
+        "March, march, march, one and all,",
+        "Clap and wave and twirl about,",
+        "Ta-da! Castle! Hear us shout!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer march around the cardboard castle, proud and happy, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "We built it together, we stack and we play,",
+        "Your paws and my paws, working away,",
+        "Big box castle, tall and wide,",
+        "Come on, friends, let's march inside!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Benny the Beaver, a friendly young beaver boy with chestnut-brown fur, a big flat tail and a small brown tool belt with a tiny wooden hammer march through the open drawbridge of their colorful cardboard castle, arms up, laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

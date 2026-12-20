@@ -1,0 +1,118 @@
+{
+  "id": "wheres-my-mama",
+  "title": "Mama's Here!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Baby animals and their mamas: matching little and big animal sounds (chick and hen, puppy and dog, foal and horse, kitten and cat)",
+  "tags": [
+    "baby animals song for kids",
+    "animal sounds song for kids",
+    "mommy and baby animals song",
+    "baby animals for toddlers",
+    "animal song for kids"
+  ],
+  "music_style": [
+    "sweet, bouncy and playful call-and-answer",
+    "acoustic guitar, tuba for the big mama voices, piccolo for the baby voices, glockenspiel and light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Fluffy chick goes peep, peep, peep,",
+        "Hiding where the grass is deep,",
+        "Mama hen calls, cluck, cluck, cluck,",
+        "Found you, chick! What luck, what luck!"
+      ],
+      "scene": "On a sunny meadow with a wooden fence and a big apple tree, the bear and Papa Bear in his cozy sky-blue knitted sweater smile as a fluffy yellow cartoon chick peeks out of the tall grass and a round cartoon mother hen walks towards it."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little voices calling out,",
+        "Where's my mama? Give a shout!",
+        "Big voice answers, loud and near,",
+        "Mama's here! Mama's here!"
+      ],
+      "scene": "The bear cups a paw to his ear and listens with a big smile while the chick runs to the mother hen in the meadow, Papa Bear in his cozy sky-blue knitted sweater stands beside him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny puppy, soft and small,",
+        "Yip, yip, yip, a little call,",
+        "Mama dog says WOOF, hooray,",
+        "Wag, wag, wag, she's here to stay!"
+      ],
+      "scene": "Beside the low wooden fence on the meadow, a tiny fluffy cream cartoon puppy runs happily to its big gentle mother dog, the bear waves at them, Papa Bear in his cozy sky-blue knitted sweater stands nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little voices calling out,",
+        "Where's my mama? Give a shout!",
+        "Big voice answers, loud and near,",
+        "Mama's here! Mama's here!"
+      ],
+      "scene": "The bear claps as the puppy snuggles against its big mother dog and wags its tail, Papa Bear in his cozy sky-blue knitted sweater smiles next to him."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Wobbly foal goes neigh, neigh, neigh,",
+        "Mama, Mama, come this way!",
+        "NEIGH! says Mama, big and slow,",
+        "Off to Mama, go, go, go!"
+      ],
+      "scene": "In the meadow by the wooden fence, a wobbly little cartoon foal with long legs looks around, its big gentle mother horse answers from a few steps away, the bear points happily, Papa Bear in his cozy sky-blue knitted sweater holds the bear's other paw."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little voices calling out,",
+        "Where's my mama? Give a shout!",
+        "Big voice answers, loud and near,",
+        "Mama's here! Mama's here!"
+      ],
+      "scene": "The little foal trots to its mother horse, the bear cheers with both arms up, Papa Bear in his cozy sky-blue knitted sweater beside him."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Kitten calls a tiny mew,",
+        "Mama cat purrs, \"I hear you!\"",
+        "I call out, \"Oh, Mama Bear!\"",
+        "Big warm hug! She's always there!"
+      ],
+      "scene": "Under the big apple tree, a tiny grey cartoon kitten walks to its fluffy mother cat, the bear holds Papa Bear in his cozy sky-blue knitted sweater's paw and calls with his other paw cupped at his mouth."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little voices calling out,",
+        "Where's my mama? Give a shout!",
+        "Big voice answers, loud and near,",
+        "Mama's here! Mama's here!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers kneels down and gives the bear a big warm hug in the meadow under the apple tree, Papa Bear in his cozy sky-blue knitted sweater smiles beside them, the baby animals sit with their mamas around them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

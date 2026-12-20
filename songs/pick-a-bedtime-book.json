@@ -1,0 +1,119 @@
+{
+  "id": "pick-a-bedtime-book",
+  "not_before": "2026-12-14",
+  "title": "Pick a Bedtime Book",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bedtime routine: choose just one book, cuddle up, turn the pages and point at the pictures, put the book back on the shelf, lights off",
+  "tags": [
+    "bedtime routine song for kids",
+    "bedtime song for toddlers",
+    "story time song for kids",
+    "reading song for toddlers",
+    "books song for kids"
+  ],
+  "music_style": [
+    "warm, cozy and happy, gently bouncy, never a lullaby",
+    "soft piano, acoustic guitar, celesta and light brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Teeth all brushed, my sleep shirt's on,",
+        "At the shelf I give a yawn,",
+        "Red one, blue one, which is best?",
+        "This one! Back go all the rest."
+      ],
+      "scene": "in the cozy bedroom of the bear family home in the evening with a low bookshelf of colorful picture books without any writing, a little bed with a soft yellow blanket and a warm bedside lamp, the bear in his sleep shirt stands at the low bookshelf holding a red book in one paw and a blue book in the other and thinks with a little smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pick a bedtime book, just one,",
+        "Cuddle up, the fun's begun,",
+        "Turn the pages, Papa's hug,",
+        "Cozy bedtime, snug, snug, snug!"
+      ],
+      "scene": "in the cozy bedroom of the bear family home in the evening with a low bookshelf of colorful picture books without any writing, a little bed with a soft yellow blanket and a warm bedside lamp, the bear proudly holds up one red picture book, Papa Bear in his cozy sky-blue knitted sweater sits on the edge of the little bed and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Papa sits beside my bed,",
+        "Yellow blanket, sleepy head,",
+        "I climb in and snuggle near,",
+        "Papa's arm around me here."
+      ],
+      "scene": "in the cozy bedroom of the bear family home in the evening with a low bookshelf of colorful picture books without any writing, a little bed with a soft yellow blanket and a warm bedside lamp, Papa Bear in his cozy sky-blue knitted sweater sits against the pillows of the little bed with one arm open, the bear climbs in under the soft yellow blanket holding the red picture book, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pick a bedtime book, just one,",
+        "Cuddle up, the fun's begun,",
+        "Turn the pages, Papa's hug,",
+        "Cozy bedtime, snug, snug, snug!"
+      ],
+      "scene": "in the cozy bedroom of the bear family home in the evening with a low bookshelf of colorful picture books without any writing, a little bed with a soft yellow blanket and a warm bedside lamp, the bear and Papa Bear in his cozy sky-blue knitted sweater cuddle in the little bed with the open red picture book on the blanket, the bear turns a page with his paw, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Papa reads, I turn and see",
+        "Sleepy lion by a tree!",
+        "I point out a tiny mouse,",
+        "Waving from a yellow house."
+      ],
+      "scene": "in the cozy bedroom of the bear family home in the evening with a low bookshelf of colorful picture books without any writing, a little bed with a soft yellow blanket and a warm bedside lamp, the open red picture book shows a sleepy friendly cartoon lion under a green tree and a tiny mouse waving from a yellow house, all without words, the bear points at the mouse while Papa Bear in his cozy sky-blue knitted sweater reads, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pick a bedtime book, just one,",
+        "Cuddle up, the fun's begun,",
+        "Turn the pages, Papa's hug,",
+        "Cozy bedtime, snug, snug, snug!"
+      ],
+      "scene": "in the cozy bedroom of the bear family home in the evening with a low bookshelf of colorful picture books without any writing, a little bed with a soft yellow blanket and a warm bedside lamp, the bear laughs and turns the next page of the red picture book, Papa Bear in his cozy sky-blue knitted sweater points at a picture of the friendly lion, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Last page now, the story ends,",
+        "Back it goes beside its friends,",
+        "Click! The lamp is off, goodnight,",
+        "Papa tucks my blanket tight."
+      ],
+      "scene": "in the cozy bedroom of the bear family home in the evening with a low bookshelf of colorful picture books without any writing, a little bed with a soft yellow blanket and a warm bedside lamp, the bear stands on tiptoe and slides the red picture book back onto the low bookshelf between the other books, Papa Bear in his cozy sky-blue knitted sweater watches from the little bed, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pick a bedtime book, just one,",
+        "Cuddle up, the fun's begun,",
+        "Turn the pages, Papa's hug,",
+        "Cozy bedtime, snug, snug, snug!"
+      ],
+      "scene": "in the cozy bedroom of the bear family home at night, the bedside lamp is switched off and a soft star-shaped night light glows on the low bookshelf, the red picture book stands back in its place between the other books, the bear peeks out from under the soft yellow blanket and gives a small sleepy wave toward the bookshelf, Papa Bear in his cozy sky-blue knitted sweater waves back from the doorway, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

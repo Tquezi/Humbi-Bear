@@ -1,0 +1,358 @@
+{
+  "id": "ep017",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 17,
+  "title": "The Scarf Rescue",
+  "theme_de": "Teamarbeit",
+  "summary_de": "Mit Tillys Plan holen die Freunde den Schal zurück: Pip findet den Stock mit dem Haken, Hazel prüft vorsichtig die Äste, Finn sitzt auf dem dicken Ast und angelt den Schal, und als er herunterfällt, fängt Dot ihn auf. Der Schal ist nass und schmutzig und hat ein kleines Loch, aber er ist heil. Finn umarmt alle, sogar Hazel, ganz vorsichtig.",
+  "summary": "It's time for Tilly's plan! Pip, Hazel, Finn, Dot and Little Bear all work together to rescue Finn's scarf from the branch over the stream.",
+  "lesson": "When everyone helps in their own way, we can do it together.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Tilly the Tortoise"
+  ],
+  "tags": [
+    "teamwork",
+    "rescue",
+    "friendship",
+    "helping"
+  ],
+  "music_mood": "playful",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Finn the fox cub hugs his wet mint-green scarf with a huge happy smile by an autumn stream, while Little Bear, Dot the little duck and Tilly the green tortoise cheer around him. All four characters clearly visible.",
+  "thumbnail_characters": [
+    "finn",
+    "little_bear",
+    "dot",
+    "tilly"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Scarf Rescue."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning by the stream: Little Bear, Finn, Dot, Hazel and Pip gather around Tilly under the tree with the scarf.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends met Tilly the tortoise. She found Finn's scarf, hanging on a branch over the stream. And she had a plan."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Good morning, everyone. Shall we begin?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip pulls a long stick with a little hook at the end out of the reeds; Little Bear helps her.",
+      "characters": [
+        "pip",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "First, they need a long stick with a little hook. Pip knows exactly where to look."
+        },
+        {
+          "speaker": "pip",
+          "text": "Here! This one!",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "It's long and strong, with a little hook at the end, just like Tilly said."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel looks carefully at the tree trunk and branches through her round glasses.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Next, Hazel checks the tree. She looks at every branch, very carefully."
+        },
+        {
+          "speaker": "hazel",
+          "text": "This big branch is thick and strong. But the thin one, where the scarf is, is not safe. Don't climb out there."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly explains the plan to Finn, who listens closely.",
+      "characters": [
+        "tilly",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Finn, you're quick and good at climbing. Sit on the big, strong branch. Then reach out with the stick... and hook the scarf."
+        },
+        {
+          "speaker": "finn",
+          "text": "I can do that!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot swims in the calm water right below the thin branch, looking up.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And Dot swims below the branch. Just in case something falls."
+        },
+        {
+          "speaker": "dot",
+          "text": "I'm ready!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn climbs slowly and carefully onto the thick, strong branch, holding the hooked stick.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn climbs up, slowly and carefully. He sits on the big, strong branch and holds on tight."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "You can do it, Finn!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn reaches out with the hooked stick toward the scarf on the thin branch; the hook just touches the scarf.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn reaches out with the stick. Further... further... The hook touches the scarf. But it slips off."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The branch creaks. Creak, creak. Finn holds on tighter."
+        },
+        {
+          "speaker": "finn",
+          "text": "Almost!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "On the bank, Little Bear hums a steady tune while Hazel, Pip and Tilly watch with big eyes.",
+      "characters": [
+        "little_bear",
+        "hazel",
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear hums a slow, steady tune. Hmm, hmm, hmm. It helps Finn stay calm."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Slow and steady, Finn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn hooks the scarf with the stick and lifts it off the thin branch.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn tries again. Slowly... gently... and this time, the hook catches the scarf!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Got it!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The mint-green scarf slips off the stick and falls toward the water, and Dot catches it in her beak with a big happy splash.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But then... whoops! The scarf slips off the stick and falls. Down, down, down... and Dot catches it! Splash!"
+        },
+        {
+          "speaker": "dot",
+          "text": "I've got it! I've got it!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "On the bank, Dot gives Finn the wet, muddy mint-green scarf; the others gather around.",
+      "characters": [
+        "dot",
+        "finn",
+        "little_bear",
+        "hazel",
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot swims to the bank and gives Finn the scarf. It's wet. It's muddy. It has a little hole. But it's Finn's scarf."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn hugs the wet mint-green scarf to his chest, eyes closed, with happy tears.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "My scarf. My mama's scarf. It's really you."
+        },
+        {
+          "speaker": "narrator",
+          "text": "He holds it close for a long, long time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn gives everyone a big group hug: Little Bear, Dot, Pip and Tilly, and he hugs Hazel very gently at the side.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot",
+        "pip",
+        "tilly",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Thank you! Thank you, everyone!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn is so happy, he hugs everyone. Little Bear, Dot, Pip, Tilly... and even Hazel. Very, very carefully."
+        },
+        {
+          "speaker": "hazel",
+          "text": "That was my first hug in a long, long time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends stand together by the stream, smiling proudly.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! We did it together! Tilly made the plan, Pip found the stick, Hazel checked the branch, Finn climbed, and Dot caught it!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "That's what friends do."
+        },
+        {
+          "speaker": "dot",
+          "text": "And that was the best catch ever!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Sunset: Little Bear and Finn walk home over the stepping stones, Finn carrying the muddy scarf carefully in his arms.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "But it's so dirty now. And there's a little hole."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "My mama knows how to make things clean again. And how to fix little holes."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Behind them, on the other side of the stream, Tilly waves goodbye... very, very slowly."
+        },
+        {
+          "speaker": "narrator",
+          "text": "What will Mama Bear do? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

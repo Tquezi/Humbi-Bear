@@ -1,0 +1,119 @@
+{
+  "id": "under-mamas-wing",
+  "not_before": "2026-12-22",
+  "title": "Under Mama's Wing",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Baby animals in the cold: how penguin chicks, ducklings and fox cubs stay warm close to their mothers, and cuddling up warm with Mama",
+  "tags": [
+    "baby animals song for kids",
+    "winter animals song for kids",
+    "animal mommies and babies song",
+    "cozy winter song for toddlers",
+    "mommy song for kids"
+  ],
+  "music_style": [
+    "warm, cheerful and bouncy, cozy mid-tempo with soft peeps and chirps",
+    "celesta, acoustic guitar, soft strings and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Snowy ice and frosty air,",
+        "Baby penguin's standing there,",
+        "On her Mama's feet she'll stay,",
+        "Wrapped in feathers, warm all day!"
+      ],
+      "scene": "On sparkling white snowy ice under a pale blue sky, a fluffy grey penguin chick stands on its mother's feet and snuggles under her soft white tummy feathers, the bear in a cozy pastel-yellow snowsuit and a warm knitted hat, the bear's dark grey headphones sit over his hat, holds Mama Bear's paw and watches from a little snowy hill far back from the ice, Mama Bear wears her soft peach apron with tiny white flowers, both smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Under Mama's wing they rest,",
+        "Babies snuggle to her chest,",
+        "Wind may whistle, snow may fall,",
+        "Mama's there to warm them all!"
+      ],
+      "scene": "On the sparkling snowy ice, the penguin mother hugs her fluffy grey chick close under her tummy feathers, far back on the little snowy hill the bear in a cozy pastel-yellow snowsuit and a warm knitted hat, the bear's dark grey headphones sit over his hat, hugs himself happily next to Mama Bear in her soft peach apron with tiny white flowers, nobody stands on the ice, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "By the pond, a chilly breeze,",
+        "Ducklings shiver near the trees,",
+        "Mama Duck lifts up her wing,",
+        "In they scoot! Now hear them sing!"
+      ],
+      "scene": "Beside a calm little pond with bare trees and a light dusting of snow on the grassy bank, a mother duck lifts one wing and fluffy yellow ducklings scoot underneath it, the bear in a cozy pastel-yellow snowsuit and a warm knitted hat, the bear's dark grey headphones sit over his hat, holds Mama Bear's paw and watches from far back on the dry grassy bank, Mama Bear wears her soft peach apron with tiny white flowers, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Under Mama's wing they rest,",
+        "Babies snuggle to her chest,",
+        "Wind may whistle, snow may fall,",
+        "Mama's there to warm them all!"
+      ],
+      "scene": "On the dry grassy bank of the calm little pond, fluffy yellow ducklings peek out happily from under their mother's wing, far back from the water the bear in a cozy pastel-yellow snowsuit and a warm knitted hat, the bear's dark grey headphones sit over his hat, flaps his arms like little wings and smiles next to Mama Bear in her soft peach apron with tiny white flowers, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "In the forest, deep and white,",
+        "Baby foxes, snuggled tight,",
+        "Deep inside their cozy den,",
+        "Cuddled close, they're warm again!"
+      ],
+      "scene": "In a snowy forest with soft falling snowflakes, a cozy earth den under the roots of a big tree where a wild cartoon mother fox with plain orange fur and no scarf curls around her small fluffy fox cubs, far away on the forest path the bear in a cozy pastel-yellow snowsuit and a warm knitted hat, the bear's dark grey headphones sit over his hat, stands quietly beside Mama Bear in her soft peach apron with tiny white flowers and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Under Mama's wing they rest,",
+        "Babies snuggle to her chest,",
+        "Wind may whistle, snow may fall,",
+        "Mama's there to warm them all!"
+      ],
+      "scene": "Inside the cozy earth den, the small fluffy fox cubs cuddle close against their wild cartoon mother fox with plain orange fur and no scarf, all sleepy and content, far away on the snowy forest path the bear in a cozy pastel-yellow snowsuit and a warm knitted hat, the bear's dark grey headphones sit over his hat, waves softly while holding the paw of Mama Bear in her soft peach apron with tiny white flowers, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now it's me, my nose is cold,",
+        "Mama's blanket, soft to hold,",
+        "Under it, I tuck right in,",
+        "Warm and snug from toes to chin!"
+      ],
+      "scene": "In the bear's cozy bedroom with a soft rug, a little wooden bed and a round window showing gently falling snow outside, the bear with a rosy cold nose snuggles under a big fluffy pastel-yellow blanket with Mama Bear in her soft peach apron with tiny white flowers, who sits on the edge of the little wooden bed and holds the blanket around him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Under Mama's wing they rest,",
+        "Babies snuggle to her chest,",
+        "Wind may whistle, snow may fall,",
+        "Mama's there to warm them all!"
+      ],
+      "scene": "In the bear's cozy bedroom with the little wooden bed and snow falling outside the round window, the bear and Mama Bear in her soft peach apron with tiny white flowers cuddle together under the big fluffy pastel-yellow blanket, the bear holds a small plush penguin, a small plush duck and a small plush fox, all smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

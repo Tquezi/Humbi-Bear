@@ -1,0 +1,101 @@
+{
+  "id": "little-bear-s-shape-hop",
+  "title": "Little Bear’s Shape Hop",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Learning basic shapes through hopping",
+  "tags": [
+    "shapes",
+    "learning",
+    "toddler song",
+    "preschool",
+    "movement",
+    "play",
+    "little bear",
+    "fun",
+    "education"
+  ],
+  "music_style": [
+    "bouncy ukulele",
+    "clapping",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear hops on a circle",
+        "Round and round we go",
+        "Jumping on a square now",
+        "Let's hop and show"
+      ],
+      "scene": "Little Bear hopping on large colorful circles and squares on the floor."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hop, hop, hop on shapes today",
+        "Circle, square, triangle play",
+        "Hop, hop, hop and learn with me",
+        "Shapes are fun as can be"
+      ],
+      "scene": "Little Bear joyfully hopping on different shapes outside on a playground."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Triangle is next to hop",
+        "Pointy corners bright",
+        "Little Bear jumps so high",
+        "Shapes are such a sight"
+      ],
+      "scene": "Little Bear hopping on big colorful triangles arranged on the grass."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hop, hop, hop on shapes today",
+        "Circle, square, triangle play",
+        "Hop, hop, hop and learn with me",
+        "Shapes are fun as can be"
+      ],
+      "scene": "Little Bear hopping and clapping hands with friends on the shapes."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Rectangle waits for a jump",
+        "Long and straight we see",
+        "Little Bear hops with a smile",
+        "Shapes are fun to be"
+      ],
+      "scene": "Little Bear joyfully hopping along a big rectangle on a playmat."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hop, hop, hop on shapes today",
+        "Circle, square, triangle play",
+        "Hop, hop, hop and learn with me",
+        "Shapes are fun as can be"
+      ],
+      "scene": "Little Bear jumping with joy under sunny sky on colorful shapes."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

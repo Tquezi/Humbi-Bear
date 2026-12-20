@@ -1,0 +1,100 @@
+{
+  "id": "little-bear-s-tidy-day",
+  "title": "Little Bear’s Tidy Day",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Daily routine: tidying up toys",
+  "tags": [
+    "tidying",
+    "routine",
+    "toys",
+    "clean up",
+    "toddlers",
+    "preschool",
+    "helping",
+    "organization"
+  ],
+  "music_style": [
+    "light piano",
+    "soft drums",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Toys are scattered on the floor",
+        "Little Bear picks up some more",
+        "Put them back, nice and neat",
+        "Tidy up is such a treat"
+      ],
+      "scene": "Little Bear kneels on the floor gathering toys into his arms in a sunny room."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, tidy up, put toys away",
+        "Little Bear cleans up today",
+        "Helping hands make space so wide",
+        "Tidy time with friends and pride"
+      ],
+      "scene": "Little Bear places toys carefully into a toy box with a big smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Blocks and books and cars to store",
+        "Little Bear loves tidying more",
+        "Clean and neat is what we do",
+        "Tidy up with me and you"
+      ],
+      "scene": "Little Bear stacks colorful blocks and arranges books on a low shelf."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, tidy up, put toys away",
+        "Little Bear cleans up today",
+        "Helping hands make space so wide",
+        "Tidy time with friends and pride"
+      ],
+      "scene": "Little Bear and a friend happily put toys in boxes together."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Room is neat, all bright and clear",
+        "Little Bear gives a cheer",
+        "Tidy up’s a happy game",
+        "Ready now for rest and play"
+      ],
+      "scene": "Little Bear jumps joyfully in a clean room with toys neatly stored around."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, tidy up, put toys away",
+        "Little Bear cleans up today",
+        "Helping hands make space so wide",
+        "Tidy time with friends and pride"
+      ],
+      "scene": "Little Bear waves goodnight from his tidy room as evening light shines in."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

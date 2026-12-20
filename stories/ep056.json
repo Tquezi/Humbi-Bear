@@ -1,0 +1,346 @@
+{
+  "id": "ep056",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 56,
+  "title": "The Nest in the Oak",
+  "theme_de": "Rücksicht auf die Natur",
+  "summary_de": "Ein Vogelpaar baut ein Nest direkt neben dem Baumhaus. Dot begrüßt die Vögel so laut, dass sie wegfliegen. Grandpa Owl erklärt: Bald liegen Eier im Nest, und Vögel brauchen Ruhe; ein Nest darf man nie wegtragen. Am nächsten Morgen liegen drei kleine blaue Eier darin. Die Freunde beschließen, leise zu sein, bis die Küken geschlüpft sind. Benny schnitzt ein Schild mit einem schlafenden Vogel, Pip zeigt allen, wie man ganz leise hoppelt.",
+  "summary": "Two little birds are building a nest in the big oak, right next to the treehouse! But birds need peace and quiet. What will the friends do?",
+  "lesson": "Animals and plants share our world, and we can be kind by giving them space and quiet.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Grandpa Owl",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Benny the Beaver"
+  ],
+  "tags": [
+    "nature",
+    "birds",
+    "being quiet",
+    "kindness"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear and Dot the little duck peek very quietly at a small bird's nest with three tiny blue eggs on a branch of the big oak, while Pip the little grey bunny holds a paw to her mouth to say shhh. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "dot",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Nest in the Oak."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Two little bluebirds carry twigs and moss to a branch of the big oak, right next to the treehouse. No other characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Benny built a ramp, so Tilly could come into the treehouse too. And now, two little bluebirds are busy in the big oak."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Back and forth they fly. A twig. A bit of moss. A soft feather."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn and Dot look up at the birds from below the oak.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Look! Two little birds!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Hello, birds! Hello! Hello! HELLO!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The two little bluebirds fly away from the branch in a hurry. No other characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Flap, flap, flap! The birds fly away."
+        },
+        {
+          "speaker": "narrator",
+          "text": "They sit far away on another tree and look back, a little bit scared."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot looks down at her feet, embarrassed.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Oh. Did I scare them?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I don't think you meant to, Dot."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl looks down kindly from his branch.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. They are building a nest, little ones. Soon there will be eggs in it. And birds need peace and quiet for their eggs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: a small round nest of twigs and moss on a branch, with three tiny blue eggs inside. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The next morning, the friends peek very, very carefully. And in the nest... three tiny blue eggs!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Nobody makes a sound."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip and Milo peek at the nest from the treehouse window, whispering.",
+      "characters": [
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "They're so beautiful.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "milo",
+          "text": "Even smaller than me!",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Three tiny blue eggs. Like little pieces of sky."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits on the treehouse platform, thinking with a worried face.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "But the treehouse is right next to the nest. We play up here. We sing and laugh. That's very loud."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear loves singing in the treehouse. But the birds need quiet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn, Hazel and Benny talk under the oak.",
+      "characters": [
+        "finn",
+        "hazel",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Could we move the nest? Just a little bit?"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "No, Benny. Never move a nest. The birds wouldn't find their eggs."
+        },
+        {
+          "speaker": "hazel",
+          "text": "The oak is their home too."
+        },
+        {
+          "speaker": "benny",
+          "text": "Then we'll take care of their home too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands up with an idea; the friends gather around him.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Then we can be quiet. Until the baby birds hatch. We'll play somewhere else, and only whisper up here."
+        },
+        {
+          "speaker": "dot",
+          "text": "Quiet? For days and days?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "For the baby birds."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot takes a deep breath and nods bravely.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Okay. For the baby birds.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "For Dot, this is a very big promise."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot practises right away. Good morning, birds. She says it so quietly, nobody can hear it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny hangs a small wooden sign with a carved picture of a sleeping bird next to the ladder and the ramp. No readable text.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Benny carves a little sign with a sleeping bird on it. It means: shhh, please be quiet."
+        },
+        {
+          "speaker": "benny",
+          "text": "Everyone will understand this sign."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip shows Hazel and Milo how to hop very quietly through the grass.",
+      "characters": [
+        "pip",
+        "hazel",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip teaches everyone how to hop very quietly, like a bunny. Hop... hop... no sound at all."
+        },
+        {
+          "speaker": "milo",
+          "text": "I'm the best at quiet. I'm a mouse!",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And hedgehogs are very quiet too.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The mama bird sits on the three eggs in the nest; the papa bird sings softly on the branch next to her. No other characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And in the nest, the mama bird sits on her eggs, warm and safe. The papa bird sings a soft little song."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The friends play by the stream instead. And every day, they tiptoe over to peek."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit very still under the oak and whisper to each other, smiling.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic. But very, very quietly.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "finn",
+          "text": "The quietest Tune-tastic ever.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "When will the eggs hatch? And whose birthday is coming? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

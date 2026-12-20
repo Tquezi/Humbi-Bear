@@ -1,0 +1,119 @@
+{
+  "id": "sniff-whats-that-smell",
+  "not_before": "2026-12-01",
+  "title": "Sniff, Sniff, Busy Nose",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "The sense of smell: lean in with open eyes, sniff everyday things like orange, fresh bread, cinnamon and soap, and say what each smell is like",
+  "tags": [
+    "five senses song for kids",
+    "smell song for kids",
+    "sense of smell song for toddlers",
+    "nose song for toddlers",
+    "senses song for preschool"
+  ],
+  "music_style": [
+    "curious and playful, a sneaky tiptoe groove that pops on every sniff",
+    "clarinet and bassoon duet, ukulele and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama holds a little cup,",
+        "Nose goes close and sniffs it up,",
+        "Zesty, juicy, sweet and bright,",
+        "Orange smell! A sunny bite!"
+      ],
+      "scene": "In a cozy bright kitchen, the bear sits at a low round table with his eyes open, leaning in to sniff, Mama Bear in her soft peach apron with tiny white flowers holds a small cup with peeled orange pieces under his nose, Finn the Fox with orange fur and a mint-green scarf watches beside him, no letters on anything, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sniff, sniff, busy nose,",
+        "Sniffing everywhere it goes,",
+        "Every smell has news to tell,",
+        "Busy nose, you're working well!"
+      ],
+      "scene": "The bear sniffs the orange pieces in the cup with a big happy smile, Finn the Fox with orange fur and a mint-green scarf claps and Mama Bear in her soft peach apron with tiny white flowers smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Now Finn's turn, he sniffs the air,",
+        "Bread is cooling over there,",
+        "Crusty, golden, soft inside,",
+        "Fresh warm bread! Finn's eyes go wide."
+      ],
+      "scene": "At the low kitchen table, Finn the Fox with orange fur and a mint-green scarf leans in with open eyes and sniffs a small cooled loaf of golden bread on a plate that Mama Bear in her soft peach apron with tiny white flowers holds out, the bear watches and grins, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sniff, sniff, busy nose,",
+        "Sniffing everywhere it goes,",
+        "Every smell has news to tell,",
+        "Busy nose, you're working well!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf sniffs the golden bread again and grins, the bear gives him a happy high five, Mama Bear in her soft peach apron with tiny white flowers breaks the bread into small pieces for them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little sticks, all brown and curled,",
+        "Warmest smell in all the world,",
+        "Spicy, cozy, sweet and nice,",
+        "Cinnamon, my favorite spice!"
+      ],
+      "scene": "At the low kitchen table, the bear leans in with open eyes and sniffs a small wooden bowl with a few curled cinnamon sticks that Mama Bear in her soft peach apron with tiny white flowers holds out, Finn the Fox with orange fur and a mint-green scarf leans in to sniff the cinnamon too, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sniff, sniff, busy nose,",
+        "Sniffing everywhere it goes,",
+        "Every smell has news to tell,",
+        "Busy nose, you're working well!"
+      ],
+      "scene": "The bear holds one cinnamon stick under his nose with a dreamy happy face, Finn the Fox with orange fur and a mint-green scarf sniffs another one and giggles, Mama Bear in her soft peach apron with tiny white flowers watches warmly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Last one, bubbles, foamy white,",
+        "Clean and fresh, a soapy sight,",
+        "Wash our paws and rinse them, too,",
+        "Soap smells like the morning dew!"
+      ],
+      "scene": "At the bathroom sink, Mama Bear in her soft peach apron with tiny white flowers stands right beside them as the bear and Finn the Fox with orange fur and a mint-green scarf wash their paws together with a plain bar of soap and soft white bubbles, both sniff the foamy bubbles on their paws and laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sniff, sniff, busy nose,",
+        "Sniffing everywhere it goes,",
+        "Every smell has news to tell,",
+        "Busy nose, you're working well!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf hold up clean, dry paws and smile, a few soft soap bubbles float in the air around them, Mama Bear in her soft peach apron with tiny white flowers hands them a fluffy towel, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

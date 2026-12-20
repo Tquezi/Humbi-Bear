@@ -1,0 +1,118 @@
+{
+  "id": "buckle-up",
+  "title": "Click, Click, Buckle Up!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Car seat routine: climb in, sit back, arms through the straps, click the buckle, then off we go",
+  "tags": [
+    "car seat song for kids",
+    "buckle up song",
+    "seat belt song for toddlers",
+    "car ride song for kids",
+    "toddler routine song"
+  ],
+  "music_style": [
+    "upbeat and sunny",
+    "bright acoustic guitar, hand claps, light drums and toy piano"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Time to drive out to the park,",
+        "Papa opens up the door,",
+        "Little Bear climbs in his seat,",
+        "Like he's done it all before!"
+      ],
+      "scene": "Outside the cozy round hut on a sunny morning, Papa Bear in his cozy sky-blue knitted sweater holds open the back door of a simple chunky toy-like cartoon family car in pastel yellow, with no logos, no badges and no license plate, while the bear climbs into his mint-green child car seat."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Click, click, buckle up,",
+        "Snug and cozy, nice and tight,",
+        "Click, click, buckle up,",
+        "Ready for the ride, alright!"
+      ],
+      "scene": "The bear sits snugly in his mint-green car seat and gives a happy thumbs-up through the open car door."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Sit back, back, back in my seat,",
+        "One arm in and two arms through,",
+        "Straps go over, left and right,",
+        "Papa helps, and I help too!"
+      ],
+      "scene": "Inside the car, the bear sits back in his mint-green car seat and slips one arm through a soft strap while Papa Bear gently helps with the other."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Click, click, buckle up,",
+        "Snug and cozy, nice and tight,",
+        "Click, click, buckle up,",
+        "Ready for the ride, alright!"
+      ],
+      "scene": "The bear claps his paws in his car seat, both straps over his shoulders, smiling wide."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Find the buckle, push it in,",
+        "Listen close, oh, can you hear?",
+        "Click! The buckle clicks in place,",
+        "Papa checks it, gives a cheer!"
+      ],
+      "scene": "The bear pushes the two buckle pieces together in front of his tummy and holds one paw to his ear as if listening, with a delighted face; Papa Bear leans in at the open car door and checks that both straps are snug."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Click, click, buckle up,",
+        "Snug and cozy, nice and tight,",
+        "Click, click, buckle up,",
+        "Ready for the ride, alright!"
+      ],
+      "scene": "Papa Bear gives the bear a gentle high five through the open car door, the bear safely buckled in."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Papa buckles in up front,",
+        "Click! He's buckled too, hooray!",
+        "Wave to Finn, and off we go,",
+        "To the park we drive today!"
+      ],
+      "scene": "Papa Bear sits in the front seat buckling his own seat belt; in the back, the bear, buckled in his car seat, waves from inside through the closed side window to Finn the Fox with orange fur and a mint-green scarf, who waves back from the meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Click, click, buckle up,",
+        "Snug and cozy, nice and tight,",
+        "Click, click, buckle up,",
+        "Ready for the ride, alright!"
+      ],
+      "scene": "The toy-like pastel-yellow car with no logos rolls slowly along a sunny country lane between soft green hills; the bear, safely buckled in his car seat, smiles through the closed side window."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

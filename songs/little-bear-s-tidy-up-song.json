@@ -1,0 +1,78 @@
+{
+  "id": "little-bear-s-tidy-up-song",
+  "title": "Little Bear’s Tidy Up Song",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Encouraging tidying and organizing",
+  "tags": [
+    "tidy up",
+    "clean up",
+    "little bear",
+    "daily routine",
+    "preschool",
+    "organization",
+    "fun",
+    "responsibility"
+  ],
+  "music_style": [
+    "bouncy piano",
+    "cheerful",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Toys are scattered on the floor",
+        "Little Bear wants tidy more",
+        "Puts each toy behind the door",
+        "Cleaning up is never a bore"
+      ],
+      "scene": "Little Bear picking up toys from the floor and placing them gently on a shelf in a bright room."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away",
+        "Little Bear sings as we play",
+        "Cleaning makes a happy day",
+        "Tidy up, hooray hooray!"
+      ],
+      "scene": "Little Bear happily stacking blocks and putting toys in boxes, smiling with headphones on."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Books go back upon the shelf",
+        "Little Bear can do it himself",
+        "Helping friends and helping self",
+        "Tidy up for good health"
+      ],
+      "scene": "Little Bear placing colorful books neatly on a bookshelf, looking proud and content."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Room is tidy, neat and bright",
+        "Little Bear feels just right",
+        "Ready now for sleep tonight",
+        "Tidy up is such a sight"
+      ],
+      "scene": "Little Bear standing in a clean, organized bedroom, stretching happily near a tidy bed."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

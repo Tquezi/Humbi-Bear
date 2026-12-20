@@ -1,0 +1,119 @@
+{
+  "id": "little-plant-drink-up",
+  "not_before": "2026-12-05",
+  "title": "Little Plant, Drink Up",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Caring for a plant: give a little water, find a sunny spot and wait patiently until it stands up strong again",
+  "tags": [
+    "helping song for kids",
+    "plant song for kids",
+    "watering plants song for toddlers",
+    "taking care of plants song for kids",
+    "nature song for preschool"
+  ],
+  "music_style": [
+    "bright and bouncy, a cheerful morning bounce with a tiny pause before every pour",
+    "clarinet melody, pizzicato strings, marimba and soft timpani taps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Morning sun is peeking in,",
+        "Little plant looks sad and thin,",
+        "All its leaves hang down and flop,",
+        "Mama says, \"It needs a drop.\""
+      ],
+      "scene": "In a cozy sunlit living room, the bear kneels by a low wooden table and looks at a small green houseplant in a round clay pot whose leaves hang down limply, Mama Bear in her soft peach apron with tiny white flowers points at the plant with a kind smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little plant, drink up, it's time,",
+        "Droopy leaves will start to climb,",
+        "Sip of water, sunny spot,",
+        "Not too little, not a lot!"
+      ],
+      "scene": "The bear holds the tiny yellow watering can with both paws next to the droopy houseplant on the low table, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and shows him that a small sip of water is enough, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my little watering can,",
+        "Mama helps me, that's the plan,",
+        "Just a little at the sink,",
+        "Halfway full is right, I think!"
+      ],
+      "scene": "At the kitchen sink, Mama Bear in her soft peach apron with tiny white flowers holds a tiny bright-yellow toy watering can under a thin trickle of water while the bear watches beside her on a sturdy little step stool, the can is only half full, no letters on anything, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little plant, drink up, it's time,",
+        "Droopy leaves will start to climb,",
+        "Sip of water, sunny spot,",
+        "Not too little, not a lot!"
+      ],
+      "scene": "The bear walks slowly back from the kitchen holding the half-full tiny yellow watering can with both paws, Mama Bear in her soft peach apron with tiny white flowers walks close beside him, the droopy houseplant waits on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Tip the spout, a gentle pour,",
+        "Little drops, and then no more,",
+        "To the window, warm and bright,",
+        "Mama sets it in the light."
+      ],
+      "scene": "The bear carefully tips the tiny yellow watering can and a few small drops fall onto the soil of the houseplant, then Mama Bear in her soft peach apron with tiny white flowers lifts the clay pot with both paws and places it on a wide sunny windowsill, the bear smiles beside her, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little plant, drink up, it's time,",
+        "Droopy leaves will start to climb,",
+        "Sip of water, sunny spot,",
+        "Not too little, not a lot!"
+      ],
+      "scene": "The houseplant sits in a warm patch of sunshine on the windowsill, a few water drops glitter on the dark soil, the bear and Mama Bear in her soft peach apron with tiny white flowers sit on the floor nearby, watching it and smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now we wait, the day goes by,",
+        "Morning comes, I rub my eye,",
+        "Leaves stand up, so green and tall,",
+        "Thank you, water, sun and all!"
+      ],
+      "scene": "Next morning, golden light falls through the window, the houseplant on the windowsill now stands tall with bright green leaves reaching up, the bear rubs one sleepy eye and then claps his paws in delight and Mama Bear in her soft peach apron with tiny white flowers hugs him from behind, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Little plant, drink up, it's time,",
+        "Droopy leaves will start to climb,",
+        "Sip of water, sunny spot,",
+        "Not too little, not a lot!"
+      ],
+      "scene": "The bear proudly gives the tall green houseplant a gentle little pat on one leaf while Mama Bear in her soft peach apron with tiny white flowers smiles, sunshine fills the cozy room, the tiny yellow watering can rests beside the pot, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

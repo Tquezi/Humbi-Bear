@@ -1,0 +1,119 @@
+{
+  "id": "my-body-is-a-drum",
+  "not_before": "2026-12-03",
+  "title": "My Body Is a Drum",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Body percussion and a steady beat: clap the hands, pat the knees, drum the tummy and tap the feet, then play all four sounds together",
+  "tags": [
+    "body percussion for kids",
+    "rhythm song for toddlers",
+    "clapping song for kids",
+    "music and movement for preschool",
+    "body parts song for kids"
+  ],
+  "music_style": [
+    "bright, bouncy and playful, with a clear steady beat that is easy to clap along to",
+    "hand claps, soft frame drum, marimba and bass ukulele"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Hold my paws out, open wide,",
+        "Bring them in from either side,",
+        "Clap! It makes a crispy sound,",
+        "Finn claps too, his tail swings round!"
+      ],
+      "scene": "in the bear's sunny bedroom on a round sky-blue rug beside his little bed, a snowy window behind them, the bear stands on the rug and holds both paws out wide, ready to clap, Finn the Fox with orange fur and a mint-green scarf stands next to him with his paws out too, both smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My body is a drum, drum, drum,",
+        "Paws and knees and toes and tum,",
+        "Tap, pat, clap and tummy boom,",
+        "Music fills the cozy room!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf clap their paws together at the same time in the bear's sunny bedroom on a round sky-blue rug, little lines of joy around their paws, big happy smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Sit down low, my knees go pat,",
+        "Snowflakes landing on my hat,",
+        "Pitter-patter, soft and light,",
+        "Finn pats too, left paw, then right!"
+      ],
+      "scene": "The bear sits cross-legged on the round sky-blue rug and gently pats both knees with his paws, Finn the Fox with orange fur and a mint-green scarf sits beside him and pats his knees too, soft little snowflakes drift past the window behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My body is a drum, drum, drum,",
+        "Paws and knees and toes and tum,",
+        "Tap, pat, clap and tummy boom,",
+        "Music fills the cozy room!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf sit side by side on the round sky-blue rug, patting their knees and grinning at each other, warm sunlight on the floor, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now my tummy is my drum,",
+        "Gentle paws go dum-da-dum,",
+        "Boom-ba-boom, a deeper beat,",
+        "Finn laughs, \"Oh, that sounds so sweet!\""
+      ],
+      "scene": "The bear sits on the rug and gently drums on his round peach-beige tummy with both paws, eyes wide with delight, Finn the Fox with orange fur and a mint-green scarf giggles beside him with one paw on his own tummy, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My body is a drum, drum, drum,",
+        "Paws and knees and toes and tum,",
+        "Tap, pat, clap and tummy boom,",
+        "Music fills the cozy room!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf sit facing each other on the rug, both drumming on their tummies and laughing, soft musical notes float above them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Last, my feet tap on the rug,",
+        "Tippy-tap like a busy bug,",
+        "Clap, pat, boom and tap, all four,",
+        "Finn and I want even more!"
+      ],
+      "scene": "The bear stands on the round sky-blue rug and taps one foot, then the other, Finn the Fox with orange fur and a mint-green scarf taps his feet beside him, both bouncing happily with their arms swinging, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "My body is a drum, drum, drum,",
+        "Paws and knees and toes and tum,",
+        "Tap, pat, clap and tummy boom,",
+        "Music fills the cozy room!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf stand side by side on the round sky-blue rug and clap their paws together high in front of them, one foot lifted for a happy tap, like a little two-friend band, both beaming, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

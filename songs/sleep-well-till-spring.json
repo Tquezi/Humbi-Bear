@@ -1,0 +1,119 @@
+{
+  "id": "sleep-well-till-spring",
+  "not_before": "2026-12-12",
+  "title": "Sleep Well Till Spring",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Animals in winter: hedgehogs and tortoises sleep through the winter, foxes stay awake, and in spring the sleepy friends wake up again",
+  "tags": [
+    "hibernation song for kids",
+    "animals in winter song for kids",
+    "winter songs for kids",
+    "hedgehog song for kids",
+    "animal song for toddlers"
+  ],
+  "music_style": [
+    "soft, calm and gentle, a quiet tiptoe feel, still warm and friendly",
+    "soft harp, warm cello, music box and very soft hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Leaves are falling, red and brown,",
+        "Hedgehog pats her leaf bed down,",
+        "Curls into a prickly ball,",
+        "Tucks her nose in, snug and small."
+      ],
+      "scene": "On a calm grey late-autumn day by a fallen mossy log at the edge of the meadow with piles of brown autumn leaves, a small wild cartoon hedgehog with plain brown spines and no glasses pats a soft bed of leaves into shape while the bear crouches beside her and watches with a gentle smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hush now, winter nap is near,",
+        "Snuggle down, the cold is here,",
+        "Wave goodbye and softly sing,",
+        "\"Sleep well, see you in the spring!\""
+      ],
+      "scene": "A small wild cartoon hedgehog with plain brown spines and no glasses lies curled up in her soft leaf bed beside the fallen mossy log with sleepy closed eyes, the bear kneels nearby and gives a small quiet wave, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "In the garden's soft brown ground,",
+        "Tortoise digs a bed so round,",
+        "Pulls her head and feet inside,",
+        "In her shell she likes to hide."
+      ],
+      "scene": "In a quiet corner of the garden under a pile of brown leaves, a small wild cartoon tortoise with a plain olive-brown shell slowly digs a little hollow in the soft brown earth, the bear stands a few steps back on the grass and watches, no water anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hush now, winter nap is near,",
+        "Snuggle down, the cold is here,",
+        "Wave goodbye and softly sing,",
+        "\"Sleep well, see you in the spring!\""
+      ],
+      "scene": "A small wild cartoon tortoise with a plain olive-brown shell has tucked her head and feet into her shell in her little hollow under the leaves in the garden corner, the bear waves softly from the grass a few steps away, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Finn the Fox stays up all day,",
+        "Thick warm fur, he wants to play,",
+        "Swishy scarf and bushy tail,",
+        "Off he trots along the trail."
+      ],
+      "scene": "On a frosty meadow path, Finn the Fox with orange fur and a mint-green scarf trots along wide awake with his bushy tail held high, the bear walks beside him and points at the falling leaves, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hush now, winter nap is near,",
+        "Snuggle down, the cold is here,",
+        "Wave goodbye and softly sing,",
+        "\"Sleep well, see you in the spring!\""
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf and the bear stand by the fallen mossy log and wave quietly toward the sleeping leaf bed, Finn's mint-green scarf flutters in the cool breeze, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Quiet paws, I tiptoe by,",
+        "Snowflakes drifting from the sky,",
+        "When the first warm sunbeams shine,",
+        "Then you'll wake, dear friends of mine!"
+      ],
+      "scene": "First small snowflakes drift down over the quiet meadow, the bear tiptoes past the fallen mossy log with his paw near his mouth, the leaf bed is soft and still, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hush now, winter nap is near,",
+        "Snuggle down, the cold is here,",
+        "Wave goodbye and softly sing,",
+        "\"Sleep well, see you in the spring!\""
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf stand together at the edge of the snowy meadow and wave goodbye toward the fallen mossy log and the garden corner, tiny dream clouds with a sun and spring flowers float above, no letters, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

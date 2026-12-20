@@ -1,0 +1,363 @@
+{
+  "id": "ep047",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 47,
+  "title": "Rain on the Roof",
+  "theme_de": "Rückschläge",
+  "summary_de": "Die Freunde sitzen zum ersten Mal im Baumhaus, auf den Moos-Kissen. Dann kommt ein Regenguss, und es tropft durchs Dach. Die Kissen werden nass, alle klettern mit Papa Bears Hilfe hinunter und sind enttäuscht. Benny erzählt, dass bei seiner ersten Biberburg auch das Wasser durchkam: Fehler gehören dazu. Nach dem Regen findet er die Lücken im Dach. Die Rinde soll wie Dots Federn übereinanderliegen, dann läuft das Wasser ab.",
+  "summary": "The friends sit in their treehouse for the very first time. But then the rain comes, and drip... drip... the roof is leaking! Is all their work ruined?",
+  "lesson": "Mistakes and setbacks are part of learning, and we can fix things together.",
+  "cast": [
+    "Little Bear",
+    "Benny the Beaver",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Papa Bear"
+  ],
+  "tags": [
+    "setbacks",
+    "mistakes",
+    "rain",
+    "treehouse"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Inside a cozy little treehouse, raindrops drip through the roof onto Hazel the little hedgehog's nose while Little Bear and Benny the young beaver look up in surprise. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "hazel",
+    "little_bear",
+    "benny"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Rain on the Roof."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear holds the ladder at the oak while Little Bear climbs up carefully to the treehouse with the striped door.",
+      "characters": [
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Finn and Dot made up, and the door got red and yellow stripes. Today, the friends go inside the treehouse for the very first time."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "One at a time. Slowly. I've got you."
+        },
+        {
+          "speaker": "narrator",
+          "text": "One by one, all the friends climb up. With Papa Bear holding the ladder every time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the treehouse, the friends sit on soft green moss cushions and smile; light comes through the little window.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Inside, it's cozy. Pip and Milo's moss cushions are soft and green."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! We're inside our own treehouse!"
+        },
+        {
+          "speaker": "dot",
+          "text": "It's the best house in the world!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And so tidy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo looks out of the little window and points at dark clouds.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Uh-oh. Look! Big, dark clouds!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo is the best lookout."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Rain starts to fall on the oak tree and the meadow. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And then the rain comes. Pitter, patter, pitter, patter on the roof."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends listen to the rain inside the treehouse, smiling cozily.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I like the sound of rain.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "It's like a song on the roof."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pitter, patter. Everyone listens. It's the coziest place in the whole valley."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A big raindrop drips through the roof right onto Hazel's nose; she blinks in surprise.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Drip. A raindrop lands right on Hazel's nose."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Oh! Was that a drip?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Then another drop lands on Finn's ear. Plop!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Water drips through gaps in the roof onto the moss cushions; Dot and Pip look up worried.",
+      "characters": [
+        "dot",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Drip. Drip. Drip, drip, drip! The roof is leaking!"
+        },
+        {
+          "speaker": "dot",
+          "text": "I like water. But not inside!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Our cushions are getting wet.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear helps the friends climb down the ladder one by one in the rain.",
+      "characters": [
+        "papa_bear",
+        "finn",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "Everyone down. One at a time. Slowly."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Papa Bear helps everyone down the ladder. Even in the rain, they keep the rule."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Nobody runs. Nobody jumps. One at a time, all the way down."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the warm round hut, the friends sit wet and sad by the fire.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "All that work. Everything is ruined.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "finn",
+          "text": "Maybe we're just not good at building."
+        },
+        {
+          "speaker": "dot",
+          "text": "And our cushions are all soggy.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny sits quietly, then looks up at his friends.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "When I built my very first lodge, the water came right through the walls. I was so sad."
+        },
+        {
+          "speaker": "benny",
+          "text": "But my papa said: mistakes are how builders learn."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone looks at Benny. Even Benny made mistakes?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny smiles at everyone by the fire.",
+      "characters": [
+        "benny",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "We don't give up. We find out why it leaks. And then we fix it. Together."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Together."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "After the rain: the sun comes out and a rainbow shines over the wet meadow and the oak. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "After a while, the rain stops. The sun comes out. And there's a rainbow over the big oak!"
+        },
+        {
+          "speaker": "pip",
+          "text": "A rainbow! Look!",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny looks closely at the treehouse roof from the platform, with Papa Bear beside him, pointing at gaps between the pieces of bark.",
+      "characters": [
+        "benny",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Look. There are little gaps between the pieces of bark. That's where the rain comes in."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny knocks on the bark. Knock, knock. He looks very carefully, just like Hazel would."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot spreads her wing and shows her overlapping feathers; Benny's eyes light up.",
+      "characters": [
+        "dot",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "My feathers lie on top of each other. The rain just slides off!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Dot, that's it! We'll put the bark on top of each other, like your feathers!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot puffs up her feathers proudly. Her idea!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip and Milo lay the wet moss cushions on a sunny rock to dry.",
+      "characters": [
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And Pip and Milo put the wet cushions in the sun to dry. Tomorrow, the roof gets fixed. But tomorrow is also a very hard day for someone. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

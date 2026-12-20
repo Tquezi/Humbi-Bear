@@ -1,0 +1,118 @@
+{
+  "id": "boing-swish-pop",
+  "title": "Boing! Swish! Pop!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Listening game: hear a sound word and do the matching move (boing = jump, swish = sway, pop = clap, wobble = shake)",
+  "tags": [
+    "action song for kids",
+    "dance song for kids",
+    "movement song for toddlers",
+    "brain break for kids",
+    "sound words song for kids"
+  ],
+  "music_style": [
+    "silly, bouncy and energetic dance song with a clear pause before each sound word",
+    "boingy synth bass, slide whistle, handclaps, xylophone and funky drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "BOING! BOING! Hear it sing,",
+        "Jump like you're a bouncy spring,",
+        "Bounce up, land down soft and slow,",
+        "Boing, boing, boing, here we go!"
+      ],
+      "scene": "In a bright playroom with a big soft cream rug, the bear bends his knees and springs high into the air, little soft pastel star bursts around his feet, Finn the Fox with orange fur and a mint-green scarf watches excitedly."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boing! Swish! Pop! Let's play!",
+        "Hear the sound and move that way!",
+        "Boing! Swish! Pop! Hooray!",
+        "Silly sounds for a happy day!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf jump, sway and clap in the playroom, soft pastel swirls and dots float around them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "When you hear a soft SWISH,",
+        "Sway your arms just like a fish,",
+        "Swish this way and swish that way,",
+        "Swishy, swishy, sway, sway, sway!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears sway their arms from side to side like swimming fish, soft wavy pastel ribbons float through the air, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boing! Swish! Pop! Let's play!",
+        "Hear the sound and move that way!",
+        "Boing! Swish! Pop! Hooray!",
+        "Silly sounds for a happy day!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears dance together on the cream rug, one jumping, one swaying, one clapping, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "When you hear a little POP,",
+        "Clap up high, right at the top,",
+        "Pop, pop, popping, clap, clap, clap,",
+        "Then we pat our knees, tap, tap!"
+      ],
+      "scene": "The bear claps high above his head, small round pastel dots pop in the air like little bubbles, Finn the Fox with orange fur and a mint-green scarf claps too, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boing! Swish! Pop! Let's play!",
+        "Hear the sound and move that way!",
+        "Boing! Swish! Pop! Hooray!",
+        "Silly sounds for a happy day!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf pat their knees and laugh, little pastel dots float around them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "When you hear a wobbly WOBBLE,",
+        "Shake and jiggle, wiggle, bobble,",
+        "Now all sounds together go,",
+        "Boing, swish, pop and wobble, whoa!"
+      ],
+      "scene": "The bear shakes and jiggles his whole chubby body like a wobbly jelly, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears wobble beside him, everyone laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Boing! Swish! Pop! Let's play!",
+        "Hear the sound and move that way!",
+        "Boing! Swish! Pop! Hooray!",
+        "Silly sounds for a happy day!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears do one big happy jump together on the rug, soft pastel stars, swirls and dots all around, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-wash-and-dry",
+  "title": "Little Bear’s Wash and Dry",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "daily routine - washing hands and drying them",
+  "tags": [
+    "wash hands",
+    "hygiene",
+    "daily routine",
+    "little bear",
+    "toddlers",
+    "preschool",
+    "clean hands",
+    "health",
+    "fun"
+  ],
+  "music_style": [
+    "bouncy",
+    "clapping",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Turn the tap, water flows,",
+        "Wet your paws, see it go,",
+        "Rub and scrub, nice and clean,",
+        "Little Bear’s hands sparkle and gleam."
+      ],
+      "scene": "Little Bear turning on the tap and wetting hands in the sink with bubbles."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash and dry, nice and clean,",
+        "Freshest hands you’ve ever seen,",
+        "Wash and dry, scrub and play,",
+        "Little Bear’s clean all day!"
+      ],
+      "scene": "Little Bear washing hands happily with soap suds and bubbles flying."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Soap goes on, make a foam,",
+        "Rub your hands and wash them home,",
+        "Rinse it off, clear and bright,",
+        "Little Bear’s hands feel just right."
+      ],
+      "scene": "Little Bear rubbing hands with bubbly soap foam in a bright bathroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash and dry, nice and clean,",
+        "Freshest hands you’ve ever seen,",
+        "Wash and dry, scrub and play,",
+        "Little Bear’s clean all day!"
+      ],
+      "scene": "Little Bear rinsing hands under flowing water with a big smile."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Dry with towel, soft and warm,",
+        "Rub your hands, keep from harm,",
+        "Clean hands help keep germs away,",
+        "Little Bear’s safe every day."
+      ],
+      "scene": "Little Bear drying hands with a fluffy towel next to the sink."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash and dry, nice and clean,",
+        "Freshest hands you’ve ever seen,",
+        "Wash and dry, scrub and play,",
+        "Little Bear’s clean all day!"
+      ],
+      "scene": "Little Bear giving a thumbs up with clean hands, smiling brightly."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "After play and before you eat,",
+        "Wash your hands, it’s really neat,",
+        "Little Bear knows what to do,",
+        "Clean hands mean healthy you!"
+      ],
+      "scene": "Little Bear washing hands outside next to a picnic table with friends."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash and dry, nice and clean,",
+        "Freshest hands you’ve ever seen,",
+        "Wash and dry, scrub and play,",
+        "Little Bear’s clean all day!"
+      ],
+      "scene": "Little Bear waving goodbye with clean hands sparkling in the sunlight."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

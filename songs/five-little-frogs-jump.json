@@ -1,0 +1,100 @@
+{
+  "id": "five-little-frogs-jump",
+  "title": "Five Little Frogs Jump",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting down from five to one",
+  "tags": [
+    "counting",
+    "frogs",
+    "numbers",
+    "nature",
+    "toddlers",
+    "preschool",
+    "learning",
+    "jumping"
+  ],
+  "music_style": [
+    "playful marimba",
+    "light drums",
+    "bouncy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Five little frogs jump in a line",
+        "Little Bear counts every time",
+        "Green and happy, leaping free",
+        "Jump along with me!"
+      ],
+      "scene": "Little Bear sits by a pond watching five green frogs jumping on lily pads."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump, jump, frogs jump one by one",
+        "Counting fun for everyone",
+        "Five, four, three, two, one",
+        "Jumping frogs have so much fun!"
+      ],
+      "scene": "Little Bear jumps happily beside the pond as frogs leap one by one."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Four frogs jump, and one goes away",
+        "Little Bear counts them as they play",
+        "Splash and hop, hear the sound",
+        "Frogs jump all around!"
+      ],
+      "scene": "Little Bear points excitedly at four frogs jumping near the water's edge."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump, jump, frogs jump one by one",
+        "Counting fun for everyone",
+        "Five, four, three, two, one",
+        "Jumping frogs have so much fun!"
+      ],
+      "scene": "Little Bear jumps in puddles alongside three frogs hopping nearby."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "One frog jumps last, then says goodbye",
+        "Little Bear waves to the sky",
+        "Counting’s done, what a day!",
+        "Frogs hop happily away"
+      ],
+      "scene": "Little Bear waves at one last frog jumping off a lily pad with the sun setting."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump, jump, frogs jump one by one",
+        "Counting fun for everyone",
+        "Five, four, three, two, one",
+        "Jumping frogs have so much fun!"
+      ],
+      "scene": "Little Bear smiles by the pond under a twilight sky as frogs disappear."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

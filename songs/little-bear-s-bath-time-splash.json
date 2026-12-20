@@ -1,0 +1,101 @@
+{
+  "id": "little-bear-s-bath-time-splash",
+  "title": "Little Bear’s Bath Time Splash",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Enjoying bath time and water play",
+  "tags": [
+    "bath",
+    "water play",
+    "toddler fun",
+    "routine",
+    "playing",
+    "little bear",
+    "preschool",
+    "bubbles",
+    "songs"
+  ],
+  "music_style": [
+    "playful piano",
+    "bubbly synth",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear splashes with a smile",
+        "Water bubbles all around",
+        "Rubber ducky floats so bright",
+        "Happy splashes sound"
+      ],
+      "scene": "Little Bear happily splashing water in a bathtub with bubbles and rubber duck."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splash, splash, splash, bath time fun",
+        "Little Bear’s bath time has begun",
+        "Bubbles float and water gleams",
+        "Bath time is a happy dream"
+      ],
+      "scene": "Little Bear laughing and splashing water in the tub with bubbles everywhere."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Wash your hands, wash your face",
+        "Little Bear cleans up with grace",
+        "Soap and water make us bright",
+        "Clean and fresh tonight"
+      ],
+      "scene": "Little Bear using soap and water to wash hands and face by the sink."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splash, splash, splash, bath time fun",
+        "Little Bear’s bath time has begun",
+        "Bubbles float and water gleams",
+        "Bath time is a happy dream"
+      ],
+      "scene": "Little Bear enjoying bubbles floating up from the tub with big smile."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Towels dry and cozy warm",
+        "Little Bear smiles with charm",
+        "Bath time fun is done for now",
+        "See you next time soon"
+      ],
+      "scene": "Little Bear wrapped in a soft towel, drying off with a smile after bath."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Splash, splash, splash, bath time fun",
+        "Little Bear’s bath time has begun",
+        "Bubbles float and water gleams",
+        "Bath time is a happy dream"
+      ],
+      "scene": "Little Bear waving goodbye from bathroom with towel wrapped warmly."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

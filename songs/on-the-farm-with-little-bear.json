@@ -1,0 +1,118 @@
+{
+  "id": "on-the-farm-with-little-bear",
+  "title": "On the Farm with Little Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Farm animals and the sounds they make",
+  "tags": [
+    "farm animals song",
+    "animal sounds for kids",
+    "farm song for toddlers",
+    "learn animal sounds",
+    "barnyard song"
+  ],
+  "music_style": [
+    "happy country hoedown",
+    "fiddle, banjo and hand claps",
+    "bouncy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear walks to the barn,",
+        "Past the fields and past the farm,",
+        "Who is that so big and brown?",
+        "Moo, says Cow, the best in town!"
+      ],
+      "scene": "The bear in small blue overalls walks along a dirt path toward a red barn, a smiling brown cow peeking out."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Moo and quack and oink and baa,",
+        "Animals near and animals far,",
+        "Clap your hands and stomp your feet,",
+        "Every farm friend says hello sweet!"
+      ],
+      "scene": "The bear dances in front of the barn with a cow, a duck, a pig and a sheep, all clapping."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "By the pond, a splashing sound,",
+        "Ducks are waddling all around,",
+        "Quack, quack, quack, they flap and play,",
+        "Splashing water every day."
+      ],
+      "scene": "Yellow ducks waddle around a little round pond on the farm, splashing, the bear flapping his arms like wings."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Moo and quack and oink and baa,",
+        "Animals near and animals far,",
+        "Clap your hands and stomp your feet,",
+        "Every farm friend says hello sweet!"
+      ],
+      "scene": "The bear plays a tiny banjo on a hay bale while the farm animals sway along."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "In the mud, a happy pig,",
+        "Rolling round and dancing jig,",
+        "Oink, oink, oink, he's pink and round,",
+        "Making such a funny sound."
+      ],
+      "scene": "A happy pink pig rolls in a small mud puddle, the bear laughing with muddy paws."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Moo and quack and oink and baa,",
+        "Animals near and animals far,",
+        "Clap your hands and stomp your feet,",
+        "Every farm friend says hello sweet!"
+      ],
+      "scene": "The animals stand in a line and stomp their feet together, dust puffs rising, the bear leading the dance."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "On the hill, so soft and white,",
+        "Fluffy sheep in morning light,",
+        "Baa, baa, baa, they all reply,",
+        "Like small clouds beneath the sky."
+      ],
+      "scene": "Fluffy white sheep graze on a green hill in soft morning light, the bear lying on one like a soft cloud."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Moo and quack and oink and baa,",
+        "Animals near and animals far,",
+        "Clap your hands and stomp your feet,",
+        "Every farm friend says hello sweet!"
+      ],
+      "scene": "Sunset over the farm: all the animals and the bear wave goodbye from the barn door."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

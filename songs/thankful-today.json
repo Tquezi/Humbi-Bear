@@ -1,0 +1,119 @@
+{
+  "id": "thankful-today",
+  "not_before": "2026-11-16",
+  "title": "Thankful Today",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Gratitude with movements: clap and pat for a cozy blanket, hug a friend, rub your tummy for good food, wave for family and friends",
+  "tags": [
+    "thankful song for kids",
+    "gratitude song for kids",
+    "thanksgiving song for kids",
+    "kindness song for kids",
+    "feelings song for kids"
+  ],
+  "music_style": [
+    "warm, bright and bouncy",
+    "acoustic guitar, handclaps, glockenspiel, light brass and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "My cozy blanket, soft and red,",
+        "Keeps me warm, like Mama said,",
+        "Clap, clap, clap, and give a pat,",
+        "I'm thankful, thankful just for that!"
+      ],
+      "scene": "In the cozy cottage living room, the bear sits on a big soft sofa wrapped in a soft red blanket, his dark grey headphones clearly visible, he claps and pats the blanket happily, Mama Bear in her soft peach apron with tiny white flowers smiles beside him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm thankful, thankful, thankful today,",
+        "Clap and hug and sway, sway, sway,",
+        "Warm inside from ears to toes,",
+        "Thankful feeling grows and grows!"
+      ],
+      "scene": "The bear claps and sways in the warm cottage living room, Mama Bear in her soft peach apron with tiny white flowers claps along."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Finn, my friend, comes out to play,",
+        "Every morning, every day,",
+        "Hug, hug, hug my friend so dear,",
+        "I'm thankful, thankful you are here!"
+      ],
+      "scene": "In the garden, Finn the Fox with orange fur and a mint-green scarf runs up to the bear to play and they give each other a big hug, Mama Bear in her soft peach apron with tiny white flowers watches from the open cottage door, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm thankful, thankful, thankful today,",
+        "Clap and hug and sway, sway, sway,",
+        "Warm inside from ears to toes,",
+        "Thankful feeling grows and grows!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf sway and clap together on the garden path, Mama Bear in her soft peach apron with tiny white flowers watches from the open door, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Carrot soup and apple slice,",
+        "Warm and yummy, oh so nice,",
+        "Rub, rub, rub my happy tum,",
+        "I'm thankful, thankful, yum, yum, yum!"
+      ],
+      "scene": "On a cozy cushioned window seat with a view of the garden, the bear rubs his round tummy in front of a little tray with a bowl of warm carrot soup and apple slices, Papa Bear in his cozy sky-blue knitted sweater sits next to him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm thankful, thankful, thankful today,",
+        "Clap and hug and sway, sway, sway,",
+        "Warm inside from ears to toes,",
+        "Thankful feeling grows and grows!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater sway and smile on the cushioned window seat after the meal."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Mama, Papa, friends and all,",
+        "On the sofa, short and tall,",
+        "Wave your paws and wave them high,",
+        "Thankful, thankful, you and I!"
+      ],
+      "scene": "In the cottage living room, the bear, Mama Bear in her soft peach apron with tiny white flowers, Papa Bear in his cozy sky-blue knitted sweater, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears sit close together on the big sofa under the soft red blanket and wave their paws up high, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm thankful, thankful, thankful today,",
+        "Clap and hug and sway, sway, sway,",
+        "Warm inside from ears to toes,",
+        "Thankful feeling grows and grows!"
+      ],
+      "scene": "The bear, Mama Bear in her soft peach apron with tiny white flowers, Papa Bear in his cozy sky-blue knitted sweater, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears snuggle together on the big sofa under the soft red blanket, clapping and swaying, soft little pastel hearts float above them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

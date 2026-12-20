@@ -1,0 +1,124 @@
+{
+  "id": "little-bear-s-counting-parade",
+  "title": "Little Bear’s Counting Parade",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "counting numbers 1 to 5",
+  "tags": [
+    "counting",
+    "numbers",
+    "parade",
+    "toddlers",
+    "preschool",
+    "bear",
+    "fun",
+    "music",
+    "learn to count"
+  ],
+  "music_style": [
+    "marching band",
+    "ukulele",
+    "upbeat",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "One bright balloon floats up high",
+        "Little Bear waves to the sky",
+        "One balloon, so red and bright",
+        "Floating in the morning light"
+      ],
+      "scene": "Little Bear looking up at one red balloon floating above him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, one, two, three, four, five",
+        "Little Bear’s parade comes alive",
+        "Jump and clap, dance all around",
+        "Counting fun is what we’ve found"
+      ],
+      "scene": "Little Bear marching happily with balloons and friends."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Two green hats on heads we see",
+        "Little Bear and friend agree",
+        "Two hats bouncing as they dance",
+        "Join the fun and take a chance"
+      ],
+      "scene": "Little Bear and a friend wearing green hats and dancing together."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, one, two, three, four, five",
+        "Little Bear’s parade comes alive",
+        "Jump and clap, dance all around",
+        "Counting fun is what we’ve found"
+      ],
+      "scene": "Little Bear and friends jumping and clapping in colorful hats."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Three bright drums go boom, boom, boom",
+        "Little Bear beats with a zoom",
+        "Three drums make music loud",
+        "Listen to the happy crowd"
+      ],
+      "scene": "Little Bear playing a small drum while friends cheer around."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, one, two, three, four, five",
+        "Little Bear’s parade comes alive",
+        "Jump and clap, dance all around",
+        "Counting fun is what we’ve found"
+      ],
+      "scene": "Little Bear drumming with friends dancing nearby."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Four blue flags wave in the air",
+        "Little Bear waves without a care",
+        "Four flags flutter, colorful and bright",
+        "Shining in the sunshine light"
+      ],
+      "scene": "Little Bear waving four blue flags in a sunny park."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count with me, one, two, three, four, five",
+        "Little Bear’s parade comes alive",
+        "Jump and clap, dance all around",
+        "Counting fun is what we’ve found"
+      ],
+      "scene": "Little Bear and friends waving flags and dancing happily."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-21",
+  "written_by": "auto"
+}

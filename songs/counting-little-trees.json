@@ -1,0 +1,78 @@
+{
+  "id": "counting-little-trees",
+  "title": "Counting Little Trees",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from 1 to 5",
+  "tags": [
+    "counting",
+    "numbers",
+    "trees",
+    "nature",
+    "little bear",
+    "toddler songs",
+    "preschool",
+    "outdoor learning"
+  ],
+  "music_style": [
+    "gentle acoustic",
+    "playful",
+    "uplifting"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear sees one tall tree",
+        "Branches wave so happily",
+        "Leaves are green and bright to see",
+        "Counting trees with Little Bear"
+      ],
+      "scene": "Little Bear is standing in a green park, pointing at one tall tree with big green leaves waving in the breeze."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "1, 2, 3, 4, 5, count with me",
+        "Counting trees in the big oak tree",
+        "Little Bear counts happily",
+        "1, 2, 3, 4, 5!"
+      ],
+      "scene": "Little Bear is sitting on the grass, smiling and counting trees with his paw raised and headphones on."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Look, there’s two small trees near",
+        "Swaying gently without fear",
+        "Birds sing songs so loud and clear",
+        "Counting trees with Little Bear"
+      ],
+      "scene": "Little Bear is walking along a path with two small trees close together, listening to birds singing."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Three, four, five trees stand so tall",
+        "Little Bear counts them all",
+        "In the forest big and small",
+        "Counting trees with Little Bear"
+      ],
+      "scene": "Little Bear is standing in a forest clearing, happily counting five trees of different sizes."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

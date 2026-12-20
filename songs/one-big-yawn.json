@@ -1,0 +1,151 @@
+{
+  "id": "one-big-yawn",
+  "title": "One Big Yawn",
+  "category": "lullaby",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "A sleepy yawn passes from Humbi to his family and friends: noticing that the body is tired, stretching slowly and getting ready for bed",
+  "tags": [
+    "yawning song for toddlers",
+    "bedtime song for kids",
+    "calm sleep song",
+    "sleepy song for preschool",
+    "lullaby"
+  ],
+  "music_style": [
+    "very slow gentle lullaby, about 60 beats per minute, in a soft 3/4 sway",
+    "soft hushed warm female vocal, singing quietly and tenderly",
+    "music box, soft piano and harp, no drums, no percussion",
+    "calm, dreamy and sleepy, quiet from start to end"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 4,
+      "styles": [
+        "very soft music box intro, slow and quiet"
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Evening comes, the day is long,",
+        "Here's a yawn to start my song,",
+        "Open wide and stretch up high,",
+        "Aaah, a yawn, a sleepy sigh."
+      ],
+      "scene": "in the bear family's cozy living room in the evening, soft rug, low warm lamps, a window showing the dark blue sky, the bear in soft pyjamas stands on the rug, stretches both paws up slowly and gives a big soft yawn, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "One big yawn goes round and round,",
+        "Aaah, the softest sleepy sound,",
+        "Pass it on, from me to you,",
+        "Now you're yawning, I am too."
+      ],
+      "scene": "in the bear family's cozy living room in the evening, soft rug, low warm lamps, a window showing the dark blue sky, the bear yawns, and Mama Bear in her soft peach apron with tiny white flowers sitting on the sofa yawns too, covering her mouth with her paw and smiling, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Mama sees, she yawns as well,",
+        "Papa yawns, I can tell,",
+        "Teddy yawns, or so I say,",
+        "Yawns are sleepy, that's their way."
+      ],
+      "scene": "in the bear family's cozy living room in the evening, soft rug, low warm lamps, a window showing the dark blue sky, Papa Bear in his cozy sky-blue knitted sweater in the armchair gives a slow yawn, the bear holds up his small teddy as if it were yawning too, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "One big yawn goes round and round,",
+        "Aaah, the softest sleepy sound,",
+        "Pass it on, from me to you,",
+        "Now you're yawning, I am too."
+      ],
+      "scene": "in the bear family's cozy living room in the evening, soft rug, low warm lamps, a window showing the dark blue sky, the bear, Mama Bear in her soft peach apron with tiny white flowers and Papa Bear in his cozy sky-blue knitted sweater all yawn at the same time and laugh softly, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Pip waves from her house next door,",
+        "Yawns so big, then yawns some more,",
+        "Through the window, yawn goodnight,",
+        "Little friend, now sleep tight."
+      ],
+      "scene": "in the bear family's cozy living room in the evening, soft rug, low warm lamps, a window showing the dark blue sky, through the closed window the bear sees Pip the Bunny, a tiny grey bunny girl with long soft ears in her lit window across the garden, both yawn and wave sleepily, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "One big yawn goes round and round,",
+        "Aaah, the softest sleepy sound,",
+        "Pass it on, from me to you,",
+        "Now you're yawning, I am too."
+      ],
+      "scene": "in the bear family's cozy living room in the evening, soft rug, low warm lamps, a window showing the dark blue sky, the bear rubs his eyes with one paw and yawns again, the lamps are turned down low, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "One last yawn, I'm in my bed,",
+        "Pillow soft beneath my head,",
+        "Eyes so heavy, close them tight,",
+        "One small yawn, and then goodnight."
+      ],
+      "scene": "in the bear's cozy bedroom at night, the bear lies in his little bed and gives a last tiny yawn, a small warm night light glows, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "One big yawn goes round and round,",
+        "Aaah, the softest sleepy sound,",
+        "Pass it on, from me to you,",
+        "Now you're yawning, I am too."
+      ],
+      "scene": "in the bear's cozy bedroom at night, the bear sleeps peacefully with his teddy under the quilt, the window shows soft stars, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 10,
+      "styles": [
+        "very soft music box ending, slowing down, fading to silence"
+      ]
+    }
+  ],
+  "created": "2026-12-03",
+  "written_by": "studio"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "little-bear-s-bedtime-wishes",
+  "title": "Little Bear’s Bedtime Wishes",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "bedtime routine and calming for sleep",
+  "tags": [
+    "bedtime",
+    "calm",
+    "routine",
+    "toddler",
+    "bear",
+    "sleep",
+    "music",
+    "night",
+    "lullaby"
+  ],
+  "music_style": [
+    "soft acoustic guitar",
+    "gentle percussion",
+    "calm",
+    "soothing"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear yawns, the day is done",
+        "Stars are shining, one by one",
+        "Soft and cozy, in his bed",
+        "Dreams and wishes fill his head"
+      ],
+      "scene": "Little Bear yawning and tucked into bed under a starry night."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sleep, sleep, sleep now tight",
+        "Little Bear says goodnight",
+        "Close your eyes and dream away",
+        "Rest until the next bright day"
+      ],
+      "scene": "Little Bear closing eyes peacefully with a glowing nightlight."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Brush your teeth, then wash your face",
+        "Put on pajamas, soft embrace",
+        "Hug your teddy, feel so warm",
+        "Safe and calm through every storm"
+      ],
+      "scene": "Little Bear brushing teeth and then hugging plush teddy bear."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sleep, sleep, sleep now tight",
+        "Little Bear says goodnight",
+        "Close your eyes and dream away",
+        "Rest until the next bright day"
+      ],
+      "scene": "Little Bear cuddling teddy bear in bed with a gentle smile."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Moonlight glows outside your room",
+        "Stars will watch you as you zoom",
+        "Little Bear sleeps safe and sound",
+        "Peace and love are all around"
+      ],
+      "scene": "Night sky with moon and stars shining gently outside Little Bear’s window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sleep, sleep, sleep now tight",
+        "Little Bear says goodnight",
+        "Close your eyes and dream away",
+        "Rest until the next bright day"
+      ],
+      "scene": "Little Bear sleeping peacefully with soft blankets and nightlight."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Morning comes with sun so bright",
+        "Little Bear wakes with delight",
+        "Rested, happy, ready to play",
+        "Goodnight wishes end our day"
+      ],
+      "scene": "Little Bear waking up in bed with sunlight coming through window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sleep, sleep, sleep now tight",
+        "Little Bear says goodnight",
+        "Close your eyes and dream away",
+        "Rest until the next bright day"
+      ],
+      "scene": "Little Bear smiling and waving good morning in his cozy room."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-21",
+  "written_by": "auto"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "little-bear-s-bedtime-routine",
+  "title": "Little Bear’s Bedtime Routine",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Daily routine of getting ready for bed",
+  "tags": [
+    "bedtime",
+    "routine",
+    "little bear",
+    "preschool",
+    "toddler songs",
+    "calm",
+    "nighttime",
+    "daily habits"
+  ],
+  "music_style": [
+    "soft piano",
+    "lullaby",
+    "gentle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Wash your face, nice and clean",
+        "Little Bear is very keen",
+        "Pajamas soft and neat and green",
+        "Bedtime routine on the scene"
+      ],
+      "scene": "Little Bear is washing his face at the sink, wearing his grey headphones and pajamas ready nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush your teeth",
+        "Get ready for a good night’s sleep",
+        "Little Bear is feeling sweet",
+        "Brush, brush, brush your teeth"
+      ],
+      "scene": "Little Bear brushing his teeth smiling in front of a bathroom mirror with headphones on."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Read a story soft and slow",
+        "Little Bear is in a glow",
+        "Snuggle blankets nice and low",
+        "Time to rest, the moon will show"
+      ],
+      "scene": "Little Bear cuddled in bed with a soft book, eyes half closed, and a night lamp glowing."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Quiet whispers, song so light",
+        "Little Bear says goodnight",
+        "Dreams will come and take their flight",
+        "Sleep until the morning bright"
+      ],
+      "scene": "Little Bear snuggled under blankets in bed, eyes closed, headphones still on, moon shining outside."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

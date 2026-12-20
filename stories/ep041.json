@@ -1,0 +1,331 @@
+{
+  "id": "ep041",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 41,
+  "title": "Benny Moves In",
+  "theme_de": "Neue Talente entdecken",
+  "summary_de": "Der Schnee schmilzt, und der Bach fließt wieder. Dort taucht ein junger Biber mit Werkzeuggürtel auf: Benny. Seine Familie ist vom oberen Bach hergezogen, und Benny baut ihre neue Biberburg. Die Freunde staunen, wie geschickt er nagt, flicht und stapelt, und helfen ein bisschen mit. Jeder hat ein Talent. Little Bear schaut zur großen Eiche und hat eine Idee.",
+  "summary": "The snow is melting, and someone new has come to the stream: Benny the beaver! He can build a whole house out of sticks. And watching him, Little Bear gets a big idea.",
+  "lesson": "Everyone has a special talent, and it's fun to discover what our friends are good at.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Benny the Beaver",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse"
+  ],
+  "tags": [
+    "new friend",
+    "talents",
+    "building",
+    "benny the beaver"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "At a sparkling stream with patches of melting snow, Benny the young beaver with his tool belt proudly holds up a branch next to his round house of sticks, while Little Bear and Finn the fox cub watch with big, amazed eyes. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "benny",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Benny Moves In."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Late winter in Honey Hollow: the snow is melting into little patches, icicles drip, and the stream sparkles and flows again. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Pip sang her brave song at the big party. Now the snow in Honey Hollow is melting. Drip, drip. And the little stream is flowing again."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn walk along the path toward the stream, listening with their heads tilted.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear and Finn are on their way to the stream. Then they hear something. Crunch, crunch. Tap, tap."
+        },
+        {
+          "speaker": "finn",
+          "text": "What's that noise?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It's coming from the stream!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot comes running and flapping toward Little Bear and Finn, very excited.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Little Bear! Finn! Come quick! Someone new is at the stream! Someone with a big, flat tail!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A big, flat tail? Who could that be?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the edge of the stream, a young beaver with a small tool belt is busy chewing through a branch; a neat pile of sticks lies next to him.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the stream, there's a young beaver. He has soft brown fur, a big flat tail, and a little tool belt. And he is chewing a branch. Crunch, crunch, crunch!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The beaver turns around and smiles at Little Bear, Finn and Dot.",
+      "characters": [
+        "benny",
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Oh, hello! I'm Benny. Mind the sticks, please. I just sorted them."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hello, Benny! I'm Little Bear. This is Finn, and this is Dot."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny points proudly at a half-built round house made of sticks and mud in the stream.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "My family just moved here, from far up the stream. I'm building our new home. A lodge! My papa taught me how."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny talks slowly, in a deep, cozy voice."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny chews a long branch, and it falls down neatly; Dot stares with her beak wide open.",
+      "characters": [
+        "benny",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Benny chews the branch. Crunch, crunch... and timber! It falls exactly where he wants it."
+        },
+        {
+          "speaker": "dot",
+          "text": "Wow! Your teeth are like a saw!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Beavers have very strong teeth. We take good care of them."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel and Pip arrive; Milo rides on Pip's back between her long ears.",
+      "characters": [
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hazel, Pip and Milo come to see, too. Milo rides on Pip's back."
+        },
+        {
+          "speaker": "milo",
+          "text": "Hello! Can I help? I'm small, but I'm a good helper!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny gives Milo a tiny twig to carry; Milo carries it proudly.",
+      "characters": [
+        "benny",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Of course! Here's a job just your size. Little twigs for the gaps."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo carries one tiny twig after another. Up and back, up and back."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn tries to carry a big branch and wobbles; Benny shows him how to hold it in the middle.",
+      "characters": [
+        "finn",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "This branch is so heavy! Whoa... whoa!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Hold it in the middle, Finn. Then it's not so heavy."
+        },
+        {
+          "speaker": "finn",
+          "text": "Oh! You're right! That's much better."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel watches Benny press mud between the sticks very neatly.",
+      "characters": [
+        "hazel",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "You put every stick in exactly the right place."
+        },
+        {
+          "speaker": "benny",
+          "text": "A good builder is careful. And tidy."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hazel smiles. Careful and tidy. She likes that very much."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A finished round beaver lodge of sticks and mud stands in the sparkling stream in the afternoon sun. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And by the afternoon... the lodge is finished! A round, strong house of sticks and mud, right in the stream."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Everyone cheers next to the stream; Benny smiles shyly.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! You built a whole house, Benny!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Everyone has a talent. Mine is building."
+        },
+        {
+          "speaker": "dot",
+          "text": "And mine is splashing!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Splash! Everyone laughs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks up at the big old oak tree in the distance, with a thoughtful face and a sparkle in his eyes.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear looks across the meadow at the big old oak tree. And he gets an idea. A big, big idea."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Benny... could you build a house... up in a tree?"
+        },
+        {
+          "speaker": "benny",
+          "text": "In a tree? Hmm. I've never tried. But I'd love to!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: the big old oak tree stands in the middle of the meadow in golden evening light. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "What is Little Bear's big idea? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

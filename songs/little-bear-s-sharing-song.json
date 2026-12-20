@@ -1,0 +1,101 @@
+{
+  "id": "little-bear-s-sharing-song",
+  "title": "Little Bear’s Sharing Song",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Encouraging sharing and kindness",
+  "tags": [
+    "sharing",
+    "kindness",
+    "friends",
+    "social skills",
+    "toddler",
+    "preschool",
+    "little bear",
+    "learning",
+    "fun"
+  ],
+  "music_style": [
+    "soft ukulele",
+    "cheerful",
+    "warm"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has toys to share",
+        "Friends can play and show they care",
+        "Sharing makes us all feel glad",
+        "Happy times we’ve had"
+      ],
+      "scene": "Little Bear sharing toys with friends happily sitting in a playroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share with friends",
+        "Kindness is the best that blends",
+        "Little Bear shares with a smile",
+        "Sharing makes life worthwhile"
+      ],
+      "scene": "Little Bear and friends smiling and playing happily together."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "One toy here, one toy there",
+        "Passing joy with love and care",
+        "Little Bear shows how to share",
+        "Everyone is fair"
+      ],
+      "scene": "Little Bear handing a toy to a friend with a kind expression."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share with friends",
+        "Kindness is the best that blends",
+        "Little Bear shares with a smile",
+        "Sharing makes life worthwhile"
+      ],
+      "scene": "Little Bear and friends sitting in a circle, happily sharing toys."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Friends feel happy, hearts feel light",
+        "Sharing makes the world so bright",
+        "Little Bear shares every day",
+        "Kindness leads the way"
+      ],
+      "scene": "Little Bear and friends hugging and smiling beneath sunny sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share with friends",
+        "Kindness is the best that blends",
+        "Little Bear shares with a smile",
+        "Sharing makes life worthwhile"
+      ],
+      "scene": "Little Bear waving goodbye with friends all around, smiling warmly."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

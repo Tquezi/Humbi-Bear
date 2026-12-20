@@ -1,0 +1,124 @@
+{
+  "id": "little-bear-s-rainy-day-dance",
+  "title": "Little Bear’s Rainy Day Dance",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "learning about rain and enjoying rainy weather",
+  "tags": [
+    "rain",
+    "weather",
+    "dance",
+    "toddlers",
+    "bear",
+    "fun",
+    "music",
+    "preschool",
+    "rainy day"
+  ],
+  "music_style": [
+    "bouncy piano",
+    "light drums",
+    "playful",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Rain is falling, pitter pat",
+        "Little Bear wears his rain hat",
+        "Splashing puddles, jump and play",
+        "Rainy day is here today"
+      ],
+      "scene": "Little Bear jumping in a puddle wearing a rain hat and boots."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, dance in the rain",
+        "Little Bear plays again and again",
+        "Splash your feet and clap your hands",
+        "Happy rain and happy lands"
+      ],
+      "scene": "Little Bear dancing in the rain with raindrops falling around."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Grey clouds floating in the sky",
+        "Little Bear waves them goodbye",
+        "Rain falls softly on the ground",
+        "Listen to the raindrop sound"
+      ],
+      "scene": "Little Bear watching raindrops fall with clouds overhead."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, dance in the rain",
+        "Little Bear plays again and again",
+        "Splash your feet and clap your hands",
+        "Happy rain and happy lands"
+      ],
+      "scene": "Little Bear splashing water and clapping hands with rain boots on."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Rainbows come when rain is done",
+        "Little Bear sees the shining sun",
+        "Colours bright from red to blue",
+        "Rainy days bring joy anew"
+      ],
+      "scene": "Little Bear pointing at a bright rainbow in the sky after rain."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, dance in the rain",
+        "Little Bear plays again and again",
+        "Splash your feet and clap your hands",
+        "Happy rain and happy lands"
+      ],
+      "scene": "Little Bear dancing happily with a rainbow above him."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Rain or sun, let’s sing and play",
+        "Little Bear loves every day",
+        "Weather changes, that is true",
+        "Every day brings fun for you"
+      ],
+      "scene": "Little Bear dancing outside with sun and rain clouds together."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, dance in the rain",
+        "Little Bear plays again and again",
+        "Splash your feet and clap your hands",
+        "Happy rain and happy lands"
+      ],
+      "scene": "Little Bear happily dancing with friends under changing weather."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-21",
+  "written_by": "auto"
+}

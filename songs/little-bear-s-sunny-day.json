@@ -1,0 +1,100 @@
+{
+  "id": "little-bear-s-sunny-day",
+  "title": "Little Bear’s Sunny Day",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Understanding weather: sunny day",
+  "tags": [
+    "weather",
+    "sunny",
+    "toddlers",
+    "preschool",
+    "outdoors",
+    "sunshine",
+    "learning",
+    "nature"
+  ],
+  "music_style": [
+    "bright guitar",
+    "light percussion",
+    "happy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sun shines bright up in the sky",
+        "Little Bear waves warm and high",
+        "Blue above and light below",
+        "Sunny days make smiles grow"
+      ],
+      "scene": "Little Bear stands in a green meadow smiling under a big shining sun with blue sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sun, sun, shining bright",
+        "Warm and happy, full of light",
+        "Little Bear loves sunny days",
+        "Playing outside, sun’s warm rays"
+      ],
+      "scene": "Little Bear plays with a kite flying high outside beneath the bright sun."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Birds sing songs, soft and sweet",
+        "Little Bear taps his tapping feet",
+        "Grass is green, the breeze is light",
+        "Sunny days feel just right"
+      ],
+      "scene": "Little Bear dances and claps hands in a sunny park with birds flying nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sun, sun, shining bright",
+        "Warm and happy, full of light",
+        "Little Bear loves sunny days",
+        "Playing outside, sun’s warm rays"
+      ],
+      "scene": "Little Bear plays catch with a small ball in a sunny garden with flowers."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Sun sets low, the sky turns gold",
+        "Little Bear feels calm and bold",
+        "Day is done, night will come soon",
+        "See the stars and glowing moon"
+      ],
+      "scene": "Little Bear watches a golden sunset from a hilltop, peaceful and happy."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sun, sun, shining bright",
+        "Warm and happy, full of light",
+        "Little Bear loves sunny days",
+        "Playing outside, sun’s warm rays"
+      ],
+      "scene": "Little Bear waves goodnight from his window as the stars begin to twinkle."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

@@ -1,0 +1,356 @@
+{
+  "id": "ep053",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 53,
+  "title": "Little Green Sprouts",
+  "theme_de": "Wachsen braucht Zeit",
+  "summary_de": "Nach einer Woche sprießen die ersten grünen Spitzen. Dot will eine herausziehen, um nachzusehen, ob sie wirklich wächst, und Hazel hält sie auf, wie damals am dünnen Eis. Unter der Erde halten sich winzige Wurzeln fest, Pflanzen brauchen Zeit und Ruhe. Benny baut einen kleinen Zaun, Milo misst die Sprossen an sich selbst. Am Abend bewegt sich etwas in Tillys Laub.",
+  "summary": "Hooray! Tiny green sprouts are peeking out of Tilly's garden! But they're so small. Dot wants to pull one out to check. Is that a good idea?",
+  "lesson": "Growing takes time, and the best way to help is to be gentle and patient.",
+  "cast": [
+    "Milo the Mouse",
+    "Little Bear",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Finn the Fox",
+    "Benny the Beaver"
+  ],
+  "tags": [
+    "growing",
+    "patience",
+    "plants",
+    "spring"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Milo the tiny brown mouse stands proudly next to little green clover sprouts that are as tall as he is, while Dot the little duck and Hazel the little hedgehog smile at him. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "milo",
+    "dot",
+    "hazel"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Little Green Sprouts."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: tiny green sprouts are peeking out of the little garden bed next to Tilly's leaf bed. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends planted seeds for Tilly. They waited and waited. And now, after a whole week..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Milo is the first one at the garden. He's always the early lookout."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo jumps up and down next to the garden, waving his tiny arms.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Everyone! Come quick! Green! Tiny green!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "His tiny voice is so loud, even the birds look up."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "All the friends run to the garden and look at the sprouts with happy faces.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! The seeds woke up!"
+        },
+        {
+          "speaker": "pip",
+          "text": "They're so tiny.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "Tiny, but they're there!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone kneels down around the little garden. Even Benny."
+        },
+        {
+          "speaker": "benny",
+          "text": "Good, strong sprouts. Well done, everyone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot leans very close to a sprout, her beak almost touching it.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "But they're so small. Are they really growing? Maybe I should pull one out. Just to check!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot reaches out with her beak..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel quickly holds up her paw in front of Dot.",
+      "characters": [
+        "hazel",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Wait, Dot! If you pull it out, it can't grow anymore."
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh! You always stop me just in time, Hazel!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Just like on the thin ice. Everyone giggles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel explains, pointing at the earth with her paw.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Under the earth, there are tiny roots. They hold on tight and drink the water. Plants need time. And they need to be left in peace."
+        },
+        {
+          "speaker": "hazel",
+          "text": "If we pull them, the roots let go. And then the plant can't drink."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A cut-away picture of the garden: above the ground a little green sprout, below the ground its tiny white roots in the dark soil. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Under the ground, tiny white roots hold on to the earth. Like little feet."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little feet that hold on, so the plant doesn't fall over."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot listens with her head tilted, thinking.",
+      "characters": [
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "So I just... wait?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "You wait. And you water. And you're gentle."
+        },
+        {
+          "speaker": "dot",
+          "text": "I can do that! I think."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot sits down on her feet. Just to be sure."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny pushes little sticks into the ground to make a tiny fence around the garden.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "A little fence. So nobody steps on the sprouts by mistake."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tap, tap. A tiny fence, all the way around."
+        },
+        {
+          "speaker": "benny",
+          "text": "There. Now the sprouts are safe."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stands right next to a sprout to measure it; Finn and Pip watch.",
+      "characters": [
+        "milo",
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Let's see how tall they are."
+        },
+        {
+          "speaker": "milo",
+          "text": "They're as tall as my toes!"
+        },
+        {
+          "speaker": "pip",
+          "text": "Tomorrow, let's measure again.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A few days later: the clover sprouts are a little taller, with small round leaves. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Every day, the sprouts get a little bit taller. As tall as Milo's knees. Then as tall as Milo's tummy!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stands next to the sprouts again; now they are taller than him.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Now they're taller than my nose!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs."
+        },
+        {
+          "speaker": "milo",
+          "text": "Soon I'll need a ladder!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot gently waters the garden in the morning, smiling.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Good morning, little plants! Here's your breakfast!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot waters the garden every single morning. And she never pulls a single sprout."
+        },
+        {
+          "speaker": "hazel",
+          "text": "I'm very proud of you, Dot."
+        },
+        {
+          "speaker": "dot",
+          "text": "Me too! I mean... thank you!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Little Bear and Finn kneel next to the garden and look at the clover leaves.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Look, Finn. Little clover leaves. Three on every stem."
+        },
+        {
+          "speaker": "finn",
+          "text": "Tilly will love them."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I hope she wakes up soon. The garden is ready."
+        },
+        {
+          "speaker": "finn",
+          "text": "So are we."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: Tilly's leaf bed next to the little garden; a few leaves on top of the pile have moved. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And that night, in Tilly's bed of leaves, something moves. Just a tiny bit. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

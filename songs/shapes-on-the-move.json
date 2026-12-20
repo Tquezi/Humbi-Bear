@@ -1,0 +1,125 @@
+{
+  "id": "shapes-on-the-move",
+  "title": "Shapes on the Move",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing shapes through movements",
+  "tags": [
+    "shapes",
+    "movement",
+    "dance",
+    "learning",
+    "toddlers",
+    "preschool",
+    "playful",
+    "active",
+    "fun",
+    "exercise"
+  ],
+  "music_style": [
+    "energetic",
+    "marimba",
+    "bouncy",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Circle spins around",
+        "Round and smooth and sound",
+        "Square stands so tall",
+        "Four sides, big and small"
+      ],
+      "scene": "Little Bear spinning happily on one foot inside a big orange circle."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hop and jump, stretch and groove",
+        "Shapes are fun when we move",
+        "Hop and jump, stretch and groove",
+        "Come on friends, let's all move"
+      ],
+      "scene": "Little Bear hopping joyfully on colorful shape mats in a playroom."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Triangle points up high",
+        "Look at it touch the sky",
+        "Rectangle is long and neat",
+        "Four sides, a comfy seat"
+      ],
+      "scene": "Little Bear pointing up at a yellow triangle shaped kite flying high."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hop and jump, stretch and groove",
+        "Shapes are fun when we move",
+        "Hop and jump, stretch and groove",
+        "Come on friends, let's all move"
+      ],
+      "scene": "Little Bear jumping near a big red rectangle block on the floor."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Oval rolls around",
+        "Smooth and soft, no sound",
+        "Star shines bright and sweet",
+        "Points that can't be beat"
+      ],
+      "scene": "Little Bear rolling a big blue oval ball on the grass."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hop and jump, stretch and groove",
+        "Shapes are fun when we move",
+        "Hop and jump, stretch and groove",
+        "Come on friends, let's all move"
+      ],
+      "scene": "Little Bear stretching arms up like a sparkling golden star."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Shapes are fun to find",
+        "Moving body, mind and kind",
+        "Dance with shapes all day",
+        "Let's all move and play"
+      ],
+      "scene": "Little Bear dancing among floating colorful shapes in a spacious room."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Hop and jump, stretch and groove",
+        "Shapes are fun when we move",
+        "Hop and jump, stretch and groove",
+        "Come on friends, let's all move"
+      ],
+      "scene": "Little Bear happily dancing with friends on a bright playful floor."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-09",
+  "written_by": "auto"
+}

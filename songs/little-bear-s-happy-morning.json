@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-happy-morning",
+  "title": "Little Bear’s Happy Morning",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "daily morning routine and feelings",
+  "tags": [
+    "morning",
+    "daily routine",
+    "feelings",
+    "toddlers",
+    "bear",
+    "music",
+    "upbeat",
+    "preschool",
+    "happy"
+  ],
+  "music_style": [
+    "bouncy ukulele pop",
+    "playful",
+    "bright"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear wakes with a smile",
+        "Stretching arms, he feels so bright",
+        "Sunshine shining all around",
+        "Morning time is such delight"
+      ],
+      "scene": "Little Bear stretching in bed as sunlight streams through the window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, good morning, time to play",
+        "Little Bear’s smile starts the day",
+        "Clap your hands and jump up high",
+        "Wave hello and touch the sky"
+      ],
+      "scene": "Little Bear clapping hands and jumping happily in his sunny room."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush his teeth so clean",
+        "Splash the water, nice and bright",
+        "Put on shoes, then off we go",
+        "Ready for our morning flight"
+      ],
+      "scene": "Little Bear brushing his teeth at the sink with bubbles around."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, good morning, time to play",
+        "Little Bear’s smile starts the day",
+        "Clap your hands and jump up high",
+        "Wave hello and touch the sky"
+      ],
+      "scene": "Little Bear putting on his shoes and waving bye to the room."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pack his bag with toys and snacks",
+        "Wave goodbye to Mom and Dad",
+        "Walking, skipping down the street",
+        "Happy Little Bear’s not sad"
+      ],
+      "scene": "Little Bear walking down a sidewalk with a small backpack and waving."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, good morning, time to play",
+        "Little Bear’s smile starts the day",
+        "Clap your hands and jump up high",
+        "Wave hello and touch the sky"
+      ],
+      "scene": "Little Bear skipping outside in a park with trees and flowers."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Friends and fun wait for us now",
+        "Learning, playing all the day",
+        "Little Bear’s happy morning",
+        "Let’s sing and dance, hooray!"
+      ],
+      "scene": "Little Bear with toddler friends playing and dancing in a playground."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, good morning, time to play",
+        "Little Bear’s smile starts the day",
+        "Clap your hands and jump up high",
+        "Wave hello and touch the sky"
+      ],
+      "scene": "Little Bear and friends clapping and waving under a sunny sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-21",
+  "written_by": "auto"
+}

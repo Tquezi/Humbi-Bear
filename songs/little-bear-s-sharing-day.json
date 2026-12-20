@@ -1,0 +1,78 @@
+{
+  "id": "little-bear-s-sharing-day",
+  "title": "Little Bear’s Sharing Day",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Teaching kindness and sharing",
+  "tags": [
+    "sharing",
+    "kindness",
+    "little bear",
+    "toddler songs",
+    "preschool",
+    "empathy",
+    "friends",
+    "social skills"
+  ],
+  "music_style": [
+    "upbeat ukulele",
+    "happy",
+    "friendly"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has toys to share",
+        "Gives a smile, shows he cares",
+        "Friends come close, sitting there",
+        "Sharing moments everywhere"
+      ],
+      "scene": "Little Bear happily handing a toy car to a smiling friend in a colorful playroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share today",
+        "Kindness helps us find our way",
+        "Little Bear loves to play",
+        "Sharing brightens up our day"
+      ],
+      "scene": "Little Bear playing with friends around a picnic blanket, sharing toys and laughing."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Blocks and balls and teddy bears",
+        "Little Bear always shares",
+        "Friends all smile, no one cares",
+        "Sharing joy is in the air"
+      ],
+      "scene": "Little Bear passing a ball to another child as they all sit on soft grass outside."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Helping hands make friends so true",
+        "Little Bear shows what to do",
+        "Sharing love for me and you",
+        "Kindness grows in all we do"
+      ],
+      "scene": "Little Bear and friends holding hands in a circle outside, smiling widely under sunny skies."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

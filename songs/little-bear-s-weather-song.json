@@ -1,0 +1,102 @@
+{
+  "id": "little-bear-s-weather-song",
+  "title": "Little Bear’s Weather Song",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Learning simple weather types",
+  "tags": [
+    "weather",
+    "sunny",
+    "rainy",
+    "clouds",
+    "wind",
+    "toddler",
+    "preschool",
+    "little bear",
+    "learning",
+    "fun"
+  ],
+  "music_style": [
+    "light acoustic",
+    "xylophone",
+    "gentle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sunny skies and bright warm sun",
+        "Little Bear plays and has fun",
+        "Clouds float softly in the sky",
+        "Blue and white up high"
+      ],
+      "scene": "Little Bear outside under bright sun playing with a kite on a sunny day."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sunny, rainy, windy too",
+        "Weather changes all day through",
+        "Little Bear sees it all",
+        "Weather fun for one and all"
+      ],
+      "scene": "Little Bear standing with umbrella and hat as weather changes around him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Raindrops fall and splish, splash",
+        "Little Bear jumps in the rain",
+        "Puddles splash with happy sound",
+        "Jumping once again"
+      ],
+      "scene": "Little Bear happily jumping in puddles wearing rain boots and raincoat."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sunny, rainy, windy too",
+        "Weather changes all day through",
+        "Little Bear sees it all",
+        "Weather fun for one and all"
+      ],
+      "scene": "Little Bear smiling under umbrella with raindrops falling around."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Windy days blow kites so high",
+        "Little Bear laughs and runs",
+        "Leaves and hats are flying fast",
+        "Fun is never done"
+      ],
+      "scene": "Little Bear chasing a flying kite and leaves blowing on a windy day."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sunny, rainy, windy too",
+        "Weather changes all day through",
+        "Little Bear sees it all",
+        "Weather fun for one and all"
+      ],
+      "scene": "Little Bear standing with arms wide open, enjoying breezy weather outside."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "waddle-stomp-and-hop",
+  "title": "Waddle, Stomp and Jump",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Move like animals: penguin waddle, elephant stomp, kangaroo jump and flamingo balance",
+  "tags": [
+    "animal movement song for kids",
+    "animal movement song for toddlers",
+    "animal song for kids",
+    "kids dance song",
+    "action song for toddlers"
+  ],
+  "music_style": [
+    "playful and bouncy action song",
+    "tuba, xylophone, slide whistle, bongos and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Penguin waddles side to side,",
+        "Flippers out and open wide,",
+        "Tiny steps, all in a row,",
+        "Waddle, waddle, off we go!"
+      ],
+      "scene": "On the sunny grassy shore of a calm little pond with tall green reeds, the bear waddles side to side with his arms stretched out like flippers next to a friendly round cartoon penguin chick with soft grey fluff doing the same, Papa Bear in his cozy sky-blue knitted sweater stands close by on the shore, everyone stays on dry land, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Waddle, stomp and jump around,",
+        "Move like all the animals do,",
+        "Big moves, small moves, off the ground,",
+        "Animal moves for me and you!"
+      ],
+      "scene": "The bear and the penguin chick waddle together in a happy line along the dry grassy pond shore past the tall reeds, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Elephant is big and slow,",
+        "Swing your trunk down low, low, low,",
+        "Heavy feet go thump, thump, thump,",
+        "Past the reeds, around the stump!"
+      ],
+      "scene": "On the sunny grassy bank a few steps back from a calm little pond with reeds, the bear swings one arm like a trunk and stomps his feet next to a friendly little grey cartoon elephant who swings its trunk too, a small old tree stump sits on the grass, Papa Bear in his cozy sky-blue knitted sweater watches close by, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Waddle, stomp and jump around,",
+        "Move like all the animals do,",
+        "Big moves, small moves, off the ground,",
+        "Animal moves for me and you!"
+      ],
+      "scene": "The bear and the elephant stomp around the little tree stump on the dry grassy bank well away from the water's edge, both grinning, the calm pond with reeds glitters far behind them, Papa Bear in his cozy sky-blue knitted sweater claps close by, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Kangaroo, so big and strong,",
+        "Jumping, jumping all day long,",
+        "Bend your knees and spring up high,",
+        "Bounce, bounce, bounce, and wave hi!"
+      ],
+      "scene": "On a wide sunny grassy path well away from the water's edge, with the reed pond far in the background, the bear bends his knees and springs up high next to a friendly cartoon kangaroo, while Finn the Fox with orange fur and a mint-green scarf jumps along too, Papa Bear in his cozy sky-blue knitted sweater watches close by, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Waddle, stomp and jump around,",
+        "Move like all the animals do,",
+        "Big moves, small moves, off the ground,",
+        "Animal moves for me and you!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and the kangaroo jump up together, all in the air at once above a wide grassy path well away from the water's edge, the reeds and the calm pond far behind them, Papa Bear in his cozy sky-blue knitted sweater smiles close by, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Pink flamingo, tall and thin,",
+        "Stand on one leg, tuck one in,",
+        "Wobble, wobble, hold it still,",
+        "Balance, balance, what a skill!"
+      ],
+      "scene": "On the soft dry grass well back from the water, with the tall reeds behind, the bear balances on one leg with his arms out, wobbling and laughing next to a friendly pink cartoon flamingo standing on one leg on the shore, Papa Bear in his cozy sky-blue knitted sweater stands close by, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Waddle, stomp and jump around,",
+        "Move like all the animals do,",
+        "Big moves, small moves, off the ground,",
+        "Animal moves for me and you!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf, the penguin chick, the elephant, the kangaroo and the flamingo dance together in a big circle on the sunny grassy shore of the reed pond, Papa Bear in his cozy sky-blue knitted sweater claps along nearby, nobody is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

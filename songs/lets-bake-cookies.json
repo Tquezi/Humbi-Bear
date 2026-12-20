@@ -1,0 +1,119 @@
+{
+  "id": "lets-bake-cookies",
+  "not_before": "2026-11-18",
+  "title": "Let's Bake Cookies",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Baking cookies with Mama step by step: pour flour, stir, roll the dough, cut shapes, only Mama uses the hot oven, wait until they cool and share",
+  "tags": [
+    "baking song for kids",
+    "cookie song for toddlers",
+    "cooking song for kids",
+    "helping in the kitchen song",
+    "shapes and sharing song for preschool"
+  ],
+  "music_style": [
+    "cozy, swinging and cheerful",
+    "swing piano, upright bass, clarinet and brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama ties my apron tight,",
+        "Kitchen's warm and cozy-bright,",
+        "Flour, butter, sugar too,",
+        "Mama shows me what to do!"
+      ],
+      "scene": "In a warm pastel kitchen, Mama Bear in her soft peach apron with tiny white flowers ties a small yellow apron on the bear, a big mixing bowl, a plain jar of flour, a small dish of butter and a plain jar of sugar without any labels stand on a low table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Squish and squeeze the cookie dough,",
+        "Roll it flat, then on we go,",
+        "Press a shape and lift it out,",
+        "Cookie time, let's sing and shout!"
+      ],
+      "scene": "The bear stirs a big mixing bowl of cookie dough with a wooden spoon at the low table, Mama Bear in her soft peach apron with tiny white flowers holds the bowl steady, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Pour the flour, puff, a cloud!",
+        "Mama laughs, I laugh out loud,",
+        "Stir it, mix it, mix it well,",
+        "Mmm, oh what a yummy smell!"
+      ],
+      "scene": "The bear pours flour into the bowl and a little white flour cloud puffs up onto his nose, Mama Bear in her soft peach apron with tiny white flowers laughs beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Squish and squeeze the cookie dough,",
+        "Roll it flat, then on we go,",
+        "Press a shape and lift it out,",
+        "Cookie time, let's sing and shout!"
+      ],
+      "scene": "The bear sniffs the cookie dough happily with closed eyes, a little flour on his cheeks, Mama Bear in her soft peach apron with tiny white flowers smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Roll the dough out flat and wide,",
+        "Pick a cutter, press inside,",
+        "Hearts and moons and circles, too,",
+        "Lift them out, look, one for you!"
+      ],
+      "scene": "The bear rolls cookie dough flat with a small rolling pin on a floury table, Mama Bear in her soft peach apron with tiny white flowers helps with her paws on the ends of the rolling pin, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Squish and squeeze the cookie dough,",
+        "Roll it flat, then on we go,",
+        "Press a shape and lift it out,",
+        "Cookie time, let's sing and shout!"
+      ],
+      "scene": "The bear presses a heart-shaped cookie cutter into the dough, heart, moon and circle cookies lie on a tray, Mama Bear in her soft peach apron with tiny white flowers sits right beside him at the table, the oven is closed and switched off, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Oven's hot, it's Mama's turn,",
+        "I sit back to watch and learn!",
+        "Wait a while, they cool right down,",
+        "Cookies for our friends in town!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers closes the oven door in the background, while at the table the bear lays out a big round plate and two small paper bags tied with mint ribbons for his friends, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Squish and squeeze the cookie dough,",
+        "Roll it flat, then on we go,",
+        "Press a shape and lift it out,",
+        "Cookie time, let's sing and shout!"
+      ],
+      "scene": "At the garden gate, the bear hands heart and moon cookies from a plate to Pip the Bunny, a tiny grey bunny girl with long soft ears, and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses, Mama Bear in her soft peach apron with tiny white flowers stands behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

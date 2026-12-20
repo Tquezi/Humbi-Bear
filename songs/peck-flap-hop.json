@@ -1,0 +1,118 @@
+{
+  "id": "peck-flap-hop",
+  "title": "Birdie Breakfast",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Helping the birds in the cold season and moving like birds: peck like a robin, flap like a bluebird, hop like a sparrow, refill the seed bowl",
+  "tags": [
+    "bird song for kids",
+    "birds for toddlers",
+    "animal movement song for kids",
+    "feeding the birds for kids",
+    "bird feeder song for kids"
+  ],
+  "music_style": [
+    "light, chirpy and bouncy",
+    "flute, pizzicato strings, woodblock, glockenspiel and light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Chilly morning, frosty ground,",
+        "Hungry birdies flying round,",
+        "Papa hangs the feeder high,",
+        "Seeds for every bird nearby!"
+      ],
+      "scene": "In a frosty morning garden without snow, Papa Bear in his cozy sky-blue knitted sweater reaches up to hang a little wooden bird feeder on a low tree branch, while the bear and Finn the Fox with orange fur and a mint-green scarf hold a small bowl of seeds and watch from the ground, the bear and Finn wear warm knitted hats, the bear's dark grey headphones sit over his hat, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Peck, peck, flap your wings,",
+        "Hop and tweet, the birdie sings,",
+        "Seeds for you and seeds for all,",
+        "Birdie breakfast, hear them call!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf peck, flap and hop like little birds on the frosty grass of the garden, Papa Bear in his cozy sky-blue knitted sweater stands nearby smiling, the bear and Finn wear warm knitted hats, the bear's dark grey headphones sit over his hat, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a robin, red and bright,",
+        "Peck, peck, pecking left and right,",
+        "Bend down low and peck like this,",
+        "Not one seed the robin will miss!"
+      ],
+      "scene": "A round friendly cartoon robin with a red tummy pecks at seeds on the ground, the bear bends down low and pecks the air just like it, Papa Bear in his cozy sky-blue knitted sweater stands beside the feeder, the bear wears a warm knitted hat with his dark grey headphones over it, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Peck, peck, flap your wings,",
+        "Hop and tweet, the birdie sings,",
+        "Seeds for you and seeds for all,",
+        "Birdie breakfast, hear them call!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf peck the air like robins, paws behind their backs, next to the bird feeder, Papa Bear in his cozy sky-blue knitted sweater watches nearby, the bear and Finn wear warm knitted hats, the bear's dark grey headphones sit over his hat, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little bluebird, fluffy blue,",
+        "Flap, flap, flapping, I can too,",
+        "Arms out wide and flap, flap, flap,",
+        "Then we give a happy clap!"
+      ],
+      "scene": "A fluffy little cartoon bluebird sits on the feeder with its wings spread, the bear spreads his arms out wide like soft wings and gently glides along, Papa Bear in his cozy sky-blue knitted sweater stands close by, the bear wears a warm knitted hat with his dark grey headphones over it, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Peck, peck, flap your wings,",
+        "Hop and tweet, the birdie sings,",
+        "Seeds for you and seeds for all,",
+        "Birdie breakfast, hear them call!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf spread their arms out wide like gliding wings and clap, two cartoon birds flutter around the feeder, Papa Bear in his cozy sky-blue knitted sweater watches, the bear and Finn wear warm knitted hats, the bear's dark grey headphones sit over his hat, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Tiny sparrows join the fun,",
+        "Hop, hop, hopping, everyone,",
+        "We fill the bowl with seeds once more,",
+        "Then hop back to the cottage door!"
+      ],
+      "scene": "Three tiny brown cartoon sparrows hop on the frosty grass, the bear and Papa Bear in his cozy sky-blue knitted sweater fill the bowl with seeds again together, Finn the Fox with orange fur and a mint-green scarf hops beside the sparrows, the bear and Finn wear warm knitted hats, the bear's dark grey headphones sit over his hat, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Peck, peck, flap your wings,",
+        "Hop and tweet, the birdie sings,",
+        "Seeds for you and seeds for all,",
+        "Birdie breakfast, hear them call!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf hop happily along the garden path back to the cottage door, the little birds peck at the full seed bowl behind them, Papa Bear in his cozy sky-blue knitted sweater waits smiling at the door, the bear and Finn wear warm knitted hats, the bear's dark grey headphones sit over his hat, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

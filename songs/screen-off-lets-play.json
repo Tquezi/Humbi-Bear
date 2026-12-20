@@ -1,0 +1,119 @@
+{
+  "id": "screen-off-lets-play",
+  "not_before": "2026-11-28",
+  "title": "Screen Off, Let's Play",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Easy transitions: after a friendly one-minute warning the screen goes off, and playing with blocks, dress-up and dancing is the best part",
+  "tags": [
+    "screen time song for kids",
+    "transition song for toddlers",
+    "playtime song for kids",
+    "daily routine song for toddlers",
+    "pretend play song for preschool"
+  ],
+  "music_style": [
+    "playful, upbeat and sunny, with a soft little whoosh when the screen goes off",
+    "acoustic guitar, xylophone, bouncy bass and light handclaps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Last cartoon is shining bright,",
+        "Mama winks, \"One minute, right?\"",
+        "Then the screen can have a rest,",
+        "Now comes playtime, that's the best!"
+      ],
+      "scene": "In the bright cozy living room of the bear family home with a soft rug and a low toy shelf, the bear sits on the soft rug at a good distance from a plain flat screen on a low cabinet, the screen glows with soft pastel colours only, no picture, no text and no logo, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and gently holds up one finger with a kind smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Screen off, let's play! Time to start,",
+        "Every toy can play its part,",
+        "Build and dress up, dance and spin,",
+        "Screen off, let's play! Jump right in!"
+      ],
+      "scene": "A plain flat screen on a low cabinet is now dark and blank with no logo, the bear jumps up happily from the soft rug with his arms wide open in the bright cozy living room, Mama Bear in her soft peach apron with tiny white flowers smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Out come blocks, the green and blue,",
+        "Finn comes in to build it too,",
+        "Build a bridge, a long low track,",
+        "Little train goes there and back!"
+      ],
+      "scene": "In the bright cozy living room of the bear family home with a soft rug and a low toy shelf, the bear and Finn the Fox with orange fur and a mint-green scarf sit on the soft rug and lay big plain green and blue wooden blocks with no letters into a long low bridge and push a small plain wooden toy train with no face, no letters and no logo across it, a plain flat screen on a low cabinet is dark and blank with no logo in the far background, Mama Bear in her soft peach apron with tiny white flowers watches nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Screen off, let's play! Time to start,",
+        "Every toy can play its part,",
+        "Build and dress up, dance and spin,",
+        "Screen off, let's play! Jump right in!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf cheer beside their long low bridge of plain green and blue wooden blocks on the soft rug as the small plain wooden toy train with no face rolls across it, Mama Bear in her soft peach apron with tiny white flowers claps nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Dress-up box beside the chair,",
+        "Sparkly cape for me to wear,",
+        "Finn puts on a paper crown,",
+        "Proudly walking up and down!"
+      ],
+      "scene": "In the bright cozy living room of the bear family home with a soft rug and a low toy shelf, the bear pulls a soft sparkly plain pastel-yellow cape with no emblem, letter or symbol from a wooden dress-up box, the cape rests loosely over his shoulders with nothing tied around his neck and his dark grey headphones clearly visible, Finn the Fox with orange fur and a mint-green scarf holds a plain golden paper crown, Mama Bear in her soft peach apron with tiny white flowers smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Screen off, let's play! Time to start,",
+        "Every toy can play its part,",
+        "Build and dress up, dance and spin,",
+        "Screen off, let's play! Jump right in!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf wears a plain golden paper crown and the bear wears his loose sparkly plain pastel-yellow cape with no emblem, letter or symbol, both strike a proud happy pose on the soft rug, Mama Bear in her soft peach apron with tiny white flowers laughs warmly nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Mama claps a happy beat,",
+        "Finn and I jump to our feet,",
+        "Twirl and dip and spin and sway,",
+        "This is how we love to play!"
+      ],
+      "scene": "In the bright cozy living room of the bear family home with a soft rug and a low toy shelf, Mama Bear in her soft peach apron with tiny white flowers claps a happy beat while the bear and Finn the Fox with orange fur and a mint-green scarf jump up from the soft rug ready to dance, a plain flat screen on a low cabinet is dark and blank with no logo in the far background, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Screen off, let's play! Time to start,",
+        "Every toy can play its part,",
+        "Build and dress up, dance and spin,",
+        "Screen off, let's play! Jump right in!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf twirl, dip and sway together on the soft rug with big smiles, the wooden block bridge with the little toy train and the dress-up box nearby, Mama Bear in her soft peach apron with tiny white flowers claps along, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

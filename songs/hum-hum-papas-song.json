@@ -1,0 +1,151 @@
+{
+  "id": "hum-hum-papas-song",
+  "title": "Hum, Hum, Papa's Song",
+  "category": "lullaby",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Calming the body before sleep: lying on Papa's chest, listening to his heartbeat and slow breathing, and breathing slowly together",
+  "tags": [
+    "daddy lullaby for toddlers",
+    "bedtime song for kids",
+    "calm breathing song",
+    "sleep song for babies",
+    "lullaby"
+  ],
+  "music_style": [
+    "very slow gentle lullaby, about 60 beats per minute, in a soft 3/4 sway",
+    "soft hushed warm female vocal, singing quietly and tenderly",
+    "music box, soft piano and harp, no drums, no percussion",
+    "calm, dreamy and sleepy, quiet from start to end"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 4,
+      "styles": [
+        "very soft music box intro, slow and quiet"
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Papa's on the sofa, wide,",
+        "Pats the cushion by his side,",
+        "\"Come, my bear, lie close to me,",
+        "Listen now, so quietly.\""
+      ],
+      "scene": "on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, Papa Bear in his cozy sky-blue knitted sweater lies back on the sofa and invites the bear in soft pyjamas to snuggle up with him, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Hum, hum, Papa's song,",
+        "Deep and slow and warm and long,",
+        "Thump, thump, Papa's heart,",
+        "Breathe in, breathe out, sleepy start."
+      ],
+      "scene": "on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, the bear lies on Papa Bear in his cozy sky-blue knitted sweater's chest under the knitted blanket, eyes open, listening, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "On his chest I lay my ear,",
+        "Thump, thump, thump is what I hear,",
+        "Papa's heart goes slow and strong,",
+        "Like a drum without a song."
+      ],
+      "scene": "on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, close view of the bear pressing one ear gently on Papa Bear in his cozy sky-blue knitted sweater's sweater, a calm surprised smile, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Hum, hum, Papa's song,",
+        "Deep and slow and warm and long,",
+        "Thump, thump, Papa's heart,",
+        "Breathe in, breathe out, sleepy start."
+      ],
+      "scene": "on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, the bear and Papa Bear in his cozy sky-blue knitted sweater both breathe in slowly with closed eyes, the blanket rises softly, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Papa breathes in, up I rise,",
+        "Papa breathes out, close my eyes,",
+        "Like a boat on gentle sea,",
+        "Papa's breathing carries me."
+      ],
+      "scene": "on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, the bear rests on Papa Bear in his cozy sky-blue knitted sweater's chest which rises and falls like a gentle wave, the bear's eyes grow heavy, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Hum, hum, Papa's song,",
+        "Deep and slow and warm and long,",
+        "Thump, thump, Papa's heart,",
+        "Breathe in, breathe out, sleepy start."
+      ],
+      "scene": "on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, Papa Bear in his cozy sky-blue knitted sweater hums with a soft smile, one big paw on the bear's back, the bear's eyes are closed, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Slow, slow, I breathe too,",
+        "Papa, I can hum like you,",
+        "Hmm, hmm, eyes shut tight,",
+        "Sleeping on my Papa. Night-night."
+      ],
+      "scene": "on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, the bear sleeps on Papa Bear in his cozy sky-blue knitted sweater's chest, Papa Bear in his cozy sky-blue knitted sweater also dozes with a smile, the lamp glows very low, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Hum, hum, Papa's song,",
+        "Deep and slow and warm and long,",
+        "Thump, thump, Papa's heart,",
+        "Breathe in, breathe out, sleepy start."
+      ],
+      "scene": "wide calm view on a big soft sofa in the bear family's cozy living room in the evening, soft cushions and a warm knitted blanket, one small lamp glowing low, the bear and Papa Bear in his cozy sky-blue knitted sweater sleep peacefully under the knitted blanket, a quiet starry night through the window, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 10,
+      "styles": [
+        "very soft music box ending, slowing down, fading to silence"
+      ]
+    }
+  ],
+  "created": "2026-12-03",
+  "written_by": "studio"
+}

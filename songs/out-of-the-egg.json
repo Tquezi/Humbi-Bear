@@ -1,0 +1,119 @@
+{
+  "id": "out-of-the-egg",
+  "not_before": "2026-12-18",
+  "title": "Out of the Egg",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Baby animals hatching (chick, duckling, turtle, ostrich) acted out with the body: curl up small, tap, crack, stretch and take first little steps",
+  "tags": [
+    "baby animals hatching song",
+    "animal movement song for toddlers",
+    "baby animals song for kids",
+    "action song for kids",
+    "chick song for kids"
+  ],
+  "music_style": [
+    "playful, bouncy and curious, starting small and quiet and popping open with a bright crack sound in every chorus",
+    "pizzicato strings, woodblock, glockenspiel and soft tuba"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "In the hay, an egg so round,",
+        "Peep! Inside, a tapping sound,",
+        "Crack! Out comes a fluffy chick,",
+        "Shaking off the shell so quick!"
+      ],
+      "scene": "in a sunny cozy barn with soft golden hay, a round nest of straw holds a cream egg with a small crack, a fluffy yellow cartoon chick is just poking its head out, the bear kneels on the hay nearby and watches with wide happy eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Curl up small and tap the shell,",
+        "Crack! Now push, you're doing well!",
+        "Stretch out wide and look about,",
+        "Toddle, toddle, out, out, out!"
+      ],
+      "scene": "in a sunny cozy barn with soft golden hay, the bear curls up small like an egg on the soft hay and taps gently with one paw, Finn the Fox with orange fur and a mint-green scarf does the same beside him, the fluffy yellow chick stands next to its open shell, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Near the duck house, speckled egg,",
+        "Duckling stretches out a leg,",
+        "Tiny bill comes pushing through,",
+        "\"Quack! Hello! I'm brand-new too!\""
+      ],
+      "scene": "in a sunny farmyard garden next to a little wooden duck house, a speckled egg sits in a soft straw nest under a blooming bush and a fluffy yellow cartoon duckling pushes its tiny orange bill out of the shell, the bear and Finn the Fox with orange fur and a mint-green scarf watch from the soft grass, Papa Bear in his cozy sky-blue knitted sweater sits on the grass right behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Curl up small and tap the shell,",
+        "Crack! Now push, you're doing well!",
+        "Stretch out wide and look about,",
+        "Toddle, toddle, out, out, out!"
+      ],
+      "scene": "in the sunny farmyard garden next to the little wooden duck house, the bear stretches his arms out wide like he just hatched, Finn the Fox with orange fur and a mint-green scarf stretches beside him, the fluffy duckling stretches its little wings next to its shell, Papa Bear in his cozy sky-blue knitted sweater stretches along right behind them on the soft grass, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "In the sand, so warm and deep,",
+        "Baby turtle wakes from sleep,",
+        "Flippers paddle, dig, dig, dig,",
+        "Out it pops, not very big!"
+      ],
+      "scene": "on a warm sunny beach with soft pale sand far away from the water, a tiny green cartoon baby turtle digs its way out of the warm sand with its little flippers, the bear and Finn the Fox with orange fur and a mint-green scarf kneel on the dry sand and watch with happy smiles, Papa Bear in his cozy sky-blue knitted sweater kneels right beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Curl up small and tap the shell,",
+        "Crack! Now push, you're doing well!",
+        "Stretch out wide and look about,",
+        "Toddle, toddle, out, out, out!"
+      ],
+      "scene": "on a warm sunny beach with soft pale sand far away from the water, the bear and Finn the Fox with orange fur and a mint-green scarf stretch their arms out wide on the dry sand with big happy smiles, the tiny green baby turtle crawls happily beside them, Papa Bear in his cozy sky-blue knitted sweater watches with a smile close by, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Biggest egg, the last of all,",
+        "Ostrich chick with legs so tall,",
+        "Out it totters, tip and tap,",
+        "First few steps! Now clap, clap, clap!"
+      ],
+      "scene": "on a wide sunny grassland with soft golden grass and a lone flat-topped acacia tree under a pale blue sky, a fluffy striped cartoon ostrich chick with long wobbly legs steps out of its big cracked cream egg, the bear and Finn the Fox with orange fur and a mint-green scarf watch from the soft grass and clap, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Curl up small and tap the shell,",
+        "Crack! Now push, you're doing well!",
+        "Stretch out wide and look about,",
+        "Toddle, toddle, out, out, out!"
+      ],
+      "scene": "on a wide sunny grassland with soft golden grass and a lone flat-topped acacia tree, the bear takes careful little steps with his arms out, laughing, Finn the Fox with orange fur and a mint-green scarf toddles beside him, the fluffy ostrich chick, the yellow chick, the duckling and the baby turtle toddle along in a happy little line, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "bubble-bath-time",
+  "title": "Bubble Bath Time",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bath time routine and washing body parts",
+  "tags": [
+    "bath song for kids",
+    "bath time song",
+    "bubbles song",
+    "toddler routine songs",
+    "hygiene songs for kids"
+  ],
+  "music_style": [
+    "splashy ukulele pop",
+    "bubbly synth pops, glockenspiel and claps",
+    "happy"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Turn the tap and fill it up,",
+        "Warm and bubbly, cup by cup,",
+        "Rubber duck jumps in with me,",
+        "Splashing happy as can be."
+      ],
+      "scene": "The bear watches warm water and bubbles fill a round pastel bathtub, a yellow rubber duck on the edge."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bubbles, bubbles, pop, pop, pop,",
+        "Floating up right to the top,",
+        "Splish and splash and rub-a-dub,",
+        "Little Bear is in the tub!"
+      ],
+      "scene": "The bear sits in the tub with a bubble beard, popping floating bubbles with one claw."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Wash my ears and wash my nose,",
+        "Wash my tummy and my toes,",
+        "Scrub my paws and scrub my knees,",
+        "Bubbles tickle, if you please!"
+      ],
+      "scene": "The bear gently washes his ears with a sponge, little bubbles on his nose."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bubbles, bubbles, pop, pop, pop,",
+        "Floating up right to the top,",
+        "Splish and splash and rub-a-dub,",
+        "Little Bear is in the tub!"
+      ],
+      "scene": "Big shiny bubbles float up to the ceiling with the bear and the rubber duck reaching for them."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pull the plug and watch it swirl,",
+        "Round and round the waters twirl,",
+        "Fluffy towel, warm and dry,",
+        "Bubble bath, bye-bye, bye-bye!"
+      ],
+      "scene": "The water swirls down the drain in a little whirlpool while the bear waves at it."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bubbles, bubbles, pop, pop, pop,",
+        "Floating up right to the top,",
+        "Splish and splash and rub-a-dub,",
+        "Little Bear is in the tub!"
+      ],
+      "scene": "The bear wrapped in a fluffy yellow towel smiles, hair fluffy and dry."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

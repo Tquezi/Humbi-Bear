@@ -1,0 +1,118 @@
+{
+  "id": "rainbow-colors-song",
+  "title": "The Rainbow Colors Song",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Learning the colours of the rainbow",
+  "tags": [
+    "colors song",
+    "rainbow song for kids",
+    "learn colors",
+    "colours for toddlers",
+    "preschool learning songs"
+  ],
+  "music_style": [
+    "sunny acoustic pop",
+    "ukulele, glockenspiel and soft drums",
+    "joyful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Red is the apple on the tree,",
+        "Orange is the fish down in the sea,",
+        "Yellow is the sun up high,",
+        "Smiling in the morning sky."
+      ],
+      "scene": "The bear picks a shiny red apple from a tree next to a pond with a smiling orange fish, a big yellow sun above."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours, colours, all around,",
+        "In the sky and on the ground,",
+        "Red and orange, yellow too,",
+        "Green and purple, and blue!"
+      ],
+      "scene": "The bear twirls in a meadow while colourful petals swirl around him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Green is the grass beneath my feet,",
+        "Blue is the sky, so wide and neat,",
+        "Purple is the grape so small,",
+        "Little Bear can name them all."
+      ],
+      "scene": "The bear sits in green grass under a wide blue sky, holding a small bunch of purple grapes."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours, colours, all around,",
+        "In the sky and on the ground,",
+        "Red and orange, yellow too,",
+        "Green and purple, and blue!"
+      ],
+      "scene": "The bear holds coloured crayons in each paw, drawing a big rainbow on paper."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "After rain, the colours glow,",
+        "Look up high, a rainbow bow,",
+        "Count the stripes from one to seven,",
+        "Painted bright across the heaven."
+      ],
+      "scene": "After rain, a bright rainbow arches over gentle hills; the bear points up with an amazed smile."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours, colours, all around,",
+        "In the sky and on the ground,",
+        "Red and orange, yellow too,",
+        "Green and purple, and blue!"
+      ],
+      "scene": "The bear and a bunny paint colourful stripes on a big canvas together, paint drops everywhere."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Pink and brown and black and white,",
+        "Silver stars that shine at night,",
+        "So many colours, can you see?",
+        "Point and say them all with me!"
+      ],
+      "scene": "At dusk the bear holds a pink balloon, a brown puppy and a black-and-white kitten beside him, silver stars appearing."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Colours, colours, all around,",
+        "In the sky and on the ground,",
+        "Red and orange, yellow too,",
+        "Green and purple, and blue!"
+      ],
+      "scene": "The bear slides happily down a giant rainbow like a slide, soft clouds at the bottom."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

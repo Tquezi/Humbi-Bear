@@ -1,0 +1,119 @@
+{
+  "id": "break-it-in-half",
+  "not_before": "2026-12-04",
+  "title": "Break It in Half",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "First maths with snacks: break one thing into two equal halves, compare them, and see that two halves make one whole",
+  "tags": [
+    "halves song for kids",
+    "sharing snack song for kids",
+    "fractions song for preschool",
+    "math song for toddlers",
+    "snack time song for kids"
+  ],
+  "music_style": [
+    "bright, curious and bouncy, with a little crack sound on every break",
+    "alto recorder, frame drum, pizzicato cello and woodblock"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "One round cookie on the plate,",
+        "Finn sits down, and we can't wait,",
+        "Hold both sides and give a snap,",
+        "Two half moons! We laugh and clap!"
+      ],
+      "scene": "At a low wooden table in a bright cozy kitchen, the bear and Finn the Fox with orange fur and a mint-green scarf sit side by side looking at one big round golden cookie on a plain white plate, both smiling with curious eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Break it in half, down the line,",
+        "One half yours and one half mine,",
+        "Two the same, it's fair and square,",
+        "Half and half for us to share!"
+      ],
+      "scene": "The bear holds one big round cookie with both paws and snaps it in the middle while Finn the Fox with orange fur and a mint-green scarf watches, two even half circles, a few tiny crumbs on the plain white plate, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "One long pretzel, crunchy treat,",
+        "Find the middle, where they meet,",
+        "Bend it, crack! The halves are done,",
+        "Finn gets one, and I get one!"
+      ],
+      "scene": "The bear holds up a long thin plain pretzel stick and points to its middle with one paw, Finn the Fox with orange fur and a mint-green scarf leans in close to look, a small bowl of pretzel sticks without any labels on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Break it in half, down the line,",
+        "One half yours and one half mine,",
+        "Two the same, it's fair and square,",
+        "Half and half for us to share!"
+      ],
+      "scene": "The bear bends the pretzel stick and it cracks into two equal pieces, he gives one piece to Finn the Fox with orange fur and a mint-green scarf, both hold up their pieces and grin, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Big banana, soft and long,",
+        "Break it gently, not too strong,",
+        "Hold them up, both look the same,",
+        "Halves for snack, a happy game!"
+      ],
+      "scene": "The bear gently breaks a peeled yellow banana in the middle above a plain plate, Finn the Fox with orange fur and a mint-green scarf watches with a happy face, the banana peel lies on the side of the plate, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Break it in half, down the line,",
+        "One half yours and one half mine,",
+        "Two the same, it's fair and square,",
+        "Half and half for us to share!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf each hold up one banana half next to each other to compare, both halves are the same size, the two friends laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Put two halves back side by side,",
+        "Look, one cookie, round and wide!",
+        "Two make one, and one makes two,",
+        "Breaking halves is fun to do!"
+      ],
+      "scene": "The bear pushes two cookie halves back together on the plain white plate so they make one whole round cookie again, Finn the Fox with orange fur and a mint-green scarf claps his paws in surprise, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Break it in half, down the line,",
+        "One half yours and one half mine,",
+        "Two the same, it's fair and square,",
+        "Half and half for us to share!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf each hold one cookie half and take a happy little bite at the same time, the low wooden table and plain plates around them, warm afternoon light, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "look-how-big-we-grow",
+  "not_before": "2026-12-20",
+  "title": "Look How Big We Grow",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Baby animals and their grown-ups: kitten and cat, chick and hen, puppy and dog, foal and horse; everyone grows, me too",
+  "tags": [
+    "baby animals song for kids",
+    "growing up song for kids",
+    "farm animals song for toddlers",
+    "animal babies song for preschool",
+    "learning song for kids"
+  ],
+  "music_style": [
+    "warm, bright and cheerful, with a gentle bouncy swing",
+    "acoustic guitar, glockenspiel, soft piano, plucked bass and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a kitten, grey and small,",
+        "Playing with a woolly ball,",
+        "Day by day she stretches out,",
+        "Now a cat who walks about!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, the bear kneels on the grass and smiles at a tiny fluffy grey kitten, the tiny fluffy grey kitten plays with a small soft woolly ball, a grown-up grey cat with the same markings sits calmly beside it, Papa Bear in his cozy sky-blue knitted sweater stands close by, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Look how big we grow each day,",
+        "Bit by bit, in every way,",
+        "Tiny first, then big and strong,",
+        "Growing, growing all year long!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, the bear stands on tiptoe next to a wooden fence post and stretches tall with a proud smile while the tiny kitten and the grown-up cat look on, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a chick, a yellow puff,",
+        "Fuzzy, soft and light as fluff,",
+        "Feathers fill her out, and then—",
+        "Look! She's grown into a hen!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, the bear crouches and looks at a fluffy yellow chick on the grass next to a big friendly brown hen, Papa Bear in his cozy sky-blue knitted sweater smiles beside the bear, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Look how big we grow each day,",
+        "Bit by bit, in every way,",
+        "Tiny first, then big and strong,",
+        "Growing, growing all year long!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, the fluffy yellow chick and the big brown hen walk in the grass while the bear stretches his arms out wide like growing, Papa Bear in his cozy sky-blue knitted sweater nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a puppy, round and sweet,",
+        "Tumbling over floppy feet,",
+        "Ears grow long and legs grow too,",
+        "Now a dog who wags at you!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, the bear laughs as a round little brown puppy with floppy ears tumbles over its own feet on the grass, a grown-up brown dog with the same floppy ears sits nearby wagging its tail, Papa Bear in his cozy sky-blue knitted sweater watches beside the bear, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Look how big we grow each day,",
+        "Bit by bit, in every way,",
+        "Tiny first, then big and strong,",
+        "Growing, growing all year long!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, the bear, the round little puppy and the grown-up dog walk happily along the grassy path, Papa Bear in his cozy sky-blue knitted sweater walks a little behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Little foal on shaky knees,",
+        "Now a horse who runs with ease!",
+        "Here's my baby blanket, see?",
+        "Now it's way too small for me!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, a little foal on shaky legs stands behind the low wooden fence next to a tall gentle grown-up horse, in front of the fence Papa Bear in his cozy sky-blue knitted sweater holds up a tiny pastel baby blanket against the bear, it only covers his tummy and both of them laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Look how big we grow each day,",
+        "Bit by bit, in every way,",
+        "Tiny first, then big and strong,",
+        "Growing, growing all year long!"
+      ],
+      "scene": "on a sunny friendly farm with soft green grass, a low wooden fence and a red barn with no signs, the bear wraps the tiny pastel baby blanket around his shoulders like a small cape and laughs, Papa Bear in his cozy sky-blue knitted sweater kneels beside him with a warm proud smile, the foal and the grown-up horse look on from behind the low wooden fence, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

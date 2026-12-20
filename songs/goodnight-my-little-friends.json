@@ -1,0 +1,151 @@
+{
+  "id": "goodnight-my-little-friends",
+  "title": "Goodnight, My Little Friends",
+  "category": "lullaby",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Ending the day calmly: playtime is over, every friend goes home to their own cozy bed, and saying a kind goodnight to each one",
+  "tags": [
+    "goodnight song for toddlers",
+    "lullaby for kids",
+    "bedtime song with friends",
+    "sleepy song for preschool",
+    "lullaby"
+  ],
+  "music_style": [
+    "very slow gentle lullaby, about 60 beats per minute, in a soft 3/4 sway",
+    "soft hushed warm female vocal, singing quietly and tenderly",
+    "music box, soft piano and harp, no drums, no percussion",
+    "calm, dreamy and sleepy, quiet from start to end"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 4,
+      "styles": [
+        "very soft music box intro, slow and quiet"
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Sun is sinking, day is through,",
+        "We played softly, me and you,",
+        "Now each friend goes home to rest,",
+        "Home is where we sleep the best."
+      ],
+      "scene": "on a quiet meadow path at dusk with soft rolling hills, a calm dark-blue sky with the first stars, the bear, Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat stand together on the path and wave to each other slowly, a warm glow above the hills, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Goodnight, my friends, goodnight,",
+        "Sleep until the morning light,",
+        "Close your eyes, I'll close mine too,",
+        "Goodnight, goodnight to you."
+      ],
+      "scene": "on a quiet meadow path at dusk with soft rolling hills, a calm dark-blue sky with the first stars, the bear walks home alone along the path and waves back softly over his shoulder, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Finn curls up inside his den,",
+        "Dot goes to her nest again,",
+        "Milo in his mouse-house small,",
+        "Sleeps behind his little wall."
+      ],
+      "scene": "on a quiet meadow path at dusk with soft rolling hills, a calm dark-blue sky with the first stars, the bear waves goodnight at the edge of a small calm pond where Dot the Duck, a cheerful little yellow duck in a small sky-blue hat sits in a round reed nest and yawns, Finn the Fox with orange fur and a mint-green scarf curls up in front of a cozy little den in the hill behind, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Goodnight, my friends, goodnight,",
+        "Sleep until the morning light,",
+        "Close your eyes, I'll close mine too,",
+        "Goodnight, goodnight to you."
+      ],
+      "scene": "on a quiet meadow path at dusk with soft rolling hills, a calm dark-blue sky with the first stars, the bear stands by a tiny round door under the roots of a tree where Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack in a little bed waves sleepily, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Pip hops down into her bed,",
+        "Hazel tucks in leaves instead,",
+        "Tilly yawns so long and slow,",
+        "In her shell, to sleep she'll go."
+      ],
+      "scene": "on a quiet meadow path at dusk with soft rolling hills, a calm dark-blue sky with the first stars, the bear waves at Pip the Bunny, a tiny grey bunny girl with long soft ears who peeks sleepily from a burrow with a soft moss blanket, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses snuggles into a pile of dry leaves nearby, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Goodnight, my friends, goodnight,",
+        "Sleep until the morning light,",
+        "Close your eyes, I'll close mine too,",
+        "Goodnight, goodnight to you."
+      ],
+      "scene": "on a quiet meadow path at dusk with soft rolling hills, a calm dark-blue sky with the first stars, Tilly the Tortoise, a small calm green tortoise girl with a golden-brown patterned shell yawns slowly in the grass, the bear kneels beside her and waves very softly, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Now it's me, my bed is near,",
+        "Mama's here and Papa's here,",
+        "All my friends are sleeping tight,",
+        "So am I. Goodnight, goodnight."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear lies in his little bed under a soft quilt, Mama Bear in her soft peach apron with tiny white flowers and Papa Bear in his cozy sky-blue knitted sweater sit on the edge of the bed and smile, the window shows the quiet meadow and stars, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Goodnight, my friends, goodnight,",
+        "Sleep until the morning light,",
+        "Close your eyes, I'll close mine too,",
+        "Goodnight, goodnight to you."
+      ],
+      "scene": "in the bear's cozy bedroom in the evening, the bear sleeps peacefully under his quilt, a tiny warm night light glows, through the window the dark meadow and soft stars, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 10,
+      "styles": [
+        "very soft music box ending, slowing down, fading to silence"
+      ]
+    }
+  ],
+  "created": "2026-12-03",
+  "written_by": "studio"
+}

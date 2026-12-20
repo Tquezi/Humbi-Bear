@@ -1,0 +1,359 @@
+{
+  "id": "ep029",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 29,
+  "title": "A Letter for Tilly",
+  "theme_de": "An Freunde denken",
+  "summary_de": "Die Freunde vermissen Tilly, die das Lichterfest verschlafen hat. Sie malen Bilder vom Fest, vom Schnee und vom Frühling, und Mama Bear schreibt auf, was sie Tilly sagen wollen. Dann bringen sie den Brief über die verschneiten Trittsteine und legen ihn leise neben ihr Winterbett, ohne sie zu wecken.",
+  "summary": "The friends miss Tilly, who is fast asleep for the winter. So they paint pictures and write her a letter, and tiptoe across the snowy stepping stones to leave it by her bed.",
+  "lesson": "We can show our friends we think of them, even when they're far away.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Mama Bear",
+    "Tilly the Tortoise"
+  ],
+  "tags": [
+    "missing a friend",
+    "letters",
+    "painting",
+    "winter"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear and Finn the fox cub tiptoe through the snow and place a rolled-up letter and colourful pictures next to Tilly the green tortoise, who sleeps peacefully in a cozy bed of leaves under tree roots. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "tilly"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. A Letter for Tilly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning in the hut: Little Bear looks out of the window toward the snowy stream; Finn stands next to him.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, everyone celebrated the Winter Lights Festival, and Finn got a fox lantern. Today, Little Bear is thinking about someone."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I miss Tilly. She missed the whole festival."
+        },
+        {
+          "speaker": "finn",
+          "text": "Me too. I wish she could have seen the lanterns."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Outside, the snow is sparkling, and the stream is quiet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn has an idea and jumps up; Little Bear claps.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Tilly can't see the lanterns... but we could tell her about them!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! A letter! For when she wakes up in spring!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the big table in the hut, Little Bear, Finn, Dot, Hazel and Pip sit with paper and paints; Mama Bear brings more paper.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "All the friends come to the round hut. Mama Bear brings paper and paints."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "You tell me what to write, and I'll write it down."
+        },
+        {
+          "speaker": "dot",
+          "text": "I love painting! Can I use all the colours?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear paints glowing lanterns under a big tree.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "I'm painting all the lanterns under the big oak. So Tilly can see them."
+        },
+        {
+          "speaker": "narrator",
+          "text": "He paints them yellow and orange, glowing in the dark."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot paints a very full, colourful picture of snow and a frozen pond.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "I'm painting the snow! And the frozen pond! And Papa Bear's sled! And..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot's picture gets fuller and fuller."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel carefully paints a sleeping tortoise in a cozy bed with a little green bow.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "I'm painting Tilly in her cozy bed. With Finn's green bow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip paints purple flowers and a big yellow sun.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I'm painting spring. With flowers. So she knows what's waiting for her.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn paints his fox lantern, smiling.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "And I'm painting my fox lantern. She'll laugh when she sees it."
+        },
+        {
+          "speaker": "narrator",
+          "text": "He paints the little green scarf very, very carefully."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear holds a pen and paper, writing, while Little Bear and Finn tell her what to write.",
+      "characters": [
+        "mama_bear",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "What should the letter say?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Dear Tilly. We had the Winter Lights Festival, and it was beautiful."
+        },
+        {
+          "speaker": "finn",
+          "text": "We miss you. But we know you're sleeping, and that's okay."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Hazel and Pip add their wishes for the letter.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Tell her the pond froze!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And that we're all waiting for her."
+        },
+        {
+          "speaker": "pip",
+          "text": "And that the flowers will come back.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Mama Bear writes it all down. Love, from all your friends."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip cross the snowy stepping stones carefully; Little Bear carries a rolled-up letter tied with string.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then the friends carry the letter and the pictures across the snowy stepping stones. Very carefully. One stone at a time."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Careful, it's slippery!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Under the ice, the stream is still moving. Tinkle, tinkle."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Under the snowy tree roots, Tilly sleeps snugly in her bed of leaves and moss, the little green wool bow above her.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Under the tree roots, Tilly is fast asleep. Snug and warm. The little green bow is still there."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Shhh. Don't wake her.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear gently places the letter next to Tilly's bed, and Finn tucks the pictures in beside it.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear puts the letter right next to her bed, where the snow can't reach it. And Finn tucks the pictures in beside it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip whispers goodnight to the sleeping Tilly.",
+      "characters": [
+        "pip",
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Sleep well, Tilly. See you in spring.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tilly doesn't wake up. But maybe, just maybe, she smiles a little in her sleep."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends walk back across the snowy meadow, the snow sparkling.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Now Tilly will know we thought of her."
+        },
+        {
+          "speaker": "finn",
+          "text": "Friends think of each other. Even when they're far away. Or asleep."
+        },
+        {
+          "speaker": "pip",
+          "text": "And spring will come. Grandpa Owl said so.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And soon, it's the last evening of the whole year. Everyone will make a wish. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

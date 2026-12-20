@@ -1,0 +1,119 @@
+{
+  "id": "soups-ready",
+  "not_before": "2026-12-13",
+  "title": "Soup's Ready!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Pretend play in a toy kitchen: cutting wooden vegetables, stirring, tasting and serving soup to friends",
+  "tags": [
+    "pretend play song for kids",
+    "play kitchen song for kids",
+    "cooking song for toddlers",
+    "soup song for kids",
+    "kitchen song for kids"
+  ],
+  "music_style": [
+    "playful and bouncy, a happy kitchen shuffle with little pot-and-spoon sounds",
+    "kazoo, toy piano, wooden spoon taps and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my kitchen, made of wood,",
+        "Pot and spoon, it smells so good!",
+        "Wooden carrot, cut it through,",
+        "Red tomato, pepper too!"
+      ],
+      "scene": "The bear wears a small green apron and stands at a little wooden toy kitchen in the corner of the cozy living room, with a pretend stove that has no real fire, he cuts a wooden toy carrot apart with a round wooden toy knife, a wooden tomato and pepper lie on the little counter, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chop and drop and stir the soup,",
+        "Ladle up a veggie scoop,",
+        "Little apron round my waist,",
+        "\"Soup's ready! Come and taste!\""
+      ],
+      "scene": "The bear in his small green apron smiles at a little wooden toy kitchen in the corner of the cozy living room, with a pretend stove that has no real fire, wooden vegetable pieces lie on a little wooden board, a toy pot waits on the pretend stove, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Drop the pieces in the pot,",
+        "Carrot slices, add a lot,",
+        "Swirl the spoon, the pot is wide,",
+        "Lid on, lid off, look inside!"
+      ],
+      "scene": "The bear drops big wooden vegetable pieces and big round wooden carrot slices into a toy pot on the pretend stove of the little wooden toy kitchen, it is all just pretend, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chop and drop and stir the soup,",
+        "Ladle up a veggie scoop,",
+        "Little apron round my waist,",
+        "\"Soup's ready! Come and taste!\""
+      ],
+      "scene": "The bear stirs the toy pot with a big wooden spoon and lifts the little lid to peek inside, the pot is full of wooden vegetables, nothing is hot, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little sip, now let me think,",
+        "Shake the salt and give a wink!",
+        "Mmm, it's perfect, warm and thick,",
+        "Call my friends, come over quick!"
+      ],
+      "scene": "The bear holds the wooden spoon near his mouth, pretends to taste with a thinking face and shakes an empty toy salt shaker over the toy pot, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chop and drop and stir the soup,",
+        "Ladle up a veggie scoop,",
+        "Little apron round my waist,",
+        "\"Soup's ready! Come and taste!\""
+      ],
+      "scene": "The bear in his small green apron grins and waves toward the door of the cozy living room, Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears peek in curiously, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Finn and Pip sit down to eat,",
+        "Bowls and spoons at every seat,",
+        "\"Yum!\" says Finn, and Pip says, \"More!\"",
+        "One more ladle, let me pour!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf and Pip the Bunny, a tiny grey bunny girl with long soft ears sit at a small wooden table with toy bowls and spoons, the bear in his small green apron carries the toy pot over carefully, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Chop and drop and stir the soup,",
+        "Ladle up a veggie scoop,",
+        "Little apron round my waist,",
+        "\"Soup's ready! Come and taste!\""
+      ],
+      "scene": "The bear ladles pretend soup with wooden vegetables into the toy bowls, Finn the Fox with orange fur and a mint-green scarf pretends to eat with a big happy tasting face and Pip the Bunny, a tiny grey bunny girl with long soft ears holds up her bowl for more, everyone laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

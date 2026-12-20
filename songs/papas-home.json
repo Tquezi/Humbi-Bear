@@ -1,0 +1,119 @@
+{
+  "id": "papas-home",
+  "not_before": "2026-12-16",
+  "title": "Papa's Home!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Welcome-home routine: greeting Papa with a hug, waiting while he puts down his bag, then telling him about the day and teaching him a new song",
+  "tags": [
+    "daddy song for kids",
+    "welcome home song",
+    "family routine song for toddlers",
+    "greeting song for kids",
+    "evening routine song for kids"
+  ],
+  "music_style": [
+    "happy, warm and bouncy, with a little door click and key jingle at the start",
+    "acoustic guitar, xylophone, soft hand drum and warm accordion"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Evening sky is peachy pink,",
+        "Then I hear the key go clink,",
+        "In comes Papa through the door,",
+        "Off I zoom across the floor!"
+      ],
+      "scene": "in a cozy warm home hallway in the evening, with a soft glowing lamp, a round rug, a little wooden bench and a wooden chair next to the front door and a window showing a peach-pink evening sky, the bear sits on the round rug playing with wooden blocks and looks up with big happy eyes as the front door opens and Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket steps in, smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's home! The door goes click,",
+        "Run and hug him, quick, quick, quick!",
+        "I've got lots and lots to say,",
+        "Papa's home now! Hip, hip, yay!"
+      ],
+      "scene": "in a cozy warm home hallway in the evening, with a soft glowing lamp, a round rug, a little wooden bench and a wooden chair next to the closed front door and a window showing a peach-pink evening sky, the bear runs happily across the round rug toward Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket, who has just come in and closed the front door behind him and smiles warmly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Papa kneels with arms out wide,",
+        "In I tumble, snug inside,",
+        "Up I go, a twirly spin,",
+        "Papa laughs, I laugh and grin!"
+      ],
+      "scene": "in a cozy warm home hallway in the evening, with a soft glowing lamp, a round rug, a little wooden bench and a wooden chair next to the closed front door and a window showing a peach-pink evening sky, Papa Bear in his cozy sky-blue knitted sweater and a dark-green jacket kneels on the round rug with his arms open wide and the bear tumbles into a big warm hug, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's home! The door goes click,",
+        "Run and hug him, quick, quick, quick!",
+        "I've got lots and lots to say,",
+        "Papa's home now! Hip, hip, yay!"
+      ],
+      "scene": "in a cozy warm home hallway in the evening, with a soft glowing lamp, a round rug, a little wooden bench and a wooden chair next to the closed front door and a window showing a peach-pink evening sky, Papa Bear in his cozy sky-blue knitted sweater lifts the bear up and gently spins him around in a happy twirl, both laughing, the soft lamp glows behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's bag goes on the chair,",
+        "Then he ruffles up my hair,",
+        "On the sofa, snuggled near,",
+        "Papa asks, \"What's new, my dear?\""
+      ],
+      "scene": "in a cozy warm home hallway in the evening, with a soft glowing lamp, a round rug, a little wooden bench and a wooden chair next to the closed front door and a window showing a peach-pink evening sky, Papa Bear in his cozy sky-blue knitted sweater sets his small brown bag down on a wooden chair and gently ruffles the fur on the bear's head, the bear giggles happily, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's home! The door goes click,",
+        "Run and hug him, quick, quick, quick!",
+        "I've got lots and lots to say,",
+        "Papa's home now! Hip, hip, yay!"
+      ],
+      "scene": "in a cozy warm living room in the evening, with a soft sofa, a glowing lamp and a window showing a peach-pink evening sky, the bear hugs Papa Bear in his cozy sky-blue knitted sweater, who sits relaxed on the soft sofa, both smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Played with Finn and learned a song,",
+        "Papa, come and sing along!",
+        "Tap our knees, then clap with me,",
+        "Papa sings it: one, two, three!"
+      ],
+      "scene": "in a cozy warm living room in the evening, with a soft sofa, a glowing lamp and a window showing a peach-pink evening sky, the bear sits next to Papa Bear in his cozy sky-blue knitted sweater on the soft sofa and shows him how to tap his knees to a song, Papa Bear copies him with a big happy smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's home! The door goes click,",
+        "Run and hug him, quick, quick, quick!",
+        "I've got lots and lots to say,",
+        "Papa's home now! Hip, hip, yay!"
+      ],
+      "scene": "in a cozy warm living room in the evening, with a soft sofa, a glowing lamp and a window showing a peach-pink evening sky, the bear and Papa Bear in his cozy sky-blue knitted sweater clap their paws together in time and sing happily on the soft sofa, small plain music notes with no letters float in the air, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

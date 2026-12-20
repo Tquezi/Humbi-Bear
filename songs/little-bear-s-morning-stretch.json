@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-morning-stretch",
+  "title": "Little Bear’s Morning Stretch",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "daily routines - morning wake-up and stretching",
+  "tags": [
+    "morning routine",
+    "stretching",
+    "toddlers",
+    "daily habits",
+    "wake up",
+    "exercise",
+    "little bear",
+    "healthy habits",
+    "preschool"
+  ],
+  "music_style": [
+    "bouncy",
+    "ukulele",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Wake up, Little Bear, stretch wide,",
+        "Reach your arms up to the sky,",
+        "Bend and twist, touch your toes,",
+        "Morning sunshine, here it goes!"
+      ],
+      "scene": "Little Bear waking up in bed, stretching arms high towards the morning sun."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stretch, stretch, wake and play,",
+        "Start your happy, bright new day,",
+        "Stretch, stretch, reach up high,",
+        "Wave your paws and touch the sky!"
+      ],
+      "scene": "Little Bear standing by the window, doing a big stretch with a bright smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Touch your nose, then your knees,",
+        "Sway your body with the breeze,",
+        "Jump around and spin in place,",
+        "Morning fun on Little Bear’s face!"
+      ],
+      "scene": "Little Bear spinning happily in the sunny living room, moving arms and legs."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stretch, stretch, wake and play,",
+        "Start your happy, bright new day,",
+        "Stretch, stretch, reach up high,",
+        "Wave your paws and touch the sky!"
+      ],
+      "scene": "Little Bear stretching outside, reaching up to the blue sky with birds flying."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Clap your hands and stomp your feet,",
+        "Feel the rhythm and the beat,",
+        "Smile big and say hello,",
+        "Little Bear’s ready now to go!"
+      ],
+      "scene": "Little Bear clapping hands and stomping feet happily on the porch."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stretch, stretch, wake and play,",
+        "Start your happy, bright new day,",
+        "Stretch, stretch, reach up high,",
+        "Wave your paws and touch the sky!"
+      ],
+      "scene": "Little Bear waving goodbye, ready to start the day with a big smile."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Morning’s here, the day is new,",
+        "So much fun is waiting for you,",
+        "Stretch your paws and take a breath,",
+        "Little Bear’s awake, no time for rest!"
+      ],
+      "scene": "Little Bear stepping outside into a bright sunny garden, ready for adventure."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stretch, stretch, wake and play,",
+        "Start your happy, bright new day,",
+        "Stretch, stretch, reach up high,",
+        "Wave your paws and touch the sky!"
+      ],
+      "scene": "Little Bear reaching high with a big grin as birds fly by in the morning sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-18",
+  "written_by": "auto"
+}

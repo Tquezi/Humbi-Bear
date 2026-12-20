@@ -1,0 +1,99 @@
+{
+  "id": "shape-parade",
+  "title": "Shape Parade",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing basic shapes",
+  "tags": [
+    "shapes",
+    "learning",
+    "geometry",
+    "toddlers",
+    "preschool",
+    "fun",
+    "education"
+  ],
+  "music_style": [
+    "bouncy marimba",
+    "bright",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Square and circle, side by side",
+        "Little Bear’s shapes are full of pride",
+        "Triangle points, sharp and neat",
+        "Shapes are fun and oh so sweet"
+      ],
+      "scene": "Little Bear stands next to colorful large cutouts of square, circle, and triangle shapes outside."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Circle, square and triangle too",
+        "Shapes are fun for me and you",
+        "Look around and you will see",
+        "Shapes are everywhere to be"
+      ],
+      "scene": "Little Bear walks through a park pointing at different shapes in nature and playground."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Rectangle tall like a door",
+        "Oval shapes on the floor",
+        "Little Bear finds shapes galore",
+        "Shapes and colors, learn some more"
+      ],
+      "scene": "Little Bear points at a rectangle door and several oval-shaped stones on the ground."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Circle, square and triangle too",
+        "Shapes are fun for me and you",
+        "Look around and you will see",
+        "Shapes are everywhere to be"
+      ],
+      "scene": "Little Bear sits on a bench surrounded by toys of different shapes and colors."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Diamond shines like a kite",
+        "Little Bear’s eyes so bright",
+        "Shapes are friends that always stay",
+        "Playing with them every day"
+      ],
+      "scene": "Little Bear holds a shiny diamond-shaped kite flying gently in a sunny breeze."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Circle, square and triangle too",
+        "Shapes are fun for me and you",
+        "Look around and you will see",
+        "Shapes are everywhere to be"
+      ],
+      "scene": "Little Bear waves goodbye as the sun sets behind the hills, with shape toys beside him."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

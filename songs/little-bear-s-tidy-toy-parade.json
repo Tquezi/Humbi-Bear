@@ -1,0 +1,122 @@
+{
+  "id": "little-bear-s-tidy-toy-parade",
+  "title": "Little Bear’s Tidy Toy Parade",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Tidying up toys after playtime",
+  "tags": [
+    "tidy up",
+    "cleaning",
+    "toys",
+    "routine",
+    "toddlers",
+    "fun",
+    "preschool",
+    "organizing"
+  ],
+  "music_style": [
+    "bouncy piano",
+    "light percussion",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has toys galore",
+        "Scattered all across the floor",
+        "Time to tidy, put away",
+        "Make the room neat today"
+      ],
+      "scene": "Little Bear looks at toys scattered on the floor in a colorful playroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away",
+        "Little Bear’s tidy day",
+        "Clean and neat, hooray hooray",
+        "We all tidy up today"
+      ],
+      "scene": "Little Bear picks up a toy and puts it in a box with a smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Blocks go in the red bin",
+        "Books are stacked with a grin",
+        "Cars find places in their track",
+        "Little Bear puts toys back"
+      ],
+      "scene": "Little Bear organizes blocks into a bin and stacks books neatly on a shelf."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away",
+        "Little Bear’s tidy day",
+        "Clean and neat, hooray hooray",
+        "We all tidy up today"
+      ],
+      "scene": "Little Bear pushes a toy car into a toy garage with friends nearby."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Stuffed bears go to their bed",
+        "Colors red, blue, and spread",
+        "Puzzles lined up side by side",
+        "Little Bear’s tidy pride"
+      ],
+      "scene": "Little Bear places stuffed animals on a toy bed and arranges puzzle pieces."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away",
+        "Little Bear’s tidy day",
+        "Clean and neat, hooray hooray",
+        "We all tidy up today"
+      ],
+      "scene": "Little Bear dances a little as he finishes tidying with a happy face."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Room is clean and nice again",
+        "Tidy time is such a win",
+        "Little Bear smiles and sings",
+        "Tidy time brings happy things!"
+      ],
+      "scene": "Little Bear sits in a clean, organized room, smiling with thumbs up."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy up, put toys away",
+        "Little Bear’s tidy day",
+        "Clean and neat, hooray hooray",
+        "We all tidy up today"
+      ],
+      "scene": "Little Bear waves goodbye from the tidy room, shining with sunlight."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "bear-goes-to-school",
+  "title": "Off to School We Go",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "First day at school: making friends, learning and playing",
+  "tags": [
+    "school song for kids",
+    "first day of school",
+    "preschool song",
+    "making friends song",
+    "back to school song"
+  ],
+  "music_style": [
+    "cheerful march pop",
+    "piano, xylophone and claps",
+    "bright and encouraging"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Backpack on and lunch packed too,",
+        "Little Bear has things to do,",
+        "Down the street and through the gate,",
+        "School is here, I just can't wait!"
+      ],
+      "scene": "The bear with a small yellow backpack walks down a pretty street toward a little schoolhouse."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Off to school, off to school,",
+        "Learning things is really cool,",
+        "Friends to meet and games to play,",
+        "Off to school we go today!"
+      ],
+      "scene": "The bear waves to animal classmates walking with him through the school gate."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Hello teacher, hello friends,",
+        "Learning fun that never ends,",
+        "Paint a picture, sing a song,",
+        "Build a tower, tall and long."
+      ],
+      "scene": "A friendly owl teacher greets the bear and his classmates in a bright classroom with colourful drawings."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Off to school, off to school,",
+        "Learning things is really cool,",
+        "Friends to meet and games to play,",
+        "Off to school we go today!"
+      ],
+      "scene": "The bear and friends build a tall tower of colourful blocks on the classroom floor."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Playtime out in the sun,",
+        "Slide and swing for everyone,",
+        "Story time, then home we go,",
+        "School was fun, I love it so!"
+      ],
+      "scene": "The bear goes down a slide in a sunny playground, friends on swings nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Off to school, off to school,",
+        "Learning things is really cool,",
+        "Friends to meet and games to play,",
+        "Off to school we go today!"
+      ],
+      "scene": "Sitting on a rug, the class listens to a story; the bear smiles with his backpack ready to go home."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

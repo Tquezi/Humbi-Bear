@@ -1,0 +1,119 @@
+{
+  "id": "can-i-play-too",
+  "not_before": "2026-11-18",
+  "title": "Can I Play Too?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Joining in and including others: asking \"Can I play too?\", waiting for an answer, making room and inviting a friend who is standing alone",
+  "tags": [
+    "can I play song for kids",
+    "joining in song for toddlers",
+    "making friends song for kids",
+    "kindness song for kids",
+    "playing together song for kids"
+  ],
+  "music_style": [
+    "warm, sunny and upbeat, with a friendly call-and-answer feel",
+    "twelve-string guitar, alto saxophone, cowbell and soft organ"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Finn and Hazel build a track,",
+        "Round the tree and curving back,",
+        "I would like to join in, too,",
+        "Here's a thing that I can do:"
+      ],
+      "scene": "On the soft grass under a big leafy tree in a sunny garden, Finn the Fox with orange fur and a mint-green scarf and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses build a long curvy track of smooth sticks and flat pebbles around the tree, the bear stands at the edge of the grass holding one smooth stick and watching with a hopeful smile, Mama Bear in her soft peach apron with tiny white flowers sits on the garden bench nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can I play too? I ask, I try,",
+        "\"Yes, join in!\" my friends reply,",
+        "Scoot a little, make some space,",
+        "Room for every friendly face!"
+      ],
+      "scene": "The bear kneels on the grass at the edge of the stick track and asks with a friendly open face, Finn the Fox with orange fur and a mint-green scarf and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses look up from the track under the big leafy tree and smile, Hazel shuffles over to make a little space, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Finn says, \"Yes! Come sit right here,\"",
+        "Hazel scoots and gives a cheer,",
+        "I add one stick, then one more,",
+        "Longer than it was before!"
+      ],
+      "scene": "The bear sits in the space between Finn the Fox with orange fur and a mint-green scarf and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses on the soft grass and lays a new smooth stick at the end of the curvy track, Hazel raises both paws in a happy cheer, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can I play too? I ask, I try,",
+        "\"Yes, join in!\" my friends reply,",
+        "Scoot a little, make some space,",
+        "Room for every friendly face!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses scoot closer together on the soft grass, the long track of sticks and flat pebbles now curves almost all the way around the big leafy tree, all three grinning, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pip stands near us, quiet and shy,",
+        "Watching with a little sigh,",
+        "I walk over, wave her in,",
+        "\"Come and help us! Let's begin!\""
+      ],
+      "scene": "Pip the Bunny, a tiny grey bunny girl with long soft ears stands a little apart near the flower bed with her ears drooping and her paws together, the bear walks over to her holding out a smooth stick and waving her in, Finn the Fox with orange fur and a mint-green scarf and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses wave from the track, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can I play too? I ask, I try,",
+        "\"Yes, join in!\" my friends reply,",
+        "Scoot a little, make some space,",
+        "Room for every friendly face!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses make room on the soft grass and Pip the Bunny, a tiny grey bunny girl with long soft ears sits down with them, smiling shyly and holding her first smooth stick, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Four friends building, what a team,",
+        "Bigger than we'd ever dream!",
+        "Roll a pinecone through, whoo-hoo,",
+        "Everyone can play here, too!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses and Pip the Bunny, a tiny grey bunny girl with long soft ears build together on the soft grass under the big leafy tree, the stick track now has a little arch tunnel made of sticks, Mama Bear in her soft peach apron with tiny white flowers smiles from the garden bench nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can I play too? I ask, I try,",
+        "\"Yes, join in!\" my friends reply,",
+        "Scoot a little, make some space,",
+        "Room for every friendly face!"
+      ],
+      "scene": "The bear rolls a big pinecone through the little stick tunnel while Finn the Fox with orange fur and a mint-green scarf, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses and Pip the Bunny, a tiny grey bunny girl with long soft ears clap around the track under the big leafy tree, everyone laughing, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

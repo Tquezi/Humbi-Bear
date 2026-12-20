@@ -1,0 +1,119 @@
+{
+  "id": "careful-on-the-ice",
+  "not_before": "2026-12-02",
+  "title": "Careful on the Ice",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Winter safety: take tiny steps on icy paths, hold a grown-up's hand, sit down if you slip and never walk on a frozen pond",
+  "tags": [
+    "winter safety song for kids",
+    "ice safety song for kids",
+    "winter song for toddlers",
+    "safety song for kids",
+    "walking on ice song for kids"
+  ],
+  "music_style": [
+    "careful and cheerful, a tiptoe beat that slides into a playful little stop",
+    "bassoon melody, gentle timpani rolls, glockenspiel and brushed snare"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Out we go in winter air,",
+        "Shiny path, so take some care,",
+        "Ice is slippy! Look, right here,",
+        "Papa's paw is always near."
+      ],
+      "scene": "On a calm winter morning in a small park with snowy bushes, the bear in warm winter boots and a soft red scarf steps out holding the paw of Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it, the footpath ahead shines with a thin layer of smooth ice, no signs or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Careful on the ice today,",
+        "Tiny steps along the way,",
+        "Holding on to Papa's hand,",
+        "Wobble? Sit down where you stand!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it walk paw in paw along the shiny icy path in tiny careful steps, soft snow lies on the bushes on both sides, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Penguin steps, a careful beat,",
+        "Shuffle, shuffle, little feet,",
+        "Arms out just a little wide,",
+        "Steady, steady, not a slide."
+      ],
+      "scene": "On the shiny icy footpath, the bear takes tiny shuffling steps with his arms held out a little to the sides, holding the paw of Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it who walks slowly right beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Careful on the ice today,",
+        "Tiny steps along the way,",
+        "Holding on to Papa's hand,",
+        "Wobble? Sit down where you stand!"
+      ],
+      "scene": "A wide view of the bear and Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it from head to toe, the bear's warm boots taking tiny steps on the smooth icy path next to Papa's big boots, their paws held together, the bear's smiling face and dark grey headphones clearly visible, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Whoops! My boots begin to slip,",
+        "Sit right down, that's Papa's tip,",
+        "Up I get, a snowy bear,",
+        "Papa's proud and standing there!"
+      ],
+      "scene": "On the icy footpath, the bear sits down softly on the path after a little slip, smiling, Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it bends down right next to him and holds out both paws to help him up, both of them giggling, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Careful on the ice today,",
+        "Tiny steps along the way,",
+        "Holding on to Papa's hand,",
+        "Wobble? Sit down where you stand!"
+      ],
+      "scene": "The bear is back on his feet, holding the paw of Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it tightly, both laughing as they continue in tiny steps along the icy path, a few snowflakes drift down gently, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "See the pond with ice on top?",
+        "Not for walking, there we stop,",
+        "Back we walk the way we came,",
+        "Tiny steps, the very same!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it stand holding paws on the snowy footpath well back from a small frozen pond surrounded by snowy reeds, Papa points at the pond and shakes his head kindly, nobody is on the ice of the pond, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Careful on the ice today,",
+        "Tiny steps along the way,",
+        "Holding on to Papa's hand,",
+        "Wobble? Sit down where you stand!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater with an open warm winter coat over it walk home paw in paw along a snowy path toward a cozy little house with warm glowing windows, the frozen pond far behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

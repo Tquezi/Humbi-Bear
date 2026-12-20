@@ -1,0 +1,118 @@
+{
+  "id": "mix-the-colors",
+  "title": "Mix the Colors",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Color mixing: red and yellow make orange, blue and yellow make green, red and blue make purple",
+  "tags": [
+    "color mixing song for kids",
+    "colors song for toddlers",
+    "learn colors for kids",
+    "painting song for kids",
+    "mixing colors for preschool"
+  ],
+  "music_style": [
+    "bright and playful",
+    "marimba, pizzicato strings, finger snaps and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has paint today,",
+        "Red is here and yellow too,",
+        "Mix them up and stir, stir, stir,",
+        "Orange! Look, it's something new!"
+      ],
+      "scene": "In a sunny meadow, the bear stands at a small wooden easel and holds a paintbrush over two little pots of red and yellow paint, eyes wide with excitement."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mix, mix, mix the colors,",
+        "Swirl them round and round,",
+        "Two together make a new one,",
+        "Look what we have found!"
+      ],
+      "scene": "The bear stirs a small bowl of fresh orange paint with a big brush, a happy surprised smile on his face."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Blue and yellow, here they go,",
+        "Finn the Fox will stir with me,",
+        "Round and round, and what's that color?",
+        "Green, as green as any tree!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf pours sky-blue paint into the bear's round bowl of yellow paint at the easel; both lean in to watch."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mix, mix, mix the colors,",
+        "Swirl them round and round,",
+        "Two together make a new one,",
+        "Look what we have found!"
+      ],
+      "scene": "The bear and Finn hold up their paintbrushes dripping with bright green paint, laughing together."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Red and blue go in the bowl,",
+        "Stir it slowly, one, two, three,",
+        "Can you guess the color now?",
+        "Purple! Shout it out with me!"
+      ],
+      "scene": "The bear slowly stirs red and blue paint together in a round bowl with a big brush, purple swirls appearing."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mix, mix, mix the colors,",
+        "Swirl them round and round,",
+        "Two together make a new one,",
+        "Look what we have found!"
+      ],
+      "scene": "The bear holds up one paw covered in purple paint and cheers, a few small paint dots on the grass."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Orange Finn and purple flowers,",
+        "Big green leaves so fresh and bright,",
+        "All the colors that we mixed,",
+        "What a picture, what a sight!"
+      ],
+      "scene": "A large sheet of paper on the easel shows a painted orange fox with a mint-green scarf, purple flowers and big green leaves; the bear steps back proudly with his brush in the sunny meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Mix, mix, mix the colors,",
+        "Swirl them round and round,",
+        "Two together make a new one,",
+        "Look what we have found!"
+      ],
+      "scene": "The bear and Finn twirl around the easel in the sunny meadow, holding their brushes up high."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

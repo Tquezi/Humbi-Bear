@@ -1,0 +1,119 @@
+{
+  "id": "make-it-lighter",
+  "title": "Make It Lighter",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Color mixing with a new step: adding white makes colors lighter (red to pink, dark blue to sky blue, green to mint, purple to lilac)",
+  "tags": [
+    "light colors song for kids",
+    "shades of color song for kids",
+    "light and dark colors for kids",
+    "pastel colors song for kids",
+    "learn colors for preschool",
+    "art song for kids"
+  ],
+  "music_style": [
+    "bright, dreamy and playful, quick",
+    "harp glissandos, marimba, soft synth pads and light snare"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Red paint, red paint, on my brush,",
+        "Add some white and stir, no rush,",
+        "Swirl it, twirl it, what do you think?",
+        "Red turns into rosy pink!"
+      ],
+      "scene": "In a sunny art corner at a low table with a big sheet of paper, the bear in a little paint smock dips a brush into a pot of red paint, next to a pot of white paint, Finn the Fox with orange fur and a mint-green scarf watches with big curious eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Add a drop of snowy white,",
+        "Stir it in and make it light,",
+        "Look, it's lighter, soft and new,",
+        "A softer color, just for you!"
+      ],
+      "scene": "The bear stirs a little white paint into the red paint on a round palette and a soft rosy pink appears, Finn the Fox with orange fur and a mint-green scarf claps beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Dark blue, dark blue, like the night,",
+        "White goes in, I mix it right,",
+        "Now it's soft and light, oh my,",
+        "Pale blue, like a morning sky!"
+      ],
+      "scene": "The bear holds a brush with dark navy-blue paint over the palette, Finn the Fox with orange fur and a mint-green scarf drops a small dab of white paint next to it, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Add a drop of snowy white,",
+        "Stir it in and make it light,",
+        "Look, it's lighter, soft and new,",
+        "A softer color, just for you!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf look at a swirl of pale sky blue on the palette, a big pale-blue sky with little clouds is painted on the big sheet of paper on the low table, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Grassy green, so full and strong,",
+        "White goes in, it won't take long,",
+        "Now it's mint green, soft and sweet,",
+        "Like Finn's scarf, oh, what a treat!"
+      ],
+      "scene": "The bear stirs white into bright grass-green paint in a little cup, Finn the Fox with orange fur and a mint-green scarf leans in to watch, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Add a drop of snowy white,",
+        "Stir it in and make it light,",
+        "Look, it's lighter, soft and new,",
+        "A softer color, just for you!"
+      ],
+      "scene": "The bear holds up a brush with soft mint-green paint right next to the mint-green scarf of Finn the Fox with orange fur and a mint-green scarf, both colors match and they laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Purple paint, a pot or two,",
+        "Add some white and stir it through,",
+        "Lilac, pink and mint and sky,",
+        "Hang our picture way up high!"
+      ],
+      "scene": "The bear mixes purple and white into soft lilac on the palette, little pots of pink, sky blue and mint stand in a row, Finn the Fox with orange fur and a mint-green scarf holds a clean brush, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Add a drop of snowy white,",
+        "Stir it in and make it light,",
+        "Look, it's lighter, soft and new,",
+        "A softer color, just for you!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers hangs the finished pastel painting with soft pink, sky-blue, mint and lilac stripes high on the wall, the bear and Finn the Fox with orange fur and a mint-green scarf look up and smile, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

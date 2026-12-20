@@ -1,0 +1,349 @@
+{
+  "id": "ep001",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 1,
+  "title": "A Fox at the Edge of the Woods",
+  "theme_de": "Neugier und Unsicherheit bei Fremden",
+  "summary_de": "Little Bear sieht beim Beerensammeln einen fremden Fuchs mit einem Bündel. Er traut sich nicht, Hallo zu sagen, und erzählt Mama Bear davon. Am Abend hat er eine Idee.",
+  "summary": "Little Bear goes berry picking for Mama Bear's pancakes and spots a little fox he has never seen before. He feels too shy to say hello... but at bedtime, he has a wonderful idea.",
+  "lesson": "Feeling shy around someone new is okay. It happens to everyone sometimes.",
+  "cast": [
+    "Little Bear",
+    "Mama Bear",
+    "Papa Bear",
+    "a little fox"
+  ],
+  "tags": [
+    "shy",
+    "feeling shy",
+    "new neighbor",
+    "making friends"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear peeks shyly out from behind a big berry bush, holding a basket full of blackberries, while the small fox cub with a little bundle on a stick stands at the edge of the woods nearby. Both look at each other with big curious eyes. Close framing, the two characters are large and clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. A Fox at the Edge of the Woods."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning sun over Honey Hollow: a green meadow, a little stream, a pond, the woods, and a big old oak tree in the middle.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Welcome to Honey Hollow. It's a small, sunny valley with a meadow, a stream, a pond, and a big old oak tree right in the middle."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A round little hut at the edge of the meadow. Little Bear stretches in the doorway and puts on his headphones.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "In a round hut at the edge of the meadow lives Little Bear. He loves music, so he wears his headphones almost everywhere."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Good morning, sunshine!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A cozy kitchen. Mama Bear in her apron hands Little Bear a small basket.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Good morning, Little Bear. Can you pick some blackberries for our pancakes?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes, Mama! I'll fill the whole basket."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear at the berry bushes by the meadow, one berry in his paw and one in his mouth.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear walks to the berry bushes. One berry for the basket... and one berry for his tummy."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Mmm. Sweet and juicy!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear proudly holds up a basket full of shiny blackberries.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Look at that! A whole basket. Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear turns toward the woods; leaves rustle at the edge of the trees.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Little Bear hears something. Crunch, crunch. Rustle, rustle. Something is moving at the edge of the woods."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A small fox cub steps out of the trees: orange-red fur, a white tail tip, a green scarf, and a little bundle tied to a stick over his shoulder.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "A little fox steps out of the trees. He has orange fur, a white tip on his tail, and a green scarf around his neck. On his back, he carries a small bundle."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear peeks out from behind a berry bush with wide eyes.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear has never seen this fox before. His heart goes thump, thump, thump."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Who is that?",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox stands still and looks out over the valley, a little tired and a little lost.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The fox looks at the meadow. He looks at the stream. He looks at the big oak tree. He looks a little tired... and a little lost."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear takes one small step out from behind the bush, then stops and holds his basket tight.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Maybe I could say hello..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear takes one small step. Then he stops. What if the fox doesn't want to talk? What if he says something grumpy?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Maybe... another time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox's white tail tip disappears between the trees. Little Bear stands alone with his basket.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Before Little Bear can decide, the fox turns around and walks back into the woods. And then he's gone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear walks home slowly along the meadow path, looking back over his shoulder.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear walks home slowly. The whole way, he thinks about the little fox."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The kitchen: Mama Bear flips pancakes while Little Bear tells her everything with big gestures.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Mama, I saw a fox! A little one, with a green scarf. He had a bundle on his back."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "A fox with a bundle? Maybe he's moving to Honey Hollow. Did you say hello?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "No. I was too shy. My tummy felt all wiggly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear kneels down and gives Little Bear a warm hug.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "That's okay, Little Bear. Meeting someone new can feel a little scary. It feels scary for everyone sometimes."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Even for you, Mama?"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Even for me."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The bear family eats pancakes at the table. Papa Bear smiles; Little Bear looks out of the window toward the woods.",
+      "characters": [
+        "little_bear",
+        "mama_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "Mmm, blackberry pancakes! Thank you, Little Bear."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Papa, do foxes like pancakes?"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Hmm. I think foxes like berries even more.",
+          "direction": "laughing"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The whole family eats pancakes together. But Little Bear keeps looking out of the window, toward the woods."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: Little Bear in bed under a patchwork blanket, moonlight through the window, the dark woods outside.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, the moon shines over Honey Hollow. Little Bear lies in his bed, but he can't fall asleep."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I wonder where the fox is sleeping tonight. I wonder if he's all alone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear sits up and looks at the basket on the shelf with a few berries left; a happy idea lights up his face.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Little Bear sees his basket. There are still some berries left."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I know! Tomorrow, I'll bring him berries. A welcome present!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear asleep, smiling and hugging his pillow.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And with a little smile, Little Bear falls asleep. Will the fox like his present? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

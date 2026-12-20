@@ -1,0 +1,333 @@
+{
+  "id": "ep033",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 33,
+  "title": "The Map at Grandpa Owl's",
+  "theme_de": "Planen und Vorsicht",
+  "summary_de": "Grandpa Owl vermutet Milos Familie in der alten Mühle hinter dem großen Hügel und malt eine Karte auf Birkenrinde. Der Weg ist weit, und im Winter wird es früh dunkel: Sie müssen früh los und vor der Dunkelheit zurück sein. Hazel plant mit, Pip will mitkommen, und Mama und Papa Bear erlauben es, wenn alle zusammenbleiben. Little Bear macht die Dunkelheit Sorgen.",
+  "summary": "Grandpa Owl thinks he knows where Milo's family might be: in the old mill behind the big hill! He draws a map, but the friends must be home before dark.",
+  "lesson": "A good plan and a little caution help us do big things safely.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Milo the Mouse",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Grandpa Owl",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "planning",
+    "maps",
+    "safety",
+    "adventure"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Grandpa Owl shows a map drawn on a piece of birch bark with little pictures of a hill and an old mill, while Little Bear and Milo the tiny mouse look at it with big, excited eyes in the snow. All three characters clearly visible, no readable text.",
+  "thumbnail_characters": [
+    "grandpa_owl",
+    "little_bear",
+    "milo"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Map at Grandpa Owl's."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends stand in the snow under the big oak; Milo sits on Little Bear's paw, looking up at the branches.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Milo told everyone about his long journey, and Finn lent him his blanket. Today, the friends visit Grandpa Owl."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Grandpa Owl! We need your help!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo hides behind Little Bear's paw. He has never talked to an owl before."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. Hello, little one. Any friend of Little Bear's is a friend of mine."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl listens on his low branch, thinking with his eyes half closed.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. A family of mice, looking for a warm place in winter... Mice like warm, dry places. Old barns. Hollow trees. And old mills."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl points with his wing toward the big snowy hill in the distance; Little Bear and Milo look.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Behind the big hill, there's an old mill. Nobody uses it anymore. It's warm and dry inside. A good place for a mouse family."
+        },
+        {
+          "speaker": "milo",
+          "text": "A mill? Maybe they're there!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's whiskers twitch with hope."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: a simple map drawn on a piece of birch bark with little pictures only: a big oak tree, a frozen stream with a small wooden bridge, a big hill and an old mill with a wheel. No letters, no characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl draws a map on a piece of birch bark. Here's the big oak. Here's the frozen stream, with the little wooden bridge. Here's the big hill. And here, behind it... the old mill."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo jumps up and down on Little Bear's paw with excitement.",
+      "characters": [
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Let's go right now! Right now, right now!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "He jumps so much that Little Bear has to hold his paw very, very still."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl raises one wing gently to slow them down.",
+      "characters": [
+        "grandpa_owl",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Wait, little one. The mill is far away. And in winter, the days are short. It gets dark very early."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear's face becomes worried; he looks up at the sky.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Dark?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear's tummy feels wobbly."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear doesn't like the dark. Not one little bit."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl speaks seriously but kindly to Little Bear and Finn.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "So you must leave early in the morning. And you must be home before the sun goes down."
+        },
+        {
+          "speaker": "finn",
+          "text": "Early in the morning. Home before dark. We can do that!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel counts on her little paw, making a plan; Dot listens.",
+      "characters": [
+        "hazel",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "We'll need warm things, snacks, the map... and Papa Bear's sled, for the big hill."
+        },
+        {
+          "speaker": "dot",
+          "text": "And songs! For the long walk!"
+        },
+        {
+          "speaker": "finn",
+          "text": "And I'll carry Milo. He can ride on my head and look out for us."
+        },
+        {
+          "speaker": "milo",
+          "text": "I'll be the lookout mouse!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip steps forward bravely in the snow, her ears up.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "I'll come too.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone smiles. A long journey is a big thing for Pip. But she wants to help."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Back in the hut, Little Bear talks to Mama Bear and Papa Bear by the fire.",
+      "characters": [
+        "little_bear",
+        "mama_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Mama, Papa, can we go to the old mill tomorrow? To find Milo's family?"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "You may go, if you stay together, follow the map, and come home before dark."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "And you can take my old sled. Look after it!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We will, Papa. I promise."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Mama packs a little bag with honey cakes for the journey."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: Little Bear lies in bed and looks at his little sun lantern next to the bed.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "What if we're not home before dark?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear looks at his little sun lantern for a long, long time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo peeks out of his basket bed and whispers to Little Bear.",
+      "characters": [
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Little Bear? Thank you for helping me.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Goodnight, Milo.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Soon, everyone in the round hut is fast asleep. Even Milo."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Early morning: the sun rises pink over the snowy meadow and the big hill far away. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tomorrow, the big journey begins. What will the friends find on the way? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

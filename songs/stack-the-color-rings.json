@@ -1,0 +1,119 @@
+{
+  "id": "stack-the-color-rings",
+  "not_before": "2026-12-02",
+  "title": "Stack the Color Rings",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Naming five colors while stacking: red, orange, yellow, green and blue, from the biggest ring at the bottom to the smallest ring on top",
+  "tags": [
+    "colors song for kids",
+    "learn colors for toddlers",
+    "stacking rings song for kids",
+    "stacking toys song for toddlers",
+    "color names song for kids"
+  ],
+  "music_style": [
+    "happy, bouncy and bright, with a little click sound every time a ring lands",
+    "toy piano, woodblock, pizzicato strings and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Red ring first, it's big and wide,",
+        "Down the stick I let it slide,",
+        "Red sits low, the biggest one,",
+        "More to stack before we're done!"
+      ],
+      "scene": "in a bright cozy playroom at a low round wooden table, the bear slides a big red wooden ring down onto a chunky wooden ring stacker toy with a smooth wooden stick, Pip the Bunny, a tiny grey bunny girl with long soft ears, sits across the table and claps her paws, the other big colorful rings lie on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stack the rings, the colors climb,",
+        "Red to blue, one at a time,",
+        "Red, then orange, yellow ring,",
+        "Green, then blue on top, ding-ding!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears, sit at the low round wooden table in the bright cozy playroom and look at the red ring on the stacker, the bear holds up the orange ring next, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Orange next, a little smaller,",
+        "Now our tower's getting taller,",
+        "\"Yellow next!\" I hear Pip say,",
+        "Click! It sits on top to stay."
+      ],
+      "scene": "The bear slides an orange ring onto the stacker on top of the red one, Pip the Bunny, a tiny grey bunny girl with long soft ears, holds the yellow ring ready in both paws, the little tower grows on the low round table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stack the rings, the colors climb,",
+        "Red to blue, one at a time,",
+        "Red, then orange, yellow ring,",
+        "Green, then blue on top, ding-ding!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears, smile at their growing stacker tower of red, orange and yellow rings, the bear holds the green ring up proudly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Green comes next, like leaves in spring,",
+        "Blue's the smallest, tiny ring,",
+        "Pip pops on the wooden top,",
+        "Five rings tall! We bounce and bop!"
+      ],
+      "scene": "The bear places a small blue ring on top of the green one on the wooden stacker, Pip the Bunny, a tiny grey bunny girl with long soft ears, pops the big round wooden top onto the stick, the tower of red, orange, yellow, green and blue rings stands finished, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stack the rings, the colors climb,",
+        "Red to blue, one at a time,",
+        "Red, then orange, yellow ring,",
+        "Green, then blue on top, ding-ding!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears, cheer beside the finished ring tower with red at the bottom and blue on top, both clapping their paws, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Blue, green, yellow, orange, red,",
+        "Top to bottom, nod my head,",
+        "Tip it over, off they fall,",
+        "Stack again and name them all!"
+      ],
+      "scene": "The bear gently tips the finished ring tower over on the low round table and the big wooden rings tumble softly onto the table, Pip the Bunny, a tiny grey bunny girl with long soft ears, laughs with her paws up, both ready to stack again, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stack the rings, the colors climb,",
+        "Red to blue, one at a time,",
+        "Red, then orange, yellow ring,",
+        "Green, then blue on top, ding-ding!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears, stack the big wooden rings again together, red at the bottom, the bear holds the next ring and smiles, sunlight on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

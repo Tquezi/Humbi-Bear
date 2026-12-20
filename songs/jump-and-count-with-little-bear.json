@@ -1,0 +1,124 @@
+{
+  "id": "jump-and-count-with-little-bear",
+  "title": "Jump and Count with Little Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from 1 to 5 with jumping actions",
+  "tags": [
+    "counting",
+    "numbers",
+    "jumping",
+    "movement",
+    "toddlers",
+    "preschool",
+    "active",
+    "fun",
+    "learning",
+    "bear"
+  ],
+  "music_style": [
+    "bouncy",
+    "ukulele",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "One jump, one little hop",
+        "Little Bear jumps non-stop",
+        "Two jumps up to the sky",
+        "Jumping high, oh my, oh my!"
+      ],
+      "scene": "Little Bear outdoors, happily jumping up and down on the grass."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump and count with Little Bear",
+        "Jump and count, jump in the air",
+        "Jump and count, one, two, three, four, five",
+        "Jump with Little Bear, feel alive!"
+      ],
+      "scene": "Little Bear jumping joyfully with numbers 1 to 5 floating around him in bright colors."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Three jumps, clap your hands",
+        "Four jumps, dance and stand",
+        "Five jumps, spin around",
+        "Jump and count, fun we’ve found!"
+      ],
+      "scene": "Little Bear clapping, dancing, and spinning happily on a sunny playground."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump and count with Little Bear",
+        "Jump and count, jump in the air",
+        "Jump and count, one, two, three, four, five",
+        "Jump with Little Bear, feel alive!"
+      ],
+      "scene": "Little Bear jumping with friends in a colorful park setting."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Counting helps me learn and play",
+        "Jumping makes a happy day",
+        "One to five, let’s count again",
+        "Jump with Little Bear and then..."
+      ],
+      "scene": "Little Bear counting on fingers and smiling near a big tree."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump and count with Little Bear",
+        "Jump and count, jump in the air",
+        "Jump and count, one, two, three, four, five",
+        "Jump with Little Bear, feel alive!"
+      ],
+      "scene": "Little Bear jumping high on a soft hill under a bright blue sky."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Jump and count, come join the fun",
+        "Counting, jumping — everyone!",
+        "Little Bear and friends all cheer",
+        "Jump and count, the numbers clear!"
+      ],
+      "scene": "Little Bear and a few toddler friends jumping and laughing together outside."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Jump and count with Little Bear",
+        "Jump and count, jump in the air",
+        "Jump and count, one, two, three, four, five",
+        "Jump with Little Bear, feel alive!"
+      ],
+      "scene": "Little Bear sitting happily with colorful number blocks after jumping."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-10",
+  "written_by": "auto"
+}

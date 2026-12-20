@@ -1,0 +1,119 @@
+{
+  "id": "crawl-walk-run-jump",
+  "not_before": "2026-12-27",
+  "title": "Crawl, Walk, Run, Jump",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Gross motor milestones in order: crawling on hands and knees, careful first steps, running and jumping, and feeling proud of growing up",
+  "tags": [
+    "movement song for toddlers",
+    "growing up song for kids",
+    "action song for kids",
+    "jumping song for preschool",
+    "gross motor song for toddlers"
+  ],
+  "music_style": [
+    "happy and lively, starting slow and getting faster and bouncier with each verse",
+    "ukulele, bouncy bass, xylophone, hand claps and light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Back when I was very new,",
+        "Crawl, crawl, crawl is what I'd do,",
+        "Hands and knees across the rug,",
+        "Crawling like a ladybug!"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear crawls on his hands and knees across the striped picnic rug with a happy face, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses crawls along next to him, a little ladybug sits on the edge of the striped picnic rug, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Crawl, walk, run, jump, watch us go,",
+        "Every move that helped us grow!",
+        "Crawl and walk and run and jump,",
+        "Land on both feet, bump, bump, bump!"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses crawl side by side across the striped picnic rug, grinning at each other, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Then I stood up on my feet,",
+        "Holding on the garden seat,",
+        "Let go, one step, two steps, three,",
+        "Look, I'm walking! Hazel, see?"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear stands carefully on his two feet holding on to the low wooden garden bench with one paw and takes his first careful step on the soft grass, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses holds out her arms to cheer him on, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Crawl, walk, run, jump, watch us go,",
+        "Every move that helped us grow!",
+        "Crawl and walk and run and jump,",
+        "Land on both feet, bump, bump, bump!"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses walk with small proud steps across the soft grass with their arms out for balance, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Then my legs got quick and strong,",
+        "Off I dash and race along,",
+        "Round the garden, past the tree,",
+        "Hazel races after me!"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear runs happily across the soft grass around the round tree, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses runs right behind him, both laughing, lots of open space around them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Crawl, walk, run, jump, watch us go,",
+        "Every move that helped us grow!",
+        "Crawl and walk and run and jump,",
+        "Land on both feet, bump, bump, bump!"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses race across the soft open grass past the round tree, cheeks pink, big smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now I bend my knees and spring,",
+        "Jumping is my favorite thing,",
+        "Up I bounce and down I land,",
+        "Hazel jumps and holds my hand!"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear bends his knees and springs up in a happy jump on the soft grass, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses holds his paw and jumps with him, both in the air at the same time, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Crawl, walk, run, jump, watch us go,",
+        "Every move that helped us grow!",
+        "Crawl and walk and run and jump,",
+        "Land on both feet, bump, bump, bump!"
+      ],
+      "scene": "in a sunny back garden with soft short green grass, a big striped picnic rug, a low wooden garden bench, a round shady tree and lots of open space, the bear and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses jump up together on the soft grass, then land with their arms up in a proud pose, the striped picnic rug and the bench behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

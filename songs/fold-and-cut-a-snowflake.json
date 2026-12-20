@@ -1,0 +1,119 @@
+{
+  "id": "fold-and-cut-a-snowflake",
+  "not_before": "2026-12-01",
+  "title": "Fold and Cut a Snowflake",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "A winter craft and fine motor skills: fold a paper square, snip little corners with child scissors next to a grown-up, unfold and see that every snowflake is different",
+  "tags": [
+    "snowflake craft song for kids",
+    "winter crafts song for kids",
+    "scissor skills song for toddlers",
+    "arts and crafts song for preschool",
+    "winter song for kids"
+  ],
+  "music_style": [
+    "gentle, sparkly and cheerful, light and bouncy, a soft snip sound on every cut",
+    "celesta, glockenspiel, ukulele and soft brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Square white paper on the mat,",
+        "Fold it once and press it flat,",
+        "Fold again, a pointy tip,",
+        "Now it's ready for a snip!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, the bear sits on a sturdy chair and folds a square of white paper in half on a soft craft mat, pressing the fold flat with his paw, Mama Bear in her soft peach apron with tiny white flowers sits right beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it once and fold it twice,",
+        "Snip the corners, small and nice,",
+        "Gently open, what delight,",
+        "Paper snowflake, soft and white!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, the bear holds up a small folded triangle of white paper and smiles, Mama Bear in her soft peach apron with tiny white flowers sits right beside him and smiles too, small blunt round-tipped child scissors in sky blue lie on the craft mat, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Little scissors, round and blue,",
+        "Mama watches, right here too,",
+        "Snip a corner, little bite,",
+        "Careful paws, so slow and light!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, the bear holds small blunt round-tipped child scissors in sky blue and carefully snips a tiny corner off the folded white paper, Mama Bear in her soft peach apron with tiny white flowers sits right beside him and watches closely, little paper bits fall onto the mat, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it once and fold it twice,",
+        "Snip the corners, small and nice,",
+        "Gently open, what delight,",
+        "Paper snowflake, soft and white!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, the bear snips another small curve into the folded paper with small blunt round-tipped child scissors in sky blue, Mama Bear in her soft peach apron with tiny white flowers sits right beside him and holds the paper steady, tiny white paper bits lie on the mat, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now unfold it, flap by flap,",
+        "Peek at every little gap,",
+        "Holes like little stars that shine,",
+        "Look, a snowflake! It is mine!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, the bear slowly unfolds the white paper and a lacy paper snowflake with little star-shaped holes appears, his eyes wide with joy, Mama Bear in her soft peach apron with tiny white flowers sits right beside him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it once and fold it twice,",
+        "Snip the corners, small and nice,",
+        "Gently open, what delight,",
+        "Paper snowflake, soft and white!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, the bear holds up his white paper snowflake in front of the window, soft light shines through the little holes, Mama Bear in her soft peach apron with tiny white flowers sits right beside him and claps softly, small blunt round-tipped child scissors in sky blue rest on the mat, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Finn cuts one, and Mama, too,",
+        "Hold them up, the light shines through,",
+        "Not one snowflake is the same,",
+        "Tape them on the window frame!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, Finn the Fox with orange fur and a mint-green scarf sits next to the bear and shows his own paper snowflake, Mama Bear in her soft peach apron with tiny white flowers holds up a third one, all three snowflakes have different holes, the bear compares them happily, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it once and fold it twice,",
+        "Snip the corners, small and nice,",
+        "Gently open, what delight,",
+        "Paper snowflake, soft and white!"
+      ],
+      "scene": "At the kitchen table of the bear family home with a big window showing soft falling snow, three different white paper snowflakes are taped to the window pane, the bear and Finn the Fox with orange fur and a mint-green scarf point at them and smile, Mama Bear in her soft peach apron with tiny white flowers stands beside them holding a small plain roll of clear tape with no label, small blunt round-tipped child scissors in sky blue are put away on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

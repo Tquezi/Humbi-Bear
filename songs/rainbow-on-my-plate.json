@@ -1,0 +1,119 @@
+{
+  "id": "rainbow-on-my-plate",
+  "not_before": "2026-11-24",
+  "title": "Rainbow on My Plate",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Eating a colourful plate: red tomato, orange carrot, yellow corn, green peas and blueberries, one bite of each colour",
+  "tags": [
+    "healthy eating song for kids",
+    "rainbow food song for toddlers",
+    "vegetables song for kids",
+    "colors song for preschool",
+    "lunch time song for kids"
+  ],
+  "music_style": [
+    "sunny, cheerful and snappy, a happy lunchtime groove",
+    "acoustic guitar, steel drum, light shaker and soft claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Red tomato, chopped up small,",
+        "Juicy squirt! The best of all!",
+        "Little bite and chew it well,",
+        "Red is yummy, I can tell!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear sits in front of a plain round pastel plate with no pictures with small piles of little chopped red tomato pieces, soft cooked orange carrot circles, yellow corn, green peas and squished blueberries in a rainbow arc, he holds up a little spoon with a small tomato piece and laughs, Papa Bear in his cozy sky-blue knitted sweater sits beside him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rainbow on my plate, yum, yum,",
+        "Every color for my tum!",
+        "One bite red and one bite green,",
+        "Yummy colors in between!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear happily points at the rainbow arc of food on a plain round pastel plate with no pictures: little chopped red tomato pieces, soft cooked carrot circles, yellow corn, green peas and squished blueberries, Papa Bear in his cozy sky-blue knitted sweater smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Orange carrots, cooked and sweet,",
+        "Little circles, fun to eat,",
+        "Yellow corn, a little pile,",
+        "Scoop it up, I chew a while!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear eats a soft cooked orange carrot circle from his little spoon, the yellow corn waits next in line on a plain round pastel plate with no pictures, Papa Bear in his cozy sky-blue knitted sweater sits beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rainbow on my plate, yum, yum,",
+        "Every color for my tum!",
+        "One bite red and one bite green,",
+        "Yummy colors in between!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear chews happily with a little smile, the red and orange parts of the rainbow on a plain round pastel plate with no pictures are already eaten, Papa Bear in his cozy sky-blue knitted sweater smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Green peas rolling, catch them quick,",
+        "Squish them on my spoon, they stick!",
+        "Pip and I each take a bite,",
+        "Green peas! Yum! We smile so bright!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear gently squishes soft green peas on his little spoon, Pip the Bunny, a tiny grey bunny girl with long soft ears, sits beside him with her own plain round pastel plate with no pictures and takes a bite of green peas, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rainbow on my plate, yum, yum,",
+        "Every color for my tum!",
+        "One bite red and one bite green,",
+        "Yummy colors in between!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears both hold up spoons with squished green peas and smile at each other, the rainbow food on their plain round pastel plates with no pictures half eaten, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Blue, blue berries, soft and flat,",
+        "Purple smile! Just look at that!",
+        "Red, orange, yellow, green and blue,",
+        "Tummy's full and happy too!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear eats squished soft blueberries from his little spoon and has a tiny purple smile, Pip the Bunny, a tiny grey bunny girl with long soft ears giggles beside him, Papa Bear in his cozy sky-blue knitted sweater laughs warmly nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Rainbow on my plate, yum, yum,",
+        "Every color for my tum!",
+        "One bite red and one bite green,",
+        "Yummy colors in between!"
+      ],
+      "scene": "at the round wooden table in the bright cozy dining corner of the bear family home, the bear happily pats his full tummy next to his plain round pastel plate with no pictures with a few bites still left on it, Pip the Bunny, a tiny grey bunny girl with long soft ears, pats her tummy too and smiles next to her own plain pastel plate with no pictures, Papa Bear in his cozy sky-blue knitted sweater sits with them and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "ouchie-kiss-it-better",
+  "title": "Ouchie, All Better",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Handling a small bump: breathe slowly, show a grown-up, rinse, put on a bandage and play again",
+  "tags": [
+    "boo boo song for kids",
+    "ouchie song",
+    "toddler feelings song",
+    "first aid song for kids",
+    "comfort song for toddlers"
+  ],
+  "music_style": [
+    "gentle and warm, soothing but not sleepy",
+    "soft acoustic guitar, warm piano, light glockenspiel and brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Running, running through the grass,",
+        "Finn and I go zooming past,",
+        "Bump! I tumble to the ground,",
+        "Ouch! I make a sad, sad sound."
+      ],
+      "scene": "In a sunny flower meadow, the bear sits on the soft grass holding his knee with a small sad face, while Finn the Fox with orange fur and a mint-green scarf stops running and turns back toward him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ouchie, ouchie, little knee,",
+        "Mama comes and sits with me,",
+        "A gentle kiss, a hug so tight,",
+        "Soon my knee will feel alright!"
+      ],
+      "scene": "Mama Bear in her peach apron with tiny white flowers kneels in the meadow and gives the bear a warm hug, his small knee resting on the grass."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Finn sits down right next to me,",
+        "Let's breathe slowly, one, two, three,",
+        "In, like smelling something sweet,",
+        "Out, like cooling soup to eat."
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf sits beside the bear in the grass, both breathing in slowly with closed eyes and puffed cheeks, a little daisy between them."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ouchie, ouchie, little knee,",
+        "Mama comes and sits with me,",
+        "A gentle kiss, a hug so tight,",
+        "Soon my knee will feel alright!"
+      ],
+      "scene": "Mama Bear in her peach apron with tiny white flowers gives the bear's knee a gentle kiss while he smiles shyly, Finn the Fox with orange fur and a mint-green scarf watching kindly."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Mama looks and says, \"Let's see,\"",
+        "Rinses water on my knee,",
+        "Then a bandage, soft and blue,",
+        "Stick it on, and good as new!"
+      ],
+      "scene": "On the porch of the cozy round hut, Mama Bear in her peach apron with tiny white flowers gently pours a little water from a cup over the bear's knee and then places a small sky-blue bandage on it; the knee shows only a tiny pink spot."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ouchie, ouchie, little knee,",
+        "Mama comes and sits with me,",
+        "A gentle kiss, a hug so tight,",
+        "Soon my knee will feel alright!"
+      ],
+      "scene": "On the porch, the bear sits on the lap of Mama Bear in her peach apron with tiny white flowers, looking at his sky-blue bandage with a relieved smile."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Up I stand and wiggle, wiggle,",
+        "Finn and I both start to giggle,",
+        "Little bumps will heal with care,",
+        "Back to playing over there!"
+      ],
+      "scene": "The bear stands up with the sky-blue bandage on his knee and giggles with Finn the Fox with orange fur and a mint-green scarf, both ready to walk back into the sunny meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ouchie, ouchie, little knee,",
+        "Mama comes and sits with me,",
+        "A gentle kiss, a hug so tight,",
+        "Soon my knee will feel alright!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf walk paw in paw through the flowers, the bear's knee with its sky-blue bandage, Mama Bear in her peach apron with tiny white flowers waving from the hut."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

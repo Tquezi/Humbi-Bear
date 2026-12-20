@@ -1,0 +1,119 @@
+{
+  "id": "which-bin-is-it",
+  "not_before": "2026-12-09",
+  "title": "Which Bin Is It?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Sorting waste with a grown-up: paper and cardboard in the blue bin, plastic bottles in the yellow bin, food scraps in the brown bin, lids closed",
+  "tags": [
+    "recycling song for kids",
+    "sorting song for kids",
+    "recycle song for toddlers",
+    "earth day song for kids",
+    "cleaning up song for kids"
+  ],
+  "music_style": [
+    "bright, bouncy and helpful, a happy sorting beat with a little thump each time a lid closes",
+    "marimba, ukulele, wood blocks and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Crinkly paper, cardboard flat,",
+        "Which bin is the place for that?",
+        "Blue bin waits with lid held wide,",
+        "Paper, cardboard, in you slide!"
+      ],
+      "scene": "At a tidy bin corner beside the low garden fence of the bear family home, with three plain wheeled bins in sky blue, pastel yellow and soft brown, no logos, no labels and no symbols on them, the bear holds a crinkly sheet of paper and a small flattened cardboard box, Papa Bear in his cozy sky-blue knitted sweater holds the lid of the sky-blue bin open, no glass anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Which bin is it? Let me see,",
+        "Blue and yellow, brown, all three!",
+        "Drop it in and close the lid,",
+        "Look what Papa and I did!"
+      ],
+      "scene": "At a tidy bin corner beside the low garden fence of the bear family home, with three plain wheeled bins in sky blue, pastel yellow and soft brown, no logos, no labels and no symbols on them, the bear drops the paper and the flat cardboard into the sky-blue bin and points at the three bins with a big smile, Papa Bear in his cozy sky-blue knitted sweater stands beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Plastic bottle, light as air,",
+        "Crinkle, crackle, squeeze with care,",
+        "Papa lifts the yellow top,",
+        "In it goes with one big drop!"
+      ],
+      "scene": "At a tidy bin corner beside the low garden fence of the bear family home, with three plain wheeled bins in sky blue, pastel yellow and soft brown, no logos, no labels and no symbols on them, the bear squeezes an empty plain plastic bottle with no label in both paws, it crinkles, Papa Bear in his cozy sky-blue knitted sweater holds the lid of the pastel-yellow bin wide open, no glass anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Which bin is it? Let me see,",
+        "Blue and yellow, brown, all three!",
+        "Drop it in and close the lid,",
+        "Look what Papa and I did!"
+      ],
+      "scene": "At a tidy bin corner beside the low garden fence of the bear family home, with three plain wheeled bins in sky blue, pastel yellow and soft brown, no logos, no labels and no symbols on them, Papa Bear in his cozy sky-blue knitted sweater holds the lid of the pastel-yellow bin open and the bear drops the empty plain plastic bottle inside, his paws well away from the lid edge, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Floppy peel and apple core,",
+        "Food is what the brown bin's for!",
+        "Brown bin takes the peels away,",
+        "Flowers grow from them one day!"
+      ],
+      "scene": "At a tidy bin corner beside the low garden fence of the bear family home, with three plain wheeled bins in sky blue, pastel yellow and soft brown, no logos, no labels and no symbols on them, the bear holds a floppy banana peel and an apple core over the soft brown bin, a small flower bed blooms beside the fence, Papa Bear in his cozy sky-blue knitted sweater holds the lid open, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Which bin is it? Let me see,",
+        "Blue and yellow, brown, all three!",
+        "Drop it in and close the lid,",
+        "Look what Papa and I did!"
+      ],
+      "scene": "At a tidy bin corner beside the low garden fence of the bear family home, with three plain wheeled bins in sky blue, pastel yellow and soft brown, no logos, no labels and no symbols on them, Papa Bear in his cozy sky-blue knitted sweater gently closes the lid of the soft brown bin while the bear stands beside him with his paws clear and nods happily, the little flower bed blooms beside the fence, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Papa wheels them to the gate,",
+        "Lids are closed, the bins can wait,",
+        "Clean and tidy, high-five, Dad!",
+        "Sorting makes us both so glad!"
+      ],
+      "scene": "At a tidy bin corner beside the low garden fence of the bear family home, with three plain wheeled bins in sky blue, pastel yellow and soft brown, no logos, no labels and no symbols on them, Papa Bear in his cozy sky-blue knitted sweater wheels the closed bins one after another toward the little garden gate, the bear walks safely beside him on the path and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Which bin is it? Let me see,",
+        "Blue and yellow, brown, all three!",
+        "Drop it in and close the lid,",
+        "Look what Papa and I did!"
+      ],
+      "scene": "At the little garden gate of the bear family home, the three closed plain bins in sky blue, pastel yellow and soft brown stand in a tidy row with no logos or labels, the bear and Papa Bear in his cozy sky-blue knitted sweater give each other a happy high-five, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

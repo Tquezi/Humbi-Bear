@@ -1,0 +1,117 @@
+{
+  "id": "please-and-thank-you",
+  "title": "Please and Thank You",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Polite words: please, thank you and you're welcome",
+  "tags": [
+    "manners song for kids",
+    "please and thank you song",
+    "kindness song for toddlers",
+    "polite words for kids"
+  ],
+  "music_style": [
+    "warm and happy",
+    "acoustic guitar, glockenspiel, soft strings and light percussion"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear would like some honey,",
+        "What's the word he likes to say?",
+        "\"Please, Mama, may I have some?\"",
+        "Mama smiles and says, \"Okay!\""
+      ],
+      "scene": "In a cozy kitchen, the bear sits at a small round table and politely points to a honey jar while Mama Bear in her peach apron smiles."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Please and thank you, magic words,",
+        "Say them every day,",
+        "Please and thank you, kind and sweet,",
+        "That's the friendly way!"
+      ],
+      "scene": "The bear holds a small honey jar with both paws and beams with a big thankful smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Finn the Fox gives him a crayon,",
+        "Bright and yellow like the sun,",
+        "Little Bear says, \"Thank you, Finn!\"",
+        "Now they draw and have some fun."
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf hands the bear a yellow crayon at a picnic blanket covered with paper."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Please and thank you, magic words,",
+        "Say them every day,",
+        "Please and thank you, kind and sweet,",
+        "That's the friendly way!"
+      ],
+      "scene": "The bear and Finn sit side by side drawing a big sun on paper, both smiling."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "When a friend says, \"Thank you, Bear!\"",
+        "What do we say back with a smile?",
+        "\"You're welcome, friend, I like to share!\"",
+        "Let's play together for a while."
+      ],
+      "scene": "The bear hands Finn a red crayon; Finn smiles and the bear smiles back, both sitting on the picnic blanket."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Please and thank you, magic words,",
+        "Say them every day,",
+        "Please and thank you, kind and sweet,",
+        "That's the friendly way!"
+      ],
+      "scene": "The bear and Finn give each other a gentle high five on the picnic blanket."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "At the table, at the park,",
+        "Kind words make our hearts so bright,",
+        "Please and thank you, you're welcome too,",
+        "Little words that feel just right!"
+      ],
+      "scene": "The bear waves happily from a small swing in a sunny park; a picnic table with cups and plates is nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Please and thank you, magic words,",
+        "Say them every day,",
+        "Please and thank you, kind and sweet,",
+        "That's the friendly way!"
+      ],
+      "scene": "The bear, Finn and Mama Bear sit together on a picnic blanket in the sun, all smiling."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

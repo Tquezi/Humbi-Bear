@@ -1,0 +1,371 @@
+{
+  "id": "ep012",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 12,
+  "title": "Where Could It Be?",
+  "theme_de": "Gemeinsam planen",
+  "summary_de": "Unter der großen Eiche machen die Freunde einen Plan: Dot sucht am Teich, Hazel in der Hecke, Little Bear und Finn auf der Wiese. Sie finden eine weiße Feder, Little Bears verlorenen roten Handschuh, ein großes grünes Blatt und eine Eichelkappe, aber keinen Schal. Grandpa Owl lobt ihren Plan, und alle wollen morgen weitersuchen.",
+  "summary": "Finn's scarf is missing, so the friends make a plan! Dot searches the pond, Hazel searches the hedge, and Little Bear and Finn search the meadow. What will they find?",
+  "lesson": "When we make a plan together, we can do big things.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Grandpa Owl"
+  ],
+  "tags": [
+    "teamwork",
+    "making a plan",
+    "searching",
+    "autumn"
+  ],
+  "music_mood": "playful",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Under a big old oak tree, Little Bear, Finn the fox cub, Dot the little duck and Hazel the little hedgehog look at a simple map drawn with a stick in the soft earth, excited and ready to search. All four characters clearly visible, no readable text.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "dot",
+    "hazel"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Where Could It Be?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning under the big oak: Little Bear, Finn, Dot and Hazel gather among fallen leaves; Little Bear holds a stick, ready to draw.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, a big storm blew through Honey Hollow, and Finn lost his green scarf. Today, the friends are going to find it."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Let's make a plan!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl leans down from a low branch of the oak and talks to the friends below.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. Last night, the wind blew all across the valley. Your scarf could be anywhere."
+        },
+        {
+          "speaker": "finn",
+          "text": "Anywhere? But the valley is so big!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear draws a simple map in the soft earth with a stick: a round pond, a bushy hedge and a meadow, only little pictures and no letters; Dot, Hazel and Finn look at it.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "hazel",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "If we each look in a different place, we can look everywhere! Dot, you know the pond best."
+        },
+        {
+          "speaker": "dot",
+          "text": "I'll look at the pond! Every corner, every reed!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "I'll look in the bramble hedge. I'm small, so I can get into the tiny spaces."
+        },
+        {
+          "speaker": "finn",
+          "text": "And we'll look on the meadow!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Then we all meet back here, at the big oak."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot paddles through the reeds of the round pond, looking carefully between the lily pads.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot paddles all around the pond. She looks under the lily pads and between the reeds."
+        },
+        {
+          "speaker": "dot",
+          "text": "Bubbles! Have you seen a green scarf?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Bubbles, the old fish, just blows a bubble. Blub."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot even dives under the water. Splash! But all she finds are pebbles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot holds up a big white feather she found in the reeds, looking at it with her head tilted.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot finds something in the reeds! But it's not a scarf. It's a big white feather."
+        },
+        {
+          "speaker": "dot",
+          "text": "Pretty! But not green."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel creeps carefully under the big bramble hedge, peering between the branches through her round glasses.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hazel creeps carefully under the bramble hedge. She looks between the branches."
+        },
+        {
+          "speaker": "narrator",
+          "text": "It's dark and scratchy in there. But Hazel doesn't mind. Her spines keep her safe."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Careful, careful..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel holds up a small red knitted mitten she found under the hedge.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hazel finds something! But it's not a scarf. It's a little red mitten."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Hmm. I know someone who lost a red mitten last winter."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn search under the piles of autumn leaves on the meadow.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "On the meadow, Little Bear and Finn look under every pile of leaves."
+        },
+        {
+          "speaker": "finn",
+          "text": "Scarf! Where are you?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Maybe it's under this one!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Rustle, rustle. No scarf."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn pulls something green out of a pile of leaves: it is just one big green leaf; Finn looks surprised.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn sees something green under the leaves! He pulls and pulls..."
+        },
+        {
+          "speaker": "finn",
+          "text": "Is it my scarf? ...Oh. It's just a big green leaf."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear puts a tiny acorn cap on top of his head like a little hat; Finn smiles a small smile.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Look, Finn! A tiny hat!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn smiles. Just a little."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn look up at the big blue sky over the meadow, where a few leaves are still flying.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Grandpa Owl said the wind blew across the whole valley. Maybe your scarf flew very far."
+        },
+        {
+          "speaker": "finn",
+          "text": "Like a kite without a string."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Back under the big oak, the friends lay out what they found: a white feather, a red mitten, a big green leaf and an acorn cap; Grandpa Owl watches from his branch.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the big oak, everyone shows what they found. A white feather. A red mitten. A big green leaf. And a tiny acorn hat."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! My red mitten! I lost it last winter! Thank you, Hazel!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "You're welcome."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits on a big root of the oak, looking down, sad.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "We found lots of things. But not my scarf."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl leans down kindly toward Finn.",
+      "characters": [
+        "grandpa_owl",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "You made a good plan, and you all worked together. Finding things can take time. Tomorrow is a new day."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Dot and Hazel sit close around Finn under the oak.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "hazel",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "We'll look again tomorrow! And the day after that!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We won't give up, Finn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: Finn lies awake in his little burrow at the edge of the woods, looking out at the moon.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, Finn can't sleep. He misses his scarf so much. And in the morning, Finn wakes up feeling very, very grumpy. We'll find out what happens next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

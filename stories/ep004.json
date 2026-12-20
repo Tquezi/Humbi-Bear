@@ -1,0 +1,376 @@
+{
+  "id": "ep004",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 4,
+  "title": "The Kite in the Oak Tree",
+  "theme_de": "Hilfe anbieten und annehmen",
+  "summary_de": "Little Bears Drachen bleibt hoch oben in der großen Eiche hängen. Finn klettert vorsichtig auf den ersten Ast, und dabei lernen die beiden Grandpa Owl kennen, der in der Eiche wohnt. Er holt den Drachen herunter und lädt sie ein, jederzeit vorbeizukommen.",
+  "summary": "Little Bear and Finn fly a kite on the windy meadow, until a big gust blows it into the old oak tree. Finn wants to help, and the two friends meet someone very special who lives in the tree.",
+  "lesson": "Offering help and accepting help is how friendships grow.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Grandpa Owl"
+  ],
+  "tags": [
+    "helping",
+    "kite",
+    "teamwork",
+    "grandpa owl"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear and Finn the fox cub look up in happy surprise at Grandpa Owl, who peeks out of a round hole in the trunk of a big old oak tree. A yellow kite with a smiling sun is stuck in the branches. Close framing, all three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "grandpa_owl"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Kite in the Oak Tree."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn on the windy meadow; Little Bear holds a yellow kite with a smiling sun on it.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Finn talked it out. Now they know each other's names. Today, the wind is blowing, and Little Bear has brought his kite."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "This is my kite. It has a sun on it!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Wow! Can it really fly?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Let's find out!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear runs across the meadow with the string in his paw, Finn running beside him.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear runs, and Finn runs with him. The wind catches the kite... and up it goes!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The yellow kite high in the blue sky; the two friends look up and cheer.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "It's flying! Tune-tastic!"
+        },
+        {
+          "speaker": "finn",
+          "text": "It's dancing in the sky!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear shows Finn how to hold the kite string.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Do you want to hold it?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Can I? I'll be careful."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear shows Finn how to hold the string. Finn smiles from ear to ear."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A strong gust bends the grass; the kite swoops toward the big oak tree.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But then... whoosh! A big gust of wind blows across the meadow. The kite swoops this way, and that way... right toward the big old oak tree."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and the fox cub Finn stand under the big oak tree and look up worriedly: the yellow kite is stuck high up in the branches, its string hanging down.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And there it stays. Stuck in the branches, high up in the tree."
+        },
+        {
+          "speaker": "finn",
+          "text": "Oh no! I'm sorry, Little Bear!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It's not your fault. It was the wind."
+        },
+        {
+          "speaker": "finn",
+          "text": "What do we do now?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Let's try to get it down."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear jumps under the tree, reaching for the dangling string, which is far too high.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear jumps as high as he can. Hop! Hop! But the string is too high."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear gently tugs the string; the branch shakes, but the kite doesn't move.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "He pulls the string very gently. The branch shakes, but the kite doesn't come down."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It's stuck. My favorite kite..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks up at the tree, then at his quick paws.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Foxes are good climbers. Maybe I can help."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "But it's very high. Please be careful!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits on the first big, sturdy branch, holding on with both paws; the kite is still far above him.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn climbs slowly and carefully onto the first big branch. He holds on tight with both paws. But the kite is still much, much higher."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A round hole in the trunk; a big brown owl with sleepy eyes peeks out.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo! Who is rustling my branches?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Out of a round hole in the trunk peeks a big brown owl."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn on the branch, surprised; the owl looks at him kindly.",
+      "characters": [
+        "finn",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Oh! I'm sorry. Our kite is stuck. We didn't know someone lives here."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "That's quite all right, little fox. Stay right there and hold on. Let me help."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The owl flies to the top of the tree and gently frees the kite string with his beak.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The owl spreads his big wings and flies up to the top of the tree. With his beak, he gently pulls the string free."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The kite floats down into Little Bear's arms while Finn climbs carefully back down.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The kite floats down, down, down... right into Little Bear's arms. And Finn climbs down again, slowly and carefully."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "My kite! Thank you!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The owl lands on a low branch; Little Bear and Finn look up at him.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "I'm Grandpa Owl. I've lived in this old oak for a very, very long time."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I'm Little Bear, and this is my friend Finn."
+        },
+        {
+          "speaker": "finn",
+          "text": "Your friend...",
+          "direction": "quietly, smiling"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl spreads one wing toward the shady place under the oak.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Many friends have met under my branches. You two may come and visit me any time you like. I know lots of stories."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Thank you, Grandpa Owl!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit under the oak and smile at each other.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Thank you for helping me, Finn."
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you for letting me help."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Helping each other... that's how friendships grow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening light over the meadow; at the edge, the tall grass moves and only the tips of two long grey bunny ears poke out of the grass for a second. No face is visible.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The two friends fly the kite again until the sun goes down. But over there, in the tall grass, something is moving. Who could be hiding there? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

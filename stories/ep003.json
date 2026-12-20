@@ -1,0 +1,346 @@
+{
+  "id": "ep003",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 3,
+  "title": "Talking It Out",
+  "theme_de": "Miteinander reden",
+  "summary_de": "Mama Bear rät Little Bear, einfach zu reden und langsam zu sein. Er geht noch einmal hin und erklärt alles. Der Fuchs heißt Finn, ist neu im Tal und hatte Angst. Beide lachen über das Missverständnis, und Finn lernt „Tune-tastic!“.",
+  "summary": "Mama Bear has a good idea: talk it out! This time Little Bear goes slowly, says sorry and explains his present. The little fox is called Finn. He is new in Honey Hollow, and he was scared too.",
+  "lesson": "Talking and listening can fix a misunderstanding. And slow is friendly.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "talking it out",
+    "saying sorry",
+    "friendship",
+    "new friend"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear and Finn the fox cub sit side by side on a mossy log and laugh together, sharing berries from a basket. Big happy faces, close framing, both characters large.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Talking It Out."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Breakfast table: Little Bear pokes at his porridge, the berry basket beside him.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear brought berries to the little fox. But the fox thought Little Bear wanted to take his berries. And he ran away."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Are you still thinking about the fox?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes. I think he doesn't like me."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear sits next to Little Bear and talks to him gently.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Maybe he just didn't understand. You came running, and you were big and fast. Maybe he got scared."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Scared? Of me?"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "When something goes wrong, the best thing to do is talk. Tell him what you wanted. And listen to what he says, too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear at the door with a warm smile.",
+      "characters": [
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "And this time, go slowly. Slow is friendly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear walks toward the woods with the basket, practicing his words.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So Little Bear takes his basket again. On the way, he practices what he wants to say."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hello. I'm Little Bear. These berries are a present for you. Hello. I'm Little Bear..."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stops a few steps away from the burrow and sets the basket down on the grass.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "When he sees the burrow, his heart goes thump, thump again. But he keeps on walking, slowly. He doesn't run this time. He stops a few steps away from the burrow. He puts the basket down on the grass. And he waits."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox's nose and eyes peek out of the burrow.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "After a while, a little nose peeks out. Then two careful eyes."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear waves gently, standing still.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hello. I'm Little Bear. I'm sorry I scared you yesterday. I didn't want your berries. I wanted to give you mine. They're a welcome present."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox comes halfway out of the burrow, ears up, looking at the basket.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "A present? For me?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes. Welcome to Honey Hollow!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The fox steps out, holding the end of his green scarf, with a shy smile.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'm Finn. I just moved here, from a forest far, far away. Everything here is new, and I don't know anyone. When you came running, I got scared."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn look at each other in surprise.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "I was scared too! I saw you when you arrived, but I was too shy to say hello."
+        },
+        {
+          "speaker": "finn",
+          "text": "You were scared of me?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And you were scared of me!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Both of them laughing: Finn holds his tummy, Little Bear covers his mouth.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear and Finn look at each other. And then they start to laugh."
+        },
+        {
+          "speaker": "finn",
+          "text": "I thought you were a berry thief!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A berry thief? Me?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit side by side on a mossy log, sharing the berries from the basket.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "They sit down on the mossy log and share the berries. One for Finn, one for Little Bear."
+        },
+        {
+          "speaker": "finn",
+          "text": "These are the best berries I've ever had."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn tilts his head, puzzled; Little Bear grins.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Tune... what?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! It's what I say when something is really, really good."
+        },
+        {
+          "speaker": "finn",
+          "text": "Tune-tastic! I like that."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn holds his green scarf softly in both paws.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "I like your scarf."
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you. My mama made it for me. It's my favorite thing in the whole world."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands up and points toward the meadow and the big oak; Finn's ears perk up.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Do you want to play tomorrow? I can show you the meadow. And I have a kite!"
+        },
+        {
+          "speaker": "finn",
+          "text": "A kite? Yes, please!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Little Bear runs into the hut, Mama and Papa Bear smiling.",
+      "characters": [
+        "little_bear",
+        "mama_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Mama! Papa! We talked! His name is Finn, and he isn't grumpy at all. He was just scared."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "I'm so proud of you, Little Bear."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks out of the window toward the woods, where a warm little light glows at the burrow.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Talking made everything better. And tomorrow, there's a kite to fly... and a surprise waiting in the big old oak tree. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

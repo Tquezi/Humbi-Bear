@@ -1,0 +1,123 @@
+{
+  "id": "little-bear-s-weather-fun",
+  "title": "Little Bear’s Weather Fun",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing basic weather types: sun, rain, wind, snow",
+  "tags": [
+    "weather",
+    "sun",
+    "rain",
+    "wind",
+    "snow",
+    "toddlers",
+    "learning",
+    "fun",
+    "seasons"
+  ],
+  "music_style": [
+    "folk pop",
+    "acoustic guitar",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sun shines bright up in the sky",
+        "Little Bear waves hi",
+        "Warm and golden on his face",
+        "Sun is such a happy place"
+      ],
+      "scene": "Little Bear looks happily at the bright sun outside in a blooming meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sun, rain, wind, and snow",
+        "Watch the weather as we go",
+        "Little Bear loves to see",
+        "All the weather happily"
+      ],
+      "scene": "Little Bear jumps with colorful umbrella in hand as raindrops fall gently."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Rain falls softly on the ground",
+        "Little Bear hears the sound",
+        "Splashing puddles everywhere",
+        "Rainy days with loving care"
+      ],
+      "scene": "Little Bear jumps joyfully into a big puddle wearing bright yellow boots."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sun, rain, wind, and snow",
+        "Watch the weather as we go",
+        "Little Bear loves to see",
+        "All the weather happily"
+      ],
+      "scene": "Little Bear holds his arms wide as rain gently falls with a happy smile."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Wind blows leaves across the ground",
+        "Little Bear hears the sound",
+        "Winds that whistle through the trees",
+        "Dancing in the gentle breeze"
+      ],
+      "scene": "Little Bear stands outside as autumn leaves swirl gently around him in the wind."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sun, rain, wind, and snow",
+        "Watch the weather as we go",
+        "Little Bear loves to see",
+        "All the weather happily"
+      ],
+      "scene": "Little Bear spins around with leaves flying around as the wind blows softly."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Snow falls softly, pure and white",
+        "Little Bear in delight",
+        "Making snowballs for a game",
+        "Winter fun is not the same"
+      ],
+      "scene": "Little Bear builds a small snowball with a big smile while snow falls gently."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sun, rain, wind, and snow",
+        "Watch the weather as we go",
+        "Little Bear loves to see",
+        "All the weather happily"
+      ],
+      "scene": "Little Bear waves goodbye while snow glistens on trees behind him."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

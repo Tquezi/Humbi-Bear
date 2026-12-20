@@ -1,0 +1,119 @@
+{
+  "id": "draw-shapes-in-the-air",
+  "not_before": "2026-11-19",
+  "title": "Draw Shapes in the Air",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Shapes with the whole body: a circle with the arm, a square with four steps, a triangle with three hops and a star with arms and legs",
+  "tags": [
+    "shapes song for kids",
+    "shape dance for toddlers",
+    "movement song for kids",
+    "circle square triangle song for kids",
+    "learning shapes song for toddlers"
+  ],
+  "music_style": [
+    "energetic and sweeping, with big swirling moves and a bright, open chorus",
+    "synth arpeggios, bright string ensemble, timpani hits and claves"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Draw a circle, start up top,",
+        "Swing around and do not stop,",
+        "Join the ends, no corners, none,",
+        "Round and smooth, my circle's done!"
+      ],
+      "scene": "In a wide sunny hilltop meadow with soft short grass and a few round bushes, the bear swings one arm in a big circle, leaving a soft glowing pastel-yellow light trail in the air shaped like a circle, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Draw a shape up in the air,",
+        "Circle, square, and star up there,",
+        "Stretch your arms and reach and bend,",
+        "Draw a shape from end to end!"
+      ],
+      "scene": "The bear stands in the sunny hilltop meadow with his arms out, soft glowing pastel light trails float around him in the shape of a circle, a square, a triangle and a star, Papa Bear in his cozy sky-blue knitted sweater draws a circle in the air with him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Step and turn, and step and turn,",
+        "Four straight sides, that's what we learn,",
+        "Corners pointy, sides the same,",
+        "Back at the start, what a game!"
+      ],
+      "scene": "In the sunny hilltop meadow, the bear takes big steps and turns, leaving a soft glowing mint-green square outline on the grass behind him, Papa Bear in his cozy sky-blue knitted sweater walks the square beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Draw a shape up in the air,",
+        "Circle, square, and star up there,",
+        "Stretch your arms and reach and bend,",
+        "Draw a shape from end to end!"
+      ],
+      "scene": "The bear stands inside a soft glowing mint-green square outline on the grass and points at one pointy corner with a proud grin, Papa Bear in his cozy sky-blue knitted sweater gives him a thumbs up, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Triangle time, three hops to make,",
+        "Three sharp corners, no mistake!",
+        "Hop and turn, the corners meet,",
+        "Triangle! Now tap your feet!"
+      ],
+      "scene": "In the sunny hilltop meadow, the bear does three big happy hops, leaving a soft glowing sky-blue triangle outline in the air, Finn the Fox with orange fur and a mint-green scarf hops along beside him, Papa Bear in his cozy sky-blue knitted sweater watches close by, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Draw a shape up in the air,",
+        "Circle, square, and star up there,",
+        "Stretch your arms and reach and bend,",
+        "Draw a shape from end to end!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf hold their paws together above their heads in a pointy triangle shape like a party hat, both giggling, Papa Bear in his cozy sky-blue knitted sweater laughs nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now a star! Jump out and spread,",
+        "Arms and legs and lift my head,",
+        "Five bright points, I shine so far,",
+        "Look at me, I am a star!"
+      ],
+      "scene": "In the sunny hilltop meadow, the bear jumps with his arms and legs spread wide, a soft glowing peach star outline shining around him, Finn the Fox with orange fur and a mint-green scarf cheers and Papa Bear in his cozy sky-blue knitted sweater watches close by, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Draw a shape up in the air,",
+        "Circle, square, and star up there,",
+        "Stretch your arms and reach and bend,",
+        "Draw a shape from end to end!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Papa Bear in his cozy sky-blue knitted sweater each make a big star shape with arms and legs spread, soft glowing pastel stars shining around them in the warm afternoon light, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

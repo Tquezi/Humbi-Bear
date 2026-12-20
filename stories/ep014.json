@@ -1,0 +1,345 @@
+{
+  "id": "ep014",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 14,
+  "title": "Puddles and Footprints",
+  "theme_de": "Genau hinschauen",
+  "summary_de": "Nach dem Regen entdeckt Dot in einer Pfütze einen grünen Wollfaden von Finns Schal. Die Freunde schauen ganz genau hin und folgen Faden um Faden einer Spur bis zum Bach. Hazel entdeckt fremde kleine Spuren: Pip folgt ihnen heimlich. Am Bach ist das Wasser zu schnell zum Hinübergehen.",
+  "summary": "After the rain, Dot finds a tiny green thread in a puddle. Is it from Finn's scarf? The friends look very, very carefully and follow a trail all the way to the stream.",
+  "lesson": "When we look closely, we can find things that others miss.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "looking closely",
+    "puddles",
+    "footprints",
+    "detectives"
+  ],
+  "music_mood": "playful",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Little Bear, Finn the fox cub and Dot the little duck crouch around a shiny puddle on a muddy autumn path, looking closely at a tiny green thread, like little detectives. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "dot"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Puddles and Footprints."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A fresh morning after the rain: puddles everywhere on the path; Dot splashes happily while Little Bear and Finn watch.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Finn felt grumpy, and then he found out he was sad. He said sorry to Dot, and they were friends again. Last night, it rained, and now there are puddles everywhere."
+        },
+        {
+          "speaker": "dot",
+          "text": "Puddles! Big ones, small ones, muddy ones, sparkly ones!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Careful, Dot! You're splashing everyone!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Sorry! Puddles make me so happy!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot stops at the edge of one puddle and peers into the water very carefully.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Splash! Splash! Then Dot stops. She looks into a puddle very carefully."
+        },
+        {
+          "speaker": "dot",
+          "text": "Wait! Look! There's something in here!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot holds up a tiny mint-green woolly thread on the tip of her wing; Finn and Little Bear lean in close.",
+      "characters": [
+        "dot",
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot holds up something tiny. A little green thread, soft and woolly."
+        },
+        {
+          "speaker": "finn",
+          "text": "That's from my scarf! I know it! That's my mama's wool!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear points along the muddy path; Finn and Dot follow his paw with their eyes.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "If the thread is here, maybe the wind blew the scarf this way. Let's look really carefully."
+        },
+        {
+          "speaker": "finn",
+          "text": "Like detectives!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn and Dot bend down low and look closely at the ground, the bushes and the grass.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'll look at the ground."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I'll look at the bushes."
+        },
+        {
+          "speaker": "dot",
+          "text": "And I'll look in the puddles!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The friends look very, very carefully. At the ground. At the bushes. At the grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel arrives and points at a thorny bush, where another tiny green thread is caught on a thorn.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Good morning! Are you looking for something? Oh! There's a green thread on this thorn too!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Another one! How did you see it?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "When you look slowly, you see more."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot and Hazel follow a little trail through wet grass and bushes toward the stream.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Thread by thread, the friends follow the trail. Past the bushes, through the wet grass, toward the stream."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Look! Footprints in the mud!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up of soft mud with many little footprints: bear paw prints, fox prints, duck footprints, tiny hedgehog prints, and a few small rabbit prints a little way behind. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "There are bear prints, fox prints, duck prints, and tiny hedgehog prints."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Those are our footprints. But look closely. These little ones... they're not ours."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Behind a bush in the distance, Pip the little grey bunny peeks out and watches quietly.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Behind a bush, someone small and grey is watching. It's Pip! She has been following them all morning, very quietly."
+        },
+        {
+          "speaker": "narrator",
+          "text": "She wants to say hello. But not yet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear turns around and looks back at the swaying grass; Finn looks too.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Is someone there?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "But when Little Bear turns around, there's only the wind in the grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot and Hazel reach the bank of the stream; the water is high and rushing fast after the rain.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then they reach the stream. After all the rain, the water is high and rushing fast. Swoosh, swoosh."
+        },
+        {
+          "speaker": "dot",
+          "text": "The trail goes right across the water!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn stands at the bank and points across the stream to the other side.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "My scarf must be over there, on the other side!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel gently holds Finn back from the edge of the rushing stream; Little Bear and Dot stand beside them.",
+      "characters": [
+        "hazel",
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Wait, Finn. The water is too fast. It's not safe to cross here."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hazel's right. We need a safe way across."
+        },
+        {
+          "speaker": "dot",
+          "text": "My secret reed path only goes to the stream. Not across it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits on the bank with his chin on his paws, looking across the water; Little Bear sits down next to him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "We were so close..."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We'll find a way, Finn. We always do."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "In the tall golden grass behind the friends, Pip the little grey bunny watches, her nose twitching, thinking hard.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "In the tall grass, Pip watches. Her nose twitches. Pip knows something. She knows a safe way across the stream. But will she be brave enough to tell them? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

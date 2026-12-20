@@ -1,0 +1,368 @@
+{
+  "id": "ep005",
+  "chapter": 1,
+  "chapter_title": "The New Neighbor",
+  "episode": 5,
+  "title": "Something Is Hiding in the Grass",
+  "theme_de": "Geduld mit Schüchternen",
+  "summary_de": "Beim Spielen im Laub raschelt es im hohen Gras. Finn will sofort nachsehen, Little Bear erinnert ihn: langsam ist freundlich. Es ist Pip, eine sehr schüchterne Häsin. Sie hoppelt davon, lässt aber eine kleine lila Blume für die beiden liegen. Grandpa Owl erklärt, dass manche Freunde einfach mehr Zeit brauchen.",
+  "summary": "Little Bear and Finn are jumping in the autumn leaves when something rustles in the tall grass. Who is hiding there? A gentle story about being patient with someone who is very, very shy.",
+  "lesson": "Some friends need a little more time. Being gentle and patient helps them feel safe.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Pip the Bunny",
+    "Grandpa Owl",
+    "Mama Bear"
+  ],
+  "tags": [
+    "shy",
+    "patience",
+    "autumn leaves",
+    "pip the bunny"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Little Bear and Finn the fox cub sit quietly in the autumn grass and smile at Pip, a tiny grey bunny who peeks shyly out of the tall golden grass. Orange autumn leaves around them. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "pip"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Something Is Hiding in the Grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A sunny autumn morning on the meadow: Little Bear and Finn stand next to a big pile of orange, red and yellow leaves.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear and Finn met Grandpa Owl in the big oak tree. Today, the meadow is full of colourful autumn leaves."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Look at this big pile of leaves! Ready, Finn?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Ready! One, two, three... jump!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn jump into the leaf pile; orange and red leaves fly up into the air all around them.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Whoosh! The leaves fly up into the air and float down again, like little boats."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Again! Again!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn lie on their backs in the leaves; behind them the tall golden grass at the edge of the meadow is moving.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then the two friends lie very still in the leaves. And suddenly, they hear something. Rustle, rustle."
+        },
+        {
+          "speaker": "finn",
+          "text": "Did you hear that?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It came from the tall grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close view of the tall golden grass swaying, as if something small is moving inside it. Nobody is visible.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The tall grass wiggles this way and that way. Rustle, rustle. Something is hiding in there."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn crouches with his tail up, ready to run toward the tall grass; Little Bear gently holds out a paw to stop him.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Let's go and look! Quick!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Wait, Finn. Remember what Papa said? Slow is friendly."
+        },
+        {
+          "speaker": "finn",
+          "text": "Oh... right. When you came running at me, I got scared too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit very still on the grass, a few steps away from the tall grass, their paws in their laps.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So they sit down, a few steps away. They don't run. They don't shout. They just wait, as quiet as two little mice."
+        },
+        {
+          "speaker": "narrator",
+          "text": "A ladybug crawls over Finn's paw. A leaf lands on Little Bear's ear. But they stay very still."
+        },
+        {
+          "speaker": "finn",
+          "text": "Waiting is hard.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I know. Hello, little one. We won't hurt you.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Between the blades of tall golden grass, Pip the tiny grey bunny peeks out shyly; only her head and long ears are visible.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Slowly, very slowly, two long ears appear. Then a little pink nose. And two shy eyes."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear waves gently and smiles; Finn sits very still next to him.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hi there. I'm Little Bear. And this is Finn."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hello.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip the little grey bunny twitches her ears, then hops back into the tall grass; only her fluffy tail is still visible.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The little bunny looks at them for a moment. Her ears twitch. And then... hop, hop, hop! She disappears into the grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks a little sad, his ears down; Little Bear pats his shoulder kindly.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Oh. She ran away. Did we do something wrong?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I don't think so. Maybe she just needs a little more time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl sits on a low branch of the big oak at the edge of the meadow and looks down kindly at Little Bear and Finn.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "From a low branch of the big oak, Grandpa Owl has been watching."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. You two were very gentle just now."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Grandpa Owl! Do you know who she is?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl talks wisely, one wing raised; Little Bear and Finn listen with big eyes.",
+      "characters": [
+        "grandpa_owl",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "That is Pip. She lives in the tall grass. Pip is very, very shy. Making friends takes her a long time."
+        },
+        {
+          "speaker": "finn",
+          "text": "How long?"
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "As long as it takes. Some friends are like flowers. They open slowly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn walk over to the place where Pip was hiding; a tiny purple flower lies on a flat grey stone.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear and Finn walk over to the place where Pip was hiding. And there, on a flat stone, lies something small."
+        },
+        {
+          "speaker": "finn",
+          "text": "Look! A flower!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear carefully holds a tiny purple flower in his paw; Finn leans in, smiling.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "A little purple flower. I think Pip left it for us."
+        },
+        {
+          "speaker": "finn",
+          "text": "For us? So she likes us?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Maybe this is her way of saying hello."
+        },
+        {
+          "speaker": "finn",
+          "text": "That's the quietest hello ever. And the nicest!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening inside the round hut: Little Bear puts the tiny purple flower into a little cup of water on the windowsill; Mama Bear stands beside him.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At home, Little Bear puts the flower in a tiny cup of water on the windowsill."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "What a pretty flower. Where did you find it?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "A shy bunny left it for us. Her name is Pip. Next time, we'll be gentle and patient again."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "That sounds just right."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The next morning at the round pond: the water glitters in the sun, a small blue hat bobs between the reeds, and water drops splash up into the air. No character is fully visible.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The next morning, down at the pond, something goes splash, splash, splash! And someone is chattering away. Who could that be? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

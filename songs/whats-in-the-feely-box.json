@@ -1,0 +1,119 @@
+{
+  "id": "whats-in-the-feely-box",
+  "not_before": "2026-11-25",
+  "title": "What's in the Feely Box?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Sense of touch: feeling and naming soft, bumpy, smooth and tickly things before looking",
+  "tags": [
+    "five senses song for kids",
+    "touch and feel song for toddlers",
+    "sense of touch song for kids",
+    "guessing game song for preschool",
+    "describing words song for kids"
+  ],
+  "music_style": [
+    "curious and bouncy, with a little hush before each paw comes out",
+    "celesta, pizzicato strings, soft clarinet and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Soft and fuzzy, warm and light,",
+        "Squeeze it gently, hold it tight,",
+        "Pull it out, it's fluffy red,",
+        "\"Mitten!\" That is what I said!"
+      ],
+      "scene": "In a cozy living room on a cream rug, the bear sits in front of a plain cardboard feely box with a round paw hole covered by soft cloth flaps and no letters and slides one paw inside with a curious face, Mama Bear in her soft peach apron with tiny white flowers sits beside him on the rug, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What's in the feely box today?",
+        "Paw goes in, I feel and say,",
+        "Soft or tickly, smooth or rough?",
+        "Feely box, so full of stuff!"
+      ],
+      "scene": "The bear holds up a soft fluffy red knitted mitten he pulled out through the paw hole of the plain cardboard feely box and proudly names it himself, Mama Bear in her soft peach apron with tiny white flowers beside him on the cream rug smiles back, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Bumpy, lumpy, hard and brown,",
+        "Bumps go up and bumps go down,",
+        "Pull it out, a pine cone, yay!",
+        "Finn found this one on the way!"
+      ],
+      "scene": "On the cream rug, the bear reaches into the plain cardboard feely box with a thinking face, Finn the Fox with orange fur and a mint-green scarf sits across from him and grins because he knows the secret, Mama Bear in her soft peach apron with tiny white flowers nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What's in the feely box today?",
+        "Paw goes in, I feel and say,",
+        "Soft or tickly, smooth or rough?",
+        "Feely box, so full of stuff!"
+      ],
+      "scene": "The bear holds up a big closed round brown pine cone with smooth rounded scales and no sharp tips, Finn the Fox with orange fur and a mint-green scarf points at it proudly, the plain cardboard feely box between them on the cream rug, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Cool and smooth, a shiny thing,",
+        "Tap it softly, ting-a-ling!",
+        "Out it comes, a shiny spoon,",
+        "Ting! It sings a tiny tune!"
+      ],
+      "scene": "On the cream rug, the bear feels inside the plain cardboard feely box and listens, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack sits next to him, eager to watch, Mama Bear in her soft peach apron with tiny white flowers sits nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What's in the feely box today?",
+        "Paw goes in, I feel and say,",
+        "Soft or tickly, smooth or rough?",
+        "Feely box, so full of stuff!"
+      ],
+      "scene": "The bear holds up a shiny rounded silver spoon from the plain cardboard feely box and taps it softly so it makes a tiny ting, looking delighted, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack claps, a soft glint on the spoon, Mama Bear in her soft peach apron with tiny white flowers smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Something tickly, light as air,",
+        "Feels like whiskers, feels like hair,",
+        "Pull it out, a feather white,",
+        "Blow it gently, watch its flight!"
+      ],
+      "scene": "The feely box holds only big things, each bigger than the bear's paw. On the cream rug, the bear's paw is inside the plain cardboard feely box and he giggles, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack giggles too with his whiskers twitching, Mama Bear in her soft peach apron with tiny white flowers sits close by, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "What's in the feely box today?",
+        "Paw goes in, I feel and say,",
+        "Soft or tickly, smooth or rough?",
+        "Feely box, so full of stuff!"
+      ],
+      "scene": "The bear blows a big soft white feather, longer than his paw, up into the air above the cream rug, it floats gently down, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack, Finn the Fox with orange fur and a mint-green scarf and Mama Bear in her soft peach apron with tiny white flowers watch it float and smile, the plain cardboard feely box with its round paw hole sits beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-14",
+  "written_by": "studio"
+}

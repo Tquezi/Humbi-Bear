@@ -1,0 +1,119 @@
+{
+  "id": "brush-the-tangles-out",
+  "not_before": "2026-12-07",
+  "title": "Brush the Tangles Out",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Body care: brushing fur and hair gently, starting at the ends, holding the fur above a knot and pausing when it pulls",
+  "tags": [
+    "hair brushing song for toddlers",
+    "brush your hair song for kids",
+    "morning routine song for kids",
+    "self care song for toddlers",
+    "tangles song for kids"
+  ],
+  "music_style": [
+    "bright, bouncy and gentle, a light swishy brush sound on every beat",
+    "ukulele, glockenspiel, soft brushed snare and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Up I hop and yawn so wide,",
+        "Look, my fur sticks out each side!",
+        "Papa brings my little brush,",
+        "Soft and gentle, there's no rush!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, the bear has just woken up and stretches with a big yawn next to his little bed, a few fluffy tufts of fur stick up on his head and arms, Papa Bear in his cozy sky-blue knitted sweater smiles in the doorway holding a soft wooden hairbrush with gentle round bristles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush the tangles out,",
+        "Tips go first, from paws to snout!",
+        "Every knot will come undone,",
+        "Shiny fur in morning sun!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, the bear sits on the low wooden stool while Papa Bear in his cozy sky-blue knitted sweater gently brushes a fluffy tuft on the bear's arm from the tip upwards with the soft wooden hairbrush, the bear smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a trick from Papa Bear:",
+        "Brush the ends with gentle care,",
+        "Hold the fur above the knot,",
+        "Tiny strokes right on that spot!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, Papa Bear in his cozy sky-blue knitted sweater kneels beside the bear on the low wooden stool and shows him the soft wooden hairbrush, the bear watches closely and nods, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush the tangles out,",
+        "Tips go first, from paws to snout!",
+        "Every knot will come undone,",
+        "Shiny fur in morning sun!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, Papa Bear in his cozy sky-blue knitted sweater holds a small fluffy tuft on the bear's arm still with one hand and makes tiny gentle strokes at its tip with the soft wooden hairbrush, the bear looks down and giggles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Ouch! I say, it pulled a bit,",
+        "Papa stops and down we sit,",
+        "One deep breath, a little rest,",
+        "Slowly, gently, that is best!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, the bear makes a small surprised face, Papa Bear in his cozy sky-blue knitted sweater has paused and lowered the soft wooden hairbrush, both sit together on the soft rug taking a calm deep breath, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush the tangles out,",
+        "Tips go first, from paws to snout!",
+        "Every knot will come undone,",
+        "Shiny fur in morning sun!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, the bear sits relaxed again on the low wooden stool and smiles while Papa Bear in his cozy sky-blue knitted sweater brushes very gently, the soft wooden hairbrush moving slowly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "No more tufts, my fur lies flat,",
+        "Papa gives my head a pat,",
+        "Now I try it, gentle too,",
+        "Little strokes, the way you do!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, the bear stands on the soft rug with smooth flat fluffy fur, Papa Bear in his cozy sky-blue knitted sweater gently pats the bear's head and hands him the soft wooden hairbrush, the bear holds it ready to try, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Brush, brush, brush the tangles out,",
+        "Tips go first, from paws to snout!",
+        "Every knot will come undone,",
+        "Shiny fur in morning sun!"
+      ],
+      "scene": "in the sunny bedroom of the bear family home with a small round mirror on the wall and a low wooden stool, the bear holds the soft wooden hairbrush himself and proudly brushes his own smooth arm in front of the small round mirror on the wall while morning sunlight comes through the window, Papa Bear in his cozy sky-blue knitted sweater claps nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

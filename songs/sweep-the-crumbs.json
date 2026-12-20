@@ -1,0 +1,119 @@
+{
+  "id": "sweep-the-crumbs",
+  "not_before": "2026-12-13",
+  "title": "Sweep the Crumbs Away",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Helping at home after breakfast: sweeping crumbs with a small broom into one pile, using a dustpan and putting them in the bin",
+  "tags": [
+    "helping song for kids",
+    "cleaning song for kids",
+    "tidy up song for toddlers",
+    "chores song for preschool",
+    "kitchen song for kids"
+  ],
+  "music_style": [
+    "cheerful, busy and bouncy, a light tidy-up shuffle",
+    "brushed snare, clarinet, pizzicato strings and glockenspiel"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Breakfast's over, plates are clear,",
+        "Lots of crumbs have landed here,",
+        "Crumbs of toast beneath my seat,",
+        "Muffin bits around my feet!"
+      ],
+      "scene": "In a bright cozy kitchen after breakfast, the table is cleared and small toast crumbs and muffin bits lie on the light wooden floor under the bear's little chair, the bear looks down at them with his paws on his hips, Mama Bear in her soft peach apron with tiny white flowers carries the empty plates to the counter, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweep the crumbs away, sweep, sweep,",
+        "Into one big tidy heap,",
+        "Little broom and little pan,",
+        "Helping out because I can!"
+      ],
+      "scene": "The bear sweeps the crumbs into a small heap on the light wooden kitchen floor with his child-sized broom, smiling proudly, Mama Bear in her soft peach apron with tiny white flowers smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Hold my broom with both paws tight,",
+        "Brush the crumbs from left and right,",
+        "Push them gently, swish and swoosh,",
+        "To the middle, in they whoosh!"
+      ],
+      "scene": "On the light wooden kitchen floor, the bear holds a small child-sized broom with both paws and sweeps the crumbs from both sides toward the middle into a little pile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweep the crumbs away, sweep, sweep,",
+        "Into one big tidy heap,",
+        "Little broom and little pan,",
+        "Helping out because I can!"
+      ],
+      "scene": "The bear swishes his small broom over the kitchen floor and the crumbs gather in one little pile in the middle, the bear grins proudly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Mama holds the dustpan flat,",
+        "In they tumble, pit-a-pat,",
+        "Carry slowly, side by side,",
+        "In the bin the crumbs all slide!"
+      ],
+      "scene": "In the bright kitchen, Mama Bear in her soft peach apron with tiny white flowers kneels and holds a small dustpan flat on the floor while the bear sweeps the little pile of crumbs into it with his small broom, a small kitchen bin with a lid stands nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweep the crumbs away, sweep, sweep,",
+        "Into one big tidy heap,",
+        "Little broom and little pan,",
+        "Helping out because I can!"
+      ],
+      "scene": "The bear walks slowly beside Mama Bear in her soft peach apron with tiny white flowers as she tips the crumbs from the dustpan into a small closed-top kitchen bin, both smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Look, one last crumb by the door,",
+        "Sweep it up, there are no more,",
+        "Shiny floor, so clean and bright,",
+        "Mama smiles, a job done right!"
+      ],
+      "scene": "In the bright kitchen, the bear spots one last tiny crumb near the kitchen door and sweeps it up with his small broom, the clean wooden floor shines, Mama Bear in her soft peach apron with tiny white flowers smiles from beside the table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweep the crumbs away, sweep, sweep,",
+        "Into one big tidy heap,",
+        "Little broom and little pan,",
+        "Helping out because I can!"
+      ],
+      "scene": "The bear holds up his small broom and dustpan proudly in the bright tidy kitchen with the shiny clean floor, Mama Bear in her soft peach apron with tiny white flowers gives him a warm hug from the side, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

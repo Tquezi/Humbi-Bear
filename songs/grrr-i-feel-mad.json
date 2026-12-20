@@ -1,0 +1,118 @@
+{
+  "id": "grrr-i-feel-mad",
+  "title": "Grrr! I Feel Mad",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Naming anger and handling it: stomp in place instead of hitting, squeeze a pillow, say it out loud, balloon breathing, breathe out slowly, hug, try again",
+  "tags": [
+    "feelings song for kids",
+    "angry feelings song for kids",
+    "big feelings song for toddlers",
+    "emotions song for kids",
+    "calm down song for kids"
+  ],
+  "music_style": [
+    "bouncy and playful with a big stomping beat, getting lighter and happier",
+    "tuba, stomping bass drum, handclaps, ukulele and xylophone"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "My red crayon snapped in two,",
+        "My cheeks get hot, what can I do?",
+        "My paws squeeze tight, my ears go flat,",
+        "I feel mad, and that is that!"
+      ],
+      "scene": "In the bear's cozy bedroom at a little drawing table next to his bed, a red crayon has just snapped in two on the paper, the bear stands beside the table with a grumpy frown, crossed arms and pink cheeks."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Grrr, grrr, I feel mad,",
+        "Feeling mad is not so bad,",
+        "Stomp, stomp, stomp in place,",
+        "Breathe out slow, a smiley face!"
+      ],
+      "scene": "The bear stomps in place on the soft rug with a grumpy face, Mama Bear in her soft peach apron with tiny white flowers kneels nearby, calm and smiling."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "When I'm mad, I never hit,",
+        "I squeeze my pillow just a bit,",
+        "Then I say it: \"I feel mad!\"",
+        "Talking helps, and I feel glad!"
+      ],
+      "scene": "The bear sits on the soft round rug beside his bed and squeezes his big soft pillow with both arms, Mama Bear in her soft peach apron with tiny white flowers kneels in front of him and listens kindly."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Grrr, grrr, I feel mad,",
+        "Feeling mad is not so bad,",
+        "Stomp, stomp, stomp in place,",
+        "Breathe out slow, a smiley face!"
+      ],
+      "scene": "The bear and Mama Bear in her soft peach apron with tiny white flowers stomp side by side on the bedroom rug, the bear's frown is getting smaller."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now I breathe in, big and wide,",
+        "Like a big balloon inside,",
+        "Then I blow out, whoosh, so slow,",
+        "Watch my grumpy feelings go!"
+      ],
+      "scene": "The bear puffs up his cheeks and spreads his arms wide like a big round balloon, a soft round pastel cloud floats beside him in his bedroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Grrr, grrr, I feel mad,",
+        "Feeling mad is not so bad,",
+        "Stomp, stomp, stomp in place,",
+        "Breathe out slow, a smiley face!"
+      ],
+      "scene": "The bear blows out slowly with round lips, little soft swirls of air float away, his face looks calm and happy again."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Big breath out, I feel brand new,",
+        "Mama hugs me, I hug too,",
+        "Now we draw a big balloon,",
+        "Mad came by, but left so soon!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers kneels on the rug and gives the bear a big warm hug, the two halves of the red crayon and some other crayons lie on the little drawing table beside them."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Grrr, grrr, I feel mad,",
+        "Feeling mad is not so bad,",
+        "Stomp, stomp, stomp in place,",
+        "Breathe out slow, a smiley face!"
+      ],
+      "scene": "The bear and Mama Bear in her soft peach apron with tiny white flowers have drawn a big colorful round balloon picture together with crayons at the little drawing table, the bear raises his arms and laughs."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

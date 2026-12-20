@@ -1,0 +1,96 @@
+{
+  "id": "under-the-sea-friends",
+  "title": "Under the Sea with Little Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Sea animals: fish, octopus, turtle, crab and whale",
+  "tags": [
+    "ocean song for kids",
+    "sea animals song",
+    "under the sea",
+    "fish song for toddlers",
+    "animal songs"
+  ],
+  "music_style": [
+    "dreamy calypso",
+    "steel drums, marimba and soft bass",
+    "playful and floaty"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear puts on his mask,",
+        "Diving down is quite a task,",
+        "Bubbles float up, blub, blub, blub,",
+        "Swimming with the fishy club."
+      ],
+      "scene": "The bear wearing a small snorkel mask dives into clear turquoise water near a sandy beach."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Under the sea, under the sea,",
+        "So many friends for you and me,",
+        "Swish your fins and swim along,",
+        "Sing an ocean bubble song!"
+      ],
+      "scene": "The bear swims among a school of colourful round fish and floating bubbles."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Octopus has arms of eight,",
+        "Waving hi, she's never late,",
+        "Turtle swims so calm and slow,",
+        "Crab walks sideways, to and fro."
+      ],
+      "scene": "A friendly pink octopus waves with all arms while a sea turtle glides nearby; the bear waves back."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Under the sea, under the sea,",
+        "So many friends for you and me,",
+        "Swish your fins and swim along,",
+        "Sing an ocean bubble song!"
+      ],
+      "scene": "A little red crab walks sideways across the sand while the bear copies it, everyone laughing."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Big blue whale sings a song,",
+        "Deep and gentle, slow and long,",
+        "Time to swim back to the shore,",
+        "We'll come back and see some more!"
+      ],
+      "scene": "A huge gentle blue whale swims below the bear, small bubbles shaped like music notes rising."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Under the sea, under the sea,",
+        "So many friends for you and me,",
+        "Swish your fins and swim along,",
+        "Sing an ocean bubble song!"
+      ],
+      "scene": "The bear sits on the beach wrapped in a towel, waving goodbye to the sea friends in the waves."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "shoes-on-lets-go",
+  "title": "Shoes On, Let's Go!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Getting dressed to go outside: socks, shoes, jacket and hat; left and right",
+  "tags": [
+    "getting dressed song for kids",
+    "put on your shoes song",
+    "toddler routine song",
+    "left and right song for kids"
+  ],
+  "music_style": [
+    "bouncy",
+    "bright piano, light drums, whistle melody and tambourine"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Time to go outside and play,",
+        "First we find our socks today,",
+        "Pull them up and wiggle toes,",
+        "Warm and cozy, off it goes!"
+      ],
+      "scene": "Inside the cozy round hut, the bear sits on a small rug by the door and pulls on a pair of striped socks, wiggling his toes."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shoes on, shoes on, let's go!",
+        "Left foot, right foot, one, two,",
+        "Wiggle, wiggle, stamp, stamp, stamp,",
+        "I can do it, so can you!"
+      ],
+      "scene": "The bear stamps his feet happily in his new sneakers on the rug, arms out wide."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a shoe for my left foot,",
+        "Here's a shoe for my right,",
+        "Push them in and press the strap,",
+        "Snug and cozy, nice and tight."
+      ],
+      "scene": "The bear sits on a little wooden bench by the door, pushing one paw into a small sneaker with a strap; the other sneaker waits beside him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shoes on, shoes on, let's go!",
+        "Left foot, right foot, one, two,",
+        "Wiggle, wiggle, stamp, stamp, stamp,",
+        "I can do it, so can you!"
+      ],
+      "scene": "Close view of the bear's two sneakers, one foot lifted, the bear smiling down at them."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now my jacket, arm by arm,",
+        "Zip it up to keep me warm,",
+        "Hat goes on my fuzzy ears,",
+        "Little Bear is ready, cheers!"
+      ],
+      "scene": "The bear stands proudly, zipping up a soft sky-blue jacket and wearing a knitted hat over his headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shoes on, shoes on, let's go!",
+        "Left foot, right foot, one, two,",
+        "Wiggle, wiggle, stamp, stamp, stamp,",
+        "I can do it, so can you!"
+      ],
+      "scene": "The bear marches in place by the door, jacket zipped, giving a happy thumbs-up with his paw."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Mama Bear holds out her hand,",
+        "Door is open, sun is bright,",
+        "Shoes on, jacket, hat and all,",
+        "Off we go, we did it right!"
+      ],
+      "scene": "Mama Bear in her peach apron with small white flowers holds out her paw at the open front door; sunshine and the meadow are outside."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Shoes on, shoes on, let's go!",
+        "Left foot, right foot, one, two,",
+        "Wiggle, wiggle, stamp, stamp, stamp,",
+        "I can do it, so can you!"
+      ],
+      "scene": "The bear and Mama Bear walk hand in hand along a sunny meadow path, the bear skipping."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "missing-mama-just-a-bit",
+  "not_before": "2026-12-16",
+  "title": "Missing Mama, Just a Bit",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Feelings: missing Mama during the day is normal; hug a cuddly toy, draw her a picture, play with a friend, and Mama comes back in the afternoon",
+  "tags": [
+    "missing mommy song for kids",
+    "separation anxiety song for toddlers",
+    "feelings song for kids",
+    "daycare song for kids",
+    "social emotional song for preschool"
+  ],
+  "music_style": [
+    "gentle, warm and hopeful, growing brighter and happier verse by verse",
+    "acoustic guitar, glockenspiel, soft piano and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Stacking blocks, I play and play,",
+        "Mama's not with me today,",
+        "Teddy's here, he's soft and brown,",
+        "Squeeze him tight and settle down."
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, the bear sits by a small block tower and pauses with a slightly wistful face, then hugs a small soft brown teddy bear toy with a pale blue ribbon and no headphones close to his chest, a few friendly little cartoon animal children play calmly in the background, a baby rabbit and a small squirrel, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Missing Mama, just a bit,",
+        "Here's a hug to help with it,",
+        "Mama comes to get me soon,",
+        "She'll be here this afternoon!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, the bear sits on a soft cushion and hugs a small soft brown teddy bear toy with a pale blue ribbon and no headphones with a calm, gentle face, golden light falls through the window, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "I can make a picture, too,",
+        "Mama, me, a sky of blue,",
+        "Fold it up and keep it near,",
+        "It's for Mama when she's here!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, the bear sits at the small drawing table and draws a simple crayon picture of a big bear and a small bear under a blue sky with a sun, the picture has no letters or words, a small soft brown teddy bear toy with a pale blue ribbon and no headphones sits beside him on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Missing Mama, just a bit,",
+        "Here's a hug to help with it,",
+        "Mama comes to get me soon,",
+        "She'll be here this afternoon!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, the bear proudly holds up his crayon picture of a big bear and a small bear under a blue sky, the picture has no letters or words, a small soft brown teddy bear toy with a pale blue ribbon and no headphones leans against him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Hazel comes and sits close by,",
+        "\"Want to roll the ball? Let's try!\"",
+        "Back and forth, we roll and play,",
+        "Missing feeling floats away."
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses sits down next to the bear on the soft rug with a kind smile and holds out a soft red ball, the bear looks up and starts to smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Missing Mama, just a bit,",
+        "Here's a hug to help with it,",
+        "Mama comes to get me soon,",
+        "She'll be here this afternoon!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, the bear and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses roll a soft red ball back and forth across the soft rug, both laughing, a small soft brown teddy bear toy with a pale blue ribbon and no headphones sits on a cushion and watches, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Afternoon, the clock goes ding,",
+        "Mama's here! I hop and sing!",
+        "Here's my picture, made with care,",
+        "Mama hugs me, Teddy's there!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, a simple round wall clock with no numbers hangs above the low shelf, Mama Bear in her soft peach apron with tiny white flowers kneels by the low shelf of wooden blocks with one arm around the bear and unfolds his crayon picture with a delighted smile, the bear hops beside her and points at the big bear and the small bear in the picture, the picture has no letters or words, a small soft brown teddy bear toy with a pale blue ribbon and no headphones tucked under his arm, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Missing Mama, just a bit,",
+        "Here's a hug to help with it,",
+        "Mama comes to get me soon,",
+        "She'll be here this afternoon!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks, a small drawing table and warm afternoon light through the window, Mama Bear in her soft peach apron with tiny white flowers kneels and hugs the bear warmly, the bear holds his crayon picture and a small soft brown teddy bear toy with a pale blue ribbon and no headphones, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses waves goodbye with a happy smile, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

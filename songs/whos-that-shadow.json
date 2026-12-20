@@ -1,0 +1,119 @@
+{
+  "id": "whos-that-shadow",
+  "not_before": "2026-11-23",
+  "title": "Who's That Shadow?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Feeling brave in the dark: shining a light shows that shadows come from everyday things like a coat, a toy and a hat",
+  "tags": [
+    "scared of the dark song for kids",
+    "night light song for toddlers",
+    "shadow song for kids",
+    "brave song for kids",
+    "feelings song for preschool"
+  ],
+  "music_style": [
+    "gentle and warm at a medium tempo, curious and reassuring, not a lullaby",
+    "soft acoustic guitar, celesta, warm cello and light brushed snare"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Night light glowing by my bed,",
+        "\"Funny shape up there,\" I said,",
+        "Click! My flashlight, have a look,",
+        "Just my coat upon the hook!"
+      ],
+      "scene": "In a cozy bedroom in the evening, softly lit in warm golden tones, not dark, a small warm night light glows softly, the bear sits up in his bed with a soft blanket and looks curiously at a long soft shadow on the pastel wall, the shadow is soft pale grey with no face, no eyes, no teeth and no claws, then shines a small flashlight at a coat hanging on a hook by the door, the shadow clearly comes from the coat, the flashlight beam never points at anyone's face, Mama Bear in her soft peach apron with tiny white flowers sits on the edge of the bed beside him, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who's that shadow, stretching tall?",
+        "Shine my light up on the wall,",
+        "Mama's near, I'm feeling brave,",
+        "Shadow, shadow, give a wave!"
+      ],
+      "scene": "The bear holds his small flashlight and shines a soft round beam onto the pastel bedroom wall, Mama Bear in her soft peach apron with tiny white flowers sits right beside him on the bed with an arm around him and smiles, a small warm night light glows softly, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Now a shape with ears that flop,",
+        "Shine my light up to the top,",
+        "On the shelf, oh look, it's you,",
+        "Just my toy pup, soft and new!"
+      ],
+      "scene": "The bear shines his small flashlight up at a low wall shelf where a small plush toy puppy with floppy cream ears sits, its soft shadow with floppy ears on the wall above, the shadow is soft pale grey with no face, no eyes, no teeth and no claws, Mama Bear in her soft peach apron with tiny white flowers sits beside him, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who's that shadow, stretching tall?",
+        "Shine my light up on the wall,",
+        "Mama's near, I'm feeling brave,",
+        "Shadow, shadow, give a wave!"
+      ],
+      "scene": "The bear waves at the wall, Mama Bear in her soft peach apron with tiny white flowers sits on the bed beside him and waves too, a small warm night light glows softly, the small plush puppy sits on the shelf, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "On my chair, a shape so round,",
+        "Finn's warm hat! Look what I found!",
+        "He forgot it after play,",
+        "I'll give it back another day!"
+      ],
+      "scene": "The bear shines his flashlight at a small chair where Finn's small mint-green knitted beanie with a white pompom lies, the round soft shadow on the wall, the shadow is soft pale grey with no face, no eyes, no teeth and no claws, the shadow comes from the beanie, Mama Bear in her soft peach apron with tiny white flowers beside him smiles, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who's that shadow, stretching tall?",
+        "Shine my light up on the wall,",
+        "Mama's near, I'm feeling brave,",
+        "Shadow, shadow, give a wave!"
+      ],
+      "scene": "The bear holds Finn's small mint-green knitted beanie with a white pompom in his paws and smiles, Mama Bear in her soft peach apron with tiny white flowers sits close on the bed, a small warm night light glows softly, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Mama clicks the lamp on, bright,",
+        "All the shapes are gone from sight,",
+        "Paws together, not afraid,",
+        "Look, a shadow bird I made!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers switches on a warm bedside lamp, the cozy bedroom is bright and friendly, the coat on the hook, the plush puppy on the shelf and Finn's small mint-green knitted beanie with a white pompom on the chair are all clearly visible, the bear smiles in bed, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Who's that shadow, stretching tall?",
+        "Shine my light up on the wall,",
+        "Mama's near, I'm feeling brave,",
+        "Shadow, shadow, give a wave!"
+      ],
+      "scene": "In the bright cozy bedroom with the warm bedside lamp on, the bear holds up his paws near the lamp and makes a small friendly bird-shaped shadow on the wall, Mama Bear in her soft peach apron with tiny white flowers sits beside him on the bed and laughs together with him, nothing scary, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-13",
+  "written_by": "studio"
+}

@@ -1,0 +1,376 @@
+{
+  "id": "ep044",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 44,
+  "title": "Everyone Has a Job",
+  "theme_de": "Jeder kann etwas",
+  "summary_de": "Papa Bear bringt Leiter und Bretter, Benny verteilt die Aufgaben: Finn klettert, aber nur mit Papa Bear und gesichert, Hazel sortiert die Nägel, Pip und Milo sammeln Moos für die Kissen, Dot holt Wasser. Little Bear soll Bretter tragen und findet das langweilig. Dann wird genau sein Brett gebraucht, und er merkt: Jede Aufgabe ist wichtig. Am Abend ist der Boden fertig.",
+  "summary": "The building begins! Benny gives everyone a job. Finn gets to climb with Papa Bear, but Little Bear only has to carry planks. Is his job important too?",
+  "lesson": "Every job is important, and every friend can help in their own way.",
+  "cast": [
+    "Little Bear",
+    "Benny the Beaver",
+    "Papa Bear",
+    "Finn the Fox",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Dot the Duck"
+  ],
+  "tags": [
+    "teamwork",
+    "jobs",
+    "helping",
+    "treehouse"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear proudly carries a wooden plank under the big oak while Benny the young beaver with his tool belt cheers him on and Papa Bear holds a ladder. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "benny",
+    "papa_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Everyone Has a Job."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning under the big oak: Papa Bear arrives carrying a wooden ladder, and Benny stands next to a stack of planks with the plan.",
+      "characters": [
+        "papa_bear",
+        "benny",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends made one plan together. Today, the building begins! Papa Bear brings his big ladder."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Good morning, builders!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Good morning, Papa! We're ready!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny's tool belt jingles. He has a little hammer, a little saw and a piece of chalk."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny holds up the plan and looks at the friends.",
+      "characters": [
+        "benny",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "A good team needs jobs. Everyone gets one."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny talks to Finn; Papa Bear stands beside them with the ladder.",
+      "characters": [
+        "benny",
+        "finn",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Finn, you're a good climber. You help Papa Bear on the branch. With the safety rope, always."
+        },
+        {
+          "speaker": "finn",
+          "text": "Yes! I get to climb!"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "With me, Finn. Always with me."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny gives Hazel a wooden box of nails; Hazel looks at them through her round glasses.",
+      "characters": [
+        "benny",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Hazel, you're careful. Can you sort the nails? Big ones here, small ones there. They're pointy."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Pointy things are my specialty."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Hazel knows all about being pointy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny talks to Pip, Milo and Dot; Pip holds a basket, Dot holds a bucket.",
+      "characters": [
+        "benny",
+        "pip",
+        "milo",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Pip and Milo, we need soft moss for the cushions. Dot, we need water for the mud. And for thirsty builders!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Water? That's my favourite!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot is so happy, she does a little dance. Splish, splash!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks up at Benny, waiting.",
+      "characters": [
+        "little_bear",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "And me? What's my job?"
+        },
+        {
+          "speaker": "benny",
+          "text": "You carry the planks with me. And hold them steady."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Oh. Okay.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Carrying planks doesn't sound very exciting."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear and Finn work on the wide branch, Finn wearing a safety rope; Papa Bear hammers a plank.",
+      "characters": [
+        "papa_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Up on the branch, Papa Bear hammers. Tap, tap, tap. And Finn helps hold the planks, with the safety rope around his tummy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel sorts nails into neat little piles on a tree stump.",
+      "characters": [
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hazel sorts the nails. Big ones here. Small ones there. Every pile is perfect."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Big, big, small, small. Very tidy."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip and Milo gather soft green moss into a basket at the edge of the woods.",
+      "characters": [
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip and Milo collect moss. Milo finds the softest moss of all."
+        },
+        {
+          "speaker": "milo",
+          "text": "This one is like a cloud!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And Pip hums her little song."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot waddles with a bucket of water, splashing a little over the edge.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Oops! Just a little splash! Okay, a big splash!"
+        },
+        {
+          "speaker": "benny",
+          "text": "That's okay, Dot. A little water makes good mud!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear carries a plank and sighs.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear carries plank after plank. He holds them steady. Again and again."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Finn gets to climb. I only carry.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "He feels a little bit left out."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear calls down from the branch; Little Bear hurries with a plank to the ladder.",
+      "characters": [
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "We need one more plank! Quick!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear is right there. He lifts his plank up, just in time."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "Perfect, Little Bear!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny smiles at Little Bear and pats him on the back.",
+      "characters": [
+        "benny",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Without your planks, there's no floor. And without Hazel's nails, no planks stay on. And without Dot's water, no mud."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Every job is important. Even carrying!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear stands up a little taller. His job matters too."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: the wooden floor of the treehouse is finished on the wide branch of the oak; the friends look up proudly.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! The floor is done!"
+        },
+        {
+          "speaker": "benny",
+          "text": "And everyone helped build it."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The friends look up at their floor. It's only a floor. But it's their floor."
+        },
+        {
+          "speaker": "dot",
+          "text": "Can we stand on it?"
+        },
+        {
+          "speaker": "benny",
+          "text": "Tomorrow. With Papa Bear, one at a time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: the new treehouse floor on the oak branch under the stars. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Soon, the treehouse gets walls, a roof and a door. But when it's time to paint the door, Finn and Dot have very different ideas. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

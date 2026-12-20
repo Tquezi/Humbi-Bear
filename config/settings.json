@@ -1,0 +1,549 @@
+{
+  "_hinweis": "Zentrale Einstellungen der Pipeline. Werte hier aendern, nicht im Code.",
+  "videos_per_run": 1,
+  "schedule": {
+    "_hinweis": "Zeitfenster fuer NEUE Lieder in UTC (Wien = UTC+1 im Winter, UTC+2 im Sommer). Ein Eintrag = ein Lied pro Tag. Seit 3.12.2026 nur noch 1 Lied pro Tag ab 12:00 UTC (weniger Massenware-Eindruck). Lange Videos: compilation (Samstag 14:00 UTC = 9:00 US-Ostkueste) und lullaby (Sonntag 17:00), siehe src/weekly.py. Verpasste Fenster holt der naechste Lauf nach.",
+    "slot_hours_utc": [12],
+    "max_failed_attempts_per_day": 3,
+    "max_catch_up": 1,
+    "_hinweis_lullaby_every": "Schlaflieder (\"category\": \"lullaby\" im Lied) wechseln sich nach den vorproduzierten Liedern (assets/prepared) mit den normalen Liedern ab: jedes lullaby_every-te Lied ist ein Schlaflied (2 = abwechselnd). 0 = nicht einflechten.",
+    "lullaby_every": 2,
+    "_hinweis_lullaby_from": "Ab diesem Tag (UTC) werden Schlaflieder auch zwischen die vorproduzierten Lieder gestreut (diese bleiben vor allen anderen normalen Liedern). Vorher erst nach den vorproduzierten.",
+    "lullaby_from": "2026-12-12"
+  },
+  "min_duration_sec": 120,
+  "video": {
+    "_hinweis": "Lieder in 720p (Make Core erlaubt bis 100 MB pro Datei). Qualitaet ueber crf (kleiner = schaerfer und groesser). max_file_mb ist nur eine Sicherheitsgrenze.",
+    "width": 1280,
+    "height": 720,
+    "fps": 25,
+    "crossfade_sec": 0.6,
+    "crf": 22,
+    "max_file_mb": 90,
+    "audio_kbps": 160
+  },
+  "fast_start": {
+    "_hinweis": "Schneller Anfang fuer Lieder (src/fast_start.py): keine Titelkarte, Gesang fast sofort (Vorlauf wird bis lead_sec vor das erste Wort gekuerzt, hoechstens max_trim_sec), sofort Humbi gross, bis until_sec etwa alle shot_sec Sekunden eine neue ruhige Ansicht. Gilt nie fuer Schlaflieder (category lullaby). enabled false = wie bisher (seit 9.12.2026 eingeschaltet).",
+    "enabled": true,
+    "lead_sec": 0.8,
+    "max_trim_sec": 12,
+    "until_sec": 20,
+    "shot_sec": 3.5
+  },
+  "music": {
+    "_hinweis": "ElevenLabs Music. music_v1 haelt die Abschnittslaengen genau ein (wichtig fuer die Mindestlaenge). music_v2_5 klingt besser, haelt Laengen aber nicht garantiert ein.",
+    "model_id": "music_v1",
+    "output_format": "mp3_44100_128",
+    "global_styles": [
+      "children's nursery rhyme",
+      "clear warm friendly female vocal, every word easy to understand",
+      "simple catchy sing-along melody",
+      "ukulele, glockenspiel, soft piano, light hand percussion",
+      "happy, gentle, cozy",
+      "moderate tempo for toddlers"
+    ],
+    "_hinweis_lullaby": "Lieder mit \"category\": \"lullaby\" nutzen lullaby_global_styles statt global_styles (kein happy/moderate tempo) und zusaetzlich lullaby_negative_styles.",
+    "lullaby_global_styles": [
+      "soft lullaby for toddlers",
+      "gentle, quiet, hushed warm female vocal, every word easy to understand",
+      "simple soothing melody",
+      "music box, soft piano, harp, no percussion",
+      "calm, tender, cozy and sleepy",
+      "slow tempo, about 60 beats per minute"
+    ],
+    "lullaby_negative_styles": [
+      "upbeat",
+      "bouncy",
+      "fast tempo",
+      "drums",
+      "percussion",
+      "hand claps",
+      "loud",
+      "energetic"
+    ],
+    "negative_styles": [
+      "explicit",
+      "rap",
+      "heavy drums",
+      "distorted guitar",
+      "heavy autotune",
+      "sad",
+      "dark",
+      "scary"
+    ]
+  },
+  "images": {
+    "_hinweis": "Szenenbilder ueber Gemini (seit 3.12., OpenAI gpt-image-1-mini wurde abgeschaltet). model: gemini-3.1-flash-image (Standard, guenstig) oder gemini-3-pro-image (besser, teurer). Humbi-Vorlage und Vorlagen weiterer Figuren aus gemini_refs_dir gehen immer mit. Lieder mit fertigen Bildern in prepared_dir/<song-id>/scene_XX_Y.jpg nutzen diese statt neuer Bilder; prepared_first = diese Lieder kommen zuerst dran (auch vor not_before). provider openai = alter Weg mit reference_images. gemini_since = erster Tag (UTC) mit Gemini-Bildern: Lieder, die ab diesem Tag veroeffentlicht wurden, gelten als neuer Stil, fruehere als alter Stil (Feld image_style im Lied gewinnt). Sammel- und Schlaflied-Videos mischen alte und neue Lieder nie (src/weekly.py).",
+    "provider": "gemini",
+    "gemini_since": "2026-12-03",
+    "model": "gemini-3.1-flash-image",
+    "gemini_refs_dir": "assets/brand/gemini",
+    "prepared_dir": "assets/prepared",
+    "prepared_first": true,
+    "quality": "medium",
+    "size": "1536x1024",
+    "reference_images": ["assets/brand/bear_full.png", "assets/brand/bear.png"]
+  },
+  "songwriter": {
+    "_hinweis": "Schreibt automatisch neue eigene Lieder, wenn weniger als min_queue unveroeffentlichte Lieder uebrig sind. Seit 26.10. nur Reserve: das Studio fuellt den Vorrat vor (Entscheidung Owner), die Automatik springt erst ein, wenn der Vorrat leer ist.",
+    "enabled": true,
+    "model": "gpt-4.1-mini",
+    "min_queue": 1,
+    "batch_size": 3,
+    "focus": {
+      "_hinweis": "Aus der Kanalstatistik (Claude, Stand 26.10.): Lieder mit boost-Woertern kommen in der Warteschlange zuerst, lower-Woerter zuletzt (gesucht in Titel, Tags, Lernziel). prompt geht an den Liedschreiber. Wird bei der woechentlichen Statistik-Pruefung angepasst.",
+      "boost": ["bath", "bubble", "brush", "teeth", "tidy", "wash", "sharing", "share", "kind", "count", "apple", "color", "colour", "move", "dance", "garden", "shape", "hop", "jump", "feeling", "friend"],
+      "lower": ["goodnight", "lullaby", "sleep", "bedtime", "autumn", "vehicle", "vroom", "family", "animal parade", "under the sea", "ocean", "rainy", "puddle", "umbrella", "weather"],
+      "prompt": "Channel statistics: upbeat songs about daily routines (bath time, brushing teeth, tidying up, washing hands), sharing and kindness, counting, colours and moving or dancing keep toddlers watching to the end (about 90 percent). Slow lullabies lose half of the viewers in the first 20 percent of the song. Prefer these strong themes with fresh ideas and new titles, keep every song upbeat and bouncy, and write at most one calm song per batch. Shapes with movement (hop, jump or dance with shapes) and songs about feelings and friendship work especially well. Avoid animal parades, under-the-sea songs and rain or weather songs for now, and do not start titles with Little Bear's."
+    }
+  },
+  "compilation": {
+    "_hinweis": "Woechentliches Themen-Sammelvideo (src/compilation.py, Faelligkeit src/weekly.py): am weekday (0 = Montag ... 6 = Sonntag, UTC) ab hour_utc, 30-45 Minuten aus veroeffentlichten Liedern im GitHub-Release song-library (nicht loeschen). Thema: Saisonthema (months) zuerst, sonst das Thema, das am laengsten nicht dran war. Lieder, die in den wenigsten langen Videos waren, zuerst. Nie dieselbe Liederliste zweimal, hoechstens max_overlap gleiche Lieder wie ein frueheres Sammelvideo. Eigenes Gemini-Thumbnail (thumb_text in der freien Ecke). Kodiert mit Bitraten-Deckel unter max_file_mb (Make Core: 100 MB pro Datei). playlist_id leer = keine Playlist (Thema kann eigene playlist_id haben).",
+    "enabled": true,
+    "weekday": 5,
+    "hour_utc": 14,
+    "max_attempts_per_day": 2,
+    "target_min": 32,
+    "min_min": 30,
+    "max_min": 45,
+    "_hinweis_rotation": "Owner-Regel 5.12.2026 (Klarstellung): Themen duerfen sich jede Woche wiederholen (z. B. Winter jeden Samstag im Dezember). theme_cooldown_days = 0 heisst keine Themen-Sperre (>0 = dasselbe Thema hoechstens alle so viele Tage). Verboten ist nur, dass ein Sammelvideo im Kern dasselbe Video ist wie ein frueheres: hoechstens max_overlap (30 %) gleiche Lieder wie jedes fruehere Sammelvideo, alt/neu nie gemischt.",
+    "theme_cooldown_days": 0,
+    "max_overlap": 0.3,
+    "max_file_mb": 92,
+    "audio_kbps": 112,
+    "crf": 23,
+    "playlist_id": "PLHVeRtDJ53ks",
+    "_hinweis_sunday_old_until": "Sonntags-Ersatz-Sammelvideo (wenn das Schlaflied-Video ausfaellt): alte Lieder (OpenAI-Stil) nur bis einschliesslich diesem Tag (UTC). Danach nur neue Gemini-Lieder; reichen sie nicht fuer min_min Minuten ohne Doppelung, faellt der Sonntag aus. Leer = alte Lieder immer erlaubt.",
+    "sunday_old_until": "2026-12-13",
+    "themes": [
+      {
+        "key": "winter",
+        "name": "Cozy Winter Songs",
+        "title": "Cozy Winter Songs with Humbi Bear",
+        "thumb_text": "Cozy Winter Songs",
+        "months": [12, 1],
+        "min_core_songs": 5,
+        "fill_from": ["routines", "friends"],
+        "friends": ["finn"],
+        "motif": "Humbi in a warm knitted hat and scarf in a gentle snowy winter scene with a small decorated tree and a wrapped present, soft snowflakes.",
+        "intro": "Snow, warm mittens, cocoa and little gifts: {minutes} minutes of cozy winter sing-along songs with Humbi and his friends, with on-screen lyrics.",
+        "hashtags": "#wintersongs #kidssongs #humbibear",
+        "tags": ["winter songs for kids", "christmas songs for toddlers", "snow songs"],
+        "keywords": ["snow", "winter", "christmas", "gift", "present", "tree", "cocoa", "ice", "mitten", "sled", "cold", "chilly", "holiday", "twinkle", "scarf", "snowflake", "frost", "cookie", "wrap"]
+      },
+      {
+        "key": "moving",
+        "name": "Move and Dance Songs",
+        "title": "Move and Dance with Humbi Bear",
+        "thumb_text": "Move and Dance",
+        "friends": ["dot"],
+        "motif": "Humbi dancing happily with arms up on a sunny meadow, a little duck friend dancing along.",
+        "intro": "Jump, stomp, wiggle and freeze! {minutes} minutes of movement songs that get little ones moving, with on-screen lyrics.",
+        "hashtags": "#movementsongs #kidssongs #humbibear",
+        "tags": ["movement songs for kids", "dance songs for toddlers", "action songs"],
+        "keywords": ["move", "moving", "dance", "jump", "hop", "wiggle", "freeze", "march", "stomp", "clap", "shake", "stretch", "crawl", "run", "spin", "tiptoe", "tip-toe", "band", "drum", "zigzag", "over", "roll", "body", "exercise"]
+      },
+      {
+        "key": "routines",
+        "name": "Daily Routine Songs",
+        "title": "Bath, Brush and Bedtime Routines with Humbi Bear",
+        "thumb_text": "Splash and Brush",
+        "friends": [],
+        "motif": "Humbi in a bubbly bath with a toothbrush and a rubber duck, soft bubbles floating, cozy bathroom.",
+        "intro": "Brush your teeth, wash your hands, splash in the bath and get dressed: {minutes} minutes of everyday routine songs with Humbi, with on-screen lyrics.",
+        "hashtags": "#dailyroutine #kidssongs #humbibear",
+        "tags": ["daily routine songs", "bath song for kids", "brush teeth song"],
+        "keywords": ["brush", "teeth", "bath", "wash", "potty", "tidy", "dress", "shoes", "coat", "button", "spoon", "nails", "nose", "sneeze", "clean", "bubble", "hands", "hair", "tangles", "cream", "spill", "tub", "routine", "doctor", "table"]
+      },
+      {
+        "key": "friends",
+        "name": "Feelings and Friendship Songs",
+        "title": "Feelings and Friends with Humbi Bear",
+        "thumb_text": "Feelings and Friends",
+        "friends": ["pip"],
+        "motif": "Humbi giving a warm hug to a shy little grey bunny friend on a sunny meadow, both smiling.",
+        "intro": "Sharing, saying sorry, waiting your turn and big feelings: {minutes} minutes of kind songs about friendship with Humbi, with on-screen lyrics.",
+        "hashtags": "#feelings #kidssongs #humbibear",
+        "tags": ["feelings songs for kids", "friendship songs", "kindness songs"],
+        "keywords": ["feeling", "friend", "share", "sharing", "kind", "sorry", "mad", "wait", "turn", "help", "together", "thank", "please", "brave", "tried", "family", "hug", "love", "excuse", "trade", "cheer", "win"]
+      },
+      {
+        "key": "learning",
+        "name": "Counting, Colors and Shapes",
+        "title": "Counting, Colors and Shapes with Humbi Bear",
+        "thumb_text": "Count with Humbi",
+        "friends": ["hazel"],
+        "motif": "Humbi happily counting colourful wooden blocks and shapes on a playroom rug, a little hedgehog friend helping.",
+        "intro": "Count, sort colours, find shapes and compare big and small: {minutes} minutes of learning songs with Humbi, with on-screen lyrics.",
+        "hashtags": "#learningsongs #kidssongs #humbibear",
+        "tags": ["counting songs for kids", "colors song", "shapes song for toddlers"],
+        "keywords": ["count", "number", "color", "colour", "shape", "big", "small", "heavy", "light", "float", "sink", "letter", "opposite", "high", "low", "fast", "slow", "guess", "dice", "full", "empty", "half", "steps", "five", "ten"]
+      }
+    ],
+    "specials": [
+      {
+        "_hinweis": "Einmaliges 30-Min.-Sammelvideo (Experiment, Owner 26.10./28.10.). Laeuft nur am date (UTC), zaehlt beim Upload-Limit mit, aendert das Sonntags-Video nicht. Kein Video (nur Telegram-Hinweis), wenn ein Lied im Archiv fehlt, das Thumbnail fehlt oder es kuerzer als min_sec ist. Liederliste ist ein Entwurf, Abgleich am 11.11.",
+        "date": "2026-11-18",
+        "key": "daily-routines-30",
+        "title": "Daily Routine Songs for Toddlers 🛁🪥 | 30 Min Kids Songs | Humbi Bear",
+        "intro": "Spend a whole day with Humbi! Stretch in the morning, brush your teeth, put on your shoes, wash your hands, tidy up and end the day with a bubbly bath – 14 cheerful daily routine songs for toddlers and preschoolers, with on-screen lyrics.",
+        "hashtags": "#dailyroutine #kidssongs #toddlersongs",
+        "tags": ["daily routine songs", "daily routine for kids", "routine songs for toddlers", "bath song for kids", "potty training song", "hand washing song"],
+        "min_sec": 1740,
+        "songs": [
+          "little-bear-s-morning-stretch",
+          "brush-brush-little-bear",
+          "shoes-on-lets-go",
+          "little-bear-s-rainbow-parade",
+          "little-bear-s-washing-hands",
+          "potty-time",
+          "little-bear-s-shape-dance",
+          "little-bear-s-sharing-day",
+          "counting-little-paws",
+          "little-bear-s-tidy-toy-time",
+          "please-and-thank-you",
+          "freeze-and-wiggle",
+          "try-a-little-bite",
+          "little-bear-s-bath-time-bop"
+        ],
+        "thumbnail": "assets/compilations/daily-routines-30.jpg"
+      }
+    ]
+  },
+  "lullaby": {
+    "_hinweis": "Woechentliches Schlaflied-Video (src/lullaby.py): am weekday ab hour_utc (UTC), 60-90 Minuten nur aus ruhigen Liedern im Lieder-Archiv. Ruhig = Wertung >= min_score (calm_words im Musikstil doppelt, im Titel/Tags einfach, busy_words ziehen ab) oder in include; exclude = nie. Owner-Regel: nur mit mindestens min_songs (10) verschiedenen veroeffentlichten ruhigen Liedern, jedes Lied hoechstens max_repeats (2) mal pro Video; reicht das nicht fuer min_min Minuten, faellt der Sonntag aus (Log-Zeile + Telegram). Lieder mit \"category\": \"lullaby\" zaehlen immer als ruhig. Bild: eine neue dunkle Gemini-Abend-Szene pro Video (auch Thumbnail, gespeichert in scenes_dir), fruehere Szenen wechseln sich ab, Blende ueber Schwarz zwischen den Liedern. Nie dieselbe Liste zweimal; require_new_song true = mindestens ein Lied, das im letzten Schlaflied-Video fehlte (sonst Woche aussetzen).",
+    "enabled": true,
+    "weekday": 6,
+    "hour_utc": 17,
+    "max_attempts_per_day": 2,
+    "target_min": 62,
+    "min_min": 60,
+    "max_min": 90,
+    "min_songs": 10,
+    "max_repeats": 2,
+    "min_score": 5,
+    "require_new_song": false,
+    "_hinweis_fallback": "Owner-Regel 5.12.2026: faellt das Schlaflied-Video aus (zu wenige ruhige Lieder pro Bildstil), kommt sonntags stattdessen ein zweites Sammelvideo (30-45 Min., Einstellungen und Playlist wie compilation) mit anderem Thema als samstags, hoechstens max_overlap gleiche Lieder zu jedem frueheren Sammelvideo, alt/neu nie gemischt. false = Sonntag faellt einfach aus.",
+    "fallback_compilation": true,
+    "include": [],
+    "exclude": [],
+    "calm_words": ["lullaby", "sleep", "bedtime", "goodnight", "good night", "soothing", "calm", "dreamy", "soft", "gentle", "slow", "quiet", "cozy", "music box", "harp", "hush", "night", "moon", "star"],
+    "busy_words": ["bouncy", "upbeat", "playful", "cheerful", "bright", "drum", "brass", "kazoo", "tuba", "festive", "quick", "fast", "not a lullaby", "not sleepy", "never sleepy", "never a lullaby", "stomp", "clap", "swing", "funny", "energetic", "march", "dance", "jump", "lively", "pop", "giggl", "marimba"],
+    "loudness_lufs": -20,
+    "dim": 0.85,
+    "audio_kbps": 96,
+    "max_file_mb": 92,
+    "scenes_dir": "assets/lullaby/scenes",
+    "title": "Bedtime Songs with Humbi Bear",
+    "thumb_text": "",
+    "intro": "Time to rest with Humbi. {minutes} minutes of calm bedtime songs with soft fades between the songs and a quiet night picture, no bright flashes. Perfect for winding down before sleep.",
+    "hashtags": "#lullaby #bedtimesongs #humbibear",
+    "tags": ["lullaby for babies", "bedtime songs for toddlers", "calm sleep music for kids", "humbi bear"],
+    "playlist_id": "PLLYdyWK0mEoo"
+  },
+  "shorts": {
+    "_hinweis": "Hochformat-Clip (9:16) aus jedem Lied: Strophe + Refrain. youtube = als YouTube Short ueber Make hochladen, telegram = Clip aufs Handy schicken (nur noch, wenn TikTok nicht automatisch gepostet wird, siehe tiktok).",
+    "enabled": true,
+    "width": 1080,
+    "height": 1920,
+    "fps": 25,
+    "min_sec": 25,
+    "max_sec": 50,
+    "crf": 23,
+    "youtube": false,
+    "telegram": true,
+    "tiktok_hashtags": [
+      "kidssongs",
+      "nurseryrhymes",
+      "toddlersongs",
+      "singalong",
+      "preschool",
+      "humbibear"
+    ]
+  },
+  "tiktok": {
+    "_hinweis": "Clip automatisch auf TikTok posten (ueber Zernio, zernio.com). Braucht das GitHub-Secret ZERNIO_API_KEY. Ohne Key oder bei einem Fehler kommt der Clip wie bisher per Telegram. account_id leer = erstes TikTok-Konto in Zernio.",
+    "auto_post": true,
+    "account_id": "",
+    "privacy_level": "PUBLIC_TO_EVERYONE",
+    "allow_comment": false,
+    "allow_duet": false,
+    "allow_stitch": false,
+    "made_with_ai": true
+  },
+  "brand_kit": {
+    "_hinweis": "Einmalige Erzeugung von Profilbild- und Banner-Vorschlaegen (Workflow-Aufgabe brand-assets). Gleiches Modell wie die Videobilder, damit der Baer gleich aussieht.",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-image",
+    "quality": "high",
+    "tagline": "Sing-along songs & stories for little ones"
+  },
+  "stories": {
+    "_hinweis": "Geschichten-Serie (Aufgabe story). Folgen liegen als stories/ep001.json usw. im Repo, der Stand in stories/_status.json. privacy_status: public = jede Folge geht automatisch oeffentlich online (private = erst pruefen), playlist_id = YouTube-Playlist 'Tiny Tune Bear Stories'.",
+    "series_name": "Humbi Bear Stories",
+    "episodes_per_chapter": 10,
+    "privacy_status": "public",
+    "playlist_id": "PLQiqVW-ySaW8",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "crossfade_sec": 0.8,
+    "crf": 22,
+    "max_file_mb": 92,
+    "audio_kbps": 160,
+    "subtitle_size": 0.064,
+    "tts_model": "eleven_multilingual_v2",
+    "tts_output_format": "mp3_44100_128",
+    "tts_workers": 3,
+    "casting": {
+      "_hinweis": "Neue Casting-Runde nur fuer diese Rollen, Hoerproben mit diesen Buchstaben. Leer lassen = alle Rollen ohne Stimme, Buchstaben A-C.",
+      "roles": [],
+      "letters": ""
+    },
+    "voice_settings": {
+      "_hinweis": "speed 0.7-1.2 (1 = normal). stability hoeher = ruhiger, style hoeher = ausdrucksstaerker.",
+      "default": {
+        "stability": 0.5,
+        "similarity_boost": 0.8,
+        "style": 0.25,
+        "use_speaker_boost": true,
+        "speed": 0.95
+      },
+      "narrator": {
+        "stability": 0.6,
+        "style": 0.15,
+        "speed": 0.92
+      },
+      "finn": {
+        "stability": 0.45,
+        "style": 0.3,
+        "speed": 0.9
+      },
+      "grandpa_owl": {
+        "stability": 0.6,
+        "speed": 0.9
+      },
+      "dot": {
+        "stability": 0.35,
+        "style": 0.5,
+        "speed": 1.05
+      },
+      "hazel": {
+        "stability": 0.7,
+        "style": 0.1,
+        "speed": 0.88
+      },
+      "pip": {
+        "stability": 0.6,
+        "speed": 0.88
+      },
+      "tilly": {
+        "stability": 0.65,
+        "style": 0.2,
+        "speed": 0.82
+      },
+      "milo": {
+        "stability": 0.3,
+        "style": 0.65,
+        "speed": 1.12
+      },
+      "doctor_badger": {
+        "stability": 0.6,
+        "speed": 0.9
+      },
+      "benny": {
+        "stability": 0.55,
+        "style": 0.25,
+        "speed": 0.92
+      }
+    },
+    "timing": {
+      "intro_lead": 1.6,
+      "intro_tail": 1.2,
+      "scene_pad_before": 0.35,
+      "scene_pad_after": 0.7,
+      "gap_same": 0.35,
+      "gap_change": 0.55,
+      "min_scene": 3.5,
+      "outro_tail": 3.5
+    },
+    "music": {
+      "_hinweis": "Leiser Musikteppich unter der Geschichte. Wird je Stimmung einmal mit ElevenLabs erzeugt und in stories/music gespeichert. volume = unter der Stimme, card_volume = bei Intro/Outro.",
+      "enabled": true,
+      "volume": 0.09,
+      "card_volume": 0.24,
+      "length_sec": 150,
+      "moods": {
+        "gentle": "Soft, gentle instrumental background music for a children's story: warm fingerpicked acoustic guitar, soft glockenspiel and light pizzicato strings, calm and cozy, slow tempo, simple repeating melody, constant soft volume, no drums, no vocals, no intro and no ending, seamless loop.",
+        "playful": "Light, playful instrumental background music for a children's story: ukulele, soft marimba and light pizzicato strings, happy and bouncy but calm, medium-slow tempo, simple repeating melody, constant soft volume, no drums, no vocals, no intro and no ending, seamless loop.",
+        "evening": "Very calm instrumental lullaby background music for a children's bedtime story: soft music box, gentle harp and warm pads, slow tempo, peaceful and dreamy, constant soft volume, no drums, no vocals, no intro and no ending, seamless loop."
+      }
+    },
+    "images": {
+      "_hinweis": "Szenenbilder der Geschichten (ein Bild pro Szene). workers = gleichzeitige Anfragen. provider/model wie bei images.",
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-image",
+      "quality": "medium",
+      "size": "1536x1024",
+      "workers": 3
+    },
+    "world": "Honey Hollow, a small, sunny valley with a green meadow full of flowers, a little stream with a small wooden bridge, a round pond, the edge of a friendly green forest and a big old oak tree in the middle. The bear family lives in a round little wooden hut with a round door at the edge of the meadow.",
+    "subtitle_colors": {
+      "_hinweis": "Untertitel-Farbe je Sprecher, damit Kinder sehen, wer spricht.",
+      "narrator": "#FFFFFF",
+      "little_bear": "#FFE58A",
+      "finn": "#FFC08A",
+      "mama_bear": "#FFC9DA",
+      "papa_bear": "#B9E2FF",
+      "grandpa_owl": "#C8F0D8",
+      "dot": "#A8EFE6",
+      "hazel": "#DCC6FF",
+      "pip": "#F0F7B5",
+      "tilly": "#B5E38F",
+      "milo": "#FF9F9F",
+      "doctor_badger": "#D9D9D9",
+      "benny": "#E8C39E"
+    },
+    "voices": {
+      "narrator": "wJqPPQ618aTW29mptyoc",
+      "little_bear": "wWWn96OtTHu1sn8SRGEr",
+      "finn": "BRruTxiLM2nszrcCIpz1",
+      "mama_bear": "RPdRfxxQOaNxn1LtRQqm",
+      "papa_bear": "uju3wxzG5OhpWcoi3SMy",
+      "grandpa_owl": "oae6GCCzwoEbfc5FHdEu",
+      "dot": "ocZQ262SsZb9RIxcQBOj",
+      "hazel": "vz3dx89akMq5gofrv9Bi",
+      "pip": "57grDO7RzsAVnVl0ozND",
+      "tilly": "2qQJWjw5XdG80GreshqG",
+      "milo": "4NJLA7OQNVkeKe4jVdHw",
+      "doctor_badger": "EitqXD7jgIy0K5Z1zGGp",
+      "benny": "2Zm4mwzq3KhbxuiiD2JZ"
+    },
+    "voice_names": {
+      "narrator": "Ana Rita - Smooth, Expressive and Bright (Casting C)",
+      "little_bear": "Hale - Expressive, Deep and Emotive (Casting C)",
+      "finn": "Goofy - Nasal, Fast-Paced and Energetic (Casting A)",
+      "mama_bear": "Blaire Frost - Cool, Calm and Clear (Casting B)",
+      "papa_bear": "Michael C. Vincent - Confident, Expressive (Casting B)",
+      "grandpa_owl": "William - Soothing and Calm (Casting C)",
+      "dot": "Lulu Lolipop - High-Pitched and Bubbly (Casting D, 2. Runde)",
+      "hazel": "Bianca Bodine - Sweet and Charming (Casting F, 2. Runde)",
+      "pip": "Rose - Gentle, Smooth, Engaging (Casting B)",
+      "tilly": "Eleanor - Gracious and Authoritative (Casting A)",
+      "milo": "Sean - Squeaky voice (Casting E, 2. Runde)",
+      "doctor_badger": "Rudra - Deep and Trustworthy (Casting C)",
+      "benny": "Mike - Versatile American Male (Casting A)"
+    },
+    "voice_owners": {
+      "_hinweis": "Besitzer-ID der Bibliotheksstimmen (kein Geheimnis). Wird gebraucht, falls eine Stimme erst in 'Meine Stimmen' gespeichert werden muss.",
+      "narrator": "76c9cb1aa5bde66e61587de2b16dd92ca167852393360a9c1f7e567f229a31b4",
+      "little_bear": "48bb76e670688ffb83b5c79f932a88b6eda68e4623f6ba36e763ac9be03c3428",
+      "finn": "0554972bf2eea2cee9b6ccc9493be9ab1d74fe095af765c8e32813071e92f6d5",
+      "mama_bear": "95482daeca5951d865015b44f3407f35ffa9b4185661f553f8f266071c57b2f6",
+      "papa_bear": "95e7935f31f209326e8bbd4ec2ebbd05ce34d72c04dac7da2d5b9d422ea05caf",
+      "grandpa_owl": "4d49e1f6a4608f4702abcb9914a565b56353fa58abba4b23a34b647e549c3cd6",
+      "dot": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+      "hazel": "4487a274e136bfd407baa2e5f7cd4dd8d346e827d0c8ce57c87e9139549cccaa",
+      "pip": "e8d9d2cf37d41885546a929129584adbda7119f8dce82800f44f971f74ed97c8",
+      "tilly": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+      "milo": "c9c06184bd3a04cd6740738d9d8a5022fee00f26f37a7c69f4651fdd99c84f54",
+      "doctor_badger": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+      "benny": "794f7ac5a806a44c553cf459557fa5ea725f5521208dd230cae215d0f9611f00"
+    },
+    "characters": {
+      "little_bear": {
+        "name": "Little Bear",
+        "reference": "assets/brand/bear_full.png",
+        "description": "a cute round flat-style cartoon bear cub with warm light-brown fur, a big round peach-beige face, small round dark-brown eyes with tiny white highlights, a dark-brown nose, rosy pink cheeks and a gentle smile, round ears with peach inner ears, wearing dark grey over-ear headphones, with a chubby little body in the same light-brown fur and a peach-beige tummy"
+      },
+      "finn": {
+        "name": "Finn",
+        "reference": "assets/brand/finn.png",
+        "description": "a small fox cub with bright orange fur, a cream chest and muzzle, pointy ears with light inner ears, a big bushy tail with a cream-white tip, small round dark-brown eyes with tiny white highlights, rosy cheeks and a friendly smile, wearing a soft mint-green knitted scarf",
+        "variants": {
+          "no_scarf": {
+            "label": "ohne Schal",
+            "reference": "stories/characters/finn_no_scarf.png",
+            "description": "a small fox cub with bright orange fur, a cream chest and muzzle, pointy ears with light inner ears, a big bushy tail with a cream-white tip, small round dark-brown eyes with tiny white highlights, rosy cheeks and a friendly smile, with a bare neck and no scarf",
+            "change": "not wearing his mint-green scarf: his neck is bare and there is no scarf around his neck"
+          }
+        }
+      },
+      "mama_bear": {
+        "name": "Mama Bear",
+        "reference": "stories/characters/mama_bear.png",
+        "description": "a grown-up mother bear, about twice as tall as Little Bear, with the same warm light-brown fur, a round peach-beige face, small round dark-brown eyes, a dark-brown nose, rosy cheeks and a warm gentle smile, round ears with peach inner ears, wearing a soft peach-coloured apron with tiny white flowers, no headphones"
+      },
+      "papa_bear": {
+        "name": "Papa Bear",
+        "reference": "stories/characters/papa_bear.png",
+        "description": "a big grown-up father bear, a little taller and rounder than Mama Bear, with the same warm light-brown fur, a round peach-beige face, small round dark-brown eyes, a dark-brown nose and a kind wide smile, round ears with peach inner ears, wearing a cozy sky-blue knitted sweater, no headphones"
+      },
+      "grandpa_owl": {
+        "name": "Grandpa Owl",
+        "reference": "stories/characters/grandpa_owl.png",
+        "description": "a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses"
+      },
+      "pip": {
+        "name": "Pip",
+        "reference": "stories/characters/pip.png",
+        "description": "a tiny grey bunny girl with long soft ears with pink inner ears, a little pink nose, rosy cheeks, a fluffy white cotton tail and shy, gentle round dark-brown eyes with tiny white highlights, no clothes"
+      },
+      "dot": {
+        "name": "Dot",
+        "reference": "stories/characters/dot.png",
+        "description": "a cheerful little yellow duck with soft round feathers, a small orange beak, orange webbed feet, small round dark-brown eyes with tiny white highlights and rosy cheeks, wearing a small sky-blue hat"
+      },
+      "hazel": {
+        "name": "Hazel",
+        "reference": "stories/characters/hazel.png",
+        "description": "a small hedgehog girl with soft brown spines, a round cream-coloured face and tummy, a little dark-brown nose, small round dark-brown eyes with tiny white highlights, rosy cheeks and small round glasses"
+      },
+      "tilly": {
+        "name": "Tilly",
+        "reference": "stories/characters/tilly.png",
+        "description": "a small, calm green tortoise girl with a high, rounded shell patterned with soft golden-brown hexagons, a round friendly face, small round dark-brown eyes with tiny white highlights, rosy cheeks and a slow, gentle smile, no clothes"
+      },
+      "milo": {
+        "name": "Milo",
+        "reference": "stories/characters/milo.png",
+        "description": "a tiny brown mouse boy with big round ears with pink inner ears, a little pink nose, thin whiskers, a long thin tail, small round dark-brown eyes with tiny white highlights and rosy cheeks, wearing a small red backpack"
+      },
+      "doctor_badger": {
+        "name": "Doctor Badger",
+        "reference": "stories/characters/doctor_badger.png",
+        "description": "a friendly grown-up badger, a little taller than Mama Bear, with a black-and-white striped face, soft grey fur, small round dark-brown eyes with tiny white highlights and a kind, calm smile, wearing a cozy brown knitted vest and carrying a warm glowing lantern"
+      },
+      "benny": {
+        "name": "Benny",
+        "reference": "stories/characters/benny.png",
+        "description": "a friendly young beaver boy, a little bigger than Little Bear, with soft chestnut-brown fur, a big flat dark-brown tail, two small white front teeth, a round cream-coloured muzzle, small round dark-brown eyes with tiny white highlights and rosy cheeks, wearing a small brown leather tool belt with a tiny wooden hammer"
+      }
+    }
+  },
+  "upload": {
+    "method": "make",
+    "privacy_status": "public",
+    "category_id": "27",
+    "made_for_kids": true,
+    "contains_synthetic_media": true
+  },
+  "brand": {
+    "channel_name": "Humbi Bear",
+    "mascot": "a cute round flat-style cartoon bear cub with warm light-brown fur, a big round peach-beige face, small round dark-brown eyes with tiny white highlights, a dark-brown nose, rosy pink cheeks and a gentle smile, round ears with peach inner ears, wearing dark grey over-ear headphones, with a chubby little body in the same light-brown fur and a peach-beige tummy",
+    "style": "flat 2D children's book illustration, rounded shapes, soft shading, no harsh shadows, bright cozy and safe mood, soft pastel palette led by pastel yellow (#FFE58A) with cream, mint, sky blue and peach",
+    "colors": {
+      "yellow": "#FFE58A",
+      "cream": "#FFF8E1",
+      "mint": "#BFE8D0",
+      "sky": "#BEE3F8",
+      "peach": "#FFD3B6",
+      "brown": "#A47551",
+      "dark_brown": "#5C3A1E"
+    },
+    "font": "assets/fonts/Poppins-Bold.ttf",
+    "bear_avatar": "assets/brand/profile.png",
+    "intro_text": "Humbi Bear",
+    "outro_text": "See you next time!"
+  }
+}

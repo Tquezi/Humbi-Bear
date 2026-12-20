@@ -1,0 +1,119 @@
+{
+  "id": "sugar-bug-hunt",
+  "not_before": "2026-11-22",
+  "title": "Sugar Bug Hunt",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Brushing all teeth step by step: a tiny bit of toothpaste, top teeth, bottom teeth, back and front teeth, then spit out the foam",
+  "tags": [
+    "tooth brushing song for kids",
+    "brush your teeth song for toddlers",
+    "toothbrush song for kids",
+    "healthy habits song for kids",
+    "bathroom routine song for kids"
+  ],
+  "music_style": [
+    "bright and bouncy, with a playful detective feel",
+    "pizzicato strings, marimba, muted trumpet and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Just a tiny toothpaste dot,",
+        "Ready, set, let's find the spot!",
+        "Top teeth first, way up high,",
+        "Brush the bugs and say bye-bye!"
+      ],
+      "scene": "In a bright bathroom with soft mint tiles, the bear stands on a sturdy little step stool at the sink and puts a tiny dot of toothpaste on his small toothbrush, Papa Bear in his cozy sky-blue knitted sweater stands right beside him, his teeth white and clean, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sugar bug hunt, here I come,",
+        "Brushing every tooth and gum,",
+        "Every corner, all around,",
+        "Every hiding spot is found!"
+      ],
+      "scene": "The bear brushes his teeth with a big playful detective look, one eyebrow raised, the mirror shows his happy foamy grin, Papa Bear in his cozy sky-blue knitted sweater smiles beside the step stool, the bear's teeth clean and white with soft white foam, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Bottom teeth are next in line,",
+        "Scrub along and make them shine,",
+        "Gently, gently, every one,",
+        "Bottom teeth, and now they're done!"
+      ],
+      "scene": "The bear on the sturdy step stool brushes his bottom teeth with small circles, little sparkles of light on his teeth, Papa Bear in his cozy sky-blue knitted sweater nods proudly next to him, the bear's teeth clean and white with soft white foam, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sugar bug hunt, here I come,",
+        "Brushing every tooth and gum,",
+        "Every corner, all around,",
+        "Every hiding spot is found!"
+      ],
+      "scene": "The bear brushes happily in front of the bathroom mirror with soft mint tiles around it, Papa Bear in his cozy sky-blue knitted sweater pretends to look for something with one paw over his eyes like a little lookout, both laughing, the bear's teeth clean and white with soft white foam, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Open up, the back ones too,",
+        "Sugar bugs, I'm after you!",
+        "Then the front teeth, smile so wide,",
+        "Brush the front and brush inside!"
+      ],
+      "scene": "The bear opens his mouth wide and brushes his back teeth with a determined smile, standing safely on the step stool, Papa Bear in his cozy sky-blue knitted sweater holds the little toothbrush cup ready, the bear's teeth clean and white with soft white foam, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sugar bug hunt, here I come,",
+        "Brushing every tooth and gum,",
+        "Every corner, all around,",
+        "Every hiding spot is found!"
+      ],
+      "scene": "The bear grins widely showing his front teeth while brushing, his reflection grinning in the mirror, Papa Bear in his cozy sky-blue knitted sweater leans in with a proud smile, the bear's teeth clean and white with soft white foam, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Spit the foam out in the sink,",
+        "In the mirror, grin and wink,",
+        "Every sugar bug is gone,",
+        "Now my sparkle smile is on!"
+      ],
+      "scene": "The bear leans over the sink and spits out the toothpaste foam, Papa Bear in his cozy sky-blue knitted sweater stands beside him, the tap only dripping a little, the bear's teeth clean and white, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sugar bug hunt, here I come,",
+        "Brushing every tooth and gum,",
+        "Every corner, all around,",
+        "Every hiding spot is found!"
+      ],
+      "scene": "The bear winks at his own reflection in the bathroom mirror with a big sparkly clean smile, Papa Bear in his cozy sky-blue knitted sweater gives him a high five, the toothbrush stands in a cup on the sink, the bear's teeth clean and white, only the bear and Papa Bear in the tidy bathroom, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-13",
+  "written_by": "studio"
+}

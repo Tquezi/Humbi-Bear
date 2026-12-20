@@ -1,0 +1,96 @@
+{
+  "id": "vroom-vroom-vehicles",
+  "title": "Vroom Vroom, Here We Go",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Vehicles and their sounds: car, bus, train, boat and plane",
+  "tags": [
+    "vehicles song",
+    "cars song for kids",
+    "transport song",
+    "trains and planes for toddlers",
+    "vehicle sounds"
+  ],
+  "music_style": [
+    "bouncy rock and roll for kids",
+    "electric guitar, piano and handclaps",
+    "fun and driving"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear jumps in his car,",
+        "Beep, beep, beep, we're going far,",
+        "Turn the wheel and wave hello,",
+        "Down the road, vroom, here we go!"
+      ],
+      "scene": "The bear drives a small round yellow car along a winding countryside road, waving."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Vroom, vroom, here we go,",
+        "Sometimes fast and sometimes slow,",
+        "Beep and toot and choo and zoom,",
+        "Off we go, make room, make room!"
+      ],
+      "scene": "Close-up of the bear honking the horn, little music notes floating from the car."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "On the bus with all our friends,",
+        "Round the corners, round the bends,",
+        "Then a train goes choo, choo, choo,",
+        "Over hills, the whole way through."
+      ],
+      "scene": "A cheerful school bus full of animal friends drives through a small town with the bear in front."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Vroom, vroom, here we go,",
+        "Sometimes fast and sometimes slow,",
+        "Beep and toot and choo and zoom,",
+        "Off we go, make room, make room!"
+      ],
+      "scene": "A bright red train with smiling face chugs over green hills, steam puffs shaped like clouds."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Out at sea, a boat goes toot,",
+        "Up above, a plane goes zoom,",
+        "Back at home, we park the car,",
+        "What a trip, we went so far!"
+      ],
+      "scene": "A little boat on the sea and a small plane in the sky; the bear waves from the plane window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Vroom, vroom, here we go,",
+        "Sometimes fast and sometimes slow,",
+        "Beep and toot and choo and zoom,",
+        "Off we go, make room, make room!"
+      ],
+      "scene": "The bear parks his car in front of his cozy house at sunset, stretching happily."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

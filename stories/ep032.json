@@ -1,0 +1,337 @@
+{
+  "id": "ep032",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 32,
+  "title": "Milo's Big Heart",
+  "theme_de": "Mitgefühl",
+  "summary_de": "Milo erzählt von seiner langen Reise mit Mama, Papa und drei kleinen Schwestern und zeigt sein Glöckchen: Seine Mama hat das gleiche, damit sie einander finden. Er ist winzig, aber mutig, und trotzdem friert er innerlich. Finn erinnert sich, wie es war, neu zu sein, und leiht Milo seine eigene Decke. Dann beschließen alle, Grandpa Owl um Rat zu fragen.",
+  "summary": "Milo the mouse is very small, but he has walked a very long way. While he tells his friends all about his journey, Finn remembers how it feels to be new.",
+  "lesson": "When we remember how something felt for us, we can understand how others feel.",
+  "cast": [
+    "Milo the Mouse",
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Grandpa Owl"
+  ],
+  "tags": [
+    "kindness",
+    "empathy",
+    "sharing",
+    "milo the mouse"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Milo the tiny brown mouse almost disappears inside a big soft blanket, only his round ears poking out, while Finn the fox cub laughs warmly next to him. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "milo",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Milo's Big Heart."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning in the hut: Milo wakes up in his little basket bed and stretches; Little Bear smiles at him.",
+      "characters": [
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Little Bear found a tiny mouse called Milo in the woodshed. Milo lost his family in the snow."
+        },
+        {
+          "speaker": "milo",
+          "text": "Good morning! I slept like a little stone!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Like a little stone? That's a funny thing to say!"
+        },
+        {
+          "speaker": "milo",
+          "text": "It means I slept very, very well!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends gather around the big table in the hut; Milo stands on the table so everyone can see him.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Milo, tell us everything! Where did you come from?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone leans in close to listen. Milo clears his tiny throat."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stands proudly with his little red backpack and tells his story.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "We came from the big fields, far, far away. We walked for days and days. Over hills, through the grass, and past a big, noisy river."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy picture: a little family of brown mice walks in a line across golden fields under a big sky: a mama, a papa, three tiny sisters and a small mouse boy with a red backpack.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "My mama, my papa, and my three little sisters. I'm the big brother!"
+        },
+        {
+          "speaker": "milo",
+          "text": "My sisters are so little, they ride on Papa's back when they get tired."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot stares at Milo with wide, amazed eyes.",
+      "characters": [
+        "dot",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "You walked all that way? But you're so tiny!"
+        },
+        {
+          "speaker": "milo",
+          "text": "I'm small, but my feet are fast. And my heart is big!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot puffs up her feathers. She likes Milo already."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo opens his little red backpack and shows a sunflower seed, a piece of string and a tiny silver bell.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Milo opens his backpack. Inside, there's a sunflower seed for snacks, a piece of string... and a tiny silver bell."
+        },
+        {
+          "speaker": "milo",
+          "text": "My mama has a bell just like this one. When we ring our bells, we can find each other."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel nods thoughtfully; Milo looks down sadly at his bell.",
+      "characters": [
+        "hazel",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "That's a very clever idea."
+        },
+        {
+          "speaker": "milo",
+          "text": "But when the wind was loud, nobody could hear it.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo sits down on the table and shivers a little, his ears down.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Milo tries to be brave. But he shivers. The hut is warm, but Milo still feels cold inside."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks at Milo, remembering, with a thoughtful face.",
+      "characters": [
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "When I first came to Honey Hollow, I didn't know anyone. I felt cold inside too."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn remembers his first night in the valley. All alone, in a new burrow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn runs back into the hut through the snow, carrying a soft, cozy blue blanket.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn runs all the way to his burrow and back. Whoosh! He brings his own soft blanket, the one he sleeps under every night."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn gently wraps Milo in a corner of the big blue blanket; Milo almost disappears inside it, only his ears poking out.",
+      "characters": [
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Here, Milo. You can borrow it."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The blanket is much too big. Milo almost disappears inside it! Only his round ears poke out. Everyone laughs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo peeks out of the blanket and smiles up at Finn.",
+      "characters": [
+        "milo",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "It's so warm. Thank you, Finn."
+        },
+        {
+          "speaker": "finn",
+          "text": "When you're new, the most important thing is knowing that someone cares."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's ears turn a little bit pink. Inside, he doesn't feel quite so cold anymore."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip holds out a little carrot cookie to Milo.",
+      "characters": [
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "And here's a carrot cookie. For your big heart.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "milo",
+          "text": "Mmm! Crunchy!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo nibbles the cookie all around the edges, the way mice do. Nibble, nibble, nibble."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands up with a determined face; the friends gather around him.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Now we need a plan. Who knows where Milo's family might be?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Grandpa Owl! He knows every corner of the valley!"
+        },
+        {
+          "speaker": "milo",
+          "text": "An owl? Um... is he a friendly owl?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "The friendliest owl in the whole valley!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: Grandpa Owl sits on a snowy branch of the big oak and looks far out over the snowy hills.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "From his big oak tree, Grandpa Owl can see very, very far. Maybe he can help. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

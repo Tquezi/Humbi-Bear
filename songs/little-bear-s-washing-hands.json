@@ -1,0 +1,124 @@
+{
+  "id": "little-bear-s-washing-hands",
+  "title": "Little Bear’s Washing Hands",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "learning proper hand washing routine",
+  "tags": [
+    "washing hands",
+    "hygiene",
+    "toddlers",
+    "daily routine",
+    "bear",
+    "clean",
+    "fun",
+    "music",
+    "bathroom"
+  ],
+  "music_style": [
+    "bouncy marimba",
+    "clapping",
+    "playful",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Turn the water nice and warm",
+        "Little Bear is safe from harm",
+        "Soap goes on and bubbles grow",
+        "Washing hands to make them glow"
+      ],
+      "scene": "Little Bear standing at a sink turning on warm water with soap."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash, wash, wash your hands with care",
+        "Rub the bubbles everywhere",
+        "Front and back and fingers too",
+        "Clean hands make me happy, you!"
+      ],
+      "scene": "Little Bear rubbing his hands covered in bubbles happily."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Rub your thumbs and fingertips",
+        "Little Bear never skips",
+        "Sing a song while washing strong",
+        "Clean hands help us all belong"
+      ],
+      "scene": "Little Bear rubbing thumbs and fingers under the running water."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash, wash, wash your hands with care",
+        "Rub the bubbles everywhere",
+        "Front and back and fingers too",
+        "Clean hands make me happy, you!"
+      ],
+      "scene": "Little Bear smiling as he continues washing hands under water."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Rinse the soap and shake your hands",
+        "Little Bear claps on clean lands",
+        "Dry with towel soft and white",
+        "Hands are clean and feel just right"
+      ],
+      "scene": "Little Bear rinsing soap from hands and drying them with a towel."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash, wash, wash your hands with care",
+        "Rub the bubbles everywhere",
+        "Front and back and fingers too",
+        "Clean hands make me happy, you!"
+      ],
+      "scene": "Little Bear finishing washing and drying hands with a smile."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now your hands are good and clean",
+        "Little Bear feels fresh and keen",
+        "Wash your hands both night and day",
+        "Keep those germs all far away"
+      ],
+      "scene": "Little Bear giving a happy thumbs-up with clean hands in the bathroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash, wash, wash your hands with care",
+        "Rub the bubbles everywhere",
+        "Front and back and fingers too",
+        "Clean hands make me happy, you!"
+      ],
+      "scene": "Little Bear waving goodbye with clean hands, smiling brightly."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-21",
+  "written_by": "auto"
+}

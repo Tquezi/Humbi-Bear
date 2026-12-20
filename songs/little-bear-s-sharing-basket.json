@@ -1,0 +1,122 @@
+{
+  "id": "little-bear-s-sharing-basket",
+  "title": "Little Bear’s Sharing Basket",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Kindness and sharing with friends",
+  "tags": [
+    "sharing",
+    "kindness",
+    "friends",
+    "learning",
+    "toddlers",
+    "fun",
+    "giving",
+    "social skills"
+  ],
+  "music_style": [
+    "folk pop",
+    "acoustic guitar",
+    "warm"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has a basket",
+        "Full of toys to share",
+        "He opens it with care",
+        "Friends find treasures there"
+      ],
+      "scene": "Little Bear opens a picnic basket filled with colorful toys on a grassy hill."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, friends and fun",
+        "Give a toy to everyone",
+        "Little Bear’s sharing way",
+        "Brings bright smiles today"
+      ],
+      "scene": "Little Bear offers a toy to a happy bunny sitting nearby under a tree."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Sharing makes hearts grow big",
+        "Little Bear loves to give",
+        "Friends all laugh and play",
+        "Happy times every day"
+      ],
+      "scene": "Little Bear and friends happily play with toys together in a sunny park."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, friends and fun",
+        "Give a toy to everyone",
+        "Little Bear’s sharing way",
+        "Brings bright smiles today"
+      ],
+      "scene": "Little Bear and a group of animals share toys and giggle on a picnic blanket."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "When we share and care",
+        "Joy is everywhere",
+        "Little Bear’s happy song",
+        "Lets us all belong"
+      ],
+      "scene": "Little Bear hugs a friend while surrounded by toys and flowers."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, friends and fun",
+        "Give a toy to everyone",
+        "Little Bear’s sharing way",
+        "Brings bright smiles today"
+      ],
+      "scene": "Little Bear and friends hold hands and laugh, toys and snacks all around."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Sharing makes the day bright",
+        "Little Bear’s heart is light",
+        "Join the sharing fun",
+        "Together we are one!"
+      ],
+      "scene": "Little Bear and friends wave happily at the viewer from a sunny meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, friends and fun",
+        "Give a toy to everyone",
+        "Little Bear’s sharing way",
+        "Brings bright smiles today"
+      ],
+      "scene": "Little Bear waves goodbye with a basket of toys, smiling warmly."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

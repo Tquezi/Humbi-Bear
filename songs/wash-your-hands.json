@@ -1,0 +1,96 @@
+{
+  "id": "wash-your-hands",
+  "title": "Wash Your Hands",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Hand washing: soap, scrub for twenty seconds, rinse and dry",
+  "tags": [
+    "hand washing song",
+    "wash your hands song",
+    "hygiene songs for kids",
+    "healthy habits",
+    "toddler routine songs"
+  ],
+  "music_style": [
+    "bouncy pop",
+    "ukulele, claps and bubbly synth",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Before we eat and after play,",
+        "Wash those germs right away,",
+        "Turn the water, warm, not hot,",
+        "Soap it up, a bubbly lot."
+      ],
+      "scene": "The bear comes in from playing in the garden with muddy paws and walks to a small sink."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash, wash, wash your hands,",
+        "Scrubbing like a marching band,",
+        "Count to twenty, nice and slow,",
+        "Clean hands, ready, off we go!"
+      ],
+      "scene": "The bear holds up two foamy soapy paws, bubbles floating around like little balloons."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Scrub the backs and in between,",
+        "Every finger squeaky clean,",
+        "Thumbs and nails and round the wrist,",
+        "Not one spot that we have missed."
+      ],
+      "scene": "Close-up of the bear scrubbing between his fingers, soap bubbles sparkling."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash, wash, wash your hands,",
+        "Scrubbing like a marching band,",
+        "Count to twenty, nice and slow,",
+        "Clean hands, ready, off we go!"
+      ],
+      "scene": "The bear marches in place at the sink like a drummer, bubbles bouncing to the beat."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Rinse the bubbles, splash, splash, splash,",
+        "Shake them out, a little dash,",
+        "Dry them with a towel so neat,",
+        "Now our hands are clean and sweet."
+      ],
+      "scene": "The bear dries his paws with a fluffy pastel towel and smiles."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Wash, wash, wash your hands,",
+        "Scrubbing like a marching band,",
+        "Count to twenty, nice and slow,",
+        "Clean hands, ready, off we go!"
+      ],
+      "scene": "The bear shows two clean shiny paws to the camera before sitting down for a snack."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

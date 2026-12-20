@@ -1,0 +1,78 @@
+{
+  "id": "little-bear-s-morning-wake-up",
+  "title": "Little Bear’s Morning Wake-Up",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Daily morning routines and feelings",
+  "tags": [
+    "morning",
+    "wake up",
+    "routine",
+    "little bear",
+    "feelings",
+    "preschool",
+    "daily habits",
+    "happy"
+  ],
+  "music_style": [
+    "bright piano",
+    "happy",
+    "gentle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sun is shining, time to wake",
+        "Little Bear begins to shake",
+        "Stretch and yawn, no time to fake",
+        "Morning comes for us to take"
+      ],
+      "scene": "Little Bear waking up in bed stretching with sunlight coming through the window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, good morning, rise and shine",
+        "Little Bear feels so fine",
+        "Starting day with happy time",
+        "Good morning, sunshine!"
+      ],
+      "scene": "Little Bear brushing his paws and smiling in front of a window with bright sunshine."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Brush your hair and wash your face",
+        "Little Bear moves with grace",
+        "Ready now for day’s embrace",
+        "Morning starts a happy place"
+      ],
+      "scene": "Little Bear brushing his hair in front of a bathroom mirror, humming happily."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Put on shoes, let’s go outside",
+        "Little Bear walks with pride",
+        "New day’s waiting far and wide",
+        "Happy moments we will find"
+      ],
+      "scene": "Little Bear putting on shoes near the door and stepping outside with a cheerful smile."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "open-the-box-say-thank-you",
+  "not_before": "2026-12-24",
+  "title": "Open the Box, Say Thank You",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Getting a present: opening a gift carefully, showing joy and saying a warm thank you to the person who gave it",
+  "tags": [
+    "thank you song for toddlers",
+    "manners song for kids",
+    "gift song for kids",
+    "kindness song for kids",
+    "saying thank you song for kids"
+  ],
+  "music_style": [
+    "warm, joyful and bouncy, a happy sing-along with a cozy winter sparkle",
+    "glockenspiel, ukulele, soft piano, pizzicato strings and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's a box with polka dots,",
+        "Ribbon tied in curly knots,",
+        "Papa sets it on my knee,",
+        "Is it really just for me?"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, Papa Bear in his cozy sky-blue knitted sweater kneels on the peach rug and places a colorful gift box with pastel polka dots and a curly mint-green ribbon on the bear's lap, the bear looks at it with big surprised eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open the box and say thank you,",
+        "Thank you, Papa, big thank you!",
+        "Smile at Papa, let it show,",
+        "Thank you makes a happy glow!"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, the bear smiles up at Papa Bear in his cozy sky-blue knitted sweater and says thank you, the gift box with pastel polka dots and a curly mint-green ribbon beside them on the rug, both smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Tug the ribbon, pull it long,",
+        "Paper crinkles like a song,",
+        "Lift the lid and look inside,",
+        "Humbi's eyes go big and wide!"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, the bear gently pulls the long curly mint-green ribbon off a colorful gift box with pastel polka dots, lifts the lid and peeks inside with big wide happy eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open the box and say thank you,",
+        "Thank you, Papa, big thank you!",
+        "Smile at Papa, let it show,",
+        "Thank you makes a happy glow!"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, the bear beams at Papa Bear in his cozy sky-blue knitted sweater, the open ribbon curled on the rug next to the gift box, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Wooden top, so smooth to hold,",
+        "Painted stripes of mint and gold,",
+        "Twist it, let it spin and spin,",
+        "Slower, slower, stop, and grin!"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, the bear holds up a smooth wooden spinning top with painted mint and gold stripes and twists it so it spins on the wooden floor beside the peach rug, the bear claps with delight, Papa Bear in his cozy sky-blue knitted sweater watches warmly from the armchair, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open the box and say thank you,",
+        "Thank you, Papa, big thank you!",
+        "Smile at Papa, let it show,",
+        "Thank you makes a happy glow!"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, the smooth wooden spinning top with painted mint and gold stripes lies still on the wooden floor, the bear holds the open gift box and smiles warmly at Papa Bear in his cozy sky-blue knitted sweater in the armchair, both beaming, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Humbi runs to Papa's chair,",
+        "Wraps his arms around him there,",
+        "Thank you, Papa, from my heart,",
+        "You spin first, then I will start!"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, the bear runs happily across the peach rug to Papa Bear in his cozy sky-blue knitted sweater in the comfy armchair and wraps his arms around him, the wooden spinning top rests on the floor, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Open the box and say thank you,",
+        "Thank you, Papa, big thank you!",
+        "Smile at Papa, let it show,",
+        "Thank you makes a happy glow!"
+      ],
+      "scene": "in the bear family's sunny attic playroom with a slanted wooden ceiling, a small skylight with soft snow on the glass, a soft peach rug and Papa's comfy armchair, no tree and no holiday decorations, Papa Bear in his cozy sky-blue knitted sweater kneels on the peach rug and spins the smooth wooden spinning top with painted mint and gold stripes on the wooden floor while the bear claps and waits for his turn, both beaming, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

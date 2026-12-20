@@ -1,0 +1,118 @@
+{
+  "id": "im-sorry-friend",
+  "title": "I'm Sorry, Friend",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Saying sorry: notice that a friend is sad, give the watering can back, say sorry, ask if he is okay and play together again",
+  "tags": [
+    "sorry song for kids",
+    "saying sorry for toddlers",
+    "friendship song for kids",
+    "feelings song for kids",
+    "social skills song for preschool"
+  ],
+  "music_style": [
+    "warm, gentle and upbeat",
+    "nylon-string guitar, melodica, soft brushes and light handclaps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Finn has got the watering can,",
+        "I grab it, that was not the plan!",
+        "Finn looks sad, his ears go down,",
+        "Now his smile is a little frown."
+      ],
+      "scene": "In a sunny garden with low flower beds, the bear has grabbed a small mint watering can from Finn the Fox with orange fur and a mint-green scarf, who looks sad with his ears drooping, Papa Bear in his cozy sky-blue knitted sweater tends a flower bed in the background, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm sorry, friend, I'm sorry,",
+        "I didn't mean to make you sad,",
+        "Let's fix it up together,",
+        "And turn your sad to glad!"
+      ],
+      "scene": "The bear holds the small watering can and looks at Finn the Fox with orange fur and a mint-green scarf with a thoughtful, caring face, Papa Bear in his cozy sky-blue knitted sweater tends a flower bed in the background, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "My tummy feels a funny way,",
+        "I know just what I need to say,",
+        "I hand the can right back to Finn,",
+        "Sorry is where we begin!"
+      ],
+      "scene": "In the sunny garden, the bear gently hands the small mint watering can back to Finn the Fox with orange fur and a mint-green scarf, looking him kindly in the eyes, Papa Bear in his cozy sky-blue knitted sweater tends a flower bed in the background, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm sorry, friend, I'm sorry,",
+        "I didn't mean to make you sad,",
+        "Let's fix it up together,",
+        "And turn your sad to glad!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf kneel side by side at the flower bed, Finn's ears start to lift up again, Papa Bear in his cozy sky-blue knitted sweater works nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "\"Are you okay?\" I ask my friend,",
+        "Finn says yes, the frown can end.",
+        "We share the can, Finn goes ahead,",
+        "I plant a flower, big and red!"
+      ],
+      "scene": "At the low flower bed, the bear plants a red flower while Finn the Fox with orange fur and a mint-green scarf gently pours water from the small can, sparkly water drops, simple shapes, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm sorry, friend, I'm sorry,",
+        "I didn't mean to make you sad,",
+        "Let's fix it up together,",
+        "And turn your sad to glad!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf both look at the new red flower in the bed, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now Finn's smiling, I am too,",
+        "Sorry helped, it's really true,",
+        "Side by side, we dig and play,",
+        "Friends again, a sunny day!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf share a warm hug next to the flower bed, the little watering can on the grass, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I'm sorry, friend, I'm sorry,",
+        "I didn't mean to make you sad,",
+        "Let's fix it up together,",
+        "And turn your sad to glad!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf play together in the garden, the red flower blooming beside them, Papa Bear in his cozy sky-blue knitted sweater waters a flower bed nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

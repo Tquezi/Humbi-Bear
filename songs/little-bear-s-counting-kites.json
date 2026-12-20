@@ -1,0 +1,122 @@
+{
+  "id": "little-bear-s-counting-kites",
+  "title": "Little Bear’s Counting Kites",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from 1 to 5",
+  "tags": [
+    "counting",
+    "kites",
+    "outdoors",
+    "numbers",
+    "toddlers",
+    "learning",
+    "fun",
+    "preschool"
+  ],
+  "music_style": [
+    "cheerful ukulele",
+    "kids choir",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "One kite flies up high",
+        "Colors in the sky",
+        "Little Bear waves and smiles",
+        "He counts all the while"
+      ],
+      "scene": "Little Bear is outside holding a kite string, watching one colorful kite flying high in the blue sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the kites up in the sky",
+        "One, two, three, watch them fly",
+        "Four and five, they dance so bright",
+        "Counting kites is such a delight"
+      ],
+      "scene": "Little Bear happily runs in the meadow, pointing up at five kites flying above him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Two kites dance in the breeze",
+        "Waving branches on the trees",
+        "Little Bear laughs with glee",
+        "Counting’s fun, you see!"
+      ],
+      "scene": "Little Bear is holding two kite strings, with two kites floating near tree branches."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the kites up in the sky",
+        "One, two, three, watch them fly",
+        "Four and five, they dance so bright",
+        "Counting kites is such a delight"
+      ],
+      "scene": "Little Bear is sitting on grass, watching all five kites flying and swirling."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Three kites glide through the air",
+        "Colors bright everywhere",
+        "Little Bear spins around",
+        "Counting’s such a joyful sound"
+      ],
+      "scene": "Little Bear spins in the field as three kites soar overhead, colorful and bright."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the kites up in the sky",
+        "One, two, three, watch them fly",
+        "Four and five, they dance so bright",
+        "Counting kites is such a delight"
+      ],
+      "scene": "Little Bear lies on the grass, looking happily at the five kites flying above him."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Four kites fly close and near",
+        "Little Bear claps with cheer",
+        "Five kites all wave hello",
+        "Counting helps us grow!"
+      ],
+      "scene": "Little Bear claps his paws as four kites fly nearby and the fifth kite waves in the distance."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the kites up in the sky",
+        "One, two, three, watch them fly",
+        "Four and five, they dance so bright",
+        "Counting kites is such a delight"
+      ],
+      "scene": "Little Bear waves goodbye to the colorful kites as they float away into the sky."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

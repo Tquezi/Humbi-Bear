@@ -1,0 +1,371 @@
+{
+  "id": "ep021",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 21,
+  "title": "The First Snowflake",
+  "theme_de": "Staunen und Vorsicht",
+  "summary_de": "Little Bear wacht auf, und das ganze Tal ist weiß. Finn hat noch nie so viel Schnee gesehen. Die beiden machen Schneeengel, folgen Spuren, bauen mit Dot, Hazel und Pip einen Schneebären und bestaunen Eiszapfen. Den zugefrorenen Teich schauen sie nur vom Ufer aus an, wie Mama Bear es gesagt hat.",
+  "summary": "Little Bear wakes up, and Honey Hollow is all white! Finn has never seen so much snow. A happy snow day full of footprints, icicles and a very special snow bear.",
+  "lesson": "Snow is wonderful to explore. And some places, like frozen ponds, we only look at from a safe spot.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Mama Bear",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Grandpa Owl"
+  ],
+  "tags": [
+    "snow",
+    "winter",
+    "safety",
+    "snowman"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear and Finn the fox cub laugh and play in fresh white snow in front of a cozy round hut, snowflakes falling around them, next to a small snow bear with pine-cone ears. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The First Snowflake."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: Little Bear looks out of the round window of the hut with wide, happy eyes; outside, the whole valley is white with snow.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends said goodnight to Tilly, and the very first snowflakes began to fall. This morning, Little Bear wakes up... and the whole valley is white!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Snow! Everywhere! Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear puts a bowl of warm honey porridge on the table; Little Bear sits down, bouncing with excitement.",
+      "characters": [
+        "mama_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Good morning, my little snowflake. Porridge first. Then you can play outside."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I'll eat super fast!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the open door of the hut, Mama Bear gently holds up one paw and talks to Little Bear.",
+      "characters": [
+        "mama_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "One more thing. The pond is frozen now, and the ice might be thin. You can look at it, but stay on the shore."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I promise, Mama."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the snowy edge of the woods, Finn stands very still with a snowflake on his nose, staring at the white world; Little Bear runs up to him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the edge of the woods, Finn is standing very still. A snowflake lands on his nose."
+        },
+        {
+          "speaker": "finn",
+          "text": "Little Bear! What is all this white stuff?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It's snow! Haven't you seen snow before?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Only a tiny bit. In my old forest, the trees were so thick that the snow stayed up high, on the branches."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn takes a careful first step into the deep snow; Little Bear watches and smiles.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn takes one careful step. Crunch. Then another. Crunch, crunch."
+        },
+        {
+          "speaker": "finn",
+          "text": "It crunches! And it's cold on my paws!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn lie on their backs in the snow, waving their arms and legs to make snow angels.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Watch this! Lie down and wave your arms and legs!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Swish, swish. When they stand up, there are two snow pictures on the ground."
+        },
+        {
+          "speaker": "finn",
+          "text": "Look! Mine has a tail!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear points at a line of little footprints in the snow; Finn bends down to look.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then Little Bear sees something in the snow. Little marks, in a long, long line."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Footprints! Who made these?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up of fresh snow with three kinds of little footprints: duck prints like little stars, tiny round hedgehog prints, and long rabbit prints. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Some look like little stars. Some are tiny and round. And some are long, with two little dots in front."
+        },
+        {
+          "speaker": "finn",
+          "text": "Like the footprints we followed to the stream!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "At the snowy bramble hedge, Dot, Hazel and Pip are building a little snow bear; Little Bear and Finn arrive.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "They follow the footprints, all the way to the big bramble hedge."
+        },
+        {
+          "speaker": "dot",
+          "text": "Surprise! We're building a snow bear!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel presses two acorns into the snow bear as eyes, Pip adds a little pebble nose, and Finn puts two round pine cones on its ears like headphones.",
+      "characters": [
+        "hazel",
+        "pip",
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "It needs eyes. Here are two acorns."
+        },
+        {
+          "speaker": "pip",
+          "text": "And a little nose.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "And two pine cones on its ears. Now it has headphones, just like you!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It looks just like me!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Long, shiny icicles hang from the roof of the round hut and sparkle in the sun; Little Bear and Finn look up at them.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "On the way back, Little Bear points at the roof of the hut. Long, shiny things hang down from it, sparkling in the sun."
+        },
+        {
+          "speaker": "finn",
+          "text": "What are those?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Icicles! They're made of ice."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn gently touches the tip of an icicle, and a drop of water falls from it.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn touches one, very gently. Drip, drip. The sun is making it melt."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn and Dot stand on the snowy shore of the frozen pond; Dot flaps her wings, wanting to slide.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Then they come to the pond. It's all frozen, flat and shiny, like a mirror."
+        },
+        {
+          "speaker": "dot",
+          "text": "Ooh! Let's slide on it! Wheee!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Wait, Dot! Mama says the ice might be thin. We can only look from the shore."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Little Bear and Finn look at the frozen pond together, safely from the shore.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "You're right. I'll wait until a grown-up says it's safe."
+        },
+        {
+          "speaker": "finn",
+          "text": "Look! You can see little bubbles inside the ice!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "They look and look, safely from the shore."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening in the cozy hut: Little Bear warms his paws by the fire; Mama Bear smiles at him and Finn.",
+      "characters": [
+        "mama_bear",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Did you have a good snow day?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "The best! And we stayed on the shore, Mama."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "I'm proud of you."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: Grandpa Owl sits on a snowy branch of the big oak and looks out over the white valley with a wise smile.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, up in the big oak, Grandpa Owl looks at the snowy valley and smiles. He has a very special announcement for everyone. What could it be? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

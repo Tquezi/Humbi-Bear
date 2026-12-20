@@ -1,0 +1,367 @@
+{
+  "id": "ep034",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 34,
+  "title": "Not on the Thin Ice",
+  "theme_de": "Sicherheit vor Abkürzungen",
+  "summary_de": "Früh am Morgen brechen alle auf, Milo reitet auf Finns Kopf. Am zugefrorenen Bach will Dot über das Eis rutschen, weil die Brücke so weit weg ist. Hazel hält sie auf: Das Eis ist dünn, man sieht das Wasser darunter. Alle nehmen den langen, sicheren Weg über die kleine Brücke. Dann taucht der große Hügel auf.",
+  "summary": "The big journey begins! But at the frozen stream, Dot wants to take a shortcut across the ice. Is it safe? Hazel looks very closely.",
+  "lesson": "A long, safe way is better than a short, scary one.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Milo the Mouse",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "safety",
+    "thin ice",
+    "shortcuts",
+    "winter"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Hazel the little hedgehog with round glasses holds up her paw to stop Dot the little duck at the edge of a frozen stream, while Little Bear watches with the wooden sled behind him. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "hazel",
+    "dot",
+    "little_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Not on the Thin Ice."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Sunrise: the friends set off across the snowy meadow; Little Bear pulls Papa Bear's old wooden sled, and Milo rides on top of Finn's head between his ears.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Grandpa Owl drew a map to the old mill. Today, the friends set off early in the morning. Little Bear pulls Papa Bear's old sled."
+        },
+        {
+          "speaker": "milo",
+          "text": "I can see everything from up here!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Hold on to my ears, Milo. But not too tight!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's tiny paws tickle. Finn giggles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends walk in a line through the snow, swinging their arms; Dot leads at the front.",
+      "characters": [
+        "dot",
+        "little_bear",
+        "finn",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "One step, two steps, crunch, crunch, crunch! One step, two steps, munch, munch, munch!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Munch?"
+        },
+        {
+          "speaker": "dot",
+          "text": "That's for the snacks!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Dot, the snacks are for later. Much later."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel studies the birch-bark map; Little Bear and Finn look over her shoulder.",
+      "characters": [
+        "hazel",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "First, the frozen stream. The map says we cross at the little bridge."
+        },
+        {
+          "speaker": "pip",
+          "text": "There's the stream. It's all shiny.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The frozen stream: flat, shiny ice, and far, far down the bank, a small wooden bridge. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The stream is frozen. And the little wooden bridge is way, way down there."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot flaps her wings at the edge of the ice, ready to slide.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "The bridge is so far! But the ice is right here. We can slide across! Wheee! It's a shortcut!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel steps in front of Dot and holds up her paw.",
+      "characters": [
+        "hazel",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Stop, Dot! Look closely. The ice is thin here. You can see the water moving underneath."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up of thin ice on the stream: dark water moving underneath and a small crack. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Under the ice, dark water is moving. And there's a little crack. Crrrk."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot steps back from the ice, her eyes wide.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Oh. I didn't see that."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot steps back. One step. Two steps."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Her heart is beating fast. Thump, thump, thump."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear talks to Dot kindly, standing safely on the bank.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Mama says we only look at the ice from the shore. Remember?"
+        },
+        {
+          "speaker": "dot",
+          "text": "I remember. I just forgot for a moment."
+        },
+        {
+          "speaker": "hazel",
+          "text": "That's okay, Dot. That's why we look out for each other."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn speaks while Milo sits on his head and nods wisely.",
+      "characters": [
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "The bridge takes longer. But the bridge is safe."
+        },
+        {
+          "speaker": "milo",
+          "text": "My papa always says: a long, safe way is better than a short, scary one."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Your papa sounds very wise, Milo."
+        },
+        {
+          "speaker": "milo",
+          "text": "He is. I can't wait to see him again.",
+          "direction": "quietly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends walk along the snowy bank toward the little wooden bridge; Little Bear pulls the sled.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So the friends walk along the bank, all the way to the little bridge. It takes a long time. But nobody minds."
+        },
+        {
+          "speaker": "pip",
+          "text": "Look, birds' footprints!",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Along the way, they see icicles hanging like long glass candles, and a little robin singing on a branch."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends cross the small wooden bridge over the frozen stream.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Clomp, clomp, go their feet on the wooden bridge."
+        },
+        {
+          "speaker": "dot",
+          "text": "This is a good bridge. A very, very good bridge!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! We made it across!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot hugs Hazel carefully on the other side of the bridge.",
+      "characters": [
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Thank you for stopping me, Hazel."
+        },
+        {
+          "speaker": "hazel",
+          "text": "That's what friends are for. Even prickly ones."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot laughs so hard, she flaps her wings. Flap, flap, flap!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn look up at the sun, already high in the sky.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "The sun is already high in the sky."
+        },
+        {
+          "speaker": "finn",
+          "text": "Let's keep going. The big hill is next!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Next stop, the big hill!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "But first, they share a honey cake. Munch, munch, munch. Dot was right about the snacks after all."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A huge, steep, snowy hill rises in front of the path. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "In front of them is the biggest hill they have ever seen. How will they get over it? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

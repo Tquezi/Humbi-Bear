@@ -1,0 +1,119 @@
+{
+  "id": "hot-let-it-cool",
+  "not_before": "2026-11-23",
+  "title": "Hot! Let It Cool",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Staying safe around hot things: say \"hot\", step back, keep paws away, wait and let a grown-up check first",
+  "tags": [
+    "hot safety song for kids",
+    "kitchen safety song for toddlers",
+    "safety song for kids",
+    "hot and cold song for preschool",
+    "good habits song for kids"
+  ],
+  "music_style": [
+    "cheerful and bouncy, with a clear soft little pause on the word hot",
+    "ukulele, marimba, soft trumpet and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Papa's soup is bubbling hot,",
+        "Way in back, the steamy pot,",
+        "Handle turned in, out of reach,",
+        "That's what Papa likes to teach!"
+      ],
+      "scene": "In a bright cozy kitchen, Papa Bear in his cozy sky-blue knitted sweater stirs a pot of soup on the back burner of the stove, no flames visible, the pot handle turned inward, soft steam rising, the bear stands well back by the kitchen table with his paws behind his back, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "\"Hot!\" I say, and step away,",
+        "Paws behind my back, I stay,",
+        "Let a grown-up check it's cool,",
+        "That's my little safety rule!"
+      ],
+      "scene": "The bear stands a few steps away from the stove with his paws behind his back and says \"hot\" with a serious little face, Papa Bear in his cozy sky-blue knitted sweater smiles and nods at him from the stove, the pot on the back burner with the handle turned inward, no flames visible, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Mama's tea is in her cup,",
+        "In the middle, steam curls up,",
+        "Set it down to cool and rest,",
+        "Waiting is what I do best!"
+      ],
+      "scene": "At the kitchen table, Mama Bear in her soft peach apron with tiny white flowers sits right next to a hot cup of tea placed in the very middle of the table, far from the edge, soft steam curling up from it, the bear stands a few steps back from the table with his paws behind his back, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "\"Hot!\" I say, and step away,",
+        "Paws behind my back, I stay,",
+        "Let a grown-up check it's cool,",
+        "That's my little safety rule!"
+      ],
+      "scene": "The bear waits a few steps back from the kitchen table with his paws behind his back and a patient smile, the hot cup of tea rests in the middle of the table far from the edge with a little curl of steam, Mama Bear in her soft peach apron with tiny white flowers sits close beside the cup and smiles at him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Radiator, warm and white,",
+        "Warms the room all through the night,",
+        "Mittens dry there in their spot,",
+        "Paws stay off, it might be hot!"
+      ],
+      "scene": "In the cozy living room, small mittens hang drying on a towel rail above a warm white radiator under the window, the bear points at the radiator from a few steps away with his other paw behind his back, Papa Bear in his cozy sky-blue knitted sweater kneels beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "\"Hot!\" I say, and step away,",
+        "Paws behind my back, I stay,",
+        "Let a grown-up check it's cool,",
+        "That's my little safety rule!"
+      ],
+      "scene": "The bear stands a few steps away from the warm white radiator with his paws behind his back and smiles, Papa Bear in his cozy sky-blue knitted sweater touches the mittens on the towel rail to check if they are dry, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Soup is in my bowl at last,",
+        "Little steam clouds floating past,",
+        "Blow and wait, then Papa's spoon,",
+        "\"Cool enough!\" I'll eat it soon!"
+      ],
+      "scene": "At the kitchen table, the bear sits in his chair with a bowl of soup in front of him, little steam clouds rise, he blows gently over it from a distance, Papa Bear in his cozy sky-blue knitted sweater sits beside him with his own spoon, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "\"Hot!\" I say, and step away,",
+        "Paws behind my back, I stay,",
+        "Let a grown-up check it's cool,",
+        "That's my little safety rule!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater tastes a little soup from his own spoon and gives a thumbs up, the bear holds his spoon and smiles, Mama Bear in her soft peach apron with tiny white flowers sits at the table too, the soup is no longer steaming, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-13",
+  "written_by": "studio"
+}

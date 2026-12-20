@@ -1,0 +1,119 @@
+{
+  "id": "bored-bear-busy-bear",
+  "not_before": "2026-12-22",
+  "title": "Bored Bear, Busy Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Feelings: noticing and naming boredom, stopping to think and finding your own play idea without a screen, like a cushion cave, a drawing or a block road",
+  "tags": [
+    "feelings song for kids",
+    "i'm bored song for kids",
+    "emotions song for toddlers",
+    "creative play song for kids",
+    "independent play song for kids"
+  ],
+  "music_style": [
+    "playful and bright, starting with a lazy sigh, then turning bouncy and busy",
+    "piano, ukulele, kazoo and soft brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Sitting on the rug today,",
+        "Nothing that I want to play,",
+        "Chin in paws, I sigh and pout,",
+        "'I feel bored!' I let it out!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear sits on the soft round rug with his chin in his paws and a bored face, toys lie quietly on the shelf behind him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bored bear, busy, busy bear,",
+        "Good ideas are everywhere!",
+        "Bored right now, but wait and see,",
+        "Busy, busy, busy me!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear sits on the round rug and taps his head thinking, little colourful idea bubbles with a cushion, a crayon and a wooden block float above him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Let me think, I tap my head,",
+        "Cushions! Blankets from my bed!",
+        "Build a cave, a cozy space,",
+        "Crawl inside my snuggly place!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear happily drags big soft cushions and a fluffy pastel-yellow blanket across the rug with a bright idea face, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bored bear, busy, busy bear,",
+        "Good ideas are everywhere!",
+        "Bored right now, but wait and see,",
+        "Busy, busy, busy me!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear peeks out happily from a cozy cave made of big soft cushions and a draped pastel-yellow blanket on the rug, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Paper out and crayons too,",
+        "Draw a sun and sky of blue,",
+        "Draw a tree and Finn so small,",
+        "Then a dog that's big and tall!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear lies on his tummy on the rug drawing with chunky crayons on a big sheet of paper, a sun, a blue sky and a little tree on the page, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bored bear, busy, busy bear,",
+        "Good ideas are everywhere!",
+        "Bored right now, but wait and see,",
+        "Busy, busy, busy me!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear proudly holds up his drawing of a sun, a tree, a little orange fox and a big friendly dog, smiling widely, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Wooden blocks, a bumpy track,",
+        "Build a road and drive it back!",
+        "Toy duck rides along the way,",
+        "Bored to busy, what a day!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear kneels on the rug and lines up chunky wooden blocks into a long winding road across the floor, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bored bear, busy, busy bear,",
+        "Good ideas are everywhere!",
+        "Bored right now, but wait and see,",
+        "Busy, busy, busy me!"
+      ],
+      "scene": "in a cozy sunny playroom with a soft round rug, a low table, a toy shelf and a big window, the bear pushes a small soft toy duck sitting on a wooden block along his long block road, the cushion cave and his drawing nearby, the bear laughing happily, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

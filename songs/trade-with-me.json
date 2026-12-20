@@ -1,0 +1,119 @@
+{
+  "id": "trade-with-me",
+  "not_before": "2026-12-23",
+  "title": "Trade With Me?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Trading instead of grabbing: asking a friend \"trade with me?\", accepting a yes or a no, waiting, and choosing to say yes when a friend asks nicely",
+  "tags": [
+    "sharing song for toddlers",
+    "taking turns song for kids",
+    "manners song for kids",
+    "friendship song for kids",
+    "kindness song for preschool"
+  ],
+  "music_style": [
+    "friendly, upbeat and bouncy, a cheerful playroom sing-along",
+    "ukulele, marimba, soft trumpet, light drums and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Finn has got a little car,",
+        "Rolling, rolling, near and far,",
+        "Humbi's shovel, bright and red,",
+        "Humbi wants that car instead."
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, Finn the Fox with orange fur and a mint-green scarf rolls a small sky-blue toy car across the rug, the bear sits at the sand table holding a little red toy shovel and looks at the car with interest, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Trade with me? I'll ask, not snatch,",
+        "Your toy, my toy, make a match,",
+        "Yes means swap, and no means wait,",
+        "Yes or no, my friend is great!"
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, the bear holds out a little red toy shovel toward Finn the Fox with orange fur and a mint-green scarf with a friendly asking smile, his other paw resting calmly on his knee, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "I don't grab, I use my voice,",
+        "Finn can choose, it's Finn's own choice,",
+        "\"Not right now,\" he says to me,",
+        "So I dig and let him be."
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, the bear keeps his paws calmly at his side and asks Finn the Fox with orange fur and a mint-green scarf with a kind face, Finn hugs a small sky-blue toy car and thinks, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Trade with me? I'll ask, not snatch,",
+        "Your toy, my toy, make a match,",
+        "Yes means swap, and no means wait,",
+        "Yes or no, my friend is great!"
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, the bear digs happily in the pale sand with a little red toy shovel while Finn the Fox with orange fur and a mint-green scarf plays with a small sky-blue toy car nearby, both content, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "In a while, Finn comes to say,",
+        "\"I'm all done, let's trade and play!\"",
+        "Shovel there and car right here,",
+        "Finn and I both give a cheer!"
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, Finn the Fox with orange fur and a mint-green scarf walks over and holds out a small sky-blue toy car to the bear with a big smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Trade with me? I'll ask, not snatch,",
+        "Your toy, my toy, make a match,",
+        "Yes means swap, and no means wait,",
+        "Yes or no, my friend is great!"
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, the bear and Finn the Fox with orange fur and a mint-green scarf swap toys paw to paw, the bear gets a small sky-blue toy car and Finn gets a little red toy shovel, both cheering, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Here comes Pip, she asks me too,",
+        "\"Trade with me? My ball for you?\"",
+        "Yes, I'd like to trade and share,",
+        "Ball and car, a happy pair!"
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, Pip the Bunny, a tiny grey bunny girl with long soft ears hops over holding a soft pastel-pink ball and offers it to the bear, who holds a small sky-blue toy car, the bunny has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Trade with me? I'll ask, not snatch,",
+        "Your toy, my toy, make a match,",
+        "Yes means swap, and no means wait,",
+        "Yes or no, my friend is great!"
+      ],
+      "scene": "in a bright cozy playroom with a soft sky-blue rug and a low wooden sand table with smooth pale sand, the bear rolls the soft pastel-pink ball while Pip the Bunny, a tiny grey bunny girl with long soft ears pushes a small sky-blue toy car, and Finn the Fox with orange fur and a mint-green scarf digs at the sand table, everyone smiling, the bunny has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

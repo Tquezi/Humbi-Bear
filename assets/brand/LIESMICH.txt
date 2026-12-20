@@ -1,0 +1,10 @@
+Baeren-Bilder des Kanals
+
+profile.png       aktuelles Profilbild (YouTube) - wird auch als runder Avatar
+                  auf Intro, Outro, Thumbnail und in den Shorts verwendet
+kanal_banner.jpg  aktueller Kanalbanner (2560x1440)
+bear_full.png     der Baer freigestellt (aus dem Banner) - Vorlage fuer die
+                  Videobilder, damit der Baer ueberall gleich aussieht
+bear.png          urspruengliches Profilbild (zweite Vorlage)
+banner.png        alter Banner (wird nicht mehr verwendet)
+candidates/       Vorschlaege aus der Workflow-Aufgabe brand-assets

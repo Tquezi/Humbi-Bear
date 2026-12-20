@@ -1,0 +1,96 @@
+{
+  "id": "tidy-up-time",
+  "title": "Tidy Up Time",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Cleaning up toys and helping at home",
+  "tags": [
+    "clean up song",
+    "tidy up song for kids",
+    "helping song",
+    "toddler routine songs",
+    "good habits song"
+  ],
+  "music_style": [
+    "upbeat funky kids pop",
+    "bass, claps and marimba",
+    "fun"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Blocks and cars and teddy too,",
+        "Toys are everywhere, it's true,",
+        "Little Bear says, one, two, three,",
+        "Who will tidy up with me?"
+      ],
+      "scene": "A messy colourful playroom with blocks, toy cars and books on the floor; the bear stands in the middle with paws on hips."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy, tidy, tidy up,",
+        "Every toy and every cup,",
+        "Put them where they like to stay,",
+        "Then it's time again to play!"
+      ],
+      "scene": "The bear and a little bunny dance while carrying toys toward a big toy box."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Books go back up on the shelf,",
+        "I can do it by myself,",
+        "Crayons back into the box,",
+        "Pair up all the little socks."
+      ],
+      "scene": "The bear stands on tiptoes placing picture books on a wooden shelf."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy, tidy, tidy up,",
+        "Every toy and every cup,",
+        "Put them where they like to stay,",
+        "Then it's time again to play!"
+      ],
+      "scene": "The bear tosses colourful socks into a basket, pairing them up with a smile."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Look around, the floor is clean,",
+        "Neatest room you've ever seen,",
+        "High five, friends, we did it right,",
+        "Now our room is shining bright!"
+      ],
+      "scene": "The bear and his friends give each other a high five in a clean, sunny playroom."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tidy, tidy, tidy up,",
+        "Every toy and every cup,",
+        "Put them where they like to stay,",
+        "Then it's time again to play!"
+      ],
+      "scene": "The bear sits happily on a rug playing with one toy in the tidy room."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

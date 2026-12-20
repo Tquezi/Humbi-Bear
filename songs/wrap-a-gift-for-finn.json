@@ -1,0 +1,118 @@
+{
+  "id": "wrap-a-gift-for-finn",
+  "title": "Wrap a Gift for Finn",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "The joy of giving: choose a gift for a friend, Papa cuts the paper, fold and tape, add a ribbon, keep the surprise and give it",
+  "tags": [
+    "gift song for kids",
+    "present song for toddlers",
+    "giving song for kids",
+    "wrapping presents song",
+    "kindness song for preschool"
+  ],
+  "music_style": [
+    "sneaky-fun and bouncy",
+    "tiptoe bassoon, pizzicato cello, glockenspiel and finger snaps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Finn is coming here today,",
+        "Here's a gift I'll give away,",
+        "My drawing and a ball of blue,",
+        "Finn will love it, yes, it's true!"
+      ],
+      "scene": "In a cozy living room, the bear holds up a drawing of a fox and a big soft sky-blue ball, a roll of plain pastel wrapping paper lies on the floor, no scissors in sight."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it, tape it, tie a bow,",
+        "Wrap a gift for Finn, just so,",
+        "Keep it secret, big surprise,",
+        "Happy smile and shiny eyes!"
+      ],
+      "scene": "The bear sits on the floor next to a small box with the drawing and the big soft blue ball inside, plain pastel wrapping paper with little dots spread out around him."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Papa cuts the paper straight,",
+        "Little helper, I can't wait,",
+        "Fold this side and fold that side,",
+        "Tape, tape, tape, the gift can hide!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater cuts the wrapping paper with scissors at the table while the bear watches and holds the box, the bear does not touch the scissors, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it, tape it, tie a bow,",
+        "Wrap a gift for Finn, just so,",
+        "Keep it secret, big surprise,",
+        "Happy smile and shiny eyes!"
+      ],
+      "scene": "The bear folds the wrapping paper over the box and presses on a piece of tape, Papa Bear in his cozy sky-blue knitted sweater holds the paper steady, the scissors are put away and not in sight, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now a ribbon, soft and red,",
+        "Over, under, Papa said,",
+        "Loop it, pull it, nice and neat,",
+        "A floppy bow, the gift's complete!"
+      ],
+      "scene": "The bear pulls a soft red ribbon around the wrapped box, Papa Bear in his cozy sky-blue knitted sweater helps him make a loop, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it, tape it, tie a bow,",
+        "Wrap a gift for Finn, just so,",
+        "Keep it secret, big surprise,",
+        "Happy smile and shiny eyes!"
+      ],
+      "scene": "The bear proudly holds up the wrapped gift with a big floppy red bow, Papa Bear in his cozy sky-blue knitted sweater smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Knock, knock, Finn is at the door,",
+        "Here's the gift I wrapped before,",
+        "Finn unwraps it, what a smile,",
+        "We play ball for a long, long while!"
+      ],
+      "scene": "At the open front door, the bear holds out the wrapped gift with the red bow to Finn the Fox with orange fur and a mint-green scarf who looks surprised and happy, Papa Bear in his cozy sky-blue knitted sweater stands behind the bear, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Fold it, tape it, tie a bow,",
+        "Wrap a gift for Finn, just so,",
+        "Keep it secret, big surprise,",
+        "Happy smile and shiny eyes!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf roll the sky-blue ball to each other on the living room rug, Finn's fox drawing leans against the sofa, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

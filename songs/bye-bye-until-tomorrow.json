@@ -1,0 +1,119 @@
+{
+  "id": "bye-bye-until-tomorrow",
+  "not_before": "2026-12-17",
+  "title": "Bye-Bye, Until Tomorrow",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Goodbye routine at the end of the playgroup day: putting toys away, getting dressed to go home and giving every friend a goodbye of their own",
+  "tags": [
+    "goodbye song for kids",
+    "goodbye song for preschool",
+    "end of the day song",
+    "clean up and goodbye song",
+    "daycare song for toddlers"
+  ],
+  "music_style": [
+    "cheerful, warm and bouncy, with a little twinkly chime on every goodbye",
+    "ukulele, glockenspiel, soft brushed drums and melodica"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Blocks go clatter in the box,",
+        "Teddy, trucks and puppet socks,",
+        "Crayons back into their tin,",
+        "Every toy is tucked right in!"
+      ],
+      "scene": "in a bright cozy playgroup room in warm golden afternoon light, with a big wooden toy box, a row of low coat hooks by the door and a wide window showing a soft orange sky, the bear drops wooden blocks into the big toy box while Finn the Fox with orange fur and a mint-green scarf puts in a teddy and a small toy truck and Pip the Bunny, a tiny grey bunny girl with long soft ears carries a box of crayons to the shelf, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bye-bye, friends, until tomorrow,",
+        "What a busy, happy day!",
+        "Wave and smile, until tomorrow,",
+        "Back we'll hop to laugh and play!"
+      ],
+      "scene": "in a bright cozy playgroup room in warm golden afternoon light, with a big wooden toy box, a row of low coat hooks by the door and a wide window showing a soft orange sky, the bear and Finn the Fox with orange fur and a mint-green scarf close the lid of the tidy toy box together and smile, Pip the Bunny, a tiny grey bunny girl with long soft ears waves happily beside them, the room is neat and cozy, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my jacket, soft and red,",
+        "One arm, two arms, hat on head,",
+        "Zip it up and pull it tight,",
+        "Boots on too, they feel just right!"
+      ],
+      "scene": "in a bright cozy playgroup room in warm golden afternoon light, with a big wooden toy box, a row of low coat hooks by the door and a wide window showing a soft orange sky, the bear stands by the low coat hooks and slips his arms into a soft red jacket and pulls a small plain knitted hat onto his head, the bear's dark grey headphones stay on over his hat, Finn the Fox with orange fur and a mint-green scarf puts on his coat beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bye-bye, friends, until tomorrow,",
+        "What a busy, happy day!",
+        "Wave and smile, until tomorrow,",
+        "Back we'll hop to laugh and play!"
+      ],
+      "scene": "in a bright cozy playgroup room in warm golden afternoon light, with a big wooden toy box, a row of low coat hooks by the door and a wide window showing a soft orange sky, the bear in his zipped-up soft red jacket and small plain knitted hat, the bear's dark grey headphones over his hat, stands ready by the coat hooks in little rain boots and smiles proudly, Finn the Fox with orange fur and a mint-green scarf gives a friendly wave, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Thumbs up, Finn! He grins, how neat!",
+        "Pip, a kiss, so soft and sweet,",
+        "Hazel, twinkle fingers, see!",
+        "Dot quacks back, \"Goodbye from me!\""
+      ],
+      "scene": "in a bright cozy playgroup room in warm golden afternoon light, with a big wooden toy box, a row of low coat hooks by the door and a wide window showing a soft orange sky, the bear in his soft red jacket gives a thumbs up to Finn the Fox with orange fur and a mint-green scarf, who gives a thumbs up back, and blows a little kiss to Pip the Bunny, a tiny grey bunny girl with long soft ears, who catches it with her paws and giggles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bye-bye, friends, until tomorrow,",
+        "What a busy, happy day!",
+        "Wave and smile, until tomorrow,",
+        "Back we'll hop to laugh and play!"
+      ],
+      "scene": "in a bright cozy playgroup room in warm golden afternoon light, with a big wooden toy box, a row of low coat hooks by the door and a wide window showing a soft orange sky, the bear twinkles his fingers at Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses, who twinkles her fingers back, and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat lifts one wing and quacks a cheerful goodbye, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Holding Papa's paw outside,",
+        "Down the path with steps so wide,",
+        "Turn around and wave again,",
+        "Friends call back: \"Tomorrow, then!\""
+      ],
+      "scene": "just outside the playgroup door on a sunny garden path in warm golden afternoon light, the bear in his soft red jacket holds the paw of Papa Bear in his cozy sky-blue knitted sweater and takes big happy steps down the path, then turns around and waves toward the playgroup window, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bye-bye, friends, until tomorrow,",
+        "What a busy, happy day!",
+        "Wave and smile, until tomorrow,",
+        "Back we'll hop to laugh and play!"
+      ],
+      "scene": "just outside the playgroup door on a sunny garden path in warm golden afternoon light, the bear in his soft red jacket walks paw in paw with Papa Bear in his cozy sky-blue knitted sweater and waves back toward the window, where Finn the Fox with orange fur and a mint-green scarf, Pip the Bunny, a tiny grey bunny girl with long soft ears, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat wave goodbye with big smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

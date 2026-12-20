@@ -1,0 +1,119 @@
+{
+  "id": "decorate-the-little-tree",
+  "not_before": "2026-12-07",
+  "title": "Decorate the Little Tree",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bottom, middle and top: decorating a little tree together with soft red fabric balls low down, pinecones in the middle and a straw star on top, then stepping back to admire it",
+  "tags": [
+    "christmas tree song for kids",
+    "decorating the tree song for kids",
+    "christmas songs for toddlers",
+    "winter songs for kids",
+    "top and bottom song for kids"
+  ],
+  "music_style": [
+    "cheerful and sparkly, a bouncy family sing-along with a little lift on every 'pop'",
+    "glockenspiel, hand claps, celesta and soft upright bass"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's our tree, so green and small,",
+        "Standing by the wooden wall,",
+        "Bottom branches, low and near,",
+        "Soft red balls, I hang them here!"
+      ],
+      "scene": "Inside the cozy round hut, a small potted fir tree standing on the floor of the cozy round hut by the wooden wall, the bear kneels beside an open wooden box full of soft red fabric balls, Papa Bear in his cozy sky-blue knitted sweater sits on the rug next to him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bottom, middle, up on top,",
+        "Papa lifts me, up I pop!",
+        "Step back, look, our tree's all dressed,",
+        "Little tree, you look your best!"
+      ],
+      "scene": "The bear hangs a soft red fabric ball on a low branch of a small potted fir tree standing on the floor of the cozy round hut, Papa Bear in his cozy sky-blue knitted sweater kneels beside him and smiles, more soft red fabric balls rest in the open wooden box on the rug, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Now the middle, reach out wide,",
+        "Pinecones brown on every side,",
+        "Papa hands me every cone,",
+        "Ribbon loops, I hang my own!"
+      ],
+      "scene": "The bear reaches out to the middle branches of a small potted fir tree standing on the floor of the cozy round hut and hangs a brown pinecone on a ribbon, Papa Bear in his cozy sky-blue knitted sweater sits close by and holds out the next pinecone, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bottom, middle, up on top,",
+        "Papa lifts me, up I pop!",
+        "Step back, look, our tree's all dressed,",
+        "Little tree, you look your best!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater and the bear hang pinecones on ribbons along the middle branches, soft red fabric balls already dangle on the low branches, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Now the star of golden straw,",
+        "Light and tiny in my paw,",
+        "Papa holds me, nice and steady,",
+        "On the top, and now it's ready!"
+      ],
+      "scene": "The bear holds a tiny golden star made of straw in his paw and looks up at the top of a small potted fir tree standing on the floor of the cozy round hut, Papa Bear in his cozy sky-blue knitted sweater stands right behind him, ready to lift him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bottom, middle, up on top,",
+        "Papa lifts me, up I pop!",
+        "Step back, look, our tree's all dressed,",
+        "Little tree, you look your best!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater holds the bear up high with both paws, steady and close, and the bear gently places the golden straw star on the very top of the little fir tree, no ladder anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Come on, Papa, come and look,",
+        "Every branch and every nook!",
+        "Red and brown and golden shine,",
+        "Little tree, it's yours and mine!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater take a step back together and look at the finished little fir tree with soft red fabric balls low down, pinecones in the middle and the golden straw star on top, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Bottom, middle, up on top,",
+        "Papa lifts me, up I pop!",
+        "Step back, look, our tree's all dressed,",
+        "Little tree, you look your best!"
+      ],
+      "scene": "The bear and Papa Bear in his cozy sky-blue knitted sweater sit together on the rug and gaze happily at the decorated little fir tree, warm soft light fills the cozy round hut, no candles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}

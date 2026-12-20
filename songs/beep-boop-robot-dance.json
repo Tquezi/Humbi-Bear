@@ -1,0 +1,118 @@
+{
+  "id": "beep-boop-robot-dance",
+  "title": "Beep Boop Robot Dance",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Robot dance with tempo changes: stiff robot arms, slow mode, fast mode, slow down and stop when the robot winds down, then wind it up again",
+  "tags": [
+    "robot dance song for kids",
+    "kids dance song",
+    "robot song for kids",
+    "toy robot song for toddlers",
+    "movement song for preschool"
+  ],
+  "music_style": [
+    "funky, playful and electronic, with clear slow and fast parts",
+    "retro synth bleeps, funky bass, drum machine and handclaps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "My toy robot, round and blue,",
+        "Shows a dance, I'll try it too,",
+        "Turn the key and hold it tight,",
+        "Beep, boop, robot, dance just right!"
+      ],
+      "scene": "In a cozy playroom with pastel shelves, the bear turns a big round wind-up key on the back of a friendly round sky-blue toy robot with glowing round eyes and no screen or letters, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Beep, boop, robot dance,",
+        "Click my arms out wide,",
+        "Slow, slow, fast, fast,",
+        "Stop, then swing and slide!"
+      ],
+      "scene": "The bear and the friendly round sky-blue toy robot dance side by side with stiff square robot arms held out wide, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Slow mode, slow mode, bend, bend, bend,",
+        "Turn my head to see my friend,",
+        "Lift one leg up, oh so slow,",
+        "Creaky, creaky, down we go!"
+      ],
+      "scene": "The bear moves in slow motion like a robot, lifting one leg very slowly, the toy robot does the same next to him, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Beep, boop, robot dance,",
+        "Click my arms out wide,",
+        "Slow, slow, fast, fast,",
+        "Stop, then swing and slide!"
+      ],
+      "scene": "The bear and the toy robot slowly turn their heads to each other with funny stiff robot faces, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Fast mode, fast mode, zip, zap, zip,",
+        "Robot arms go flip, flip, flip,",
+        "Spin my hands and tap my feet,",
+        "Robot dancing, super neat!"
+      ],
+      "scene": "The bear dances fast like a robot, arms flipping up and down quickly, little sparkle lines around him, the toy robot spins its hands, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Beep, boop, robot dance,",
+        "Click my arms out wide,",
+        "Slow, slow, fast, fast,",
+        "Stop, then swing and slide!"
+      ],
+      "scene": "The bear taps his feet quickly and spins his paws while the toy robot blinks its round eyes happily, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Winding down, we slow and stop,",
+        "Arms hang down, our heads go flop,",
+        "Turn the key, beep, boop, hello!",
+        "Robot friends, now fast, now slow!"
+      ],
+      "scene": "The bear and the toy robot stand frozen with arms hanging down and heads tipped to the side, Finn the Fox with orange fur and a mint-green scarf turns the wind-up key on the robot's back, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Beep, boop, robot dance,",
+        "Click my arms out wide,",
+        "Slow, slow, fast, fast,",
+        "Stop, then swing and slide!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and the friendly round sky-blue toy robot dance together with stiff robot arms in the cozy playroom, the toy robot has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "can-you-help-me",
+  "not_before": "2026-11-26",
+  "title": "Can You Help Me, Please?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Asking for help with kind words instead of getting cross when something is too hard, and helping a friend in turn",
+  "tags": [
+    "asking for help song for kids",
+    "feelings song for toddlers",
+    "manners song for kids",
+    "kindness song for preschool",
+    "social skills song for kids"
+  ],
+  "music_style": [
+    "warm, bouncy and encouraging, with a hopeful lift on the word please",
+    "acoustic guitar, marimba, soft flute and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Twist the lid, it's stuck on tight,",
+        "Push and pull with all my might,",
+        "Take a breath, no need to shout,",
+        "Mama helps me work it out!"
+      ],
+      "scene": "In a sunny kitchen with a pastel-yellow table, the bear tries to twist open the lid of a small plain round jar with no label, full of chunky crayons, his cheeks puffed with effort, then takes a calm breath, Mama Bear in her soft peach apron with tiny white flowers kneels beside him with a kind smile, ready to help, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can you help me, please? I ask,",
+        "Helping hands can do the task,",
+        "Stuck or tricky? Here's the way:",
+        "Ask for help, and then we play!"
+      ],
+      "scene": "At the sunny kitchen table, Mama Bear in her soft peach apron with tiny white flowers gently twists the crayon jar lid open while the bear holds the jar with both paws and smiles, colorful chunky crayons ready inside, the bear looks relieved and happy, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Jacket on, the zipper's stuck,",
+        "Tried it twice, but no such luck,",
+        "Papa, can you help me, please?",
+        "Up it zips, a cozy squeeze!"
+      ],
+      "scene": "In a cozy hallway by the front door with a cream rug, the bear in a sky-blue jacket tugs at a stuck zipper, then looks up and asks, Papa Bear in his cozy sky-blue knitted sweater kneels down in front of him and smiles warmly, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can you help me, please? I ask,",
+        "Helping hands can do the task,",
+        "Stuck or tricky? Here's the way:",
+        "Ask for help, and then we play!"
+      ],
+      "scene": "In the cozy hallway, Papa Bear in his cozy sky-blue knitted sweater kneels and helps zip the bear's sky-blue jacket all the way up, the bear grins proudly and holds his arms out, a coat hook and a little shoe rack behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Favorite book is up so high,",
+        "On my tiptoes, still I try,",
+        "Finn, please help me reach that one?",
+        "Down it comes! Now reading's fun!"
+      ],
+      "scene": "In a bright playroom, the bear stands on his tiptoes and reaches toward a favorite picture book with a plain cover and no letters on a shelf just above him, Finn the Fox with orange fur and a mint-green scarf stands beside him on the floor ready to help, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can you help me, please? I ask,",
+        "Helping hands can do the task,",
+        "Stuck or tricky? Here's the way:",
+        "Ask for help, and then we play!"
+      ],
+      "scene": "In the bright playroom, Finn the Fox with orange fur and a mint-green scarf reaches up from the floor and hands the bear the picture book with a plain cover and no letters, both smile, a soft rug and floor cushions behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Pip's big bucket, full of sand,",
+        "\"Help me, please?\" She needs a hand,",
+        "Both together, lift and tip,",
+        "Big shy smile from little Pip!"
+      ],
+      "scene": "In a sunny garden sandbox with smooth pale sand, Pip the Bunny, a tiny grey bunny girl with long soft ears tries to lift a big sky-blue toy bucket full of sand and looks shyly at the bear, the bear walks over to help, a few soft daisies at the edge of the sandbox, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Can you help me, please? I ask,",
+        "Helping hands can do the task,",
+        "Stuck or tricky? Here's the way:",
+        "Ask for help, and then we play!"
+      ],
+      "scene": "In the sunny garden sandbox, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears lift the big sky-blue toy bucket together side by side and tip the sand into a little sandcastle shape, Pip smiles shyly and the bear beams, Finn the Fox with orange fur and a mint-green scarf claps happily beside the sandbox, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-14",
+  "written_by": "studio"
+}

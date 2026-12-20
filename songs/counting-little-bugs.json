@@ -1,0 +1,101 @@
+{
+  "id": "counting-little-bugs",
+  "title": "Counting Little Bugs",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from 1 to 5 with bugs",
+  "tags": [
+    "counting",
+    "bugs",
+    "numbers",
+    "toddlers",
+    "preschool",
+    "nature",
+    "outdoors",
+    "learning",
+    "little bear"
+  ],
+  "music_style": [
+    "gentle acoustic",
+    "finger snaps",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear sees one bug crawling",
+        "One little bug on a green leaf",
+        "Counting bugs is lots of fun",
+        "Counting all day long"
+      ],
+      "scene": "Little Bear kneeling in grass, watching one ladybug crawling on a leaf."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the bugs, 1, 2, 3, 4, 5",
+        "Little Bear counts bugs with a smile",
+        "Counting bugs so happily",
+        "Counting bugs all the while"
+      ],
+      "scene": "Little Bear sitting in meadow, happily pointing at bugs crawling around."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Two little bugs on a flower",
+        "Three bugs dancing in the sun",
+        "Four bugs buzzing in the air",
+        "Five bugs out to play"
+      ],
+      "scene": "Little Bear watching bugs on flowers and flying around with excitement."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the bugs, 1, 2, 3, 4, 5",
+        "Little Bear counts bugs with a smile",
+        "Counting bugs so happily",
+        "Counting bugs all the while"
+      ],
+      "scene": "Little Bear standing with arms wide, smiling at bugs buzzing around."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear counts bugs again",
+        "Count them slow, count them fast",
+        "Counting bugs is lots of fun",
+        "Let's count one more time"
+      ],
+      "scene": "Little Bear sitting cross-legged, counting bugs on his fingers with joy."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Count the bugs, 1, 2, 3, 4, 5",
+        "Little Bear counts bugs with a smile",
+        "Counting bugs so happily",
+        "Counting bugs all the while"
+      ],
+      "scene": "Little Bear giggling and pointing at bugs crawling nearby."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

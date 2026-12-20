@@ -1,0 +1,78 @@
+{
+  "id": "colors-in-the-garden",
+  "title": "Colors in the Garden",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing basic colors",
+  "tags": [
+    "colors",
+    "garden",
+    "nature",
+    "little bear",
+    "toddler songs",
+    "preschool",
+    "color learning",
+    "outdoor"
+  ],
+  "music_style": [
+    "bright ukulele",
+    "cheerful",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Red flowers bloom in the sun",
+        "Little Bear sees everyone",
+        "Yellow leaves that shine and run",
+        "Colors in the garden fun"
+      ],
+      "scene": "Little Bear is picking bright red and yellow flowers in a sunny garden, smiling happily."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Red, yellow, green and blue",
+        "Colors bright for me and you",
+        "Little Bear loves colors too",
+        "Colors in the garden true"
+      ],
+      "scene": "Little Bear is sitting on a garden bench surrounded by colorful flowers, wearing his grey headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Green grass soft beneath our feet",
+        "Blue sky makes the day complete",
+        "Colors make the garden sweet",
+        "Little Bear feels the beat"
+      ],
+      "scene": "Little Bear is lying on the green grass looking up at the blue sky with white fluffy clouds."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Orange carrots grow in the ground",
+        "Purple berries that we found",
+        "Colors all around abound",
+        "Colors in the garden sound"
+      ],
+      "scene": "Little Bear gently picking orange carrots and purple berries from a garden patch."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

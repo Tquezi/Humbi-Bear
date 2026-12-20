@@ -1,0 +1,118 @@
+{
+  "id": "say-it-with-me",
+  "title": "Say It With Me!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "First words at breakfast: cup, spoon, bowl, milk and apple; listen, point and say the word",
+  "tags": [
+    "first words song for kids",
+    "first words for toddlers",
+    "learn to talk song",
+    "toddler learning song",
+    "breakfast song for kids"
+  ],
+  "music_style": [
+    "cheerful and bouncy, with short pauses after each word to repeat",
+    "warm ukulele, marimba, soft hand claps and light shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Morning sun and breakfast time,",
+        "Here's a yellow cup of mine,",
+        "Cup, cup, say it slow,",
+        "Cup, cup, now you know!"
+      ],
+      "scene": "Morning sunlight shines through a big round window as the bear sits in a pastel high chair and holds up a pastel-yellow cup with both paws, pointing at it with a big open-mouthed smile."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Say it with me, one, two, three,",
+        "Little words for you and me,",
+        "Point and say it, loud and clear,",
+        "Yummy breakfast words are here!"
+      ],
+      "scene": "The bear points at the yellow cup on his high-chair tray and opens his mouth wide as if saying a word, with a bright happy face."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my spoon, so shiny bright,",
+        "Scoop it up and hold it right,",
+        "Spoon, spoon, say it slow,",
+        "Spoon, spoon, now you know!"
+      ],
+      "scene": "In his pastel high chair by the sunny round window, the bear holds up a small round silver spoon and looks at it with wide curious eyes, the yellow cup on his high-chair tray."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Say it with me, one, two, three,",
+        "Little words for you and me,",
+        "Point and say it, loud and clear,",
+        "Yummy breakfast words are here!"
+      ],
+      "scene": "The bear lifts the spoon high like a little trophy, smiling and wiggling in his high chair."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Here's my bowl, so round and wide,",
+        "Pour the milk, it goes inside,",
+        "Bowl and milk, say it slow,",
+        "Bowl and milk, now you know!"
+      ],
+      "scene": "Mama Bear in her peach apron with tiny white flowers gently pours milk from a small jug into a mint-green bowl on the bear's high-chair tray, and the bear points at the bowl and smiles."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Say it with me, one, two, three,",
+        "Little words for you and me,",
+        "Point and say it, loud and clear,",
+        "Yummy breakfast words are here!"
+      ],
+      "scene": "The bear and Mama Bear in her peach apron with tiny white flowers both point at the mint-green bowl and laugh together by the sunny window."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Apple slices, thin and sweet,",
+        "Crunchy, munchy, yummy treat,",
+        "Apple, apple, say it slow,",
+        "Apple, apple, now you know!"
+      ],
+      "scene": "The bear holds up one thin red apple slice in his high chair, a small plate of apple slices beside the cup, spoon and bowl on his tray, morning light glowing through the round window."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Say it with me, one, two, three,",
+        "Little words for you and me,",
+        "Point and say it, loud and clear,",
+        "Yummy breakfast words are here!"
+      ],
+      "scene": "The bear sits proudly in his high chair behind his cup, spoon, bowl and apple slices, arms spread wide in a happy ta-da pose."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

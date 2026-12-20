@@ -1,0 +1,119 @@
+{
+  "id": "peekaboo-clean-face",
+  "not_before": "2026-11-28",
+  "title": "Peekaboo, Clean Face!",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Washing the face after eating: mouth, cheeks, nose and chin, then trying it alone, made fun as a gentle peekaboo ritual",
+  "tags": [
+    "face washing song for toddlers",
+    "peekaboo song for babies",
+    "clean up after eating song for kids",
+    "hygiene song for kids",
+    "washcloth song for toddlers"
+  ],
+  "music_style": [
+    "playful, giggly and warm, with a tiny pause before each peekaboo",
+    "pizzicato strings, marimba, soft piano and a light woodblock"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Breakfast done, my bowl is clean,",
+        "Sticky spots where food has been,",
+        "Mama's cloth is warm and wet,",
+        "Wipe my mouth, now I'm all set!"
+      ],
+      "scene": "at the sunny kitchen table in the cozy bear family home after breakfast, the bear sits on his chair with an empty little bowl and little sticky jam spots around his mouth, Mama Bear in her soft peach apron with tiny white flowers sits beside him and gently wipes around his mouth with a soft pastel-yellow washcloth, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Warm cloth up, I disappear,",
+        "Peekaboo! My face is here!",
+        "Sticky spots? They're gone, all done!",
+        "Peekaboo, clean face! What fun!"
+      ],
+      "scene": "at the sunny kitchen table in the cozy bear family home after breakfast, the bear giggles as Mama Bear in her soft peach apron with tiny white flowers holds a soft pastel-yellow washcloth up only in front of his eyes, his nose and mouth uncovered, his face clean and his dark grey headphones clearly visible, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Jammy cheeks, both pink and bright,",
+        "Wipe them gently, soft and light,",
+        "Cloth goes up, I peek around,",
+        "Peekaboo! A giggly sound!"
+      ],
+      "scene": "at the sunny kitchen table in the cozy bear family home after breakfast, the bear has a tiny sticky dot of pink strawberry jam on each cheek, Mama Bear in her soft peach apron with tiny white flowers gently wipes one cheek with a soft pastel-yellow washcloth, the bear smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Warm cloth up, I disappear,",
+        "Peekaboo! My face is here!",
+        "Sticky spots? They're gone, all done!",
+        "Peekaboo, clean face! What fun!"
+      ],
+      "scene": "at the sunny kitchen table in the cozy bear family home after breakfast, the bear peeks out from behind a soft pastel-yellow washcloth held up only in front of his eyes, his nose and mouth uncovered, his rosy cheeks clean and shining, Mama Bear in her soft peach apron with tiny white flowers laughs beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Crumbs are on my nose, so small,",
+        "Dab, dab, dab! We wipe them all!",
+        "Cloth in front, I sit and wait,",
+        "Peek! My nose is clean, how great!"
+      ],
+      "scene": "at the sunny kitchen table in the cozy bear family home after breakfast, a few tiny breadcrumbs sit on the bear's dark-brown nose, Mama Bear in her soft peach apron with tiny white flowers gently dabs them away with a corner of a soft pastel-yellow washcloth, the bear scrunches his nose and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Warm cloth up, I disappear,",
+        "Peekaboo! My face is here!",
+        "Sticky spots? They're gone, all done!",
+        "Peekaboo, clean face! What fun!"
+      ],
+      "scene": "at the sunny kitchen table in the cozy bear family home after breakfast, Mama Bear in her soft peach apron with tiny white flowers gently lowers the soft pastel-yellow washcloth from in front of the bear's eyes, his nose and mouth uncovered and his clean nose shining, both laugh together, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now my turn, the cloth is mine,",
+        "Wipe my chin, it's looking fine,",
+        "In the mirror, take a peek,",
+        "Clean from chin to rosy cheek!"
+      ],
+      "scene": "at the sunny kitchen table in the cozy bear family home after breakfast, the bear holds a soft pastel-yellow washcloth by himself and wipes his own chin, then peeks into a small round hand mirror that Mama Bear in her soft peach apron with tiny white flowers holds up proudly beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Warm cloth up, I disappear,",
+        "Peekaboo! My face is here!",
+        "Sticky spots? They're gone, all done!",
+        "Peekaboo, clean face! What fun!"
+      ],
+      "scene": "In the cozy bear family home, the bear stands on the floor and looks at his clean happy face in a round mirror hanging low on the wall at his height, a soft pastel-yellow washcloth in his paw, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

@@ -1,0 +1,397 @@
+{
+  "id": "ep011",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 11,
+  "title": "The Big Wind",
+  "theme_de": "Etwas Wichtiges verlieren",
+  "summary_de": "In der Nacht nach dem Picknick zieht ein Herbststurm auf. Papa Bear holt Finn, Dot und Hazel in die warme Hütte, und alle trinken Honigmilch und singen, bis sie einschlafen. Am Morgen merkt Finn, dass sein grüner Schal weg ist, das Geschenk seiner Mama. Die Freunde versprechen, ihn gemeinsam zu suchen.",
+  "summary": "A big autumn storm blows through Honey Hollow! Everyone stays safe and cozy in Little Bear's round hut. But the next morning, Finn finds out that something very special is missing.",
+  "lesson": "It's okay to feel sad when we lose something special. Friends help us through it.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Mama Bear",
+    "Papa Bear",
+    "Dot the Duck",
+    "Hazel the Hedgehog"
+  ],
+  "tags": [
+    "storm",
+    "losing something",
+    "feelings",
+    "cozy night"
+  ],
+  "music_mood": "evening",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Inside a cozy round hut at night, Little Bear, Finn the fox cub, Dot the little duck and Hazel the little hedgehog snuggle together under one big blanket with cups of warm milk, wind and swirling leaves visible through the window. All four characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "dot",
+    "hazel"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Big Wind."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening inside the cozy round hut: Little Bear looks out of the rattling window at swaying trees and flying leaves; Mama Bear lights a warm lamp and Papa Bear stands beside them.",
+      "characters": [
+        "little_bear",
+        "mama_bear",
+        "papa_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, everyone came to the welcome picnic, and Little Bear and Finn became best friends. But that night, the wind began to blow."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Whoo-oo-oosh! The wind whistles around the little round hut. The windows rattle."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Papa, the wind is so loud!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear stands at the open door of the hut holding a glowing lantern and smiles at Little Bear.",
+      "characters": [
+        "papa_bear",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "This is a big autumn storm. I'll go and bring our friends here. Our hut is strong and warm."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Please bring Finn! His burrow is right at the edge of the woods."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night at the edge of the woods: Finn peeks out of his little burrow, holding on to his mint-green scarf, leaves blowing past.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the edge of the woods, Finn peeks out of his burrow. The trees are swaying. Swish, swoosh."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hello? Is someone there?",
+          "direction": "softly"
+        }
+      ],
+      "looks": {
+        "finn": "default"
+      }
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear, holding a warm glowing lantern, reaches out a big paw to Finn at the entrance of his burrow.",
+      "characters": [
+        "papa_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "It's me, Papa Bear. Come with me, Finn. You can sleep at our hut tonight."
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you, Papa Bear!"
+        }
+      ],
+      "looks": {
+        "finn": "default"
+      }
+    },
+    {
+      "type": "scene",
+      "image": "Papa Bear and Finn walk paw in paw across the dark meadow while a big gust of wind swirls autumn leaves all around them.",
+      "characters": [
+        "papa_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Papa Bear holds Finn's paw tight. Then... WHOOSH! A big gust of wind blows across the meadow. Leaves swirl all around them."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hold on, Papa Bear!"
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "I've got you. We're nearly there."
+        }
+      ],
+      "looks": {
+        "finn": "default"
+      }
+    },
+    {
+      "type": "scene",
+      "image": "Inside the warm hut: Finn comes in, and Dot the duck and Hazel the hedgehog are already there, wrapped in soft blankets; Little Bear waves.",
+      "characters": [
+        "finn",
+        "dot",
+        "hazel",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Inside the hut, it's warm and cozy. Dot and Hazel are already there. Papa Bear brought them first."
+        },
+        {
+          "speaker": "dot",
+          "text": "Finn! You're here! The pond is all wavy and splashy tonight!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And my hedge is shaking like a leaf."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear looks worriedly out of the window toward the tall grass; Mama Bear puts a gentle paw on his shoulder.",
+      "characters": [
+        "little_bear",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "But what about Pip? She's all alone out there."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Don't worry, little one. Pip's burrow is deep under the ground. The wind can't reach her there."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear hands out cups of warm milk with honey to Little Bear, Finn, Dot and Hazel by the glowing fireplace.",
+      "characters": [
+        "mama_bear",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Who wants warm milk with honey?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Me, please!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Me too!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Outside, the wind howls. But inside, everyone sips warm milk, and it feels safe and snug."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot and Hazel cuddle together under one big blanket by the fire; Little Bear hums with his eyes closed.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "When the wind is loud, I like to sing. Shall we sing together?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear hums a soft, sleepy tune. Dot hums along. Hazel taps her little paw. And Finn closes his eyes."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot and Hazel are fast asleep on soft cushions by the glowing fireplace.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "One by one, the friends fall asleep. And slowly, slowly, the storm grows quiet."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A bright, calm morning: the meadow in front of the round hut is covered with autumn leaves and little twigs, the sun is shining. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The next morning, the sun is shining. The meadow is covered with leaves and little twigs. The storm is over."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning in the hut: Finn stretches by the window, then touches his bare neck with wide, surprised eyes; Little Bear yawns beside him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Good morning, Little Bear! What a wind that was!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn stretches. Then he touches his neck. It feels cold."
+        },
+        {
+          "speaker": "finn",
+          "text": "My scarf... Where is my scarf?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot and Hazel search the hut: under cushions, behind the door and under the big blanket.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everyone looks. Under the cushions. Behind the door. Under the big blanket. But the green scarf isn't there."
+        },
+        {
+          "speaker": "dot",
+          "text": "It's not under here!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Not here either."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn sits on the floor with tears in his eyes; Little Bear sits close beside him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "The wind must have taken it. Last night, on the meadow."
+        },
+        {
+          "speaker": "finn",
+          "text": "My mama made it for me. It's the only thing I have from my old home."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Oh, Finn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear kneels down and gives Finn a big, warm hug; Little Bear holds Finn's paw.",
+      "characters": [
+        "mama_bear",
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "It's okay to feel sad, Finn. When we lose something special, it hurts."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We'll help you find it, Finn. I promise."
+        },
+        {
+          "speaker": "finn",
+          "text": "You will?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot and Hazel stand in a circle and put their paws and a wing together in the middle.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "All of us!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Together."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Where could the scarf be? The friends are going to make a plan. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

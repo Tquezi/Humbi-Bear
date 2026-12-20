@@ -1,0 +1,118 @@
+{
+  "id": "see-you-soon",
+  "title": "See You Soon",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Saying goodbye at the daycare door: a hug, a kiss and a wave; Mama or Papa always comes back",
+  "tags": [
+    "goodbye song for toddlers",
+    "daycare drop off song",
+    "separation anxiety song for kids",
+    "first day of daycare song",
+    "preschool song for kids"
+  ],
+  "music_style": [
+    "warm and upbeat",
+    "acoustic guitar, glockenspiel, bright piano and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Here's the daycare, here's the door,",
+        "Papa holds my paw so tight,",
+        "I feel wobbly, just a bit,",
+        "Papa smiles, \"You'll be alright.\""
+      ],
+      "scene": "In front of a friendly little daycare house with a round blue door and flower boxes, Papa Bear in his cozy sky-blue knitted sweater holds the bear's paw; the bear looks up at him with a small shy smile."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "See you soon, see you soon,",
+        "One big hug and one big wave,",
+        "You'll come back for me today,",
+        "I can be a little brave!"
+      ],
+      "scene": "At the open blue door of the daycare house, the bear and Papa Bear share a big warm hug."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "One big hug, so warm and round,",
+        "One small kiss upon my nose,",
+        "Then a wave right through the glass,",
+        "That is how our goodbye goes!"
+      ],
+      "scene": "Papa Bear bends down and gives the bear a tiny kiss on the nose at the open blue door; the bear giggles with his eyes closed."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "See you soon, see you soon,",
+        "One big hug and one big wave,",
+        "You'll come back for me today,",
+        "I can be a little brave!"
+      ],
+      "scene": "From inside, the bear waves through a round window while Papa Bear waves back from the garden path, both smiling."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Finn is waiting in the sand,",
+        "\"Little Bear, come dig with me!\"",
+        "Scoop and pat a sandy cake,",
+        "Dot comes too and claps with glee!"
+      ],
+      "scene": "In the sunny daycare garden, the bear and Finn the Fox with orange fur and a mint-green scarf dig in a small sandbox and pat a little sand cake with a toy shovel and bucket, while Dot, a little yellow duck in a small sky-blue hat, claps her wings beside them."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "See you soon, see you soon,",
+        "One big hug and one big wave,",
+        "You'll come back for me today,",
+        "I can be a little brave!"
+      ],
+      "scene": "The bear, Finn and Dot sit in a circle on the rug sharing apple slices, all smiling."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Snack time, play time, story time,",
+        "Look who's coming through the door!",
+        "Papa's back, just like he said,",
+        "Big hug, bigger than before!"
+      ],
+      "scene": "The blue door opens and Papa Bear steps in with open arms; the bear runs toward him with a huge happy smile."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "See you soon, see you soon,",
+        "One big hug and one big wave,",
+        "You'll come back for me today,",
+        "I can be a little brave!"
+      ],
+      "scene": "Papa Bear and the bear walk hand in hand along a sunny garden path toward home, both waving happily."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-26",
+  "written_by": "studio"
+}

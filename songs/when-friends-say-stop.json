@@ -1,0 +1,119 @@
+{
+  "id": "when-friends-say-stop",
+  "not_before": "2026-11-27",
+  "title": "When Friends Say Stop",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Respecting boundaries: when a friend says stop, we stop right away and play another way, and our own stop counts too",
+  "tags": [
+    "friendship song for kids",
+    "personal space song for toddlers",
+    "stop I don't like it song for kids",
+    "feelings song for preschool",
+    "social skills song for kids"
+  ],
+  "music_style": [
+    "warm, friendly and bouncy, with a clear little musical pause on each stop",
+    "acoustic guitar, glockenspiel, soft piano and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "In the grass, we laugh and play,",
+        "Tickle games, a sunny day,",
+        "Then she scoots back on the mat,",
+        "\"Stop!\" says Pip. \"I don't like that.\""
+      ],
+      "scene": "On a sunny meadow with soft green grass, the bear and Pip the Bunny, a tiny grey bunny girl with long soft ears sit on a big soft picnic blanket and play a gentle tickle game and laugh, then Pip scoots a little way back on the picnic blanket and holds up one paw calmly, Mama Bear in her soft peach apron with tiny white flowers sits at the far edge of the picnic blanket, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When my friend says, \"Stop!\" I stop,",
+        "Right away, my paws will drop,",
+        "Even when we're having fun,",
+        "Stop means stop for everyone!"
+      ],
+      "scene": "The bear stops at once and lets his paws drop softly to his sides with a kind face, Pip the Bunny, a tiny grey bunny girl with long soft ears smiles at him again on the picnic blanket in the sunny meadow, Mama Bear in her soft peach apron with tiny white flowers smiles from the blanket nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Paws stay still, I turn and say,",
+        "\"Pip, let's find another way,\"",
+        "Pip says, \"Let's go build instead,\"",
+        "Stack a tower, cream and red!"
+      ],
+      "scene": "On the sunny meadow, the bear sits back on the picnic blanket with his paws still, turns to Pip the Bunny, a tiny grey bunny girl with long soft ears and talks kindly with her, a small basket of plain wooden blocks with no letters beside them, Mama Bear in her soft peach apron with tiny white flowers nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When my friend says, \"Stop!\" I stop,",
+        "Right away, my paws will drop,",
+        "Even when we're having fun,",
+        "Stop means stop for everyone!"
+      ],
+      "scene": "The bear and Pip the Bunny, a tiny grey bunny girl with long soft ears build a tall tower of plain red and cream wooden blocks with no letters on a picnic blanket in the sunny meadow, both smiling, Mama Bear in her soft peach apron with tiny white flowers claps nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Finn's big hug is squeezy tight,",
+        "Squeezing more is not quite right,",
+        "\"Stop!\" I say, my voice is clear,",
+        "Finn lets go, he's still right here."
+      ],
+      "scene": "On the sunny meadow, Finn the Fox with orange fur and a mint-green scarf gives the bear a big squeezy hug at the edge of the picnic blanket and the bear gently holds up one paw and says stop with a calm friendly face, Mama Bear in her soft peach apron with tiny white flowers sits nearby on the blanket, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When my friend says, \"Stop!\" I stop,",
+        "Right away, my paws will drop,",
+        "Even when we're having fun,",
+        "Stop means stop for everyone!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf lets go right away and stays right beside the bear with a smile, the bear smiles back and they give each other a gentle high five on the sunny meadow, Mama Bear in her soft peach apron with tiny white flowers smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Pip can say it, so can I,",
+        "Loud or soft, or very shy,",
+        "Friends who listen, friends who care,",
+        "Happy friends play everywhere!"
+      ],
+      "scene": "On the sunny meadow, the bear, Pip the Bunny, a tiny grey bunny girl with long soft ears and Finn the Fox with orange fur and a mint-green scarf sit together on the picnic blanket and each hold up one open paw in a calm friendly stop gesture, all smiling, Mama Bear in her soft peach apron with tiny white flowers nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When my friend says, \"Stop!\" I stop,",
+        "Right away, my paws will drop,",
+        "Even when we're having fun,",
+        "Stop means stop for everyone!"
+      ],
+      "scene": "The bear, Pip the Bunny, a tiny grey bunny girl with long soft ears and Finn the Fox with orange fur and a mint-green scarf play happily together on the sunny meadow, rolling a soft ball to each other, Mama Bear in her soft peach apron with tiny white flowers watches from the picnic blanket with a warm smile, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-14",
+  "written_by": "studio"
+}

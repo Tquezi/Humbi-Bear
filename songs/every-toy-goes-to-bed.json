@@ -1,0 +1,119 @@
+{
+  "id": "every-toy-goes-to-bed",
+  "not_before": "2026-12-19",
+  "title": "Every Toy Goes to Bed",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bedtime routine and tidying up: every toy gets its own place for the night (teddy in its basket, cars in the garage, blocks in the box), then it is my turn to go to bed",
+  "tags": [
+    "bedtime song for toddlers",
+    "clean up song for kids",
+    "goodnight song for kids",
+    "tidy up song for toddlers",
+    "toys song for kids"
+  ],
+  "music_style": [
+    "calm, warm and gentle, a soft tiptoe feel, still friendly and bright",
+    "soft piano, music box, warm clarinet and gentle finger snaps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Teddy rubs his sleepy eyes,",
+        "Here's a blanket, just his size,",
+        "In his basket, soft and deep,",
+        "Teddy's ready now for sleep."
+      ],
+      "scene": "in the cozy playroom of the bear family home in soft evening light with a small toy garage, a wooden toy box and a little basket bed for toys, the bear gently lays his small teddy into the little basket bed and tucks a tiny checked blanket over it, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Every toy goes off to bed,",
+        "Say goodnight, each sleepyhead!",
+        "Each one in its place tonight,",
+        "Then it's my turn, tuck me tight!"
+      ],
+      "scene": "in the cozy playroom of the bear family home in soft evening light with a small toy garage, a wooden toy box and a little basket bed for toys, the bear kneels by the little basket bed and gives the sleeping teddy a soft goodnight wave, Mama Bear in her soft peach apron with tiny white flowers smiles from the doorway, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Red car, blue car, park in place,",
+        "Each one has its own small space,",
+        "Close the little garage door,",
+        "No more racing on the floor."
+      ],
+      "scene": "in the cozy playroom of the bear family home in soft evening light with a small toy garage, a wooden toy box and a little basket bed for toys, the bear rolls a little red toy car and a little blue toy car into the small toy garage, one after the other, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Every toy goes off to bed,",
+        "Say goodnight, each sleepyhead!",
+        "Each one in its place tonight,",
+        "Then it's my turn, tuck me tight!"
+      ],
+      "scene": "in the cozy playroom of the bear family home in soft evening light with a small toy garage, a wooden toy box and a little basket bed for toys, the bear closes the little door of the small toy garage with the cars inside and waves goodnight, Mama Bear in her soft peach apron with tiny white flowers watches warmly from the doorway, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Wooden blocks are stacked up tall,",
+        "Lift them down, not one will fall,",
+        "Square and round ones in the chest,",
+        "Close the lid, now blocks can rest."
+      ],
+      "scene": "in the cozy playroom of the bear family home in soft evening light with a small toy garage, a wooden toy box and a little basket bed for toys, the bear lifts square and round wooden blocks from a small tower and places them into the open wooden toy box, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Every toy goes off to bed,",
+        "Say goodnight, each sleepyhead!",
+        "Each one in its place tonight,",
+        "Then it's my turn, tuck me tight!"
+      ],
+      "scene": "in the cozy playroom of the bear family home in soft evening light with a small toy garage, a wooden toy box and a little basket bed for toys, the bear closes the lid of the wooden toy box and pats it softly, the playroom is tidy, Mama Bear in her soft peach apron with tiny white flowers nods with a smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Teddy's dozing, parked the cars,",
+        "Blocks are resting, out come stars,",
+        "Now my turn, I climb in too,",
+        "Mama hugs me, \"I love you!\""
+      ],
+      "scene": "in the bear's cozy bedroom at night with twinkly stars in the window and a soft night light, through the open door the tidy playroom with the teddy basket, the toy garage and the toy box rests in the moonlight, the bear climbs into his little bed and Mama Bear in her soft peach apron with tiny white flowers sits on the edge and gives him a warm hug, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Every toy goes off to bed,",
+        "Say goodnight, each sleepyhead!",
+        "Each one in its place tonight,",
+        "Then it's my turn, tuck me tight!"
+      ],
+      "scene": "in the tidy playroom of the bear family home at night in soft moonlight, the teddy sleeps in its little basket bed under the tiny checked blanket, the small toy garage door is closed and the wooden toy box lid is shut, through the open doorway the bear can be seen snug in his little bed in the next room with Mama Bear in her soft peach apron with tiny white flowers sitting beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

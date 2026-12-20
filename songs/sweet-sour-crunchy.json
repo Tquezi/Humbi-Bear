@@ -1,0 +1,119 @@
+{
+  "id": "sweet-sour-crunchy",
+  "not_before": "2026-12-08",
+  "title": "Sweet, Sour, Crunchy",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Taste words with funny faces: a tiny piece of lemon is sour, banana is sweet, apple slices are crunchy and yogurt is soft and smooth",
+  "tags": [
+    "five senses song for kids",
+    "taste song for kids",
+    "food song for toddlers",
+    "healthy eating song for kids",
+    "funny faces song for kids"
+  ],
+  "music_style": [
+    "playful, bouncy and funny, a cheerful snack-time groove with little 'crunch' percussion hits",
+    "kazoo, plucked banjo, xylophone and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Lemon, just a tiny lick,",
+        "Ooh, it's sour! Scrunch up quick!",
+        "Squinty eyes, a puckered pout,",
+        "Sour face, then giggles out!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, Papa Bear in his cozy sky-blue knitted sweater sets down a small plate with one tiny piece of lemon, the bear licks it and scrunches his face with squinty eyes and a puckered pout, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweet and sour, crunch and cream,",
+        "Funny faces, what a team!",
+        "Lick and nibble, chew and try,",
+        "You make faces, so do I!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, the bear shows a big funny sour face that melts into a grin, the small plate with the tiny lemon piece in front of him, Papa Bear in his cozy sky-blue knitted sweater laughs kindly beside the table, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Round banana slices, sweet,",
+        "Squishy, soft, and nice to eat,",
+        "Mmm, it's sweet! A sunny smile,",
+        "I could munch it for a while!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, the bear eats soft round banana slices from a small plate and smiles a big sunny smile, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweet and sour, crunch and cream,",
+        "Funny faces, what a team!",
+        "Lick and nibble, chew and try,",
+        "You make faces, so do I!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, the bear sits at the table, holds a banana slice and makes a sweet happy face, small plates with a tiny lemon piece and banana slices sit on the table, Papa Bear in his cozy sky-blue knitted sweater sits beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Apple slices, crisp and red,",
+        "Crunch! It's loud inside my head!",
+        "Chomp and chew, what can I hear?",
+        "Crunchy music in my ear!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, the bear sits upright at the table and takes a small bite of a thin crisp red apple slice, his eyes wide and his face bright with surprise and delight, Papa Bear in his cozy sky-blue knitted sweater sits beside him, no sound words or letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweet and sour, crunch and cream,",
+        "Funny faces, what a team!",
+        "Lick and nibble, chew and try,",
+        "You make faces, so do I!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, the bear sits at the table, chews a thin apple slice and cups one paw by his ear as if listening to the crunch, he grins, small plates of banana and thin apple slices on the table, Papa Bear in his cozy sky-blue knitted sweater smiles beside the table, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Yogurt, creamy, cool and white,",
+        "Every spoonful, smooth and light!",
+        "Finn hops in and tries each one,",
+        "Sour, sweet, and crunchy fun!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, the bear eats creamy white yogurt from a small bowl with a little spoon, Finn the Fox with orange fur and a mint-green scarf walks in and sits down at the table with a curious smile, Papa Bear in his cozy sky-blue knitted sweater sits with them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Sweet and sour, crunch and cream,",
+        "Funny faces, what a team!",
+        "Lick and nibble, chew and try,",
+        "You make faces, so do I!"
+      ],
+      "scene": "In the cozy sunny kitchen of the bear family home, at a low round wooden table, the bear and Finn the Fox with orange fur and a mint-green scarf sit at the table and make funny faces together, sour, sweet and crunchy, with small plates of banana slices, thin apple slices, a tiny lemon piece and a bowl of yogurt between them, both laughing with nothing in their mouths, Papa Bear in his cozy sky-blue knitted sweater smiles beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

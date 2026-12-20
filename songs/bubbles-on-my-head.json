@@ -1,0 +1,118 @@
+{
+  "id": "bubbles-on-my-head",
+  "title": "Hair Wash Hooray",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Hair washing without fear: wet hair with a cup, tip head back, close eyes, shampoo, rinse, towel",
+  "tags": [
+    "hair washing song for kids",
+    "hair washing song for toddlers",
+    "bath song for kids",
+    "bath time song",
+    "toddler routine song"
+  ],
+  "music_style": [
+    "splashy and cheerful",
+    "marimba, plucked strings, bubbly synth pops and soft hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Drip and drop, it's bath time now,",
+        "Hair gets wet, I'll show you how,",
+        "Papa pours the water slow,",
+        "Warm and gentle, there we go!"
+      ],
+      "scene": "In a bright pastel bathroom, the bear sits in a round sky-blue bathtub with a little warm water while Papa Bear in his cozy sky-blue knitted sweater kneels beside the tub and gently pours water from a small cup over the top of his head."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip my head back, eyes shut tight,",
+        "Papa rinses foam away,",
+        "Soft and shiny, clean and right,",
+        "Hair wash, hair wash, hip hooray!"
+      ],
+      "scene": "The bear in the sky-blue tub pats the fluffy foam on his head with a big happy grin, Papa Bear in his cozy sky-blue knitted sweater kneeling right beside the tub."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Squeeze a little shampoo here,",
+        "Rub and rub from ear to ear,",
+        "Fluffy foam, so soft and white,",
+        "Bubble crown, so tall and bright!"
+      ],
+      "scene": "The bear sits in the sky-blue tub with a tall fluffy white bubble crown on top of his head between his ears, giggling and touching it with one paw, Papa Bear in his cozy sky-blue knitted sweater kneeling right beside the tub."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip my head back, eyes shut tight,",
+        "Papa rinses foam away,",
+        "Soft and shiny, clean and right,",
+        "Hair wash, hair wash, hip hooray!"
+      ],
+      "scene": "The bear blows a soft bubble off the top of his bubble crown, the yellow rubber duck floating beside him and Papa Bear in his cozy sky-blue knitted sweater kneeling at the tub."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Tip my head back, chin up high,",
+        "Watch the foam go drifting by,",
+        "Close my eyes, my duck does too,",
+        "Rinse, rinse, rinse, and peekaboo!"
+      ],
+      "scene": "The bear tips his head back with his eyes closed, holding a yellow rubber duck, while Papa Bear in his cozy sky-blue knitted sweater kneels beside the tub and rinses the foam away with the small cup, a dry washcloth ready."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip my head back, eyes shut tight,",
+        "Papa rinses foam away,",
+        "Soft and shiny, clean and right,",
+        "Hair wash, hair wash, hip hooray!"
+      ],
+      "scene": "The bear opens his eyes after rinsing and gives Papa Bear in his cozy sky-blue knitted sweater a proud thumbs-up, no foam near his eyes."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Out we come, a towel hug,",
+        "Warm and fluffy, snug, snug, snug!",
+        "Shiny fur, so clean and neat,",
+        "Hair wash done, oh what a treat!"
+      ],
+      "scene": "Wrapped in a fluffy mint hooded towel, the bear smiles in the arms of Papa Bear in his cozy sky-blue knitted sweater, his fur fluffy and clean."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip my head back, eyes shut tight,",
+        "Papa rinses foam away,",
+        "Soft and shiny, clean and right,",
+        "Hair wash, hair wash, hip hooray!"
+      ],
+      "scene": "The bear in his mint hooded towel hugs Papa Bear in his cozy sky-blue knitted sweater, both smiling, the yellow rubber duck resting on the edge of the tub."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "little-bear-s-sharing-time",
+  "title": "Little Bear’s Sharing Time",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "learning about sharing with friends",
+  "tags": [
+    "sharing",
+    "kindness",
+    "friends",
+    "preschool",
+    "bear",
+    "social skills",
+    "music",
+    "toddlers",
+    "fun"
+  ],
+  "music_style": [
+    "acoustic guitar",
+    "bouncy rhythm",
+    "cheerful",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear has toys to share",
+        "Friends all come from everywhere",
+        "Sharing makes the fun grow fast",
+        "Helping friends to smile and laugh"
+      ],
+      "scene": "Little Bear holding toys and inviting friends to play in a sunny yard."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share with friends today",
+        "Little Bear shows us the way",
+        "Kindness grows when we all share",
+        "Love and fun are everywhere"
+      ],
+      "scene": "Little Bear and friends happily sharing toys and smiling together."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Pass the ball, it’s your turn now",
+        "Little Bear shows us just how",
+        "Sharing games are lots of fun",
+        "Playing nicely, everyone"
+      ],
+      "scene": "Little Bear passing a ball to a friend during a playground game."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share with friends today",
+        "Little Bear shows us the way",
+        "Kindness grows when we all share",
+        "Love and fun are everywhere"
+      ],
+      "scene": "Little Bear and friends smiling and clapping after playing together."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Sometimes we feel shy or scared",
+        "Sharing helps when friends have cared",
+        "Little Bear hugs with a smile",
+        "Friends stay close for a while"
+      ],
+      "scene": "Little Bear gently hugging a shy friend on a bench outside."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share with friends today",
+        "Little Bear shows us the way",
+        "Kindness grows when we all share",
+        "Love and fun are everywhere"
+      ],
+      "scene": "Little Bear and friends hugging and smiling warmly together."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "At the end of sharing day",
+        "Little Bear and friends will say",
+        "Thank you all for being kind",
+        "Sharing love is what we find"
+      ],
+      "scene": "Little Bear and friends waving goodbye and smiling as the sun sets."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Share, share, share with friends today",
+        "Little Bear shows us the way",
+        "Kindness grows when we all share",
+        "Love and fun are everywhere"
+      ],
+      "scene": "Little Bear waving happily with friends around him in a playground."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-21",
+  "written_by": "auto"
+}

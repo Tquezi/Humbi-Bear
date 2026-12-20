@@ -1,0 +1,119 @@
+{
+  "id": "tip-toe-like-milo",
+  "not_before": "2026-12-23",
+  "title": "Tip-Toe Like Milo",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Moving quietly and carefully: walking on tiptoes with lifted heels and arms out for balance, stepping around things without bumping them, and changing between fast and slow tiptoe steps",
+  "tags": [
+    "tiptoe song for toddlers",
+    "movement song for kids",
+    "quiet song for kids",
+    "balance song for preschool",
+    "mouse song for kids"
+  ],
+  "music_style": [
+    "light, playful and sneaky-cute, a bouncy tiptoe tune with little pauses",
+    "pizzicato strings, soft clarinet, xylophone and gentle shaker"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Milo, ears so round,",
+        "Creeps on toes across the ground,",
+        "Humbi whispers, \"Can I try?\"",
+        "Milo squeaks, \"Let's tiptoe by!\""
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack creeps across the rug on the tips of his toes, the bear watches from the edge of the rug with a curious smile, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip-toe like Milo, hush, hush, hush,",
+        "Tiny feet go brush, brush, brush,",
+        "Up on toes, my arms stretch out,",
+        "Quiet feet, and not a shout!"
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack and the bear tiptoe side by side across the mint-green rug with their heels lifted and their arms held out, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Heels up, be a mouse so small,",
+        "Arms out wide so we won't fall,",
+        "One small step, then one step more,",
+        "Mouse feet whisper on the floor!"
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, the bear lifts his heels and walks on his toes as quietly as a little mouse with his arms stretched out wide for balance, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack shows him how, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip-toe like Milo, hush, hush, hush,",
+        "Tiny feet go brush, brush, brush,",
+        "Up on toes, my arms stretch out,",
+        "Quiet feet, and not a shout!"
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, the bear and Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack take tiny careful tiptoe steps one after the other across the rug, both smiling, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Past the tower made of blocks,",
+        "Round the basket full of socks,",
+        "Careful, careful, not a bump,",
+        "Not a thud and not a thump!"
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack and the bear tiptoe carefully around the low tower of wooden blocks and past the basket of socks without touching them, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip-toe like Milo, hush, hush, hush,",
+        "Tiny feet go brush, brush, brush,",
+        "Up on toes, my arms stretch out,",
+        "Quiet feet, and not a shout!"
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, the bear tiptoes past the block tower which still stands perfectly, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack gives him a tiny paw clap, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Faster now, we zip and zoom,",
+        "Slower now, across the room,",
+        "Here's the cushion, flop right in,",
+        "Milo, Humbi, chin to chin!"
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, the bear and Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack do quick little tiptoe steps across the rug with happy faces, then slow tiny steps, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Tip-toe like Milo, hush, hush, hush,",
+        "Tiny feet go brush, brush, brush,",
+        "Up on toes, my arms stretch out,",
+        "Quiet feet, and not a shout!"
+      ],
+      "scene": "in a bright cozy playroom with a soft mint-green rug, a low tower of colorful wooden blocks, a woven basket of folded socks and a big round floor cushion, the bear and Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack flop happily onto the big round floor cushion and grin at each other chin to chin, the mouse has no headphones, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-20",
+  "written_by": "studio"
+}

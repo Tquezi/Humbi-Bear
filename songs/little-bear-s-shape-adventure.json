@@ -1,0 +1,78 @@
+{
+  "id": "little-bear-s-shape-adventure",
+  "title": "Little Bear’s Shape Adventure",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Identifying basic shapes",
+  "tags": [
+    "shapes",
+    "learning",
+    "little bear",
+    "toddler songs",
+    "preschool",
+    "education",
+    "fun",
+    "geometry"
+  ],
+  "music_style": [
+    "bouncy marimba",
+    "bright",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Circle, circle, round and neat",
+        "Little Bear finds a treat",
+        "Square blocks stacked so sweet",
+        "Shapes for us to meet"
+      ],
+      "scene": "Little Bear playing with colorful circle and square blocks on the floor."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Circle, square, triangle too",
+        "Shapes are fun for me and you",
+        "Little Bear knows what to do",
+        "Shapes are everywhere, it’s true"
+      ],
+      "scene": "Little Bear is standing in a playground surrounded by big shape cutouts: circle, square, triangle, smiling."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Triangle points up to the sky",
+        "Little Bear sees it high",
+        "Rectangles tall and wide",
+        "Shapes take us on a ride"
+      ],
+      "scene": "Little Bear looking up at a triangular tree top and rectangle shaped windows on a building nearby."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Oval eggs in nests we see",
+        "Little Bear counts with glee",
+        "Shapes are fun and full of play",
+        "Learning shapes every day"
+      ],
+      "scene": "Little Bear gently holding an oval-shaped egg while watching birds in a nest."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-15",
+  "written_by": "auto"
+}

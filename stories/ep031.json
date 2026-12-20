@@ -1,0 +1,355 @@
+{
+  "id": "ep031",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 31,
+  "title": "A Tiny Visitor",
+  "theme_de": "Neue willkommen heißen",
+  "summary_de": "Im neuen Jahr findet Little Bear winzige Spuren im Schnee, die in den Holzschuppen führen. Dort sitzt Milo, eine kleine Maus mit rotem Rucksack, durchgefroren und allein: Er hat seine Familie im Schneesturm verloren. Mama Bear gibt ihm warme Milch im Fingerhut, Finn erinnert sich an seinen Wunsch und heißt Milo willkommen, und alle versprechen, seine Familie zu suchen.",
+  "summary": "A brand-new year in Honey Hollow! Little Bear follows tiny footprints in the snow and finds a very small visitor in the woodshed. Who is he, and why is he all alone?",
+  "lesson": "When someone is new and alone, a warm welcome can make all the difference.",
+  "cast": [
+    "Little Bear",
+    "Milo the Mouse",
+    "Mama Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "new friend",
+    "welcome",
+    "winter",
+    "milo the mouse"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "In a cozy wooden woodshed with snow outside, Little Bear kneels down and smiles kindly at Milo, a tiny brown mouse with big round ears and a little red backpack, who peeks out from behind a log. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "milo"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. A Tiny Visitor."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A bright winter morning: the snowy valley of Honey Hollow sparkles under a pale blue sky. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, everyone made a wish under the stars. Now it's a brand-new year in Honey Hollow, and the snow is deep and white."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear walks through the snow toward a small wooden woodshed behind the round hut, carrying an empty basket for logs.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear goes to the woodshed to fetch little logs for the fire. Crunch, crunch. Then he stops."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tiny footprints! Even smaller than Pip's!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Who could have such tiny feet? Little Bear follows them, very, very quietly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Close-up: a line of very tiny footprints in the fresh snow leading straight to the door of a small wooden woodshed. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The tiny footprints go all the way to the woodshed door."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear opens the woodshed door very slowly and peeks inside.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Little Bear remembers what Papa always says. Slow is friendly."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hello? Is someone in here?",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the woodshed, behind a log, sits Milo, a tiny brown mouse with a little red backpack, shivering.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Behind a log sits a tiny mouse. He has big round ears and a little red backpack. And he is shivering. Brrr."
+        },
+        {
+          "speaker": "milo",
+          "text": "Oh! Please don't be cross. I just needed somewhere warm."
+        },
+        {
+          "speaker": "narrator",
+          "text": "His voice is tiny, like a little squeak."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear kneels down low so he is closer to Milo's size, smiling.",
+      "characters": [
+        "little_bear",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "I'm not cross at all. I'm Little Bear. What's your name?"
+        },
+        {
+          "speaker": "milo",
+          "text": "I'm Milo."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hello, Milo. Are you all by yourself?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo nods. His big round ears droop down."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo hugs his little backpack, his whiskers trembling.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "My family and I were walking to a new home. But then the snow came, and the wind blew and blew... and I lost them."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's whiskers tremble."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear holds out his paw, and Milo climbs carefully onto it.",
+      "characters": [
+        "little_bear",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "You must be so cold. Come inside our hut. Mama makes the best warm milk."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo climbs onto Little Bear's paw. He's as light as a feather."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the cozy hut, Mama Bear gives Milo a thimble full of warm milk; Little Bear watches happily.",
+      "characters": [
+        "mama_bear",
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Mama Bear finds the tiniest cup in the whole hut. It's a thimble!"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Here you are, Milo. Just your size."
+        },
+        {
+          "speaker": "milo",
+          "text": "Thank you! It's warm all the way to my toes!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo drinks every last drop. Slurp, slurp. Then he licks his whiskers."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "You're safe here, little one."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn comes in through the door of the hut and sees Milo on the table.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Hello! Who's this?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "This is Milo. He lost his family in the snow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn kneels down next to the table and smiles warmly at Milo.",
+      "characters": [
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I know how it feels to be new and far from home. Welcome to Honey Hollow, Milo."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn remembers his wish. That every new animal who comes here feels welcome."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot, Hazel and Pip come in from the snow and see Milo; Dot flaps her wings excitedly, Hazel waves, Pip smiles shyly.",
+      "characters": [
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "We saw tiny footprints! Oh! A mouse! Hello, hello!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Welcome, Milo."
+        },
+        {
+          "speaker": "pip",
+          "text": "Hello, Milo.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Pip is shy too. She knows how it feels to meet lots of new faces at once."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stands on the table and looks at all his new friends around him, smiling.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "So many friends! And I only just got here!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! A brand-new friend!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Milo's ears turn a little bit pink."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: by the warm fire, Milo lies in a tiny bed made in a basket; Little Bear sits next to it.",
+      "characters": [
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, Mama Bear makes Milo a tiny bed in a basket, right by the warm fire."
+        },
+        {
+          "speaker": "milo",
+          "text": "Little Bear? Will you help me find my family?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "We'll all help you, Milo. I promise."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo snuggles down in his basket. For the first time in days, he feels warm and safe."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: the round hut in the snow under the stars, a warm light in the window. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Where is Milo's family? The friends are going to find out. We'll see what happens next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

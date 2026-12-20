@@ -1,0 +1,368 @@
+{
+  "id": "ep019",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 19,
+  "title": "A Warm Bed for Tilly",
+  "theme_de": "Danke sagen durch Helfen",
+  "summary_de": "Tilly gähnt ständig: Bald hält sie Winterschlaf, aber ihr Bett ist noch nicht fertig. Zum Dank für ihre Hilfe beim Schal bauen die Freunde ihr das gemütlichste Bett im Tal: Dot sammelt Blätter, Hazel Moos, Pip weiches Gras, und Little Bear und Finn tragen alles zu den Wurzeln des alten Baums.",
+  "summary": "Tilly is yawning a lot, because tortoises sleep all winter long! The friends want to say thank you, so they build her the coziest winter bed in the whole valley.",
+  "lesson": "Helping someone is a wonderful way to say thank you.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Tilly the Tortoise"
+  ],
+  "tags": [
+    "saying thank you",
+    "helping",
+    "winter sleep",
+    "building"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear and Finn the fox cub carry a big basket full of colourful autumn leaves and green moss toward Tilly the smiling green tortoise under big old tree roots. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn",
+    "tilly"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. A Warm Bed for Tilly."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip cross the stepping stones; Finn wears his clean mint-green scarf.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Mama Bear washed Finn's scarf, and Finn told everyone about his old home. Today, the friends cross the stepping stones to visit Tilly."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Hop, step, waddle, step. They know the way now."
+        },
+        {
+          "speaker": "finn",
+          "text": "Look, Tilly! My scarf is clean again!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly smiles at Finn and then yawns a big, slow yawn.",
+      "characters": [
+        "tilly",
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "It looks lovely, Finn. Very... very... lovely."
+        },
+        {
+          "speaker": "dot",
+          "text": "Tilly, you're yawning a lot today!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly explains, her eyes half closed and sleepy.",
+      "characters": [
+        "tilly",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "That's because winter is coming. Tortoises sleep all winter long. Soon, I'll go to sleep... and wake up again in spring."
+        },
+        {
+          "speaker": "pip",
+          "text": "All winter?",
+          "direction": "softly"
+        },
+        {
+          "speaker": "dot",
+          "text": "I would get so bored! Sleeping and sleeping and sleeping!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "Not me. I like sleeping very much."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Dot, Hazel, Pip and Finn look surprised, eyes wide.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "hazel",
+        "pip",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "That's a very long sleep!"
+        },
+        {
+          "speaker": "tilly",
+          "text": "It is. And I still need to make my bed. A warm one, under the old tree roots. But I'm very slow... and the days are getting short."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn jumps up with an idea; Little Bear claps his paws.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Tilly helped me find my scarf. Now we can help her! Let's make the warmest bed in the whole valley!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "That's how we can say thank you!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel, Dot and Pip each raise a paw or a wing, ready to help.",
+      "characters": [
+        "hazel",
+        "dot",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "I know where the softest moss grows."
+        },
+        {
+          "speaker": "dot",
+          "text": "And I'll bring leaves! The driest, crunchiest ones!"
+        },
+        {
+          "speaker": "pip",
+          "text": "I know where there's soft, dry grass.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot gathers a big pile of red, orange and yellow dry leaves.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot collects leaves. Red ones, orange ones, yellow ones. Crunch, crunch, crunch."
+        },
+        {
+          "speaker": "dot",
+          "text": "This one is like a sunset! And this one is like a pumpkin!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel gathers soft green moss, and Pip carries a bundle of soft dry grass.",
+      "characters": [
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Hazel gathers soft green moss. And Pip carries bundle after bundle of dry grass."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Moss is soft, and it keeps you warm."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn carry a big basket full of leaves and moss together.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Heave-ho! Heave-ho!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear and Finn carry everything in a big basket."
+        },
+        {
+          "speaker": "finn",
+          "text": "This basket is heavy!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "But together, it's easy! Tune-tastic!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly shows the friends a cozy hollow under big old tree roots.",
+      "characters": [
+        "tilly",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Right here, under the roots. Where the wind can't reach."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip build the bed in the hollow: crunchy leaves at the bottom, then green moss, then soft grass on top.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "First, a layer of crunchy leaves. Then a layer of soft moss. And on top, the softest dry grass. Pat, pat, pat."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Not too high, not too flat. Just right."
+        },
+        {
+          "speaker": "pip",
+          "text": "It looks so soft.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Tilly climbs slowly into her new bed and snuggles in with a happy sigh.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tilly climbs in, slowly, slowly. She wiggles a little. Then she sighs a happy sigh."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Only her head pokes out of the leaves."
+        },
+        {
+          "speaker": "tilly",
+          "text": "Oh... it's perfect. It's the coziest bed I've ever had."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends smile around Tilly's new bed under the tree roots.",
+      "characters": [
+        "tilly",
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "tilly",
+          "text": "Thank you, my friends."
+        },
+        {
+          "speaker": "finn",
+          "text": "No, Tilly. Thank you. This is our thank-you."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Sunset: Little Bear and Finn walk home over the stepping stones; Little Bear looks quiet and thoughtful.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "On the way home, Little Bear is very quiet. He's thinking about the long, long winter."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Finn... when will Tilly go to sleep?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Soon, I think."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: the meadow sparkles with the first silver frost under the stars. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "That night, the first frost sparkles on the meadow. Winter is coming. And tomorrow, it will be time to say goodnight to Tilly. We'll find out what happens next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

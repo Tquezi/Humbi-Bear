@@ -1,0 +1,119 @@
+{
+  "id": "butterflies-in-my-tummy",
+  "not_before": "2026-12-18",
+  "title": "Butterflies in My Tummy",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Feelings: noticing nervous excitement before something new, naming it, holding a trusted hand, breathing slowly and taking a small brave step in",
+  "tags": [
+    "feelings song for kids",
+    "nervous song for kids",
+    "emotions song for toddlers",
+    "first day song for kids",
+    "social emotional song for preschool"
+  ],
+  "music_style": [
+    "gentle and fluttery at the start, growing brighter and bouncier verse by verse into a happy dance",
+    "pizzicato strings, flute, glockenspiel and soft hand drum"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Music class is down the hall,",
+        "Drums and bells along the wall,",
+        "Something flutters, flip and flop,",
+        "In my tummy, will it stop?"
+      ],
+      "scene": "in a bright friendly hallway of a cozy playgroup house, with a soft rug, potted plants and a half-open door showing a sunny music room with small drums and bells, the bear stands next to Mama Bear in her soft peach apron with tiny white flowers and looks at the half-open door with a slightly unsure face, holding one paw on his tummy, tiny soft pastel butterflies flutter around his tummy, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Butterflies are in my tummy,",
+        "Flutter, flutter, feels so funny,",
+        "Squeeze a paw, breathe slow and long,",
+        "One small step, and I feel strong!"
+      ],
+      "scene": "in a bright friendly hallway of a cozy playgroup house, with a soft rug, potted plants and a half-open door showing a sunny music room with small drums and bells, the bear holds the paw of Mama Bear in her soft peach apron with tiny white flowers and puts his other paw on his tummy, tiny soft pastel butterflies flutter around him, Mama Bear in her soft peach apron with tiny white flowers smiles calmly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Mama kneels and holds me near,",
+        "\"Tell me how you feel, I'm here.\"",
+        "\"Nervous!\" That's the word I say,",
+        "Saying it helps right away!"
+      ],
+      "scene": "in a bright friendly hallway of a cozy playgroup house, with a soft rug, potted plants and a half-open door showing a sunny music room with small drums and bells, Mama Bear in her soft peach apron with tiny white flowers kneels down beside the bear and listens kindly, the bear points at his tummy with a slightly unsure little face and talks to her, tiny soft pastel butterflies flutter around him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Butterflies are in my tummy,",
+        "Flutter, flutter, feels so funny,",
+        "Squeeze a paw, breathe slow and long,",
+        "One small step, and I feel strong!"
+      ],
+      "scene": "in a bright friendly hallway of a cozy playgroup house, with a soft rug, potted plants and a half-open door showing a sunny music room with small drums and bells, the bear squeezes the paw of Mama Bear in her soft peach apron with tiny white flowers and takes a slow deep breath, the tiny pastel butterflies flutter a little slower around him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Mama's paw, I squeeze it tight,",
+        "Slowly in and out, just right,",
+        "Breathing slow, I count to four,",
+        "Now I'm ready for the door!"
+      ],
+      "scene": "in a bright friendly hallway of a cozy playgroup house, with a soft rug, potted plants and a half-open door showing a sunny music room with small drums and bells, the bear and Mama Bear in her soft peach apron with tiny white flowers hold paws and breathe in and out slowly together with calm smiles, the tiny pastel butterflies settle softly around them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Butterflies are in my tummy,",
+        "Flutter, flutter, feels so funny,",
+        "Squeeze a paw, breathe slow and long,",
+        "One small step, and I feel strong!"
+      ],
+      "scene": "in a bright friendly hallway of a cozy playgroup house, with a soft rug, potted plants and a half-open door showing a sunny music room with small drums and bells, the bear takes one small brave step toward the half-open door of the music room while holding the paw of Mama Bear in her soft peach apron with tiny white flowers, only two tiny pastel butterflies are left fluttering, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Through the door, the drum goes boom,",
+        "Music fills the sunny room,",
+        "All my butterflies fly free,",
+        "Happy flutters, dance with me!"
+      ],
+      "scene": "in a bright sunny music room with small colorful drums, little bells and a wooden xylophone, the bear taps a small colorful drum with a big happy smile while Pip the Bunny, a tiny grey bunny girl with long soft ears, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat ring little bells, Mama Bear in her soft peach apron with tiny white flowers waves proudly from the doorway, bright pastel butterflies fly out of the open window, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Butterflies are in my tummy,",
+        "Flutter, flutter, feels so funny,",
+        "Squeeze a paw, breathe slow and long,",
+        "One small step, and I feel strong!"
+      ],
+      "scene": "in a bright sunny music room with small colorful drums, little bells and a wooden xylophone, the bear dances happily around the small drums and bells with Pip the Bunny, a tiny grey bunny girl with long soft ears, Milo the Mouse, a tiny brown mouse boy with big round ears and a small red backpack and Dot the Duck, a cheerful little yellow duck in a small sky-blue hat, bright pastel butterflies swirl out into the sunny sky through the open window, Mama Bear in her soft peach apron with tiny white flowers smiles from the doorway, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

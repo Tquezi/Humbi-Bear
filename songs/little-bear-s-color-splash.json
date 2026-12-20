@@ -1,0 +1,100 @@
+{
+  "id": "little-bear-s-color-splash",
+  "title": "Little Bear’s Color Splash",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Learning basic colors through painting",
+  "tags": [
+    "colors",
+    "learning",
+    "painting",
+    "art",
+    "toddlers",
+    "preschool",
+    "creative",
+    "fun"
+  ],
+  "music_style": [
+    "cheerful ukulele",
+    "xylophone",
+    "bright"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear paints with red",
+        "Bright and bold, just like a bed",
+        "Splash of blue, cool and bright",
+        "Colors make the world so right"
+      ],
+      "scene": "Little Bear holds a paintbrush dipping it into red paint on a palette with a sunlit table setting."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Red and blue and yellow too",
+        "Colors bright for me and you",
+        "Paint a rainbow, round and wide",
+        "Colors dancing side by side"
+      ],
+      "scene": "Little Bear happily paints a rainbow on paper with colorful splashes around."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Yellow shines like happy sun",
+        "Green like leaves when day is done",
+        "Little Bear mixes all the hues",
+        "Colors bring bright happy news"
+      ],
+      "scene": "Little Bear stands beside a green bush, painting yellow and green strokes on paper."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Red and blue and yellow too",
+        "Colors bright for me and you",
+        "Paint a rainbow, round and wide",
+        "Colors dancing side by side"
+      ],
+      "scene": "Little Bear splashes paint on a large canvas outdoors under a blue sky."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Purple, orange, pink so sweet",
+        "Colors dancing in a beat",
+        "Little Bear smiles with pride",
+        "Colorful art by his side"
+      ],
+      "scene": "Little Bear holds up a colorful painting with purple, orange, and pink across the page."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Red and blue and yellow too",
+        "Colors bright for me and you",
+        "Paint a rainbow, round and wide",
+        "Colors dancing side by side"
+      ],
+      "scene": "Little Bear hangs his painting on the wall, smiling proudly in a cozy room."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

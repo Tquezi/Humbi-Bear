@@ -1,0 +1,119 @@
+{
+  "id": "when-i-feel-shy",
+  "not_before": "2026-12-13",
+  "title": "When I Feel Shy",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Feelings: feeling shy is normal; first look, then give a small wave, then join in at your own pace",
+  "tags": [
+    "shy song for kids",
+    "feelings song for kids",
+    "emotions song for toddlers",
+    "making friends song for kids",
+    "social emotional song for preschool"
+  ],
+  "music_style": [
+    "gentle, warm and cheerful, starting soft and growing brighter verse by verse",
+    "acoustic guitar, glockenspiel, soft piano and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "A room of faces, big and new,",
+        "I don't know what I should do,",
+        "I hold my Papa's leg and hide,",
+        "I'd like to stay right by his side."
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear stands in the doorway and holds on to the leg of Papa Bear in his cozy sky-blue knitted sweater, peeking out shyly at the room, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When I feel shy, I hold on tight,",
+        "I peek and look till it feels right,",
+        "A tiny wave, a little grin,",
+        "And when I'm ready, games begin!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear peeks out from behind the leg of Papa Bear in his cozy sky-blue knitted sweater, who rests a calm hand on the bear's shoulder and smiles kindly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "First I only want to look,",
+        "Like a picture in a book,",
+        "Finn is stacking blocks up tall,",
+        "Hazel rolls a soft red ball."
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear sits close to Papa Bear in his cozy sky-blue knitted sweater on a soft cushion at the edge of the room and watches, Finn the Fox with orange fur and a mint-green scarf stacks wooden blocks into a tall tower and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses rolls a soft red ball, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When I feel shy, I hold on tight,",
+        "I peek and look till it feels right,",
+        "A tiny wave, a little grin,",
+        "And when I'm ready, games begin!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear leans against Papa Bear in his cozy sky-blue knitted sweater on the soft cushion and peeks at the other children with a small curious smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Then I wave from where I sit,",
+        "Just a tiny, tiny bit,",
+        "Finn waves back with a big smile,",
+        "\"Come and help me stack a pile!\""
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear lifts one paw in a tiny wave from the soft cushion next to Papa Bear in his cozy sky-blue knitted sweater, Finn the Fox with orange fur and a mint-green scarf looks up from his block tower and waves back with a big friendly smile and points at the wooden blocks, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When I feel shy, I hold on tight,",
+        "I peek and look till it feels right,",
+        "A tiny wave, a little grin,",
+        "And when I'm ready, games begin!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear gives a small shy grin while Papa Bear in his cozy sky-blue knitted sweater sits beside him, Finn the Fox with orange fur and a mint-green scarf waits patiently by the block tower and pats the rug next to him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Scooting closer on the rug,",
+        "Feeling cozy, warm and snug,",
+        "Hazel rolls the ball my way,",
+        "Now I'm ready, now I play!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear sits on the soft rug in the middle of the room and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses gently rolls the soft red ball towards him, Papa Bear in his cozy sky-blue knitted sweater watches proudly from the cushion, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "When I feel shy, I hold on tight,",
+        "I peek and look till it feels right,",
+        "A tiny wave, a little grin,",
+        "And when I'm ready, games begin!"
+      ],
+      "scene": "in a bright cozy playgroup room with soft cushions, a low shelf of wooden blocks and a few friendly little cartoon animal children playing, a baby rabbit, a small squirrel and a little badger, the bear plays happily on the rug, rolling the soft red ball back to Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses while Finn the Fox with orange fur and a mint-green scarf claps, Papa Bear in his cozy sky-blue knitted sweater smiles from the cushion at the edge of the room, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

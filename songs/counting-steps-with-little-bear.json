@@ -1,0 +1,125 @@
+{
+  "id": "counting-steps-with-little-bear",
+  "title": "Counting Steps with Little Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from 1 to 10",
+  "tags": [
+    "counting",
+    "steps",
+    "movement",
+    "toddlers",
+    "preschool",
+    "numbers",
+    "dance",
+    "fun",
+    "learning",
+    "exercise"
+  ],
+  "music_style": [
+    "bouncy",
+    "ukulele",
+    "playful",
+    "upbeat"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Little Bear takes one step",
+        "See him step with joy",
+        "Counting steps is fun",
+        "Counting little boy"
+      ],
+      "scene": "Little Bear happily stepping forward on a sunny path."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, count with me",
+        "One, two, three, let's see",
+        "Step by step, count with me",
+        "Come and dance so happily"
+      ],
+      "scene": "Little Bear dancing on a grassy meadow with feet stepping rhythmically."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Two steps more to go",
+        "Counting high, count low",
+        "Three and four, let's play",
+        "Counting all the way"
+      ],
+      "scene": "Little Bear stepping on colorful stones in a garden."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, count with me",
+        "One, two, three, let's see",
+        "Step by step, count with me",
+        "Come and dance so happily"
+      ],
+      "scene": "Little Bear hopping on a wooden bridge over a small stream."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Five, six, seven steps now",
+        "Little Bear shows how",
+        "Eight and nine steps too",
+        "Counting just for you"
+      ],
+      "scene": "Little Bear stepping around a playground with flowers nearby."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, count with me",
+        "One, two, three, let's see",
+        "Step by step, count with me",
+        "Come and dance so happily"
+      ],
+      "scene": "Little Bear stepping joyfully near a tree with butterflies."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Now ten steps all done",
+        "Counting was such fun",
+        "Step with me, let’s cheer",
+        "Counting brings a smile here"
+      ],
+      "scene": "Little Bear clapping hands happily in a sunny meadow with friends."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Step by step, count with me",
+        "One, two, three, let's see",
+        "Step by step, count with me",
+        "Come and dance so happily"
+      ],
+      "scene": "Little Bear dancing with colorful balloons in a park."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-09",
+  "written_by": "auto"
+}

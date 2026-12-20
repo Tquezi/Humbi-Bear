@@ -1,0 +1,444 @@
+{
+  "finn": {
+    "A": "finn_A.png",
+    "B": "finn_B.png",
+    "C": "finn_C.png",
+    "D": "finn_D.png"
+  },
+  "voices": {
+    "dot": {
+      "name": "Dot die Ente",
+      "line": "Oh, hello, hello! I'm Dot! Do you like puddles? I love puddles! Big ones, small ones, muddy ones, sparkly ones!",
+      "candidates": [
+        {
+          "letter": "A",
+          "voice_id": "XJ2fW4ybq7HouelYYGcL",
+          "public_owner_id": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+          "name": "Cherry Twinkle - Bubbly and Sweet",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "cute",
+          "use_case": "characters_animation",
+          "file": "stimmen/dot_A.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "B",
+          "voice_id": "b8gbDO0ybjX1VA89pBdX",
+          "public_owner_id": "94f03704b477b84c140c5569ba231544d4de6b7d7d4a3df569700a4c0b4a340b",
+          "name": "Ruby Roo",
+          "gender": "female",
+          "age": "young",
+          "accent": "australian",
+          "descriptive": "upbeat",
+          "use_case": "characters_animation",
+          "file": "stimmen/dot_B.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "C",
+          "voice_id": "r1KmysJdVYZjJCm4mL3b",
+          "public_owner_id": "d5a057fa67bd4518fbf13eb08503860c528f1b11bb306922220aa0c561744e90",
+          "name": "Jessica - Playful, Bright, Warm",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "upbeat",
+          "use_case": "conversational",
+          "file": "stimmen/dot_C.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "D",
+          "voice_id": "ocZQ262SsZb9RIxcQBOj",
+          "public_owner_id": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+          "name": "Lulu Lolipop - High-Pitched and Bubbly",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "cute",
+          "use_case": "characters_animation",
+          "file": "stimmen/dot_D.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "E",
+          "voice_id": "vGQNBgLaiM3EdZtxIiuY",
+          "public_owner_id": "948c73cac3f86eb1c498e46ddaa022cf5e8db7f241909b509c34ace490635d76",
+          "name": "Aerisita - Bubbly, Feminine and Outgoing",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "pleasant",
+          "use_case": "characters_animation",
+          "file": "stimmen/dot_E.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "F",
+          "voice_id": "eppqEXVumQ3CfdndcIBd",
+          "public_owner_id": "5214e3d3123945dcad0881d8743a206c4dbc617f34e858e8878c4fd90deb4892",
+          "name": "Minnie - High pitch cartoon character",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "cute",
+          "use_case": "characters_animation",
+          "file": "stimmen/dot_F.mp3",
+          "source": "tts"
+        }
+      ]
+    },
+    "hazel": {
+      "name": "Hazel die Igelin",
+      "line": "Gently. Seeds like a soft blanket of earth. Not too heavy. ... There. Cozy and warm. ... My name is Hazel. Hello, Little Bear.",
+      "candidates": [
+        {
+          "letter": "A",
+          "voice_id": "luVEyhT3CocLZaLBps8v",
+          "public_owner_id": "b5ead4fb4cfd2a8deeab1d28bf5baf25a9e6b86574d7f52c902054ef70afe584",
+          "name": "Vivian",
+          "gender": "female",
+          "age": "young",
+          "accent": "australian",
+          "descriptive": "calm",
+          "use_case": "characters_animation",
+          "file": "stimmen/hazel_A.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "B",
+          "voice_id": "03vEurziQfq3V8WZhQvn",
+          "public_owner_id": "6dfb42372eb68821c3e31f6a7cb5f2b34d9883fac526a08395d51b7b29c7d756",
+          "name": "Aerisita - Sassy and Comedic",
+          "gender": "female",
+          "age": "middle_aged",
+          "accent": "american",
+          "descriptive": "upbeat",
+          "use_case": "characters_animation",
+          "file": "stimmen/hazel_B.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "C",
+          "voice_id": "XXphLKNRxvJ1Qa95KBhX",
+          "public_owner_id": "cb8f12185b25573a68a3439afa2019305119eb88d1afc3c61493a44dc3c7d609",
+          "name": "Blondie - Dynamic Children’s Storyteller",
+          "gender": "female",
+          "age": "young",
+          "accent": "british",
+          "descriptive": "soft",
+          "use_case": "narrative_story",
+          "file": "stimmen/hazel_C.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "D",
+          "voice_id": "Wu9A8zlwvFHoEpuX7MGo",
+          "public_owner_id": "366a13354809343cb7bf49eaf286d3683a0ab51c3d5e27f972b0aba8db7298ef",
+          "name": "Libby - Animated",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "gentle",
+          "use_case": "characters_animation",
+          "file": "stimmen/hazel_D.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "E",
+          "voice_id": "zfNJjrEvrTnshRxs2CUa",
+          "public_owner_id": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+          "name": "Irina – Soft, Calm and Soothing",
+          "gender": "female",
+          "age": "young",
+          "accent": "indian",
+          "descriptive": "calm",
+          "use_case": "narrative_story",
+          "file": "stimmen/hazel_E.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "F",
+          "voice_id": "vz3dx89akMq5gofrv9Bi",
+          "public_owner_id": "4487a274e136bfd407baa2e5f7cd4dd8d346e827d0c8ce57c87e9139549cccaa",
+          "name": "Bianca Bodine - Sweet and Charming",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "soft",
+          "use_case": "conversational",
+          "file": "stimmen/hazel_F.mp3",
+          "source": "tts"
+        }
+      ]
+    },
+    "pip": {
+      "name": "Pip die Häsin",
+      "line": "I... I know a way across. There's a shallow place. Follow me... very quietly.",
+      "candidates": [
+        {
+          "letter": "A",
+          "voice_id": "CnV6BQOHeZCIv4McSXDH",
+          "public_owner_id": "ff4cb00b4ac62d4227d463accb194d54530d3c1c08cffb4e253737a4100b8dd2",
+          "name": "Illya - Soft, Neutral and Timid",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "soft",
+          "use_case": "characters_animation",
+          "file": "stimmen/pip_A.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "B",
+          "voice_id": "57grDO7RzsAVnVl0ozND",
+          "public_owner_id": "e8d9d2cf37d41885546a929129584adbda7119f8dce82800f44f971f74ed97c8",
+          "name": "Rose - Gentle, Smooth, Engaging",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "soft",
+          "use_case": "narrative_story",
+          "file": "stimmen/pip_B.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "C",
+          "voice_id": "vZzlAds9NzvLsFSWp0qk",
+          "public_owner_id": "0c416deabc37868c0f360493cbcf2a86b2506341764ee71eee402c5451fa0b4a",
+          "name": "Maria Mysh",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "calm",
+          "use_case": "conversational",
+          "file": "stimmen/pip_C.mp3",
+          "source": "tts"
+        }
+      ]
+    },
+    "tilly": {
+      "name": "Tilly die Schildkröte",
+      "line": "Hello there... no need to hurry. ... I saw something green this morning. It's hanging on a branch... right over the water.",
+      "candidates": [
+        {
+          "letter": "A",
+          "voice_id": "2qQJWjw5XdG80GreshqG",
+          "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+          "name": "Eleanor – Gracious and Authoritative",
+          "gender": "female",
+          "age": "old",
+          "accent": "british",
+          "descriptive": "calm",
+          "use_case": "narrative_story",
+          "file": "stimmen/tilly_A.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "B",
+          "voice_id": "psJnoAClXdhH5gn8uKNb",
+          "public_owner_id": "879e23f3248e7979c222085124f6a0a7f362805f167f3c3c756bc05608a5d9be",
+          "name": "Paula - Deep, Sleepy and Serious",
+          "gender": "female",
+          "age": "middle_aged",
+          "accent": "american",
+          "descriptive": "calm",
+          "use_case": "characters_animation",
+          "file": "stimmen/tilly_B.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "C",
+          "voice_id": "vFLqXa8bgbofGarf6fZh",
+          "public_owner_id": "ae23ca715ed6b339e4ad22f2d45dd40b36a6449e031b4f8970bfe29524bd1bbc",
+          "name": "Grandma Oxley",
+          "gender": "female",
+          "age": "old",
+          "accent": "american",
+          "descriptive": "gentle",
+          "use_case": "characters_animation",
+          "file": "stimmen/tilly_C.mp3",
+          "source": "tts"
+        }
+      ]
+    },
+    "milo": {
+      "name": "Milo die Maus",
+      "line": "Hello! I'm Milo! I'm a mouse! I came in the winter! ... Seed number twenty-one... twenty-two... I'm losing count!",
+      "candidates": [
+        {
+          "letter": "A",
+          "voice_id": "wo6udizrrtpIxWGp2qJk",
+          "public_owner_id": "3d1fa6a5595e0a31fff8d7c1a2f2794b91ca87ddd200066dfbdfcef662a65a1b",
+          "name": "Northern Terry",
+          "gender": "male",
+          "age": "young",
+          "accent": "british",
+          "descriptive": "husky",
+          "use_case": "characters_animation",
+          "file": "stimmen/milo_A.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "B",
+          "voice_id": "QZ1okeFI43NQd6lXAzQ5",
+          "public_owner_id": "854bacdb393d996a1095c937916f509be4c3ab3e39651d29aa58c189325bc1e2",
+          "name": "Tate Dalton - Grounded Male Lead",
+          "gender": "male",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "upbeat",
+          "use_case": "characters_animation",
+          "file": "stimmen/milo_B.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "C",
+          "voice_id": "aqLKRpwa1nsQ5MqiAh53",
+          "public_owner_id": "fa9dc836bca733597c58630a9995480451b11aba1f6a029b33d36472fe4df165",
+          "name": "Sugar Lin -  Warm, Soothing and Playful",
+          "gender": "female",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "upbeat",
+          "use_case": "characters_animation",
+          "file": "stimmen/milo_C.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "D",
+          "voice_id": "1kvnzrSTos1KbmLKMLCC",
+          "public_owner_id": "84170eba2e50e0df575fca41c02e69d51200016cc292e0f433bb2b37cea28126",
+          "name": "Elmoe - Silly & Energetic",
+          "gender": "male",
+          "age": "young",
+          "accent": "german",
+          "descriptive": "excited",
+          "use_case": "characters_animation",
+          "file": "stimmen/milo_D.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "E",
+          "voice_id": "4NJLA7OQNVkeKe4jVdHw",
+          "public_owner_id": "c9c06184bd3a04cd6740738d9d8a5022fee00f26f37a7c69f4651fdd99c84f54",
+          "name": "Sean - Squeaky voice",
+          "gender": "male",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "excited",
+          "use_case": "characters_animation",
+          "file": "stimmen/milo_E.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "F",
+          "voice_id": "fBD19tfE58bkETeiwUoC",
+          "public_owner_id": "46bbce639ad696784c0633df82a9efadb5264b7a83c78753277b09777666051f",
+          "name": "Little Dude II - Cartoon Character",
+          "gender": "male",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "confident",
+          "use_case": "characters_animation",
+          "file": "stimmen/milo_F.mp3",
+          "source": "tts"
+        }
+      ]
+    },
+    "doctor_badger": {
+      "name": "Doctor Badger",
+      "line": "Hello there, little ones. It's very late to be out in the snow. Come along... my lantern will show us the way home.",
+      "candidates": [
+        {
+          "letter": "A",
+          "voice_id": "G17SuINrv2H9FC6nvetn",
+          "public_owner_id": "f13913702490da75fc7c40d5df4c32442d935af25a575fccb96c63096f992025",
+          "name": "Christopher - Gentle and Trustworthy",
+          "gender": "male",
+          "age": "middle_aged",
+          "accent": "british",
+          "descriptive": "calm",
+          "use_case": "narrative_story",
+          "file": "stimmen/doctor_badger_A.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "B",
+          "voice_id": "0lp4RIz96WD1RUtvEu3Q",
+          "public_owner_id": "34c483aaa9f266050bb548d8a3495b18c266f138401947fae23df13770cb6f7b",
+          "name": "Grandfather Joe -  Gentle, warm & wise",
+          "gender": "male",
+          "age": "old",
+          "accent": "british",
+          "descriptive": "pleasant",
+          "use_case": "conversational",
+          "file": "stimmen/doctor_badger_B.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "C",
+          "voice_id": "EitqXD7jgIy0K5Z1zGGp",
+          "public_owner_id": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+          "name": "Rudra - Deep and Trustworthy",
+          "gender": "male",
+          "age": "middle_aged",
+          "accent": "indian",
+          "descriptive": "deep",
+          "use_case": "conversational",
+          "file": "stimmen/doctor_badger_C.mp3",
+          "source": "tts"
+        }
+      ]
+    },
+    "benny": {
+      "name": "Benny der Biber",
+      "line": "Hello there! I'm Benny. I build things. ... First we draw a plan, then we build it, all together. One branch at a time!",
+      "candidates": [
+        {
+          "letter": "A",
+          "voice_id": "2Zm4mwzq3KhbxuiiD2JZ",
+          "public_owner_id": "794f7ac5a806a44c553cf459557fa5ea725f5521208dd230cae215d0f9611f00",
+          "name": "Mike - Versatile American Male",
+          "gender": "male",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "deep",
+          "use_case": "characters_animation",
+          "file": "stimmen/benny_A.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "B",
+          "voice_id": "EOVAuWqgSZN2Oel78Psj",
+          "public_owner_id": "597ded7f40f017067ce904f013a95cf6f5c7ab12bba282ac13f8a61dac7bbba4",
+          "name": "Aidan - Social Media Influencer",
+          "gender": "male",
+          "age": "young",
+          "accent": "american",
+          "descriptive": "calm",
+          "use_case": "conversational",
+          "file": "stimmen/benny_B.mp3",
+          "source": "tts"
+        },
+        {
+          "letter": "C",
+          "voice_id": "YOq2y2Up4RgXP2HyXjE5",
+          "public_owner_id": "c3b3f952ee4e94b2e54eb155b0548ce4ebe70b12b218941564ff4dd930e5dd0f",
+          "name": "Xavier - Dominating, Metalic Announcer",
+          "gender": "male",
+          "age": "middle_aged",
+          "accent": "american",
+          "descriptive": "deep",
+          "use_case": "characters_animation",
+          "file": "stimmen/benny_C.mp3",
+          "source": "tts"
+        }
+      ]
+    }
+  },
+  "finn_preview": "finn_vorschau.jpg",
+  "finn_reused": true
+}

@@ -1,0 +1,100 @@
+{
+  "id": "counting-clouds-above",
+  "title": "Counting Clouds Above",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Counting from one to five with clouds",
+  "tags": [
+    "counting",
+    "clouds",
+    "numbers",
+    "toddlers",
+    "preschool",
+    "sky",
+    "weather",
+    "learning"
+  ],
+  "music_style": [
+    "gentle acoustic",
+    "light percussion",
+    "playful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Look up high, see one big cloud",
+        "Fluffy, white, and floating proud",
+        "Little Bear looks up and smiles",
+        "Counting clouds across the miles"
+      ],
+      "scene": "Little Bear lies on grass, looking at a single large cloud in a bright blue sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Counting clouds, one, two, three",
+        "Little Bear, come count with me",
+        "Four and five, up in the sky",
+        "Wave hello as clouds float by"
+      ],
+      "scene": "Little Bear stands on a hill waving at five fluffy clouds drifting overhead."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Two clouds drift near a tree",
+        "Soft and puffy, just like me",
+        "Little Bear counts with delight",
+        "Watching clouds in soft sunlight"
+      ],
+      "scene": "Little Bear points excitedly at two clouds near a big green tree under a sunny sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Counting clouds, one, two, three",
+        "Little Bear, come count with me",
+        "Four and five, up in the sky",
+        "Wave hello as clouds float by"
+      ],
+      "scene": "Little Bear sits under a tree, counting three clouds slowly drifting above."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Three clouds join, then four appear",
+        "Five clouds dancing far and near",
+        "Little Bear laughs with glee",
+        "Counting clouds is fun, you see!"
+      ],
+      "scene": "Little Bear claps hands joyfully as five clouds float together in the blue sky."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Counting clouds, one, two, three",
+        "Little Bear, come count with me",
+        "Four and five, up in the sky",
+        "Wave hello as clouds float by"
+      ],
+      "scene": "Little Bear waves goodbye to the clouds as they drift away at sunset."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-07",
+  "written_by": "auto"
+}

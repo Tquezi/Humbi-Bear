@@ -1,0 +1,118 @@
+{
+  "id": "match-the-socks",
+  "title": "Match the Socks",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Matching pairs by pattern and color (stripes, dots, stars) while helping with the laundry",
+  "tags": [
+    "laundry song for kids",
+    "matching song for toddlers",
+    "socks song for kids",
+    "patterns song for kids",
+    "helping song for kids"
+  ],
+  "music_style": [
+    "cheerful and bouncy, with a little detective feel while searching",
+    "vibraphone, muted trumpet, bass clarinet and soft brushed snare"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama brings the laundry in,",
+        "Socks in piles, so let's begin,",
+        "Here's a sock with stripes of blue,",
+        "Where's the one that makes it two?"
+      ],
+      "scene": "In a bright cozy bedroom, Mama Bear in her soft peach apron with tiny white flowers sets a big woven laundry basket of clean folded clothes on the floor, the bear sits beside a pile of colorful little socks on a soft rug and holds up one sock with blue stripes, looking around, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One sock here and one sock there,",
+        "Let's match them up and make a pair,",
+        "Find the same, a pair is two,",
+        "Left foot, right foot, in each shoe!"
+      ],
+      "scene": "The bear crawls on the soft rug and peeks under the edge of the bed for a missing sock, Mama Bear in her soft peach apron with tiny white flowers smiles and holds the laundry basket nearby, little sock piles all around, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Yellow socks with dots of white,",
+        "Here's one, there's one, hold them tight,",
+        "Dots and dots, they look the same,",
+        "Pair them up, a matching game!"
+      ],
+      "scene": "The bear holds up two yellow socks with white dots side by side and beams, Mama Bear in her soft peach apron with tiny white flowers kneels next to him on the rug and gives a thumbs up, the woven laundry basket stands beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One sock here and one sock there,",
+        "Let's match them up and make a pair,",
+        "Find the same, a pair is two,",
+        "Left foot, right foot, in each shoe!"
+      ],
+      "scene": "The bear lays matching pairs of socks in a neat row on the soft rug, yellow with white dots, blue with stripes, Mama Bear in her soft peach apron with tiny white flowers sorts towels in the basket nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Little stars on mint-green socks,",
+        "One is hiding with the blocks,",
+        "Star to star, a matching set,",
+        "Roll them up, the best one yet!"
+      ],
+      "scene": "The bear finds a mint-green sock with little yellow stars peeking out of a low open toy basket without a lid with soft fabric blocks, holding its partner in the other paw, Mama Bear in her soft peach apron with tiny white flowers watches nearby with a smile, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One sock here and one sock there,",
+        "Let's match them up and make a pair,",
+        "Find the same, a pair is two,",
+        "Left foot, right foot, in each shoe!"
+      ],
+      "scene": "The bear rolls a pair of mint-green star socks into a soft little ball and drops it into the woven laundry basket, Mama Bear in her soft peach apron with tiny white flowers claps beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Finn comes in, his scarf hangs long,",
+        "There's my sock! It came along!",
+        "Stripes with stripes, down on the ground,",
+        "Not one sock is left around!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf walks into the bright bedroom, one end of his mint-green scarf hangs down, and a single sock with blue stripes is caught on the end of his scarf, the bear points at it with a big surprised smile, Mama Bear in her soft peach apron with tiny white flowers laughs nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "One sock here and one sock there,",
+        "Let's match them up and make a pair,",
+        "Find the same, a pair is two,",
+        "Left foot, right foot, in each shoe!"
+      ],
+      "scene": "The bear, Finn the Fox with orange fur and a mint-green scarf and Mama Bear in her soft peach apron with tiny white flowers sit on the soft rug around the woven laundry basket full of neatly rolled sock pairs in stripes, dots and stars, everyone smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

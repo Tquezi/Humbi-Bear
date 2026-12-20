@@ -1,0 +1,394 @@
+{
+  "id": "ep045",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 45,
+  "title": "The Big Argument",
+  "theme_de": "Streit",
+  "summary_de": "Wände und Dach stehen, jetzt fehlt die Farbe für die Tür. Finn will Rot, Dot will Gelb. Aus Diskutieren wird Streiten, beide werden laut und sagen Dinge, die wehtun. Die anderen halten sich die Ohren zu, und Benny legt den Hammer weg: So kann niemand bauen. Dot läuft zum Teich, Finn zu seinem Bau. Hazel meint: Vielleicht hat keiner unrecht, sie wollen nur Verschiedenes.",
+  "summary": "The treehouse is growing! But when it's time to paint the door, Finn wants red and Dot wants yellow. And the argument gets louder and louder...",
+  "lesson": "Arguments happen, even between good friends. Shouting makes it harder, not easier.",
+  "cast": [
+    "Finn the Fox",
+    "Dot the Duck",
+    "Little Bear",
+    "Benny the Beaver",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Milo the Mouse",
+    "Mama Bear",
+    "Grandpa Owl"
+  ],
+  "tags": [
+    "arguing",
+    "feelings",
+    "friendship",
+    "treehouse"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Finn the fox cub holding a pot of red paint and Dot the little duck holding a pot of yellow paint frown at each other in front of an unpainted wooden treehouse door, while Little Bear looks worried in between them. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "finn",
+    "dot",
+    "little_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Big Argument."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The treehouse in the oak now has walls and a roof, and a round wooden door that is not painted yet. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, everyone had a job, and the floor got finished. Now the treehouse has walls. And a roof. And a round wooden door."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny is very proud. Now comes the fun part."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear brings two little pots of paint, one red and one yellow; Little Bear and Benny look happy.",
+      "characters": [
+        "mama_bear",
+        "little_bear",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "I found two pots of paint. Red and yellow. For the door!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Thank you, Mama!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Now we just have to choose a colour."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Benny holds up the round door. It's smooth and ready."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn picks up the red paint pot, smiling.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Red! The door has to be red! Red is the best colour!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn's tail swishes. He really, really wants red."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot picks up the yellow paint pot, flapping her wings.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "No, yellow! Yellow like the sun! Yellow like me!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot flaps so hard that a little yellow paint splashes on her feathers."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn and Dot face each other, each holding their paint pot.",
+      "characters": [
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Red!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Yellow!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Red!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Yellow!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And every time, they get a little bit louder."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Um... maybe we can talk about it?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "But nobody hears him."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot stamps her webbed foot; Finn crosses his arms, both frowning.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "You always want everything your way!"
+        },
+        {
+          "speaker": "finn",
+          "text": "No, you do! You're too loud!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Oh dear. Those words hurt a little."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn's ears go flat. Dot's feathers puff up."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip holds her long ears down over her head; Milo hides behind Hazel.",
+      "characters": [
+        "pip",
+        "milo",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip holds her ears. Milo hides behind Hazel."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Please stop shouting. Please."
+        },
+        {
+          "speaker": "pip",
+          "text": "It's too loud.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny puts his hammer down on the grass and looks sad.",
+      "characters": [
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "I can't build when my friends are fighting."
+        },
+        {
+          "speaker": "narrator",
+          "text": "He puts his hammer down."
+        },
+        {
+          "speaker": "benny",
+          "text": "Building needs calm paws. And calm hearts."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Under the oak, the tools lie still on the grass and the unpainted door leans against the tree. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Everything stops. No more tapping. No more singing. It's very quiet under the big oak."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Even the birds stop singing for a moment."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot waddles away toward the pond, and Finn stomps off toward the woods, in opposite directions.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "I'm going to my pond!"
+        },
+        {
+          "speaker": "finn",
+          "text": "And I'm going home!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot goes one way. Finn goes the other way."
+        },
+        {
+          "speaker": "narrator",
+          "text": "The two paint pots stand alone in the grass. Red and yellow."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear stands alone between the two paths, looking sad.",
+      "characters": [
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Who is right? Red or yellow?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear feels like his heart is pulled in two directions."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel puts her paw gently on Little Bear's arm.",
+      "characters": [
+        "hazel",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Maybe nobody is wrong. They just want different things."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "But they're both so cross."
+        },
+        {
+          "speaker": "hazel",
+          "text": "Cross feelings don't last forever. They're like rain clouds."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I hope the sun comes out again soon."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip and Milo talk softly together.",
+      "characters": [
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Dot looked sad.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "milo",
+          "text": "Finn too. Even when he was shouting."
+        },
+        {
+          "speaker": "milo",
+          "text": "I don't like it when friends fight."
+        },
+        {
+          "speaker": "pip",
+          "text": "Me neither.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Two little pictures side by side: Dot sits alone at the edge of the pond looking at her reflection, and Finn sits alone outside his burrow, kicking a pebble.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "At the pond, Dot looks at her reflection. She doesn't feel sunny at all."
+        },
+        {
+          "speaker": "narrator",
+          "text": "At his burrow, Finn kicks a little pebble. He doesn't feel like the best colour either."
+        },
+        {
+          "speaker": "narrator",
+          "text": "They both feel sorry. But they don't know how to say it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: Grandpa Owl sits on his branch next to the unfinished treehouse, thinking.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. Two good friends... and one little door.",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Can Finn and Dot be friends again? Grandpa Owl knows something about making up. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

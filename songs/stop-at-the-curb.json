@@ -1,0 +1,118 @@
+{
+  "id": "stop-at-the-curb",
+  "title": "Stop at the Curb",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Street safety: stop at the curb, hold a grown-up's hand, wait for the green walking light and cross together",
+  "tags": [
+    "road safety song for kids",
+    "crossing the street song for kids",
+    "traffic light song for toddlers",
+    "safety song for kids",
+    "pedestrian safety song for kids"
+  ],
+  "music_style": [
+    "steady and cheerful, a walking beat with a short pause on every stop",
+    "french horn, electric bass, steady bass drum and handbell dings"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Walking down the sidewalk wide,",
+        "Hand in hand, I'm by her side,",
+        "At the edge, the curb is near,",
+        "Stop! I keep my feet right here."
+      ],
+      "scene": "On a wide sunny sidewalk in a calm little town with pastel houses, no signs or letters on the houses, the bear walks holding the paw of Mama Bear in her soft peach apron with tiny white flowers, they come to the edge of the sidewalk where the curb is, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stop at the curb, hold Mama's hand,",
+        "Feet together, here we stand,",
+        "Wait and watch the walking light,",
+        "Green light? Look, then cross just right!"
+      ],
+      "scene": "The bear and Mama Bear in her soft peach apron with tiny white flowers stand still together at the curb, holding paws, the bear's feet side by side well back from the edge, a quiet street in front of them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Look this way, a car goes past,",
+        "Look that way, a bike rolls fast,",
+        "We just wait, we don't go yet,",
+        "Wait for green, and don't forget!"
+      ],
+      "scene": "The bear and Mama Bear in her soft peach apron with tiny white flowers stand holding paws at the curb and look to one side, a small round friendly car with no license plate and no letters on the car rolls slowly past on the far side of the street, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stop at the curb, hold Mama's hand,",
+        "Feet together, here we stand,",
+        "Wait and watch the walking light,",
+        "Green light? Look, then cross just right!"
+      ],
+      "scene": "The bear and Mama Bear in her soft peach apron with tiny white flowers look to the other side while holding paws at the curb, a small bicycle rolls past in the bike lane on the far side of the street at a distance, they wait calmly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Red light glowing, we both wait,",
+        "Holding hands, we stand up straight,",
+        "Blink! Now green begins to glow,",
+        "Mama nods, \"Now we can go.\""
+      ],
+      "scene": "Across the quiet street, a pedestrian signal glows with a simple red standing figure and no letters, no numbers, no countdown timer, the bear and Mama Bear in her soft peach apron with tiny white flowers wait at the curb holding paws, standing tall, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stop at the curb, hold Mama's hand,",
+        "Feet together, here we stand,",
+        "Wait and watch the walking light,",
+        "Green light? Look, then cross just right!"
+      ],
+      "scene": "The pedestrian signal across the street now glows with a simple green walking figure and no letters, no numbers, no countdown timer, Mama Bear in her soft peach apron with tiny white flowers nods to the bear, both still holding paws at the curb, the street is clear and quiet, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Hand in hand, we cross the street,",
+        "Stripes of white beneath our feet,",
+        "On the other side we stop,",
+        "Off we go to the cake shop!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers glances at the stopped cars before they step off the curb, then the bear and Mama cross the quiet street together on a white-striped crosswalk, holding paws tightly, all cars are stopped far back, no license plates and no letters on the cars, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Stop at the curb, hold Mama's hand,",
+        "Feet together, here we stand,",
+        "Wait and watch the walking light,",
+        "Green light? Look, then cross just right!"
+      ],
+      "scene": "On the other sidewalk, the bear and Mama Bear in her soft peach apron with tiny white flowers walk paw in paw toward a cozy little cake shop with a painted cake picture above the door and no letters anywhere, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "little-bear-s-rainbow-dance",
+  "title": "Little Bear’s Rainbow Dance",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Recognizing rainbow colors in order",
+  "tags": [
+    "rainbow",
+    "colors",
+    "dance",
+    "movement",
+    "toddlers",
+    "learning",
+    "fun",
+    "upbeat"
+  ],
+  "music_style": [
+    "dance pop",
+    "bright synth",
+    "cheerful"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Red and orange, colors bright",
+        "Little Bear dances in the light",
+        "Yellow shines like sunny rays",
+        "He moves in happy ways"
+      ],
+      "scene": "Little Bear dances in a sunny field with red and orange flowers around."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, colors bright",
+        "Red to purple, pure delight",
+        "Little Bear’s rainbow song",
+        "Come and dance along!"
+      ],
+      "scene": "Little Bear twirls joyfully on a rainbow-colored dance floor."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Green and blue come next to play",
+        "Little Bear jumps all day",
+        "Indigo and violet hues",
+        "Colors make his happy moves"
+      ],
+      "scene": "Little Bear jumps between green and blue patches of grass, smiling wide."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, colors bright",
+        "Red to purple, pure delight",
+        "Little Bear’s rainbow song",
+        "Come and dance along!"
+      ],
+      "scene": "Little Bear dances with colorful butterflies in a garden full of flowers."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Colors sparkle in the sun",
+        "Little Bear’s dance is fun",
+        "From red to purple, see",
+        "Colors are the key!"
+      ],
+      "scene": "Little Bear dances under a big rainbow arch, smiling brightly."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, colors bright",
+        "Red to purple, pure delight",
+        "Little Bear’s rainbow song",
+        "Come and dance along!"
+      ],
+      "scene": "Little Bear dances happily surrounded by floating colorful balloons."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Colors help us learn and grow",
+        "Little Bear’s dance will show",
+        "Rainbow colors every day",
+        "Dance and sing and play!"
+      ],
+      "scene": "Little Bear invites friends to dance with him in a colorful meadow."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Dance, dance, colors bright",
+        "Red to purple, pure delight",
+        "Little Bear’s rainbow song",
+        "Come and dance along!"
+      ],
+      "scene": "Little Bear waves goodbye with a big smile, rainbow behind him."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-24",
+  "written_by": "auto"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "pack-my-backpack",
+  "not_before": "2026-11-21",
+  "title": "Pack My Backpack",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Getting ready by yourself: packing a water bottle, a hat, a book and a snack, checking each one and zipping the backpack closed",
+  "tags": [
+    "packing song for kids",
+    "backpack song for toddlers",
+    "getting ready song for kids",
+    "independence song for preschool",
+    "outing song for kids"
+  ],
+  "music_style": [
+    "cheerful and bouncy, with a little ready-to-go march feel",
+    "acoustic guitar, glockenspiel, clarinet and soft snare brushes"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Water bottle, fill it up,",
+        "Better than a wobbly cup,",
+        "Twist the lid on, good and tight,",
+        "In the pocket, on the right!"
+      ],
+      "scene": "In a bright cozy kitchen, the bear stands at a low table with a small open sky-blue backpack and a little water bottle, Mama Bear in her soft peach apron with tiny white flowers fills the bottle with water from a jug and hands it to him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pack my little backpack,",
+        "For our trip today,",
+        "Is it in? Yes, it's in!",
+        "Then we're on our way!"
+      ],
+      "scene": "The bear holds his small open sky-blue backpack and looks inside with a big smile, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and peeks in too, the little water bottle sits in the side pocket, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Grandpa's tree is up the hill,",
+        "Breezy days can give a chill,",
+        "Fold my woolly hat up flat,",
+        "Squish it in, and just like that!"
+      ],
+      "scene": "By the round wooden front door of the cozy hut, the bear folds a soft woolly hat flat on a little bench, the small sky-blue backpack open beside him, Mama Bear in her soft peach apron with tiny white flowers smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pack my little backpack,",
+        "For our trip today,",
+        "Is it in? Yes, it's in!",
+        "Then we're on our way!"
+      ],
+      "scene": "The bear squishes the soft folded woolly hat into his small sky-blue backpack and nods proudly, Mama Bear in her soft peach apron with tiny white flowers claps her paws happily beside the round wooden front door, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Grandpa loves a story time,",
+        "Pick a book with words that rhyme,",
+        "Slide it in against the back,",
+        "Flat and safe inside my pack!"
+      ],
+      "scene": "In the sunny living room, the bear chooses a colorful picture book without any letters on the cover from a low bookshelf, his small sky-blue backpack on the rug beside him, Mama Bear in her soft peach apron with tiny white flowers watches from the sofa, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pack my little backpack,",
+        "For our trip today,",
+        "Is it in? Yes, it's in!",
+        "Then we're on our way!"
+      ],
+      "scene": "The bear slides the picture book into the back of his small sky-blue backpack, Mama Bear in her soft peach apron with tiny white flowers kneels beside him and holds the backpack open, both smiling, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Last, an apple, round and red,",
+        "For a snack, like Mama said,",
+        "Pull the zipper, zzzip, all done,",
+        "Straps on shoulders, one by one!"
+      ],
+      "scene": "In the bright kitchen, Mama Bear in her soft peach apron with tiny white flowers hands the bear a shiny red apple, he puts it into his small sky-blue backpack, pulls the zipper closed and slips the straps onto his shoulders one by one, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Pack my little backpack,",
+        "For our trip today,",
+        "Is it in? Yes, it's in!",
+        "Then we're on our way!"
+      ],
+      "scene": "The bear wears his small sky-blue backpack on both shoulders and walks hand in paw with Mama Bear in her soft peach apron with tiny white flowers up a gentle green hill toward a big friendly oak tree, Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses, waves from a round tree hollow in the oak, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-13",
+  "written_by": "studio"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "ep024",
+  "chapter": 3,
+  "chapter_title": "The Winter Lights Festival",
+  "episode": 24,
+  "title": "The Secret Plan",
+  "theme_de": "Schöne Überraschungen",
+  "summary_de": "Little Bear und Dot basteln heimlich ein Geschenk für Finn: eine Laterne in Fuchsform mit einem kleinen grünen Schal. Immer wenn Finn kommt, hören sie sofort auf und schicken ihn weg. Die Laterne wird wunderschön, aber Finn geht traurig nach Hause, und Pip sieht es.",
+  "summary": "Little Bear and Dot are making a secret surprise for Finn: a lantern shaped like a fox! But keeping a secret is not easy, especially for Dot.",
+  "lesson": "Surprises are fun, but it's important to notice how our friends are feeling.",
+  "cast": [
+    "Little Bear",
+    "Dot the Duck",
+    "Finn the Fox",
+    "Mama Bear",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "surprise",
+    "secret",
+    "crafts",
+    "friendship"
+  ],
+  "music_mood": "playful",
+  "thumbnail_image": "Little Bear and Dot the little duck hide behind the snowy round hut and whisper with big, secretive smiles, holding orange paper and scissors. Both characters clearly visible.",
+  "thumbnail_characters": [
+    "little_bear",
+    "dot"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Secret Plan."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Behind the round hut in the snow, Little Bear and Dot huddle together and whisper.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, everyone learned how to make lanterns. And Little Bear whispered a secret to Dot. Today, they start their secret plan."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Dot, do you remember our secret?",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "dot",
+          "text": "Of course! ...Um. Can you tell me again?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear explains his idea with his paws; Dot listens with shining eyes.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "I want to make a special lantern for Finn. A lantern shaped like a fox! As a surprise for the Winter Lights Festival.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "dot",
+          "text": "A fox lantern! Oh, Finn will love it!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Shhh! Not so loud!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot covers her beak with both wings, trying hard to be quiet.",
+      "characters": [
+        "dot",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Sorry! Secret voice. Secret voice.",
+          "direction": "whispering"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Keeping a secret is very hard for Dot. But she tries her very best."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Dot look at sheets of orange, white and green paper.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "We need orange paper for his fur, and white paper for the tip of his tail..."
+        },
+        {
+          "speaker": "dot",
+          "text": "And green paper for his scarf!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot nods so fast that her little blue hat almost falls off."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn comes around the corner of the hut; Little Bear and Dot quickly hide the paper behind their backs.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Just then, Finn comes around the corner."
+        },
+        {
+          "speaker": "finn",
+          "text": "Hi! What are you doing?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Nothing!"
+        },
+        {
+          "speaker": "dot",
+          "text": "Nothing at all!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn tilts his head, puzzled; Little Bear and Dot smile a funny smile with their paws and wings behind their backs.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn tilts his head. Little Bear and Dot are smiling a funny smile. And they are hiding something behind their backs."
+        },
+        {
+          "speaker": "finn",
+          "text": "Okay... do you want to go sledding?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn walks away slowly with his tail hanging down; Little Bear and Dot watch him go.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Um... maybe later, Finn! We're busy."
+        },
+        {
+          "speaker": "finn",
+          "text": "Oh. Okay."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn walks away slowly. His tail is hanging down."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Inside the hut at the table, Little Bear and Dot cut paper while Mama Bear helps with the scissors.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "mama_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Inside, Little Bear and Dot get to work. Snip, snip. Little Bear cuts two pointy ears."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Careful with the scissors. I'll help with the tricky parts."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Thank you, Mama. But it's a secret, okay?"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "My lips are sealed."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot sticks a big, bushy paper tail with a white tip onto the lantern.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Dot sticks on a big, bushy tail with a white tip."
+        },
+        {
+          "speaker": "dot",
+          "text": "The tail is the best part!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear wraps a tiny strip of green paper around the neck of the little paper fox lantern.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Now it needs a little green scarf. Just like Finn's."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear cuts a tiny strip of green paper and wraps it around the fox's neck."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear quickly hides the fox lantern under a blanket while Dot looks toward the door.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Knock, knock! Someone is at the door."
+        },
+        {
+          "speaker": "finn",
+          "text": "Little Bear? Are you home?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Quick! Hide it!",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn stands at the open door; Little Bear blocks the doorway, and Dot sits on a lumpy blanket behind him.",
+      "characters": [
+        "finn",
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Hi, Finn! Um... I can't play right now. Sorry!"
+        },
+        {
+          "speaker": "finn",
+          "text": "But... we always play in the afternoon."
+        },
+        {
+          "speaker": "dot",
+          "text": "We're doing... nothing! Very boring nothing!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn walks home alone through the snow, slowly, looking down.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn says goodbye. On the way home, he walks very slowly through the snow."
+        },
+        {
+          "speaker": "finn",
+          "text": "Why don't they want to play with me?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Even the snow doesn't feel like fun today."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Dot look at the finished fox lantern on the table; Little Bear looks a little unsure.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Finn is going to be so surprised!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "I hope so. But... did Finn look sad to you?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Hmm. Maybe a little."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It's only until the festival. Then he'll understand."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The finished paper fox lantern stands on the table: orange with pointy ears, a bushy white-tipped tail and a tiny green paper scarf, glowing softly. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The fox lantern is finished. It's beautiful. Its little paper ears stick up, just like Finn's. And its tiny green scarf looks just like the real one."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening at the snowy edge of the woods: Finn sits alone in front of his burrow; in the snowy tall grass, Pip the little grey bunny watches him.",
+      "characters": [
+        "finn",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But at the edge of the woods, Finn sits all alone. And someone small is watching him from the snowy grass. Is Finn okay? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

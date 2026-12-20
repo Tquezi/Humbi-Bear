@@ -1,0 +1,119 @@
+{
+  "id": "knock-knock-who-lives-here",
+  "not_before": "2026-11-21",
+  "title": "Knock, Knock, Who Lives Here?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Animal homes: a fox lives in a den, an owl in a tree hollow, a hedgehog in a leaf nest, a bunny in a soft grassy nest, and Humbi Bear lives in a round hut",
+  "tags": [
+    "animal homes song for kids",
+    "where do animals live song for toddlers",
+    "animal song for kids",
+    "nature song for preschool",
+    "forest animals song for kids"
+  ],
+  "music_style": [
+    "cheerful, curious and bouncy, upbeat",
+    "accordion, pizzicato violin, woodblock knocks and brushed drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Where the forest trees begin,",
+        "There's a hole, and someone's in!",
+        "Finn the Fox pokes out his head,",
+        "\"Foxes live in dens!\" he said."
+      ],
+      "scene": "At the sunny edge of a friendly green forest, the bear gently knocks on a hollow log beside a round den in a grassy bank, Finn the Fox with orange fur and a mint-green scarf pokes his head out of the den entrance and smiles, Papa Bear in his cozy sky-blue knitted sweater walks close behind on the path, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Knock, knock, who lives here?",
+        "Someone's home, a friend is near!",
+        "Fox and owl and hedgehog, too,",
+        "Each one has a home, like you!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf wave at each other in front of the cozy den in the grassy bank, soft daylight falls through the trees, Papa Bear in his cozy sky-blue knitted sweater smiles nearby on the path, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Up the oak, so tall and wide,",
+        "There's a cozy hole inside,",
+        "Grandpa Owl looks down to say,",
+        "\"Owls sleep in tree holes all day!\""
+      ],
+      "scene": "The bear stands on the ground at the foot of a tall, wide oak tree and knocks softly on the trunk, high up Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses, looks out of a round tree hollow and smiles down, Papa Bear in his cozy sky-blue knitted sweater stands beside the bear, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Knock, knock, who lives here?",
+        "Someone's home, a friend is near!",
+        "Fox and owl and hedgehog, too,",
+        "Each one has a home, like you!"
+      ],
+      "scene": "Grandpa Owl, a big, kind old brown owl with fluffy feathers and wise, gentle eyes, a round cream-coloured face and a cream chest with soft brown speckles, a small yellow beak, little feather tufts on his head and small round golden glasses, waves a wing from the round hollow high in the big oak tree, the bear waves back from the grassy ground below, Papa Bear in his cozy sky-blue knitted sweater stands close by, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "By the hedge, a pile of leaves,",
+        "Soft and brown beneath the trees,",
+        "Hazel rustles, peeking through,",
+        "\"Leaves make hedgehog homes, it's true!\""
+      ],
+      "scene": "On a sunny path, the bear stands a small step away from a green bramble hedge and peeks at a soft pile of brown and golden leaves in a little nook, Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses peeks out of the leaf nest and waves, Papa Bear in his cozy sky-blue knitted sweater stands nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Knock, knock, who lives here?",
+        "Someone's home, a friend is near!",
+        "Fox and owl and hedgehog, too,",
+        "Each one has a home, like you!"
+      ],
+      "scene": "The bear and Hazel the Hedgehog, a small hedgehog girl with soft brown spines and small round glasses smile at each other beside her cozy leaf nest under the bramble hedge, the bear stays on the path, Papa Bear in his cozy sky-blue knitted sweater smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Through the grass so soft and deep,",
+        "Pip has made a nest to sleep,",
+        "Then I skip home to my door,",
+        "Our round hut! I'm home once more!"
+      ],
+      "scene": "In a meadow with tall soft green grass, the bear kneels at the edge of a round grassy nest where Pip the Bunny, a tiny grey bunny girl with long soft ears sits and waves shyly, Papa Bear in his cozy sky-blue knitted sweater stands close by on the meadow path, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Knock, knock, who lives here?",
+        "Someone's home, a friend is near!",
+        "Fox and owl and hedgehog, too,",
+        "Each one has a home, like you!"
+      ],
+      "scene": "The bear holds the paw of Papa Bear in his cozy sky-blue knitted sweater in front of their cozy round hut at the edge of the meadow with a round green door, the bear knocks on the door with a big smile, flowers grow along the path, no letters or numbers on the hut, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-11",
+  "written_by": "studio"
+}

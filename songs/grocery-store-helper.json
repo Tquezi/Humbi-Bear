@@ -1,0 +1,118 @@
+{
+  "id": "grocery-store-helper",
+  "title": "Grocery Store Helper",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Helping at the grocery store: follow a picture list, stay close to Mama, put apples, bananas, bread, milk and carrots gently in the cart, say thank you and carry a small bag",
+  "tags": [
+    "grocery store song for kids",
+    "shopping song for toddlers",
+    "grocery shopping song for kids",
+    "supermarket song for kids",
+    "errands song for toddlers"
+  ],
+  "music_style": [
+    "cheerful, bouncy and busy",
+    "toy piano, walking bass, shaker and light bongos"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Mama has a list to read,",
+        "Pictures show the food we need,",
+        "I stay close, right by her side,",
+        "Through the doors that open wide!"
+      ],
+      "scene": "At the entrance of a small cozy grocery shop in Honey Hollow with pastel shelves, the bear walks right beside Mama Bear in her soft peach apron with tiny white flowers who holds a little paper list with simple drawings of an apple, a banana, bread, milk and a carrot and no words, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Push the cart along the aisle,",
+        "Grocery helper with a smile,",
+        "Find it, pick it, in the cart,",
+        "Helping Mama, that's my part!"
+      ],
+      "scene": "The bear helps push a small shopping cart down a bright aisle with pastel shelves full of fruit and bread without any labels, Mama Bear in her soft peach apron with tiny white flowers pushes the cart with him and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Apples, red and crunchy, yum,",
+        "Bananas, yellow, here they come,",
+        "Heavy things go down below,",
+        "Light things up on top, you know!"
+      ],
+      "scene": "At a wooden fruit stand in the shop, the bear holds up a shiny red apple while Mama Bear in her soft peach apron with tiny white flowers holds a bunch of yellow bananas, the shopping cart stands next to them, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Push the cart along the aisle,",
+        "Grocery helper with a smile,",
+        "Find it, pick it, in the cart,",
+        "Helping Mama, that's my part!"
+      ],
+      "scene": "The bear gently places apples at the bottom of the shopping cart and bananas on top, Mama Bear in her soft peach apron with tiny white flowers points and nods beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Fluffy bread, I hold it light,",
+        "Cold milk, Mama holds it tight,",
+        "Check the list, one more to find,",
+        "Carrots? Yes! The orange kind!"
+      ],
+      "scene": "In the bread aisle, the bear hugs a soft round loaf of bread while Mama Bear in her soft peach apron with tiny white flowers holds a plain white milk bottle without labels and looks at the picture list, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Push the cart along the aisle,",
+        "Grocery helper with a smile,",
+        "Find it, pick it, in the cart,",
+        "Helping Mama, that's my part!"
+      ],
+      "scene": "The bear proudly holds up a bunch of orange carrots with green tops next to the shopping cart, Mama Bear in her soft peach apron with tiny white flowers cheers beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Mama pays, I wave goodbye,",
+        "Little bag, I hold it high,",
+        "Helping out makes me feel tall,",
+        "Grocery helper, after all!"
+      ],
+      "scene": "At the shop counter, Mama Bear in her soft peach apron with tiny white flowers pays while the bear waves goodbye to a friendly shopkeeper in the background, a small paper bag with a carrot top peeking out stands on the counter, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Push the cart along the aisle,",
+        "Grocery helper with a smile,",
+        "Find it, pick it, in the cart,",
+        "Helping Mama, that's my part!"
+      ],
+      "scene": "Outside the cozy grocery shop on a sunny path, the bear carries a small paper bag with bread peeking out and walks next to Mama Bear in her soft peach apron with tiny white flowers who carries the big bag, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

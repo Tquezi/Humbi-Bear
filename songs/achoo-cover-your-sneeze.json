@@ -1,0 +1,118 @@
+{
+  "id": "achoo-cover-your-sneeze",
+  "title": "Achoo! Cover Your Sneeze",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Healthy habits: sneeze and cough into the elbow, use a tissue and throw it away, then wash paws",
+  "tags": [
+    "healthy habits for kids",
+    "sneeze song for kids",
+    "cover your cough song",
+    "germs song for kids",
+    "good habits song for toddlers"
+  ],
+  "music_style": [
+    "playful and upbeat with a fun pause before each sneeze",
+    "bouncy bassoon, xylophone, ukulele and light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Tickle, tickle in my nose,",
+        "Something's coming, here it goes,",
+        "Quick! My elbow's in its place,",
+        "Not my paws and not your face!"
+      ],
+      "scene": "In the cozy round hut, the bear wrinkles his nose with a ticklish face, lifting one elbow up in front of his nose, Finn the Fox with orange fur and a mint-green scarf beside him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ah... ah... ah... achoo!",
+        "Elbow up, that's what we do,",
+        "Ah... ah... ah... achoo!",
+        "Cover your sneeze, and bless you!"
+      ],
+      "scene": "The bear sneezes into his elbow with a big funny achoo face, tiny sparkles floating away."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Runny nose? A tissue, quick!",
+        "Wipe and blow, it does the trick,",
+        "In the bin it goes, goodbye,",
+        "Clean and happy, you and I!"
+      ],
+      "scene": "The bear holds a soft white tissue to his nose, then drops it into a small mint-green bin with a lid, smiling."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ah... ah... ah... achoo!",
+        "Elbow up, that's what we do,",
+        "Ah... ah... ah... achoo!",
+        "Cover your sneeze, and bless you!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf raise their elbows together and grin."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "If a cough comes, do the same,",
+        "Elbow up, it's like a game,",
+        "Sneeze or cough, my elbow's there,",
+        "That's the way we show we care!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf both cough gently into their elbows, turning their heads away from each other with playful faces."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ah... ah... ah... achoo!",
+        "Elbow up, that's what we do,",
+        "Ah... ah... ah... achoo!",
+        "Cover your sneeze, and bless you!"
+      ],
+      "scene": "Finn the Fox with orange fur and a mint-green scarf sneezes into his elbow and the bear gives him a cheerful thumbs-up."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Then I wash my paws so clean,",
+        "Shiniest you've ever seen,",
+        "Rinse and dry, a cozy rest,",
+        "Healthy habits are the best!"
+      ],
+      "scene": "Outside by the garden water tap, Papa Bear in his cozy sky-blue knitted sweater helps the bear rinse his paws under the gentle stream of water, the bear smiling."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ah... ah... ah... achoo!",
+        "Elbow up, that's what we do,",
+        "Ah... ah... ah... achoo!",
+        "Cover your sneeze, and bless you!"
+      ],
+      "scene": "The bear rests on a cozy sofa wrapped in a soft yellow blanket, holding up his clean paws with a happy smile."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

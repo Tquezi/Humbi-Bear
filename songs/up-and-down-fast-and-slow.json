@@ -1,0 +1,118 @@
+{
+  "id": "up-and-down-fast-and-slow",
+  "title": "Up and Down, Fast and Slow",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Opposites with the whole body: up and down, big and small, fast and slow, loud and quiet, open and shut",
+  "tags": [
+    "opposites song for kids",
+    "opposites song",
+    "opposites for kids",
+    "action song for kids",
+    "preschool songs"
+  ],
+  "music_style": [
+    "bright and bouncy, with clear changes in tempo and volume",
+    "piano, pizzicato strings, toy trumpet, tambourine and light drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Stretch up high on tippy toes,",
+        "Higher, higher, up it goes,",
+        "Now crouch down, down to the floor,",
+        "Down, down, low, then up once more!"
+      ],
+      "scene": "In a sunny meadow, the bear stretches up on tiptoes with his paws reaching high, next to a very tall sunflower and a tiny daisy."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Up and down and fast and slow,",
+        "Big and small and high and low,",
+        "Loud and quiet, in and out,",
+        "Opposites, we jump and shout!"
+      ],
+      "scene": "The bear jumps up high in the meadow, arms stretched upward, laughing."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Stand up tall just like a tree,",
+        "Big and strong as you can be,",
+        "Now curl up just like a mouse,",
+        "Tiny, tiny, in your house!"
+      ],
+      "scene": "On a soft green hill, the bear stands tall with his arms raised like branches beside a big leafy tree, a tiny round burrow hole in the grass at its roots."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Up and down and fast and slow,",
+        "Big and small and high and low,",
+        "Loud and quiet, in and out,",
+        "Opposites, we jump and shout!"
+      ],
+      "scene": "The bear curls into a small round ball on the grass, peeking out with one eye and smiling."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Run in place, fast, fast, fast,",
+        "Zooming, zooming, zooming past,",
+        "Now go slow, a sleepy snail,",
+        "Slowly, slowly, down the trail."
+      ],
+      "scene": "The bear runs in place very fast with little motion lines while Finn the Fox with orange fur and a mint-green scarf creeps along slowly beside a friendly cartoon snail on a garden path."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Up and down and fast and slow,",
+        "Big and small and high and low,",
+        "Loud and quiet, in and out,",
+        "Opposites, we jump and shout!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf dance, one fast and one slow, with big grins."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Clap it loud, clap, clap, clap,",
+        "Now so quiet, tap, tap, tap,",
+        "Eyes wide open, then close tight,",
+        "Opposites, we got it right!"
+      ],
+      "scene": "On a sunny porch, the bear claps his paws high with a big open smile while Finn the Fox with orange fur and a mint-green scarf taps one finger softly, copying him."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Up and down and fast and slow,",
+        "Big and small and high and low,",
+        "Loud and quiet, in and out,",
+        "Opposites, we jump and shout!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf pose together, one reaching up high and one crouching low, in a sunny meadow."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-28",
+  "written_by": "studio"
+}

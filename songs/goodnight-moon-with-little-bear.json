@@ -1,0 +1,101 @@
+{
+  "id": "goodnight-moon-with-little-bear",
+  "title": "Goodnight Moon with Little Bear",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Bedtime routine and calming",
+  "tags": [
+    "bedtime",
+    "calm",
+    "night",
+    "goodnight",
+    "toddler song",
+    "preschool",
+    "routine",
+    "sleep",
+    "little bear"
+  ],
+  "music_style": [
+    "soft piano",
+    "lullaby",
+    "gentle"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Goodnight Moon so big and bright",
+        "Shining softly in the sky",
+        "Little Bear says goodnight",
+        "Stars twinkle way up high"
+      ],
+      "scene": "Little Bear sitting by a window looking at the glowing full moon and stars."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Goodnight Moon, goodnight stars",
+        "Time to sleep in cozy beds",
+        "Close your eyes and dream so sweet",
+        "Little Bear tucks in his head"
+      ],
+      "scene": "Little Bear snuggling in bed under a blanket with a plush toy."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Goodnight trees and gentle breeze",
+        "Whisper softly through the night",
+        "Little Bear is closing eyes",
+        "Everything feels just right"
+      ],
+      "scene": "Little Bear lying in bed with curtains gently moving in the breeze."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Goodnight Moon, goodnight stars",
+        "Time to sleep in cozy beds",
+        "Close your eyes and dream so sweet",
+        "Little Bear tucks in his head"
+      ],
+      "scene": "Little Bear yawning and hugging a teddy bear in bed."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Goodnight dreams and peaceful rest",
+        "Sleepy time is here to stay",
+        "Little Bear says goodnight now",
+        "See you in the new day"
+      ],
+      "scene": "Little Bear sleeping soundly with moonlight softly shining in the room."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Goodnight Moon, goodnight stars",
+        "Time to sleep in cozy beds",
+        "Close your eyes and dream so sweet",
+        "Little Bear tucks in his head"
+      ],
+      "scene": "Little Bear smiling softly as he sleeps with a moon and stars mobile overhead."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-12",
+  "written_by": "auto"
+}

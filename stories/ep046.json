@@ -1,0 +1,365 @@
+{
+  "id": "ep046",
+  "chapter": 5,
+  "chapter_title": "The Treehouse",
+  "episode": 46,
+  "title": "Making Up",
+  "theme_de": "Versöhnen",
+  "summary_de": "Little Bear holt sich Rat bei Grandpa Owl. Der bringt Finn und Dot unter der Eiche zusammen, mit einer Regel: Einer spricht, der andere hört zu, keiner unterbricht. Dot erzählt, dass Gelb sie glücklich macht. Finn erzählt, dass seine Mama ihre Tür im alten Zuhause rot angemalt hat. Beide entschuldigen sich. Die Tür wird rot-gelb gestreift, und beide müssen lachen. Benny baut weiter.",
+  "summary": "Finn and Dot are still cross. Grandpa Owl has a special way of making up: one talks, and the other one really listens. What will they find out about each other?",
+  "lesson": "When we really listen to each other, it's much easier to make up.",
+  "cast": [
+    "Little Bear",
+    "Grandpa Owl",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Benny the Beaver",
+    "Pip the Bunny",
+    "Milo the Mouse"
+  ],
+  "tags": [
+    "making up",
+    "listening",
+    "sorry",
+    "friendship"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Finn the fox cub and Dot the little duck laugh together while painting a round treehouse door with red and yellow stripes, while Grandpa Owl watches happily from a branch. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "finn",
+    "dot",
+    "grandpa_owl"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Making Up."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: Little Bear stands under the big oak and looks up at Grandpa Owl on his branch.",
+      "characters": [
+        "little_bear",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Finn and Dot had a big argument about the colour of the door. This morning, Little Bear goes to see Grandpa Owl."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Grandpa Owl, Finn and Dot are still cross. What can we do?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Grandpa Owl ruffles his feathers. He has seen many arguments in his long life."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Grandpa Owl thinks with his eyes half closed.",
+      "characters": [
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Hoo-hoo. When two friends argue, they both need to be heard. Bring them both to me."
+        },
+        {
+          "speaker": "grandpa_owl",
+          "text": "Under my oak, everyone gets a turn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear talks to Dot at the edge of the pond; Dot looks unsure.",
+      "characters": [
+        "little_bear",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Dot, will you come to the oak? Grandpa Owl wants to talk."
+        },
+        {
+          "speaker": "dot",
+          "text": "Is Finn going to be there?",
+          "direction": "quietly"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Yes. But it's okay. I'll be there too."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot takes a deep breath and waddles along."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear talks to Finn outside his burrow; Finn shrugs, then nods.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Finn, will you come to the oak?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Okay. But only because you asked."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn walks slowly. His tail drags in the grass."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn and Dot sit under the oak, not looking at each other; Grandpa Owl looks down at them kindly.",
+      "characters": [
+        "finn",
+        "dot",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Here's my rule. One talks, and the other listens. Really listens. No interrupting."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn and Dot nod. But they still don't look at each other."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot looks down at her feet and speaks softly.",
+      "characters": [
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "I wanted yellow because... yellow makes me happy. Like the sun. I wanted the door to make everyone happy when they come in."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn opens his mouth. Then he closes it again. He's listening."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn listens carefully; Grandpa Owl tilts his head.",
+      "characters": [
+        "finn",
+        "grandpa_owl"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Finn, what did you hear?"
+        },
+        {
+          "speaker": "finn",
+          "text": "Yellow makes Dot happy. And she wanted everyone to be happy."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Dot looks up. Finn really listened."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks down and speaks quietly, a little sad.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I wanted red because... at my old home, my mama painted our door red. Sometimes I still miss it."
+        },
+        {
+          "speaker": "narrator",
+          "text": "It's very quiet under the oak."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot's eyes are soft and kind as she looks at Finn.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "grandpa_owl",
+          "text": "Dot, what did you hear?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Red reminds you of your mama. And your old home."
+        },
+        {
+          "speaker": "dot",
+          "text": "Oh, Finn. I didn't know.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Dot gives Finn a big hug with her wings.",
+      "characters": [
+        "dot",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "I'm sorry I shouted."
+        },
+        {
+          "speaker": "finn",
+          "text": "I'm sorry too. I said you're too loud. That wasn't nice."
+        },
+        {
+          "speaker": "narrator",
+          "text": "And Dot gives Finn a big, feathery hug."
+        },
+        {
+          "speaker": "hazel",
+          "text": "That's the best hug I've seen all week."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear has an idea and raises his paw; Hazel and Benny listen.",
+      "characters": [
+        "little_bear",
+        "hazel",
+        "benny"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "What if the door is red... and yellow?"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Stripes!"
+        },
+        {
+          "speaker": "benny",
+          "text": "Red and yellow stripes. That would be a very happy door."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn paints red stripes and Dot paints yellow stripes on the round door, side by side, laughing.",
+      "characters": [
+        "finn",
+        "dot"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "So Finn paints a red stripe. And Dot paints a yellow stripe. Red, yellow, red, yellow."
+        },
+        {
+          "speaker": "dot",
+          "text": "It looks like a big candy!"
+        },
+        {
+          "speaker": "finn",
+          "text": "It looks happy. And like home."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The round treehouse door with bright red and yellow stripes drying in the sun. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And the door is the happiest door in the whole valley."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Even Grandpa Owl hops down to a lower branch to see it."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Benny picks up his hammer again and smiles; Pip and Milo cheer.",
+      "characters": [
+        "benny",
+        "pip",
+        "milo",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "benny",
+          "text": "Now we can build again!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Tap, tap, tap. And Pip starts to hum again."
+        },
+        {
+          "speaker": "finn",
+          "text": "Thank you, Grandpa Owl. Listening really helps."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Late afternoon: dark grey clouds slowly gather far away over the hills. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But far away, behind the hills, some grey clouds are coming. What will happen? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

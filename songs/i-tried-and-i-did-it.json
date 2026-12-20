@@ -1,0 +1,118 @@
+{
+  "id": "i-tried-and-i-did-it",
+  "title": "I Tried and I Did It",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Feeling proud: try again after a tower falls, finish a puzzle, pour cereal carefully, and enjoy the proud feeling",
+  "tags": [
+    "proud song for kids",
+    "i did it song for toddlers",
+    "try again song for kids",
+    "growth mindset song for preschool",
+    "feelings song for kids"
+  ],
+  "music_style": [
+    "proud, sparkly and energetic",
+    "bright brass fanfares, electric piano, tambourine and punchy drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Block on block, my tower's tall,",
+        "Wibble, wobble, down they fall,",
+        "Try again, I stack with care,",
+        "Up it stands, right in the air!"
+      ],
+      "scene": "In a cozy playroom, the bear looks surprised as his tower of soft pastel wooden blocks tumbles onto a cream rug."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I tried it, I did it!",
+        "I tried, and now I know,",
+        "My happy heart says so,",
+        "I did it, watch me glow!"
+      ],
+      "scene": "The bear stands next to a new tall tower of pastel blocks with both arms up in the air and a big proud smile."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Puzzle pieces on the mat,",
+        "Is it this one? Is it that?",
+        "Turn it, try it, pop, it's in,",
+        "Last piece fits, a puzzle win!"
+      ],
+      "scene": "The bear sits on a soft mat with a big chunky wooden puzzle of a picture with a sun and a tree, turning the last piece in his paws."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I tried it, I did it!",
+        "I tried, and now I know,",
+        "My happy heart says so,",
+        "I did it, watch me glow!"
+      ],
+      "scene": "The bear claps happily over the finished chunky wooden puzzle on the mat, the last piece clicked in."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Pour my cereal in my bowl,",
+        "Steady, steady, in control,",
+        "Not too much and not too fast,",
+        "Did it right, at last, at last!"
+      ],
+      "scene": "At a sunny breakfast table, the bear carefully pours crunchy cereal from a small plain box into his bowl while Mama Bear in her soft peach apron with tiny white flowers sits next to him and watches, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I tried it, I did it!",
+        "I tried, and now I know,",
+        "My happy heart says so,",
+        "I did it, watch me glow!"
+      ],
+      "scene": "The bear holds up his full cereal bowl with a proud smile, Mama Bear in her soft peach apron with tiny white flowers gives him a thumbs up beside the table, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Something hard, I tried and tried,",
+        "Now I'm glowing deep inside,",
+        "Mama claps and Papa's near,",
+        "High five, high five, cheer, cheer, cheer!"
+      ],
+      "scene": "The bear stands proudly in the living room with a soft warm glow around him, Mama Bear in her soft peach apron with tiny white flowers and Papa Bear in his cozy sky-blue knitted sweater clap for him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "I tried it, I did it!",
+        "I tried, and now I know,",
+        "My happy heart says so,",
+        "I did it, watch me glow!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater gives the bear a high five while Mama Bear in her soft peach apron with tiny white flowers smiles, the block tower and the finished puzzle stand behind them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-02",
+  "written_by": "studio"
+}

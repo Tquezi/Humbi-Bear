@@ -1,0 +1,119 @@
+{
+  "id": "arm-tunnel-leg-tunnel",
+  "not_before": "2026-11-23",
+  "title": "Arm Tunnel, Leg Tunnel",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Getting dressed for bed by yourself: head through the big hole, arms through the sleeves and legs through the pant legs",
+  "tags": [
+    "getting dressed song for kids",
+    "pajama song for toddlers",
+    "bedtime routine song for kids",
+    "self help skills song for preschool",
+    "dress yourself song for kids"
+  ],
+  "music_style": [
+    "upbeat and bouncy, with playful whoosh sounds on the tunnels",
+    "bouncy bass, xylophone, kazoo-like clarinet and soft bongos"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "After bath, all warm and dry,",
+        "Starry top, I'll have a try,",
+        "Big hole first, I duck my head,",
+        "Pop! I'm out! Now look ahead!"
+      ],
+      "scene": "In a bright cozy bedroom after bath time, the bear in a soft cream towel sits on a pastel rug next to a folded sky-blue sleep shirt with little yellow stars and matching sleep pants, Mama Bear in her soft peach apron with tiny white flowers kneels beside him on the rug, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Arm tunnel, leg tunnel,",
+        "Paws come poking through,",
+        "In one end and out the other,",
+        "Look what I can do!"
+      ],
+      "scene": "The bear pokes his head out of the neck hole of his sky-blue sleep shirt with little yellow stars and laughs, Mama Bear in her soft peach apron with tiny white flowers claps from the bed, the matching sleep pants lie on the pastel rug, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Now the sleeves, two tunnels long,",
+        "Push my arm in, hum a song,",
+        "First one paw comes peeking out,",
+        "Then the other, in and out!"
+      ],
+      "scene": "The bear pushes one arm into the long sleeve of his sky-blue sleep shirt with little yellow stars, his paw just peeking out at the end of the sleeve, Mama Bear in her soft peach apron with tiny white flowers watches smiling from the bed, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Arm tunnel, leg tunnel,",
+        "Paws come poking through,",
+        "In one end and out the other,",
+        "Look what I can do!"
+      ],
+      "scene": "The bear holds up both paws poking out of his sleeves with a proud grin, his sky-blue sleep shirt with little yellow stars on, Mama Bear in her soft peach apron with tiny white flowers gives a thumbs up from the bed, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Sit right down upon the floor,",
+        "Two more tunnels to explore,",
+        "One leg in, then push and slide,",
+        "Other leg, the other side!"
+      ],
+      "scene": "The bear sits on the pastel rug and pushes one foot into a leg of his sky-blue sleep pants with little yellow stars, Mama Bear in her soft peach apron with tiny white flowers sits nearby and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Arm tunnel, leg tunnel,",
+        "Paws come poking through,",
+        "In one end and out the other,",
+        "Look what I can do!"
+      ],
+      "scene": "The bear pokes his toes out of the end of the second pant leg, sitting on the pastel rug in his sky-blue sleep shirt and pants with little yellow stars, Mama Bear in her soft peach apron with tiny white flowers laughs from the bed, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Soft and cozy, ears to feet,",
+        "All four tunnels, snug and sweet!",
+        "Off to brush my teeth, what fun,",
+        "Dressed all by myself, well done!"
+      ],
+      "scene": "The bear stands fully dressed in his sky-blue sleep shirt and pants with little yellow stars and stretches his arms up happily, Mama Bear in her soft peach apron with tiny white flowers holds out her hand toward the bedroom door, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Arm tunnel, leg tunnel,",
+        "Paws come poking through,",
+        "In one end and out the other,",
+        "Look what I can do!"
+      ],
+      "scene": "The bear in his sky-blue sleep shirt and pants with little yellow stars walks happily toward the bright bathroom door with Mama Bear in her soft peach apron with tiny white flowers walking beside him, a small toothbrush cup visible through the doorway, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-13",
+  "written_by": "studio"
+}

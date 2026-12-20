@@ -1,0 +1,355 @@
+{
+  "id": "ep018",
+  "chapter": 2,
+  "chapter_title": "The Autumn Storm",
+  "episode": 18,
+  "title": "Washing Day",
+  "theme_de": "Über Erinnerungen sprechen",
+  "summary_de": "Mama Bear zeigt Finn, wie man den Wollschal sanft wäscht. Dabei erzählt Finn von seiner Mama, vom großen Kiefernwald und von den Sternen über seinem alten Zuhause. Die Freunde hören zu, und Hazel sagt, dass sie sich jetzt mit ihm erinnern können. Mama Bear stopft das Loch und gibt Finn ein übrig gebliebenes Stück grüne Wolle. Am Abend trägt Finn den Schal wieder.",
+  "summary": "It's washing day! Mama Bear helps Finn wash his scarf, and while they wait for it to dry, Finn tells his friends all about his old home in the forest.",
+  "lesson": "Sharing our memories with friends helps us feel less alone.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Mama Bear",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny",
+    "Tilly the Tortoise"
+  ],
+  "tags": [
+    "memories",
+    "washing day",
+    "family",
+    "bubbles"
+  ],
+  "music_mood": "gentle",
+  "looks": {
+    "finn": "no_scarf"
+  },
+  "thumbnail_image": "Sunny washing day in front of a cozy round hut: Mama Bear and Finn the fox cub gently wash a mint-green scarf in a wooden tub full of soap bubbles, while Little Bear blows a big shiny bubble. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "mama_bear",
+    "finn",
+    "little_bear"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Washing Day."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Outside the round hut on a sunny morning: Mama Bear sets down a wooden tub of warm soapy water; Finn holds his muddy scarf; Little Bear watches.",
+      "characters": [
+        "mama_bear",
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, the friends rescued Finn's scarf. But it's wet and muddy, and it has a little hole. Today is washing day!"
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Let's make your scarf clean and cozy again, Finn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear shows Finn how to gently squeeze the scarf in the warm, bubbly water.",
+      "characters": [
+        "mama_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Wool is soft and special. We wash it gently, with warm water. No rubbing. Just squeezing."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Squeeze, squeeze. Splish, splash. Little bubbles float up into the air."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear blows a big shiny soap bubble; Dot, Hazel and Pip watch it float, delighted.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "Bubbles! I love bubbles!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear blows a big bubble. Pop! Pip laughs a tiny laugh."
+        },
+        {
+          "speaker": "dot",
+          "text": "Pop! Pop! Pop! I got three!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Finn rinse the scarf in clear water; it is bright mint-green again.",
+      "characters": [
+        "mama_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The muddy water turns clean and clear. The scarf is mint-green again."
+        },
+        {
+          "speaker": "finn",
+          "text": "It's so green! Just like before!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn gently squeezes the clean scarf, looking thoughtful.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "When my mama made this scarf, she sat by the fire every evening. Click, click, went her knitting needles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Dot, Hazel and Pip sit down on the grass around Finn to listen.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "hazel",
+        "pip",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "What was your old home like, Finn?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone sits down to listen."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: a cozy fox den in a deep green pine forest, where a grown-up fox mother knits a mint-green scarf by a warm, glowing fire.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "We lived in a big forest, with tall pine trees. In the evenings, Mama told me stories. And she always smelled like pine needles."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: a fox mother and a small fox cub sit together on a big rock, seen from behind, looking up at the stars over the pine trees.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "We had a special rock where we watched the stars. Mama knew the names of all of them."
+        },
+        {
+          "speaker": "finn",
+          "text": "And she sang me songs. Songs about the moon and the stars."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks a little sad; Little Bear leans against him.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "When I left the forest, Mama gave me this scarf, so I would always feel warm. But sometimes I feel like I'm the only one who remembers."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Hazel speaks gently to Finn; Dot and Pip nod.",
+      "characters": [
+        "hazel",
+        "finn",
+        "dot",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "hazel",
+          "text": "Now we know your stories too, Finn. So now we can remember them with you."
+        },
+        {
+          "speaker": "finn",
+          "text": "You... you can?"
+        },
+        {
+          "speaker": "dot",
+          "text": "Of course! Tell us more!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear sews up the little hole in the scarf with a needle and green wool, then hands Finn a small leftover piece of green wool.",
+      "characters": [
+        "mama_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Mama Bear sews up the little hole. In and out, in and out, goes the needle."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "There. All better. And here's a little piece of green wool that was left over. You can keep it, Finn."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn holds the tiny piece of green wool in his paw and smiles.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "I'll keep it somewhere very special."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn and Little Bear hang the clean scarf on a washing line between two trees; a gentle breeze blows.",
+      "characters": [
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Finn and Little Bear hang the scarf on the washing line. A soft breeze blows. Not a big wind this time. Just a gentle one."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hold on tight, little pegs!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Flap, flap, goes the scarf in the breeze, like a little green flag."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip lie on the grass looking up at fluffy clouds in the blue sky.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "That cloud looks like a fox.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "finn",
+          "text": "And that one looks like a duck with a hat!"
+        },
+        {
+          "speaker": "dot",
+          "text": "That's me!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "And that one looks like a hedgehog. A very round one."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening in front of the hut: Mama Bear wraps the clean, dry mint-green scarf around Finn's neck; Little Bear smiles beside them.",
+      "characters": [
+        "mama_bear",
+        "finn",
+        "little_bear"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "In the evening, the scarf is dry and soft. Mama Bear wraps it around Finn's neck."
+        },
+        {
+          "speaker": "finn",
+          "text": "It feels like a hug."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "Wherever you go, Finn, the ones who love you go with you."
+        }
+      ],
+      "looks": {
+        "finn": "default"
+      }
+    },
+    {
+      "type": "scene",
+      "image": "Evening across the stream: Tilly the tortoise yawns a big, slow yawn among falling autumn leaves.",
+      "characters": [
+        "tilly"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "But across the stream, the nights are getting colder. Tilly yawns a big, slow yawn. Why is Tilly so sleepy? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

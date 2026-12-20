@@ -1,0 +1,151 @@
+{
+  "id": "shh-say-the-waves",
+  "title": "Shh, Say the Waves",
+  "category": "lullaby",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "A calm evening at the seaside with Mama: listening to the slow waves, breathing in and out with them, and falling asleep to their sound",
+  "tags": [
+    "ocean lullaby for babies",
+    "wave sounds bedtime song",
+    "calm sleep song for toddlers",
+    "seaside lullaby",
+    "lullaby"
+  ],
+  "music_style": [
+    "very slow gentle lullaby, about 60 beats per minute, in a soft 3/4 sway",
+    "soft hushed warm female vocal, singing quietly and tenderly",
+    "music box, soft piano and harp, no drums, no percussion",
+    "calm, dreamy and sleepy, quiet from start to end"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 4,
+      "styles": [
+        "very soft music box intro, slow and quiet"
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Mama and me, on the sand,",
+        "Little shell inside my hand,",
+        "Sun goes down, the sky turns blue,",
+        "Waves come in to say hello, too."
+      ],
+      "scene": "on a quiet sandy beach in the late evening, small gentle waves rolling slowly onto the sand, a few smooth shells, a calm sea under a fading warm amber sky, the bear and Mama Bear in her soft peach apron with tiny white flowers sit on a soft striped blanket on the sand, the bear holds a small smooth shell and looks at the sea, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Shh, shh, say the waves,",
+        "Rolling in, then rolling away,",
+        "Shh, shh, soft and deep,",
+        "Little waves sing me to sleep."
+      ],
+      "scene": "on a quiet sandy beach in the late evening, small gentle waves rolling slowly onto the sand, a few smooth shells, a calm sea under a fading warm amber sky, close view of a small gentle wave sliding up the sand toward the bear's toes, the bear smiles calmly, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "In comes a wave, I breathe in,",
+        "Out it goes, I breathe out again,",
+        "In and out, so slow, so wide,",
+        "Breathing with the sleepy tide."
+      ],
+      "scene": "on a quiet sandy beach in the late evening, small gentle waves rolling slowly onto the sand, a few smooth shells, a calm sea under a fading warm amber sky, the bear sits with closed eyes and breathes in slowly, Mama Bear in her soft peach apron with tiny white flowers breathes along beside him, the waves roll in and out, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Shh, shh, say the waves,",
+        "Rolling in, then rolling away,",
+        "Shh, shh, soft and deep,",
+        "Little waves sing me to sleep."
+      ],
+      "scene": "on a quiet sandy beach in the late evening, small gentle waves rolling slowly onto the sand, a few smooth shells, a calm sea under a fading warm amber sky, the bear leans against Mama Bear in her soft peach apron with tiny white flowers, both looking at the calm sea, the first soft star appears, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Sandy castle, time to rest,",
+        "Seagulls flying to their nest,",
+        "Boats are resting by the shore,",
+        "Waves are whispering more and more."
+      ],
+      "scene": "on a quiet sandy beach in the late evening, small gentle waves rolling slowly onto the sand, a few smooth shells, a calm sea under a fading warm amber sky, a small sandcastle beside the blanket, a little boat rests at a wooden jetty, two seagulls fly slowly toward the cliffs, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Shh, shh, say the waves,",
+        "Rolling in, then rolling away,",
+        "Shh, shh, soft and deep,",
+        "Little waves sing me to sleep."
+      ],
+      "scene": "on a quiet sandy beach in the late evening, small gentle waves rolling slowly onto the sand, a few smooth shells, a calm sea under a fading warm amber sky, the bear lies on the blanket with his head on Mama Bear in her soft peach apron with tiny white flowers's lap, his eyes almost closed, the sky is deep blue now, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 20,
+      "styles": [
+        "slow, soft and hushed, simple lullaby melody"
+      ],
+      "lines": [
+        "Mama wraps me, warm and tight,",
+        "Carries me home in the night,",
+        "Through my window, soft and near,",
+        "Shh, shh, the waves I hear."
+      ],
+      "scene": "in the bear's cozy bedroom by the sea at night, the bear sleeps in his little bed, through the closed window the calm sea and a pale moon, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 20,
+      "styles": [
+        "slow and tender, same soft volume, gentle sway"
+      ],
+      "lines": [
+        "Shh, shh, say the waves,",
+        "Rolling in, then rolling away,",
+        "Shh, shh, soft and deep,",
+        "Little waves sing me to sleep."
+      ],
+      "scene": "in the bear's cozy bedroom by the sea at night, wide calm view of the sleeping bear, a small shell rests on his windowsill, calm evening light, soft deep blues and warm amber lamp glow, low contrast, no bright white areas, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 10,
+      "styles": [
+        "very soft music box ending, slowing down, fading to silence"
+      ]
+    }
+  ],
+  "created": "2026-12-03",
+  "written_by": "studio"
+}

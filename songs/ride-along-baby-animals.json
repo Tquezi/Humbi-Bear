@@ -1,0 +1,119 @@
+{
+  "id": "ride-along-baby-animals",
+  "not_before": "2026-12-15",
+  "title": "Ride Along, Baby Animals",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Baby animals and how they are carried: kangaroo joey in a pouch, koala on the back, swan chicks on the wings, otter pup on the tummy, bear cub piggyback",
+  "tags": [
+    "baby animals song for kids",
+    "animal song for toddlers",
+    "kangaroo song for kids",
+    "mommy and baby animals song",
+    "learning song for preschool"
+  ],
+  "music_style": [
+    "cheerful, bouncy and warm, a light hopping rhythm with a soft swaying bridge on the water verses",
+    "ukulele, marimba, pizzicato strings and soft bongos"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Hop, hop, hop, a kangaroo,",
+        "In her pouch, her baby too,",
+        "Peeking out at grass and sky,",
+        "Bouncing as they hurry by!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, the bear stands on the grass holding the paw of Mama Bear in her soft peach apron with tiny white flowers and points happily at a friendly cartoon mother kangaroo hopping by with a tiny joey peeking out of her pouch, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ride along, baby, ride along,",
+        "Close to Mama, where you belong,",
+        "Up on back or snuggled in,",
+        "Every ride ends with a grin!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, a friendly cartoon mother kangaroo hops across the soft grass with her tiny joey smiling out of the pouch, the bear does a happy little hop beside Mama Bear in her soft peach apron with tiny white flowers, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Koala Mama in a tree,",
+        "Baby on her back, yippee!",
+        "Baby holds with paws so small,",
+        "Mama munches, leaves and all!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, the bear looks up at the tall eucalyptus tree where a friendly cartoon mother koala sits on a branch munching leaves with a fluffy baby koala holding on to her back, Mama Bear in her soft peach apron with tiny white flowers smiles beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ride along, baby, ride along,",
+        "Close to Mama, where you belong,",
+        "Up on back or snuggled in,",
+        "Every ride ends with a grin!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, the bear holds his paws together like a little baby koala holding on and smiles up at the friendly koala mother and baby in the tall eucalyptus tree, Mama Bear in her soft peach apron with tiny white flowers laughs beside him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "On the pond, a swan floats by,",
+        "Fluffy babies, snug and dry,",
+        "Tucked in feathers, soft and white,",
+        "Floating, floating, smooth and light!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, the bear and Mama Bear in her soft peach apron with tiny white flowers stand on the dry grassy bank and watch a graceful white cartoon swan glide across the calm pond with fluffy grey babies tucked between her wings, the bear stays on the dry grass, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ride along, baby, ride along,",
+        "Close to Mama, where you belong,",
+        "Up on back or snuggled in,",
+        "Every ride ends with a grin!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, the white cartoon swan floats calmly on the pond with her fluffy grey babies on her back, the bear sways happily on the dry grassy bank next to Mama Bear in her soft peach apron with tiny white flowers, nobody else is in the water, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Otter Mama floats to rest,",
+        "Baby snoozing on her chest,",
+        "Now my turn with Mama Bear,",
+        "Piggyback! A ride to share!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, a friendly cartoon mother otter floats on her back in the calm pond with a tiny fluffy otter pup sleeping on her tummy, the bear watches from the dry grassy bank next to Mama Bear in her soft peach apron with tiny white flowers, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Ride along, baby, ride along,",
+        "Close to Mama, where you belong,",
+        "Up on back or snuggled in,",
+        "Every ride ends with a grin!"
+      ],
+      "scene": "in a sunny storybook nature park with soft green grass, a tall eucalyptus tree and a calm little pond seen from a dry grassy bank, the bear rides piggyback on the back of Mama Bear in her soft peach apron with tiny white flowers on the dry grassy bank, holding on and laughing with joy, the kangaroo, koala, swan and otter families smile nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-16",
+  "written_by": "studio"
+}

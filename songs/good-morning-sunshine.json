@@ -1,0 +1,96 @@
+{
+  "id": "good-morning-sunshine",
+  "title": "Good Morning, Sunshine",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Morning routine: waking up, washing, dressing and breakfast",
+  "tags": [
+    "good morning song",
+    "morning routine song",
+    "wake up song for kids",
+    "toddler routine songs",
+    "hello song"
+  ],
+  "music_style": [
+    "bright acoustic pop",
+    "acoustic guitar, whistling and light percussion",
+    "sunny and warm"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 6
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Open the curtains, open your eyes,",
+        "The sun is saying, surprise, surprise!",
+        "Stretch your arms up to the sky,",
+        "Wave to the birds as they fly by."
+      ],
+      "scene": "The bear opens bedroom curtains; a big smiling sun shines in."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, sunshine, it's a brand new day,",
+        "Good morning, sunshine, let's go out and play,",
+        "Up you get and give a smile,",
+        "Sunshine stays with us a while!"
+      ],
+      "scene": "The bear stretches his arms high on his bed while little birds fly past the window."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Wash your face and comb your hair,",
+        "Pick a shirt and find a pair,",
+        "Socks and shoes upon your feet,",
+        "Now it's time for us to eat."
+      ],
+      "scene": "The bear washes his face at a small sink, then brushes his fur in the mirror."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, sunshine, it's a brand new day,",
+        "Good morning, sunshine, let's go out and play,",
+        "Up you get and give a smile,",
+        "Sunshine stays with us a while!"
+      ],
+      "scene": "The bear proudly puts on a striped shirt and two different coloured socks, laughing."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Yummy oats and berries too,",
+        "Milk to drink, a glass for you,",
+        "Grab your bag and off we go,",
+        "Morning time, hello, hello!"
+      ],
+      "scene": "The bear eats a bowl of oats with berries at a sunny kitchen table."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Good morning, sunshine, it's a brand new day,",
+        "Good morning, sunshine, let's go out and play,",
+        "Up you get and give a smile,",
+        "Sunshine stays with us a while!"
+      ],
+      "scene": "The bear walks out of a round front door with a small backpack, waving to the sun."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-10-03"
+}

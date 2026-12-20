@@ -1,0 +1,118 @@
+{
+  "id": "i-dont-want-to-wait",
+  "title": "Is It Time Yet?",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Patience: waiting games while you wait (tap your toes, count the fish on a painting, hop up and down)",
+  "tags": [
+    "waiting song for kids",
+    "patience song for kids",
+    "learning patience for toddlers",
+    "waiting game song for kids",
+    "feelings song for kids"
+  ],
+  "music_style": [
+    "cheerful and bouncy with a ticking rhythm",
+    "woodblock tick-tocks, pizzicato strings, glockenspiel, ukulele and soft drums"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Cookies baking, warm and sweet,",
+        "Mama says, \"Let's take a seat,\"",
+        "Ten more minutes on the clock,",
+        "Tick, tick, tick and tock, tock, tock!"
+      ],
+      "scene": "In a cozy kitchen, the bear sits at the table at a safe distance from the closed oven, Mama Bear in her soft peach apron with tiny white flowers stands by the oven, a round wall clock without numbers hangs above."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Is it time? I wait, wait, wait!",
+        "But waiting can be great, great, great!",
+        "Tick-tock, tap my toes in time,",
+        "Waiting, waiting, that's just fine!"
+      ],
+      "scene": "The bear taps his toes in time at the kitchen table, looking at the closed oven with a big hopeful smile, Mama Bear in her soft peach apron with tiny white flowers nearby."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Paint a picture, blue and bright,",
+        "Wait for it to dry just right,",
+        "Count the little fish, one by one,",
+        "Soon my painting will be done!"
+      ],
+      "scene": "On the sunny porch of the cottage at a little easel, the bear has painted a big blue picture of a big friendly smiling whale with three tiny fish, and he points at the fish one by one, counting on his fingers."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Is it time? I wait, wait, wait!",
+        "But waiting can be great, great, great!",
+        "Tick-tock, tap my toes in time,",
+        "Waiting, waiting, that's just fine!"
+      ],
+      "scene": "The bear taps his toes in time next to the drying blue whale painting on the easel on the sunny porch, with a patient happy face."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Finn is coming here to play,",
+        "Is he near or far away?",
+        "Hop and hop up off the ground,",
+        "Knock, knock, knock! I hear the sound!"
+      ],
+      "scene": "The bear stands by the round front window of a cozy cottage and hops up and down happily on the spot, looking out at the garden path."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Is it time? I wait, wait, wait!",
+        "But waiting can be great, great, great!",
+        "Tick-tock, tap my toes in time,",
+        "Waiting, waiting, that's just fine!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers opens the cottage door while the bear holds her paw, and Finn the Fox with orange fur and a mint-green scarf stands outside on the doorstep waving, everyone smiling widely, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Ding! The cookies, ready now,",
+        "Finn and I say, \"Wow, wow, wow!\"",
+        "I was patient, proud and tall,",
+        "Waiting games are fun for all!"
+      ],
+      "scene": "Mama Bear in her soft peach apron with tiny white flowers with oven mitts sets a tray of warm round cookies on the counter to cool, while the bear and Finn the Fox with orange fur and a mint-green scarf watch from the table with wide eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Is it time? I wait, wait, wait!",
+        "But waiting can be great, great, great!",
+        "Tick-tock, tap my toes in time,",
+        "Waiting, waiting, that's just fine!"
+      ],
+      "scene": "The bear and Finn the Fox with orange fur and a mint-green scarf sit at the kitchen table each holding one cooled round cookie, cheering, Mama Bear in her soft peach apron with tiny white flowers smiles beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-01",
+  "written_by": "studio"
+}

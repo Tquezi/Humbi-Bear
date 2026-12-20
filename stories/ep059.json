@@ -1,0 +1,355 @@
+{
+  "id": "ep059",
+  "chapter": 6,
+  "chapter_title": "Spring Awakening",
+  "episode": 59,
+  "title": "The Memory Book",
+  "theme_de": "Rückblick und Dankbarkeit",
+  "summary_de": "Mama Bear schenkt Little Bear ein leeres Buch für Erinnerungen. Mit Finn malt er Bilder und klebt sie ein: Finn am Waldrand mit seinem Bündel, das Beeren-Missverständnis, der Schal über dem Bach, das Lichterfest mit der Fuchs-Laterne, Milos Wiedersehen, das Baumhaus. Sie merken, wie viel sie zusammen erlebt haben, und dass alles mit einem Hallo angefangen hat. Die letzte Seite bleibt frei für alles, was noch kommt.",
+  "summary": "Little Bear and Finn fill a memory book with pictures of everything they have done together. From the very first day... until now!",
+  "lesson": "Remembering the good times together helps us feel thankful for our friends.",
+  "cast": [
+    "Little Bear",
+    "Finn the Fox",
+    "Mama Bear",
+    "Papa Bear"
+  ],
+  "tags": [
+    "memories",
+    "gratitude",
+    "friendship",
+    "best friends"
+  ],
+  "music_mood": "evening",
+  "thumbnail_image": "Little Bear and Finn the fox cub sit close together at a wooden table in a cozy hut, looking at a big open memory book full of colourful drawings, smiling. Both characters clearly visible, no readable text.",
+  "thumbnail_characters": [
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. The Memory Book."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening in the round hut: Little Bear and Finn sit at the table with an empty book with a soft cover.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Milo got lost in the tall grass, and he knew exactly what to do. This evening, Little Bear and Finn sit at the table with an empty book."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Mama gave us this book. She says it's for memories."
+        },
+        {
+          "speaker": "finn",
+          "text": "Memories? Like... things we did?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Everything we did! Since the very first day."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear brings paper, crayons and a little pot of glue to the table.",
+      "characters": [
+        "mama_bear",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "mama_bear",
+          "text": "Draw a picture for every memory. Then glue them in."
+        },
+        {
+          "speaker": "finn",
+          "text": "A memory book! Let's fill it with everything we did together!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear takes a crayon. Finn takes a crayon. And they start to draw."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture in autumn colours: Little Bear peeks from behind a berry bush at a fox cub with a little bundle at the edge of the woods.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The first memory: the day Finn came to the edge of the woods, with a little bundle on his back."
+        },
+        {
+          "speaker": "finn",
+          "text": "I was so scared that day."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Me too! I didn't even say hello."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: Little Bear runs toward the fox cub with a basket of berries, and the fox cub looks surprised and cross.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The second memory: the berry mix-up!"
+        },
+        {
+          "speaker": "finn",
+          "text": "I thought you were a berry thief!"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And I only wanted to bring you a present!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "And both of them laugh and laugh."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: a green knitted scarf hanging on a branch over a stream on a windy autumn day. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The big storm. And the green scarf on the branch over the water."
+        },
+        {
+          "speaker": "finn",
+          "text": "Everyone helped me get it back. Even Tilly."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And Hazel gave her first hug in a long, long time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: glowing paper lanterns under the big oak in the snow, one of them shaped like a little orange fox with a green paper scarf. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The Winter Lights Festival. And the fox lantern."
+        },
+        {
+          "speaker": "finn",
+          "text": "The best present I ever got."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "It was the longest night. But it was full of light."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: a small brown mouse boy with a red backpack hugs his mouse family in front of an old tree stump in the snow.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The morning Milo found his family. And the night before, when Little Bear wasn't scared of the dark anymore."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Milo showed me the stars."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A soft, dreamy memory picture: a treehouse in the big oak with a red and yellow striped door and a wooden sign. No readable text, no characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And the treehouse. Built by everyone, together."
+        },
+        {
+          "speaker": "finn",
+          "text": "With a red and yellow door."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And a ramp for Tilly!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn turn the pages of the full memory book, smiling.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "So much happened."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "And it all started with one hello."
+        },
+        {
+          "speaker": "finn",
+          "text": "One slow, friendly hello."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn looks down at the book, quiet and thoughtful.",
+      "characters": [
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Little Bear, when I came here, I didn't know anyone. Now I have so many friends."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn's voice is very soft."
+        },
+        {
+          "speaker": "narrator",
+          "text": "He remembers his first night in the valley. All alone."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear puts his arm around Finn.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "And I have the best friend in the whole world."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn smiles. The biggest, warmest smile."
+        },
+        {
+          "speaker": "finn",
+          "text": "Best friends?"
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Best friends."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The last page of the memory book is still empty, with a little drawn heart in the corner. No readable text, no characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The last page stays empty. It's for all the memories that are still to come."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Maybe a new friend. Maybe a new adventure. Who knows?"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Mama Bear and Papa Bear look at the memory book over the boys' shoulders.",
+      "characters": [
+        "mama_bear",
+        "papa_bear",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "papa_bear",
+          "text": "That's a very special book."
+        },
+        {
+          "speaker": "mama_bear",
+          "text": "A book full of friendship."
+        },
+        {
+          "speaker": "papa_bear",
+          "text": "We'll keep it on the shelf, right next to your sun lantern."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear and Finn sit by the window of the hut, making a plan.",
+      "characters": [
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! Finn, the Spring Festival is tomorrow. Let's do something special."
+        },
+        {
+          "speaker": "finn",
+          "text": "Under the big oak. Like the very first time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Night: the big oak under the stars, with the treehouse and its little lantern. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "What will Little Bear and Finn do under the big oak? We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

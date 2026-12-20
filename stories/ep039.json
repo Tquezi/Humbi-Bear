@@ -1,0 +1,377 @@
+{
+  "id": "ep039",
+  "chapter": 4,
+  "chapter_title": "Milo's Journey",
+  "episode": 39,
+  "title": "Milo's Family",
+  "theme_de": "Zusammengehörigkeit",
+  "summary_de": "Am Morgen bringen alle Milo zum alten Baumstumpf. Milo läutet sein Glöckchen, und von drinnen antwortet ein zweites. Die Familie ist überglücklich, und Milos Eltern bedanken sich bei den Freunden. Milos Familie bleibt im Tal, gleich neben Finn. Finns Wunsch wird wahr, und alle planen ein Willkommensfest.",
+  "summary": "It's the big morning! The friends bring Milo to the old tree stump at the edge of the woods. Milo rings his little bell... and waits.",
+  "lesson": "Families and friends belong together, and there is always room for one more.",
+  "cast": [
+    "Milo the Mouse",
+    "Little Bear",
+    "Finn the Fox",
+    "Dot the Duck",
+    "Hazel the Hedgehog",
+    "Pip the Bunny"
+  ],
+  "tags": [
+    "family",
+    "belonging",
+    "reunion",
+    "milo the mouse"
+  ],
+  "music_mood": "gentle",
+  "thumbnail_image": "Milo the tiny brown mouse with his red backpack hugs his happy mouse family in front of an old tree stump with a tiny round door in the snow, while Little Bear and Finn the fox cub watch with big smiles. All three characters clearly visible.",
+  "thumbnail_characters": [
+    "milo",
+    "little_bear",
+    "finn"
+  ],
+  "scenes": [
+    {
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tiny Tune Bear Stories. Milo's Family."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Morning: the friends hurry through the snow toward the edge of the woods; Milo rides on Finn's head.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Last time, Doctor Badger brought everyone home safely. And he told Milo where his family might be. Today, the friends hurry to the edge of the woods."
+        },
+        {
+          "speaker": "milo",
+          "text": "Faster, Finn! Faster!"
+        },
+        {
+          "speaker": "finn",
+          "text": "I'm running as fast as I can!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn's paws go pitter-patter in the snow. Milo holds on to his ears."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "An old tree stump at the edge of the snowy woods, with a tiny round wooden door. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "There it is. The old tree stump, with a tiny round door."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Fresh, tiny footprints lead right up to the door."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo stands in front of the tiny door and rings his silver bell; the friends wait behind him.",
+      "characters": [
+        "milo",
+        "little_bear",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Milo takes out his little bell. He rings it. Tinkle, tinkle."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone holds their breath."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Nothing. Only the quiet snow."
+        },
+        {
+          "speaker": "milo",
+          "text": "Please be there. Please, please be there.",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The tiny round door of the tree stump opens and warm light shines out. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "And then... from inside the stump... tinkle, tinkle! Another bell!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "A small brown mouse boy with a red backpack is hugged tightly by his mouse family: a mama mouse, a papa mouse and three tiny sister mice, in front of the tree stump.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Mama! Papa!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's mama hugs him. His papa hugs him. And his three little sisters squeak and squeak with joy."
+        },
+        {
+          "speaker": "milo",
+          "text": "I found you! I found you!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's mama rings her silver bell. And Milo rings his. Tinkle, tinkle, tinkle, all together."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear, Finn, Dot, Hazel and Pip watch with happy tears in their eyes.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "dot",
+          "text": "I'm not crying! You're crying!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "Everyone is crying, Dot. Happy tears."
+        },
+        {
+          "speaker": "pip",
+          "text": "This is the happiest day.",
+          "direction": "softly"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo turns around and points at his friends with a proud smile.",
+      "characters": [
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Mama, Papa, these are my friends. They helped me find you!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's papa bows a tiny bow. And Milo's mama says thank you, thank you, thank you."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Milo's little sisters peek out shyly from behind their mama."
+        },
+        {
+          "speaker": "little_bear",
+          "text": "Hello, little sisters! Welcome!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo jumps up and down with excitement in front of Finn.",
+      "characters": [
+        "milo",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "And guess what? Mama says we're going to stay! Right here, in Honey Hollow!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Really? Then you'll live right next to me!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Finn kneels down and smiles at Milo.",
+      "characters": [
+        "finn",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "finn",
+          "text": "Welcome to Honey Hollow, Milo. For real this time."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Finn remembers his wish under the stars. And now, it's coming true."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Milo gives Finn back his big blue blanket, folded up into a bundle.",
+      "characters": [
+        "milo",
+        "finn"
+      ],
+      "lines": [
+        {
+          "speaker": "milo",
+          "text": "Here's your blanket, Finn. Thank you for keeping me warm."
+        },
+        {
+          "speaker": "finn",
+          "text": "Any time, neighbour!"
+        },
+        {
+          "speaker": "milo",
+          "text": "Neighbour! I like that word!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear claps his paws with an idea; Dot and Hazel cheer.",
+      "characters": [
+        "little_bear",
+        "dot",
+        "hazel"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "Tune-tastic! We should have a party! A welcome party for Milo's family!"
+        },
+        {
+          "speaker": "dot",
+          "text": "With honey cakes!"
+        },
+        {
+          "speaker": "hazel",
+          "text": "I'll make a garland!"
+        },
+        {
+          "speaker": "milo",
+          "text": "My sisters can help! They're very good at chewing string!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Pip stands a little apart, quiet and thoughtful.",
+      "characters": [
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Pip is very quiet. She's thinking about her wish. To sing in front of everyone."
+        },
+        {
+          "speaker": "pip",
+          "text": "Maybe... at the party...",
+          "direction": "whispering"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Little Bear turns to Pip with a curious smile.",
+      "characters": [
+        "little_bear",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "little_bear",
+          "text": "What did you say, Pip?"
+        },
+        {
+          "speaker": "pip",
+          "text": "Nothing. Not yet.",
+          "direction": "softly"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Little Bear smiles. He doesn't ask again. Some things need a little time."
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "The friends walk home through the snow, waving goodbye to Milo at the tree stump.",
+      "characters": [
+        "little_bear",
+        "finn",
+        "dot",
+        "hazel",
+        "pip",
+        "milo"
+      ],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "The friends wave goodbye to Milo and his family. See you tomorrow!"
+        },
+        {
+          "speaker": "milo",
+          "text": "See you tomorrow! Bye, bye, bye!"
+        },
+        {
+          "speaker": "finn",
+          "text": "Tonight, I'll sleep under my blanket again. And I have a new neighbour!"
+        }
+      ]
+    },
+    {
+      "type": "scene",
+      "image": "Evening: the big oak in the snow, with Hazel's garland half finished on a low branch. No characters in the picture.",
+      "characters": [],
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Tomorrow is the party. And someone is going to be very, very brave. We'll find out next time."
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "See you next time in Honey Hollow!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "flip-the-coat",
+  "not_before": "2026-12-03",
+  "title": "Flip the Coat, Zip the Coat",
+  "source": "original",
+  "language": "en",
+  "learning_goal": "Getting dressed alone: put on a coat with the coat flip trick (coat flat on the floor, hood by your feet, arms in the sleeves, swing it over your head) and zip it up with a grown-up",
+  "tags": [
+    "coat flip song for kids",
+    "getting dressed song for kids",
+    "put on your coat song for toddlers",
+    "self help skills song for preschool",
+    "winter clothes song for kids"
+  ],
+  "music_style": [
+    "bouncy, proud and playful, a small swoosh on every flip",
+    "frame drum, wind chimes, bouncy tuba and hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 15,
+      "lines": [
+        "Lay my coat down on the floor,",
+        "Spread it flat beside the door,",
+        "Open side up, smooth and clear,",
+        "Hood points to my toes, right here!"
+      ],
+      "scene": "In a cozy hallway with a low wooden bench and a round window, the bear lays his little red coat flat on the soft rug, the open side up, Papa Bear in his cozy sky-blue knitted sweater kneels nearby and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Flip the coat, zip the coat,",
+        "Arms go in, then flip!",
+        "Over my head, my coat is on,",
+        "Papa helps me zip!"
+      ],
+      "scene": "The bear stands at the top of the red coat lying flat on the rug, the hood points to his feet, Papa Bear in his cozy sky-blue knitted sweater sits on the low bench and gives an encouraging nod, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 15,
+      "lines": [
+        "Bend right down, a sleeve each side,",
+        "Push my paws in, deep inside,",
+        "Lift and swoosh, it feels so light,",
+        "Up it comes, my coat's a kite!"
+      ],
+      "scene": "The bear bends down and slides both paws into the two sleeves of the red coat lying on the rug, the hood still by his feet, Papa Bear in his cozy sky-blue knitted sweater watches from the low bench, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Flip the coat, zip the coat,",
+        "Arms go in, then flip!",
+        "Over my head, my coat is on,",
+        "Papa helps me zip!"
+      ],
+      "scene": "The bear lifts the red coat a little off the rug with his arms in the sleeves, a playful swoosh line in the air, Papa Bear in his cozy sky-blue knitted sweater cheers from the bench, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 15,
+      "lines": [
+        "Swing it up and over my head,",
+        "Like a cape of cozy red,",
+        "Down it lands, and I stand tall,",
+        "Coat is on, I did it all!"
+      ],
+      "scene": "The bear swings the red coat up and over his head like a cape, the coat flies in a soft arc, his face fully free and smiling, Papa Bear in his cozy sky-blue knitted sweater laughs nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Flip the coat, zip the coat,",
+        "Arms go in, then flip!",
+        "Over my head, my coat is on,",
+        "Papa helps me zip!"
+      ],
+      "scene": "The bear stands in the hallway wearing his little red coat, both arms through the sleeves, he holds his arms out proudly, Papa Bear in his cozy sky-blue knitted sweater claps, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 15,
+      "lines": [
+        "Papa helps me find the start,",
+        "Hook it in, the tricky part,",
+        "Zipper goes up to my chin,",
+        "High five, Papa! Watch me grin!"
+      ],
+      "scene": "Papa Bear in his cozy sky-blue knitted sweater kneels in front of the bear and helps him fit the zipper end into the bottom of the red coat, the bear watches the zipper closely, only the bear wears headphones."
+    },
+    {
+      "name": "Chorus",
+      "duration_sec": 15,
+      "lines": [
+        "Flip the coat, zip the coat,",
+        "Arms go in, then flip!",
+        "Over my head, my coat is on,",
+        "Papa helps me zip!"
+      ],
+      "scene": "The bear pulls the zipper of his red coat up to his chin and gives Papa Bear in his cozy sky-blue knitted sweater a high five, a small woolly hat waits on the low bench by the door, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 8
+    }
+  ],
+  "created": "2026-11-12",
+  "written_by": "studio"
+}
