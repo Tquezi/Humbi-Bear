@@ -1741,6 +1741,16 @@
         "url": "https://www.tiktok.com/@humbibear/video/7719883200775965991",
         "status": "published"
       }
+    },
+    {
+      "id": "papa-checks-my-teeth",
+      "title": "Papa Checks My Teeth",
+      "video_id": "2j7fAOc-HyY",
+      "date": "2026-12-22T16:33:02+00:00",
+      "tiktok": {
+        "status": "failed",
+        "error": "Zernio lehnt den API-Key ab (401: {\"error\":\"Invalid, revoked or expired API key or OAuth access token.\",\"type\":\"authentication_error\",\"code\":\"invalid_credentials\",\"docUrl\":\"https://docs.zernio.com\"}). Bitte ZERNIO_API_KEY pruefen."
+      }
     }
   ],
   "failed": [],
@@ -2529,6 +2539,10 @@
     {
       "id": "papa-checks-my-teeth",
       "date": "2026-12-22T16:18:33+00:00"
+    },
+    {
+      "id": "papa-checks-my-teeth",
+      "date": "2026-12-22T16:28:40+00:00"
     }
   ],
   "compilations": [
