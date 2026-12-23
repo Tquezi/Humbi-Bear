@@ -1751,6 +1751,17 @@
         "status": "failed",
         "error": "Zernio lehnt den API-Key ab (401: {\"error\":\"Invalid, revoked or expired API key or OAuth access token.\",\"type\":\"authentication_error\",\"code\":\"invalid_credentials\",\"docUrl\":\"https://docs.zernio.com\"}). Bitte ZERNIO_API_KEY pruefen."
       }
+    },
+    {
+      "id": "rock-in-mamas-chair",
+      "title": "Rock in Mama's Chair",
+      "video_id": "XGUYJQsSY5g",
+      "date": "2026-12-23T13:33:15+00:00",
+      "tiktok": {
+        "post_id": "6b2bcd9e1bf94ca6d0352428",
+        "url": "https://www.tiktok.com/@humbibear/video/7722492134468783399",
+        "status": "published"
+      }
     }
   ],
   "failed": [],
@@ -2543,6 +2554,10 @@
     {
       "id": "papa-checks-my-teeth",
       "date": "2026-12-22T16:28:40+00:00"
+    },
+    {
+      "id": "rock-in-mamas-chair",
+      "date": "2026-12-23T13:27:47+00:00"
     }
   ],
   "compilations": [
