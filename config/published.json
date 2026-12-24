@@ -1762,6 +1762,17 @@
         "url": "https://www.tiktok.com/@humbibear/video/7722492134468783399",
         "status": "published"
       }
+    },
+    {
+      "id": "trade-with-me",
+      "title": "Trade With Me?",
+      "video_id": "fmq8YtMgt_Q",
+      "date": "2026-12-24T13:30:51+00:00",
+      "tiktok": {
+        "post_id": "6b2d1e8d003b26a59cbc73a2",
+        "url": "https://www.tiktok.com/@humbibear/video/7722862577931291937",
+        "status": "published"
+      }
     }
   ],
   "failed": [],
@@ -2558,6 +2569,10 @@
     {
       "id": "rock-in-mamas-chair",
       "date": "2026-12-23T13:27:47+00:00"
+    },
+    {
+      "id": "trade-with-me",
+      "date": "2026-12-24T13:27:46+00:00"
     }
   ],
   "compilations": [
