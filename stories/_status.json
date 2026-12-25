@@ -286,6 +286,17 @@
       "playlist_id": "PLQiqVW-ySaW8",
       "uploaded_at": "2026-12-22T16:42:29Z",
       "duration_sec": 195.8
+    },
+    "ep027": {
+      "title": "Talking With Little Bear",
+      "attempts": 1,
+      "last_attempt": "2026-12-25T15:05:20Z",
+      "uploaded": true,
+      "video_id": "mpYCP1byMSg",
+      "privacy": "public",
+      "playlist_id": "PLQiqVW-ySaW8",
+      "uploaded_at": "2026-12-25T15:14:00Z",
+      "duration_sec": 190.3
     }
   }
 }
