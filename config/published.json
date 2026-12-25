@@ -1773,6 +1773,17 @@
         "url": "https://www.tiktok.com/@humbibear/video/7722862577931291937",
         "status": "published"
       }
+    },
+    {
+      "id": "goodnight-my-little-friends",
+      "title": "Goodnight, My Little Friends",
+      "video_id": "Wj4x0YZ8KxM",
+      "date": "2026-12-25T13:33:09+00:00",
+      "tiktok": {
+        "post_id": "6b2e70975ec3df93b7d40184",
+        "url": "https://www.tiktok.com/@humbibear/video/7723234271682399527",
+        "status": "published"
+      }
     }
   ],
   "failed": [],
@@ -2573,6 +2584,10 @@
     {
       "id": "trade-with-me",
       "date": "2026-12-24T13:27:46+00:00"
+    },
+    {
+      "id": "goodnight-my-little-friends",
+      "date": "2026-12-25T13:27:56+00:00"
     }
   ],
   "compilations": [
