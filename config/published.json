@@ -2772,6 +2772,12 @@
       "date": "2026-12-13T18:54:49+00:00",
       "result": "built",
       "note": "Feelings and Friends with Humbi Bear | 33 Minutes"
+    },
+    {
+      "kind": "compilation",
+      "date": "2026-12-26T16:28:03+00:00",
+      "result": "skipped",
+      "note": "kein passendes Thema / zu wenige Lieder"
     }
   ]
 }
