@@ -1784,15 +1784,22 @@
         "url": "https://www.tiktok.com/@humbibear/video/7723234271682399527",
         "status": "published"
       }
+    },
+    {
+      "id": "wave-bye-from-the-window",
+      "title": "Wave Bye From the Window",
+      "video_id": "Dh15jJpjI6U",
+      "date": "2026-12-26T13:31:31+00:00",
+      "tiktok": {
+        "post_id": "6b2fc1b51142f90468886ed3",
+        "url": "https://www.tiktok.com/@humbibear/video/7723604929553698087",
+        "status": "published"
+      }
     }
   ],
   "failed": [],
   "pending_uploads": [],
   "attempts": [
-    {
-      "id": "move-your-body",
-      "date": "2026-10-04T13:48:16+00:00"
-    },
     {
       "id": "bubble-bath-time",
       "date": "2026-10-04T13:53:52+00:00"
@@ -2588,6 +2595,10 @@
     {
       "id": "goodnight-my-little-friends",
       "date": "2026-12-25T13:27:56+00:00"
+    },
+    {
+      "id": "wave-bye-from-the-window",
+      "date": "2026-12-26T13:27:51+00:00"
     }
   ],
   "compilations": [
