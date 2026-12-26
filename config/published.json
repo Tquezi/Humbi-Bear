@@ -2778,6 +2778,12 @@
       "date": "2026-12-26T16:28:03+00:00",
       "result": "skipped",
       "note": "kein passendes Thema / zu wenige Lieder"
+    },
+    {
+      "kind": "compilation",
+      "date": "2026-12-26T19:27:44+00:00",
+      "result": "skipped",
+      "note": "kein passendes Thema / zu wenige Lieder"
     }
   ]
 }
