@@ -161,7 +161,10 @@ def produce(song: dict, settings: dict, demo: bool) -> dict:
     # Lange Musik-Pausen mitten im Lied kuerzen (src/gaps.py)
     if not demo:
         from src.gaps import close_gaps
-        music = close_gaps(music, settings, work)
+        # Der schnelle Start (Gesang sofort) hat Vorrang vor dem Kuerzen
+        reserve = (fast_start.trim_point(song, music, settings)
+                   if fast else 0.0)
+        music = close_gaps(music, settings, work, reserve)
 
     windows = section_windows(song, music["duration"])
     lines = line_timings(song, windows, music["words"])

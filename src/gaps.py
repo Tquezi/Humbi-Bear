@@ -95,16 +95,20 @@ def cut_audio(src: Path, dst: Path, cuts: list[tuple[float, float]],
     return dst
 
 
-def close_gaps(music: dict, settings: dict, work: Path) -> dict:
+def close_gaps(music: dict, settings: dict, work: Path,
+               reserve: float = 0.0) -> dict:
     """music = {"audio_path", "duration", "words"} -> gleiche Form, ohne
-    lange Musik-Pausen. Ohne Wortzeiten oder ohne lange Luecke unveraendert."""
+    lange Musik-Pausen. Ohne Wortzeiten oder ohne lange Luecke unveraendert.
+    reserve = Sekunden, die danach noch am Anfang wegkommen (schneller
+    Start, fast_start.py hat Vorrang): so viel bleibt zusaetzlich stehen."""
     cfg = settings.get("music") or {}
     max_gap = float(cfg.get("max_gap_sec", DEFAULT_MAX_GAP))
     if max_gap <= 0 or not music.get("words"):
         return music
     keep = float(cfg.get("keep_gap_sec", DEFAULT_KEEP_GAP))
     cuts = find_cuts(music["words"], music["duration"], max_gap, keep,
-                     float(settings.get("min_duration_sec", 0)))
+                     float(settings.get("min_duration_sec", 0))
+                     + max(0.0, reserve))
     if not cuts:
         return music
     removed = sum(b - a for a, b in cuts)
