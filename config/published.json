@@ -2807,6 +2807,18 @@
       "date": "2026-12-27T17:04:40+00:00",
       "result": "skipped",
       "note": "kein anderes Thema mit genug Liedern / doppelt (ab sunday_old_until nur neue Lieder)"
+    },
+    {
+      "kind": "lullaby",
+      "date": "2026-12-27T19:27:52+00:00",
+      "result": "skipped",
+      "note": "nur 3 verschiedene veroeffentlichte ruhige Lieder im Stil gemini, mindestens 10 pro Stil noetig (Owner-Regel: nichts soll sich wiederholen)"
+    },
+    {
+      "kind": "sunday_compilation",
+      "date": "2026-12-27T19:27:52+00:00",
+      "result": "skipped",
+      "note": "kein anderes Thema mit genug Liedern / doppelt (ab sunday_old_until nur neue Lieder)"
     }
   ]
 }
