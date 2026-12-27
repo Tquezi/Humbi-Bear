@@ -1,0 +1,117 @@
+{
+  "id": "here-we-go-round-the-mulberry-bush",
+  "title": "Here We Go Round the Mulberry Bush",
+  "classic": true,
+  "classic_order": 11,
+  "image_style": "gemini",
+  "source": "traditional: singing game, printed in the 1840s (public domain)",
+  "melody": "the well-known traditional melody of Here We Go Round the Mulberry Bush",
+  "language": "en",
+  "learning_goal": "Helping at home every day of the week: washing, ironing, mending, scrubbing, sweeping and baking, with a circle dance in between",
+  "tags": [
+    "here we go round the mulberry bush",
+    "mulberry bush song",
+    "mulberry bush nursery rhyme",
+    "helping at home song for toddlers",
+    "classic nursery rhymes",
+    "nursery rhymes for kids"
+  ],
+  "description_hook": "Sing \"Here We Go Round the Mulberry Bush\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi and his friends dance round the mulberry bush and help at home every morning of the week.",
+  "thumbnail_text": "Mulberry Bush",
+  "thumbnail_object": "a round green bush full of purple mulberries",
+  "music_style": [
+    "cheerful, bouncy classic nursery rhyme and circle game in a light 6/8 swing",
+    "moderate tempo",
+    "ukulele, accordion, glockenspiel and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 25,
+      "lines": [
+        "Here we go round the mulberry bush,",
+        "The mulberry bush, the mulberry bush,",
+        "Here we go round the mulberry bush",
+        "So early in the morning.",
+        "This is the way we wash our clothes,",
+        "Wash our clothes, wash our clothes,",
+        "This is the way we wash our clothes",
+        "So early Monday morning."
+      ],
+      "scene": "in the sunny garden of the bear family hut in the early morning with soft dew on the grass and a round green mulberry bush with purple berries, the bear, Finn the fox, Pip the little grey bunny and Hazel the hedgehog hold paws and dance in a circle around the mulberry bush, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 25,
+      "lines": [
+        "This is the way we iron our clothes,",
+        "Iron our clothes, iron our clothes,",
+        "This is the way we iron our clothes",
+        "So early Tuesday morning.",
+        "This is the way we mend our clothes,",
+        "Mend our clothes, mend our clothes,",
+        "This is the way we mend our clothes",
+        "So early Wednesday morning."
+      ],
+      "scene": "inside the bright cozy bear family hut in the morning, the bear pretends to iron a little shirt with a soft wooden toy iron on a low toy ironing board, Mama Bear in her peach apron folds clothes next to him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 25,
+      "lines": [
+        "Here we go round the mulberry bush,",
+        "The mulberry bush, the mulberry bush,",
+        "Here we go round the mulberry bush",
+        "So early in the morning.",
+        "This is the way we scrub the floor,",
+        "Scrub the floor, scrub the floor,",
+        "This is the way we scrub the floor",
+        "So early Thursday morning."
+      ],
+      "scene": "inside the bright cozy bear family hut in the morning, the bear and Finn the fox kneel on the wooden floor and scrub it with soft brushes and a small bucket of soap bubbles, both laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 25,
+      "lines": [
+        "This is the way we sweep the house,",
+        "Sweep the house, sweep the house,",
+        "This is the way we sweep the house",
+        "So early Friday morning.",
+        "This is the way we bake our bread,",
+        "Bake our bread, bake our bread,",
+        "This is the way we bake our bread",
+        "So early Saturday morning."
+      ],
+      "scene": "inside the bright cozy bear family hut in the morning, the bear sweeps with a small broom, then he and Papa Bear in his sky-blue sweater knead soft bread dough together at the kitchen table, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 25,
+      "lines": [
+        "Here we go round the mulberry bush,",
+        "The mulberry bush, the mulberry bush,",
+        "Here we go round the mulberry bush",
+        "So early in the morning.",
+        "Here we go round the mulberry bush,",
+        "The mulberry bush, the mulberry bush,",
+        "Here we go round the mulberry bush",
+        "So early in the morning."
+      ],
+      "scene": "in the sunny garden of the bear family hut in the early morning with soft dew on the grass and a round green mulberry bush with purple berries, the bear and all his friends dance round the mulberry bush again, Mama Bear and Papa Bear clap along, morning sunshine, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short cheerful accordion ending"
+      ]
+    }
+  ],
+  "created": "2026-12-28",
+  "written_by": "studio"
+}

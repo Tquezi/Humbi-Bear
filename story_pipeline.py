@@ -229,6 +229,13 @@ def main() -> int:
 
     load_secrets_env()
     settings = load_settings()
+    # Geschichten pausiert (Owner 28.12.2026): ein Schalter in
+    # settings.json -> stories.enabled. false = keine Folge wird erzeugt
+    # oder hochgeladen, egal wer den Lauf startet (Make, Zeitplan, Hand).
+    if not settings.get("stories", {}).get("enabled", True) and not args.demo:
+        print("Geschichten sind pausiert (settings.json -> stories.enabled "
+              "= false). Keine Folge erzeugt.")
+        return 0
     episodes = sm.load_episodes()
     status = sm.load_status()
 

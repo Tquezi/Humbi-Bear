@@ -1,0 +1,162 @@
+{
+  "id": "london-bridge-is-falling-down",
+  "title": "London Bridge Is Falling Down",
+  "classic": true,
+  "classic_order": 8,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme and singing game, first printed 1744; melody traditional (public domain)",
+  "melody": "the well-known traditional melody of London Bridge Is Falling Down",
+  "language": "en",
+  "learning_goal": "Building and trying again: wood, bricks, iron and gold, and never giving up when the bridge falls",
+  "tags": [
+    "london bridge is falling down",
+    "london bridge nursery rhyme",
+    "london bridge song for kids",
+    "nursery rhymes for kids",
+    "building song for toddlers",
+    "classic nursery rhymes"
+  ],
+  "description_hook": "Sing \"London Bridge Is Falling Down\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi, Benny and their friends build a toy bridge over a cloth river again and again until it stands.",
+  "thumbnail_text": "London Bridge",
+  "thumbnail_object": "a small bridge of colourful wooden toy blocks",
+  "music_style": [
+    "cheerful classic nursery rhyme and singing game, playful and bouncy",
+    "moderate tempo, about 108 beats per minute",
+    "ukulele, glockenspiel, soft piano and light hand percussion"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 16,
+      "lines": [
+        "London Bridge is falling down,",
+        "Falling down, Falling down,",
+        "London Bridge is falling down,",
+        "My fair lady.",
+        "Build it up with wood and clay,",
+        "Wood and clay, Wood and clay,",
+        "Build it up with wood and clay,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, a small bridge of colourful wooden toy blocks over the blue cloth river tips over softly, the bear and Benny the beaver with his tool belt start to build it again with little wooden sticks, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 16,
+      "lines": [
+        "Wood and clay will wash away,",
+        "Wash away, Wash away,",
+        "Wood and clay will wash away,",
+        "My fair lady.",
+        "Build it up with bricks and mortar,",
+        "Bricks and mortar, Bricks and mortar,",
+        "Build it up with bricks and mortar,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, the bear and Benny the beaver stack small red toy bricks into a little bridge, Hazel the hedgehog hands them bricks from a basket, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 16,
+      "lines": [
+        "Bricks and mortar will not stay,",
+        "Will not stay, Will not stay,",
+        "Bricks and mortar will not stay,",
+        "My fair lady.",
+        "Build it up with iron and steel,",
+        "Iron and steel, Iron and steel,",
+        "Build it up with iron and steel,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, the red toy brick bridge wobbles and the friends laugh, then the bear and Benny build a bridge from shiny grey toy metal pieces, Finn the fox watches, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 16,
+      "lines": [
+        "Iron and steel will bend and bow,",
+        "Bend and bow, Bend and bow,",
+        "Iron and steel will bend and bow,",
+        "My fair lady.",
+        "Build it up with silver and gold,",
+        "Silver and gold, Silver and gold,",
+        "Build it up with silver and gold,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, the bear and Benny the beaver place shiny golden and silver toy blocks on a strong little bridge, Pip the little grey bunny and Dot the little duck clap, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 16,
+      "lines": [
+        "London Bridge is falling down,",
+        "Falling down, Falling down,",
+        "London Bridge is falling down,",
+        "My fair lady.",
+        "Build it up with wood and clay,",
+        "Wood and clay, Wood and clay,",
+        "Build it up with wood and clay,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, a small bridge of colourful wooden toy blocks over the blue cloth river tips over softly, the bear and Benny the beaver with his tool belt start to build it again with little wooden sticks, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 6",
+      "duration_sec": 16,
+      "lines": [
+        "Wood and clay will wash away,",
+        "Wash away, Wash away,",
+        "Wood and clay will wash away,",
+        "My fair lady.",
+        "Build it up with bricks and mortar,",
+        "Bricks and mortar, Bricks and mortar,",
+        "Build it up with bricks and mortar,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, the bear and Benny the beaver stack small red toy bricks into a little bridge, Hazel the hedgehog hands them bricks from a basket, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 7",
+      "duration_sec": 16,
+      "lines": [
+        "Bricks and mortar will not stay,",
+        "Will not stay, Will not stay,",
+        "Bricks and mortar will not stay,",
+        "My fair lady.",
+        "Build it up with iron and steel,",
+        "Iron and steel, Iron and steel,",
+        "Build it up with iron and steel,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, the red toy brick bridge wobbles and the friends laugh, then the bear and Benny build a bridge from shiny grey toy metal pieces, Finn the fox watches, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 8",
+      "duration_sec": 16,
+      "lines": [
+        "London Bridge is falling down,",
+        "Falling down, Falling down,",
+        "London Bridge is falling down,",
+        "My fair lady.",
+        "London Bridge is falling down,",
+        "Falling down, Falling down,",
+        "London Bridge is falling down,",
+        "My fair lady."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug and a little blue cloth river on the floor, the bear and Finn the fox hold paws up high like a bridge and Hazel, Pip and Dot walk underneath in a happy line, playing the London Bridge singing game, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short cheerful ukulele ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}

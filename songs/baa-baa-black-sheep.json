@@ -1,0 +1,147 @@
+{
+  "id": "baa-baa-black-sheep",
+  "title": "Baa Baa Black Sheep",
+  "classic": true,
+  "classic_order": 3,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme, first printed 1744; melody French folk tune 'Ah! vous dirai-je, maman' (public domain)",
+  "melody": "the well-known traditional melody of Baa Baa Black Sheep (same tune as Twinkle Twinkle Little Star)",
+  "language": "en",
+  "learning_goal": "Sharing with everyone: one, two, three little bags of wool, one for each friend",
+  "tags": [
+    "baa baa black sheep",
+    "baa baa black sheep nursery rhyme",
+    "baa baa black sheep song for kids",
+    "nursery rhymes for kids",
+    "sheep song for toddlers",
+    "classic nursery rhymes"
+  ],
+  "description_hook": "Sing \"Baa Baa Black Sheep\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi dresses up as a fluffy black sheep and shares three little bags of soft wool with Papa Bear, Mama Bear and Milo.",
+  "thumbnail_text": "Baa Baa",
+  "thumbnail_object": "a soft round bag of fluffy cream-coloured wool",
+  "music_style": [
+    "gentle cheerful classic nursery rhyme, warm and friendly",
+    "moderate tempo, about 96 beats per minute",
+    "soft piano, ukulele and glockenspiel"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 20,
+      "lines": [
+        "Baa, baa, black sheep,",
+        "Have you any wool?",
+        "Yes sir, yes sir,",
+        "Three bags full;",
+        "One for the master,",
+        "And one for the dame,",
+        "And one for the little boy",
+        "Who lives down the lane."
+      ],
+      "scene": "on the sunny green meadow of Honey Hollow with soft flowers and the little wooden bridge over the stream, the bear wears a fluffy black sheep costume with a soft woolly hood, he smiles and holds three small round cream-coloured bags of soft wool, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 20,
+      "lines": [
+        "Baa, baa, black sheep,",
+        "Have you any wool?",
+        "Yes sir, yes sir,",
+        "Three bags full;",
+        "One for the master,",
+        "And one for the dame,",
+        "And one for the little boy",
+        "Who lives down the lane."
+      ],
+      "scene": "on the sunny green meadow of Honey Hollow with soft flowers and the little wooden bridge over the stream, the bear in his fluffy black sheep costume counts the three small bags of wool on the grass with his paw, one, two, three, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 20,
+      "lines": [
+        "Baa, baa, black sheep,",
+        "Have you any wool?",
+        "Yes sir, yes sir,",
+        "Three bags full;",
+        "One for the master,",
+        "And one for the dame,",
+        "And one for the little boy",
+        "Who lives down the lane."
+      ],
+      "scene": "on the sunny green meadow of Honey Hollow with soft flowers and the little wooden bridge over the stream, the bear in his fluffy black sheep costume gives the first small bag of wool to Papa Bear in his cozy sky-blue knitted sweater, Papa Bear smiles warmly, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 20,
+      "lines": [
+        "Baa, baa, black sheep,",
+        "Have you any wool?",
+        "Yes sir, yes sir,",
+        "Three bags full;",
+        "One for the master,",
+        "And one for the dame,",
+        "And one for the little boy",
+        "Who lives down the lane."
+      ],
+      "scene": "at the round door of the little wooden bear family hut, the bear in his fluffy black sheep costume gives the second small bag of wool to Mama Bear in her peach apron, she hugs him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 20,
+      "lines": [
+        "Baa, baa, black sheep,",
+        "Have you any wool?",
+        "Yes sir, yes sir,",
+        "Three bags full;",
+        "One for the master,",
+        "And one for the dame,",
+        "And one for the little boy",
+        "Who lives down the lane."
+      ],
+      "scene": "on a little garden path lined with flowers leading to a tiny round mouse house, the bear in his fluffy black sheep costume gives the third small bag of wool to Milo the little mouse with his red backpack, Milo jumps with joy, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 6",
+      "duration_sec": 20,
+      "lines": [
+        "Baa, baa, black sheep,",
+        "Have you any wool?",
+        "Yes sir, yes sir,",
+        "Three bags full;",
+        "One for the master,",
+        "And one for the dame,",
+        "And one for the little boy",
+        "Who lives down the lane."
+      ],
+      "scene": "on the sunny green meadow of Honey Hollow with soft flowers and the little wooden bridge over the stream, the bear in his fluffy black sheep costume, Papa Bear, Mama Bear and Milo sit together on the grass, each with a small soft bag of wool, everyone smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 7",
+      "duration_sec": 20,
+      "lines": [
+        "Baa, baa, black sheep,",
+        "Have you any wool?",
+        "Yes sir, yes sir,",
+        "Three bags full;",
+        "One for the master,",
+        "And one for the dame,",
+        "And one for the little boy",
+        "Who lives down the lane."
+      ],
+      "scene": "on the sunny green meadow of Honey Hollow with soft flowers and the little wooden bridge over the stream, the bear in his fluffy black sheep costume, Papa Bear, Mama Bear and Milo sit together on the grass, each with a small soft bag of wool, everyone smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "gentle ukulele ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}

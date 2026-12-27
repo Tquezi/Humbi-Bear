@@ -1,0 +1,117 @@
+{
+  "id": "the-muffin-man",
+  "title": "The Muffin Man",
+  "classic": true,
+  "classic_order": 9,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme and singing game, printed about 1820 (public domain)",
+  "melody": "the well-known traditional melody of The Muffin Man",
+  "language": "en",
+  "learning_goal": "Asking and answering: a question-and-answer song about a friendly baker and his muffins",
+  "tags": [
+    "the muffin man",
+    "do you know the muffin man",
+    "muffin man song for kids",
+    "muffin man nursery rhyme",
+    "classic nursery rhymes",
+    "nursery rhymes for kids"
+  ],
+  "description_hook": "Sing \"The Muffin Man\", the traditional nursery rhyme, with Humbi Bear and his friends! Papa Bear is the friendly muffin man in the little bakery on Drury Lane, and Humbi and his friends come to say hello.",
+  "thumbnail_text": "Muffin Man",
+  "thumbnail_object": "a big blueberry muffin",
+  "music_style": [
+    "cheerful, bouncy classic nursery rhyme",
+    "moderate tempo",
+    "ukulele, glockenspiel, soft piano and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 26,
+      "lines": [
+        "Oh, do you know the muffin man,",
+        "The muffin man, the muffin man?",
+        "Oh, do you know the muffin man",
+        "Who lives on Drury Lane?",
+        "Oh, yes, I know the muffin man,",
+        "The muffin man, the muffin man,",
+        "Oh, yes, I know the muffin man",
+        "Who lives on Drury Lane."
+      ],
+      "scene": "on a sunny little village lane with round cottages, flower boxes and a small cozy bakery with a striped awning and a basket of muffins in the window, the bear and Finn the fox in his mint-green scarf walk down the lane and look at the bakery window full of muffins, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 26,
+      "lines": [
+        "Oh, do you know the muffin man,",
+        "The muffin man, the muffin man?",
+        "Oh, do you know the muffin man",
+        "Who lives on Drury Lane?",
+        "Oh, yes, I know the muffin man,",
+        "The muffin man, the muffin man,",
+        "Oh, yes, I know the muffin man",
+        "Who lives on Drury Lane."
+      ],
+      "scene": "inside the cozy little bakery with wooden shelves of fresh muffins, Papa Bear wears a white baker hat and apron over his sky-blue sweater and takes a tray of warm muffins out of the oven, the bear watches with big eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 26,
+      "lines": [
+        "Oh, do you know the muffin man,",
+        "The muffin man, the muffin man?",
+        "Oh, do you know the muffin man",
+        "Who lives on Drury Lane?",
+        "Oh, yes, I know the muffin man,",
+        "The muffin man, the muffin man,",
+        "Oh, yes, I know the muffin man",
+        "Who lives on Drury Lane."
+      ],
+      "scene": "inside the cozy little bakery, Papa Bear in his white baker hat gives the bear and Finn each a warm blueberry muffin across the wooden counter, everyone smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 26,
+      "lines": [
+        "Oh, do you know the muffin man,",
+        "The muffin man, the muffin man?",
+        "Oh, do you know the muffin man",
+        "Who lives on Drury Lane?",
+        "Oh, yes, I know the muffin man,",
+        "The muffin man, the muffin man,",
+        "Oh, yes, I know the muffin man",
+        "Who lives on Drury Lane."
+      ],
+      "scene": "on a sunny little village lane with round cottages, flower boxes and a small cozy bakery with a striped awning and a basket of muffins in the window, Benny the beaver, Pip the little grey bunny and Dot the little duck line up happily in front of the bakery, Papa Bear in his white baker hat hands out muffins from a basket, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 26,
+      "lines": [
+        "Oh, do you know the muffin man,",
+        "The muffin man, the muffin man?",
+        "Oh, do you know the muffin man",
+        "Who lives on Drury Lane?",
+        "Oh, yes, I know the muffin man,",
+        "The muffin man, the muffin man,",
+        "Oh, yes, I know the muffin man",
+        "Who lives on Drury Lane."
+      ],
+      "scene": "on a sunny little village lane with round cottages, flower boxes and a small cozy bakery with a striped awning and a basket of muffins in the window, the bear and all his friends sit on a bench in front of the bakery and eat muffins together, Papa Bear in his white baker hat waves from the door, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short cheerful ukulele ending"
+      ]
+    }
+  ],
+  "created": "2026-12-28",
+  "written_by": "studio"
+}

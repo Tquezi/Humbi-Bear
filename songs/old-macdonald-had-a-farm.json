@@ -1,0 +1,127 @@
+{
+  "id": "old-macdonald-had-a-farm",
+  "title": "Old MacDonald Had a Farm",
+  "classic": true,
+  "classic_order": 2,
+  "image_style": "gemini",
+  "source": "traditional: folk song, earliest print 'Tommy's Tunes' 1917, recorded 1925 (public domain)",
+  "melody": "the well-known traditional melody of Old MacDonald Had a Farm",
+  "language": "en",
+  "learning_goal": "Farm animals and their sounds: cow, duck, pig, sheep and horse, with lots of joining in",
+  "tags": [
+    "old macdonald had a farm",
+    "old macdonald nursery rhyme",
+    "farm animals song for kids",
+    "animal sounds song for toddlers",
+    "nursery rhymes for kids",
+    "classic nursery rhymes"
+  ],
+  "description_hook": "Sing \"Old MacDonald Had a Farm\", the traditional nursery rhyme, with Humbi Bear and his friends! Papa Bear is the farmer, and Humbi's friends dress up as the farm animals: moo, quack, oink, baa and neigh!",
+  "thumbnail_text": "Old MacDonald",
+  "thumbnail_object": "a little red wooden toy barn",
+  "music_style": [
+    "cheerful bouncy classic farm song, playful and happy",
+    "moderate bouncy tempo, about 112 beats per minute",
+    "banjo, ukulele, glockenspiel and light hand percussion"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 25,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had a cow,",
+        "E-I-E-I-O!",
+        "With a moo moo here",
+        "And a moo moo there,",
+        "Here a moo, there a moo,",
+        "Everywhere a moo moo,",
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!"
+      ],
+      "scene": "on a sunny little farm next to the bear family hut, with a red wooden barn, a low wooden fence, soft green grass and hay bales, Papa Bear plays the farmer in a straw hat and his cozy sky-blue knitted sweater, Finn the fox wears a soft black-and-white spotted cow costume hood with two tiny horns and says moo, the bear laughs and claps, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 25,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had a duck,",
+        "E-I-E-I-O!",
+        "With a quack quack here",
+        "And a quack quack there,",
+        "Here a quack, there a quack,",
+        "Everywhere a quack quack,",
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!"
+      ],
+      "scene": "on a sunny little farm next to the bear family hut, with a red wooden barn, a low wooden fence, soft green grass and hay bales, Papa Bear plays the farmer in a straw hat and his cozy sky-blue knitted sweater, Dot the little yellow duck in her sky-blue hat waddles happily along the fence and flaps her wings, the bear waddles behind her, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 25,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had a pig,",
+        "E-I-E-I-O!",
+        "With a oink oink here",
+        "And a oink oink there,",
+        "Here a oink, there a oink,",
+        "Everywhere a oink oink,",
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!"
+      ],
+      "scene": "on a sunny little farm next to the bear family hut, with a red wooden barn, a low wooden fence, soft green grass and hay bales, Papa Bear plays the farmer in a straw hat and his cozy sky-blue knitted sweater, Benny the beaver wears pink pig ears and a pink pig nose and rolls happily in a small soft patch of brown mud, the bear giggles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 25,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had a sheep,",
+        "E-I-E-I-O!",
+        "With a baa baa here",
+        "And a baa baa there,",
+        "Here a baa, there a baa,",
+        "Everywhere a baa baa,",
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!"
+      ],
+      "scene": "on a sunny little farm next to the bear family hut, with a red wooden barn, a low wooden fence, soft green grass and hay bales, Papa Bear plays the farmer in a straw hat and his cozy sky-blue knitted sweater, Pip the little grey bunny wears a fluffy white sheep costume and hops softly over a tiny hay bale, the bear hops after her, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 25,
+      "lines": [
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!",
+        "And on his farm he had a horse,",
+        "E-I-E-I-O!",
+        "With a neigh neigh here",
+        "And a neigh neigh there,",
+        "Here a neigh, there a neigh,",
+        "Everywhere a neigh neigh,",
+        "Old MacDonald had a farm,",
+        "E-I-E-I-O!"
+      ],
+      "scene": "on a sunny little farm next to the bear family hut, with a red wooden barn, a low wooden fence, soft green grass and hay bales, Papa Bear plays the farmer in a straw hat and his cozy sky-blue knitted sweater, Milo the little mouse rides a wooden hobby horse with a soft brown mane around the hay bales, the bear and all the dressed-up friends follow in a happy line, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short cheerful banjo ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}

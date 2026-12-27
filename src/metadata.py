@@ -131,18 +131,32 @@ def chapters(windows: list[dict]) -> list[str]:
     return [f"{_mmss(t)} {n}" for t, n in marks]
 
 
+# Titel-Vorlagen (Owner-Freigabe 28.12.2026): bekannter Liedname zuerst,
+# danach die Suchbegriffe, die Eltern eintippen. Die alte Vorlage
+# "X | Nursery Rhymes & Kids Songs | Tiny Tune Bear" hatte im Median 137
+# Aufrufe, "X <Emoji> | <Thema> | Humbi Bear" nur 3.
+DEFAULT_TITLES = {
+    "classic": "{title} | Nursery Rhymes & Kids Songs | {channel}",
+    "original": "{title} | Nursery Rhymes for Toddlers | Kids Songs | {channel}",
+    "short": "{title} | Kids Songs | {channel}",
+}
+
+
+def build_title(song: dict, settings: dict) -> str:
+    """YouTube-Titel nach settings.json -> titles (hoechstens 100 Zeichen)."""
+    channel = settings["brand"]["channel_name"]
+    tpl = {**DEFAULT_TITLES, **(settings.get("titles") or {})}
+    kind = "classic" if song.get("classic") else "original"
+    for key in (kind, "short"):
+        t = _clean(tpl[key].format(title=song["title"], channel=channel))
+        if len(t) <= 100:
+            return t
+    return _clean(song["title"])[:100]
+
+
 def build_metadata(song: dict, settings: dict, windows: list[dict]) -> dict:
     channel = settings["brand"]["channel_name"]
-    # Thema vorn sichtbar: Titel + Emoji + Suchbegriff (z. B. "Bath Song
-    # for Kids"); nur 19 von 6.000 Aufrufen kamen bisher ueber die Suche
-    title = (f"{song['title']} {title_emoji(song)} | {search_phrase(song)}"
-             f" | {channel}")
-    if len(title) > 100:
-        title = f"{song['title']} {title_emoji(song)} | {search_phrase(song)}"
-    if len(title) > 100:
-        title = f"{song['title']} | {channel}"
-    title = _clean(title)[:100]
-
+    title = build_title(song, settings)
     # Liedtext ohne Wiederholungen doppelt aufzulisten
     seen, lyric_blocks = set(), []
     for s in song["sections"]:
@@ -154,10 +168,19 @@ def build_metadata(song: dict, settings: dict, windows: list[dict]) -> dict:
         seen.add(key)
         lyric_blocks.append("\n".join(s["lines"]))
 
-    hook = song.get("description_hook") or (
-        f"Sing along to \"{song['title']}\" with our friendly bear! "
-        "A gentle, easy-to-follow song for toddlers and preschoolers, "
-        "with on-screen lyrics so little ones can sing along.")
+    if song.get("classic"):
+        hook = song.get("description_hook") or (
+            f"Sing \"{song['title']}\", the traditional nursery rhyme, with "
+            f"{channel} and his friends!")
+        hook += (f" {song['title']} is one of the best-loved nursery rhymes "
+                 "and kids songs, gently sung with the classic tune and "
+                 "on-screen lyrics for toddlers and preschoolers.")
+    else:
+        hook = song.get("description_hook") or (
+            f"Sing along to \"{song['title']}\" with {channel}!")
+        hook += (" A gentle nursery rhyme for toddlers and an easy kids "
+                 "song for preschoolers, with on-screen lyrics so little "
+                 "ones can sing along.")
     parts = [hook]
     if song.get("learning_goal"):
         parts.append(f"What children learn: {song['learning_goal']}")
@@ -170,12 +193,17 @@ def build_metadata(song: dict, settings: dict, windows: list[dict]) -> dict:
                      f"and illustrated by {channel}.")
     parts.append(AI_NOTE.format(channel=channel))
     parts.append(f"Parents: subscribe to {channel} for new sing-along "
-                 "songs every day.")
+                 "songs every week.")
     parts.append("#nurseryrhymes #kidssongs #singalong")
     description = _clean("\n\n".join(parts))[:4900]
 
     tags, total = [], 0
-    for t in list(song.get("tags", [])) + [song["title"].lower().replace(",", "")] + BASE_TAGS:
+    extra = (["nursery rhymes & kids songs", "classic nursery rhymes",
+              f"{song['title'].lower().replace(',', '')} nursery rhyme"]
+             if song.get("classic") else
+             ["nursery rhymes for toddlers", "kids songs for toddlers"])
+    for t in ([song["title"].lower().replace(",", "")]
+              + list(song.get("tags", [])) + extra + BASE_TAGS):
         t = _clean(t).strip()
         if not t or t in tags:
             continue
@@ -216,7 +244,7 @@ def build_short_metadata(song: dict, settings: dict,
         parts.append(f"Full song: https://youtu.be/{full_video_id}")
     parts.append(AI_NOTE.format(channel=channel))
     parts.append(f"Parents: subscribe to {channel} for new sing-along "
-                 "songs every day.")
+                 "songs every week.")
     parts.append("#shorts #kidssongs #nurseryrhymes #singalong")
     description = _clean("\n\n".join(parts))
 

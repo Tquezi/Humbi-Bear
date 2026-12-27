@@ -16,7 +16,9 @@ Regeln (Einstellungen in config/settings.json -> "schedule"):
     Versuchen an einem Tag wird nichts mehr versucht (spart Kosten).
   - YouTube-Tageslimit (src/upload_budget.py): fertige, vorgemerkte Videos
     gehen zuerst raus; ein neues Lied gibt es nur, wenn YouTube Platz hat.
-  - Seit 3.12.2026: 1 neues Lied pro Tag (12:00 UTC). Zusaetzlich ist der
+  - Seit 28.12.2026: neue Lieder nur an den Liedtagen schedule.weekdays
+    (3-4 pro Woche), Zeitfenster slot_hours_utc (13 UTC = 8 Uhr US-Ostkueste
+    im Winter). Vorher: 1 neues Lied pro Tag. Zusaetzlich ist der
     Lauf faellig, wenn ein langes Video dran ist (src/weekly.py: Samstag
     07:00 Sammelvideo, Sonntag 17:00 Schlaflied-Video). count ist dann die
     Zahl der NEUEN Lieder (0 = nur das lange Video).
@@ -134,6 +136,14 @@ def _slot_due(now: datetime) -> tuple[bool, str, int]:
     att_today = sum(1 for d in attempts if d.date() == today)
     failed_today = max(0, att_today - pub_today)
 
+    # Seit 28.12.2026: neue Lieder nur an festen Wochentagen (3-4 pro Woche
+    # statt taeglich), schedule.weekdays: 0 = Montag ... 6 = Sonntag (UTC).
+    # Leer = jeden Tag.
+    days = sched.get("weekdays")
+    if days and today.weekday() not in [int(d) for d in days]:
+        names = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+        return False, ("Heute kein Liedtag (Liedtage: "
+                       + ", ".join(names[int(d) % 7] for d in days) + ")."), 0
     if pub_today >= len(slots):
         return False, f"Heute schon {pub_today} Videos veroeffentlicht.", 0
     if failed_today >= max_fail:

@@ -580,6 +580,16 @@ def _hits(words: list[str], text: str) -> int:
 def theme_of(song: dict, themes: list[dict]) -> str | None:
     """Thema mit den meisten Treffern (Titel, Lernziel, Tags); bei
     Gleichstand das Thema, das in der Liste weiter oben steht."""
+    # Klassiker und Schlaflieder gehoeren immer zu ihrem eigenen Thema
+    # (Thema mit "classic": true bzw. "lullaby": true), falls es eins gibt
+    if song.get("classic"):
+        own = next((t for t in themes if t.get("classic")), None)
+        if own:
+            return own["key"]
+    if str(song.get("category") or "").lower() == "lullaby":
+        own = next((t for t in themes if t.get("lullaby")), None)
+        if own:
+            return own["key"]
     text = _text(song)
     best = max(((_hits(t.get("keywords"), text), -i)
                 for i, t in enumerate(themes)), default=(0, 0))
@@ -733,7 +743,13 @@ def theme_meta(theme: dict, songs: list[dict], durations: list[float],
     minutes = max(1, round(sum(durations) / 60))
     vol = _volume(theme, state)
     name = theme.get("title") or f"{theme['name']} with {channel}"
-    title = name + (f" Vol. {vol}" if vol > 1 else "") + f" | {minutes} Minutes"
+    # Suchbarer Titel (Owner-Freigabe 28.12.2026): Thema zuerst, dann
+    # Laenge und Suchbegriff, Kanal am Ende
+    title = (name + (f" Vol. {vol}" if vol > 1 else "")
+             + f" | {minutes} Min Nursery Rhymes & Kids Songs | {channel}")
+    if len(title) > 100:
+        title = (name + (f" Vol. {vol}" if vol > 1 else "")
+                 + f" | {minutes} Minutes | {channel}")
     t, chapters = 0.0, []
     for s, d in zip(songs, durations):
         chapters.append(f"{_mmss(t)} {s['title']}")
@@ -742,8 +758,8 @@ def theme_meta(theme: dict, songs: list[dict], durations: list[float],
         (theme.get("intro") or "").replace("{minutes}", str(minutes))
         or f"{minutes} minutes of sing-along songs with Humbi!",
         "Songs in this video:\n" + "\n".join(chapters),
-        f"New songs from {channel} every day, a long sing-along mix every "
-        "Saturday and calm bedtime songs every Sunday.",
+        f"New nursery rhymes from {channel} every week and a sing-along mix "
+        "every Saturday.",
         "Songs, pictures and music were created with the help of AI tools "
         f"and checked and put together by the {channel} team.",
         theme.get("hashtags") or "#kidssongs #singalong #humbibear",

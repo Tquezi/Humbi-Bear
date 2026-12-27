@@ -2,14 +2,20 @@
   "_hinweis": "Zentrale Einstellungen der Pipeline. Werte hier aendern, nicht im Code.",
   "videos_per_run": 1,
   "schedule": {
-    "_hinweis": "Zeitfenster fuer NEUE Lieder in UTC (Wien = UTC+1 im Winter, UTC+2 im Sommer). Ein Eintrag = ein Lied pro Tag. Seit 3.12.2026 nur noch 1 Lied pro Tag ab 12:00 UTC (weniger Massenware-Eindruck). Lange Videos: compilation (Samstag 14:00 UTC = 9:00 US-Ostkueste) und lullaby (Sonntag 17:00), siehe src/weekly.py. Verpasste Fenster holt der naechste Lauf nach.",
-    "slot_hours_utc": [12],
+    "_hinweis": "Zeitfenster fuer NEUE Lieder in UTC. Owner-Freigabe 28.12.2026: 3-4 neue Lieder pro Woche statt taeglich, nur an den weekdays (0 = Montag ... 6 = Sonntag, UTC; leer = jeden Tag). 13:00 UTC = 8:00 US-Ostkueste im Winter (9:00 im Sommer); der Make-Zeitplan startet um :27, das Video ist dann gegen 8:40 Uhr Ostkueste online. Lange Videos: nur noch ein Sammelvideo pro Woche (compilation, Samstag 14:00 UTC = 9:00 Ostkueste), siehe src/weekly.py. Verpasste Fenster holt der naechste Lauf am selben Tag nach.",
+    "slot_hours_utc": [13],
+    "weekdays": [0, 2, 4, 6],
     "max_failed_attempts_per_day": 3,
     "max_catch_up": 1,
     "_hinweis_lullaby_every": "Schlaflieder (\"category\": \"lullaby\" im Lied) wechseln sich nach den vorproduzierten Liedern (assets/prepared) mit den normalen Liedern ab: jedes lullaby_every-te Lied ist ein Schlaflied (2 = abwechselnd). 0 = nicht einflechten.",
     "lullaby_every": 2,
     "_hinweis_lullaby_from": "Ab diesem Tag (UTC) werden Schlaflieder auch zwischen die vorproduzierten Lieder gestreut (diese bleiben vor allen anderen normalen Liedern). Vorher erst nach den vorproduzierten.",
-    "lullaby_from": "2026-12-12"
+    "lullaby_from": "2026-12-12",
+    "_hinweis_classic": "Bekannte gemeinfreie Kinderlieder (\"classic\": true im Lied, z. B. Twinkle Twinkle Little Star) sind seit 28.12.2026 der Hauptinhalt. classic_pattern legt die Reihenfolge fest: C = Klassiker, O = anderes Lied (vorproduzierte Gemini-App-Lieder, Schlaflieder, eigene Lieder); \"CCO\" = 2 von 3 Liedern sind Klassiker, bei 4 Liedern pro Woche also 2-3 Klassiker. Die Stelle im Muster zaehlt ab classic_from. Ohne classic_pattern gilt classic_every (jedes n-te Lied ein Klassiker, 0 = Klassiker erst, wenn sonst nichts mehr da ist). Reihenfolge der Klassiker: zuerst Lieder mit publish_by (Termin), dann classic_order. Ein Lied mit publish_by kommt spaetestens classic_deadline_days Tage vor dem Termin sofort dran. Sind keine Klassiker mehr da, kommen die anderen Lieder.",
+    "classic_pattern": "CCO",
+    "classic_every": 3,
+    "classic_from": "2026-12-28",
+    "classic_deadline_days": 3
   },
   "min_duration_sec": 120,
   "video": {
@@ -43,6 +49,19 @@
       "moderate tempo for toddlers"
     ],
     "_hinweis_lullaby": "Lieder mit \"category\": \"lullaby\" nutzen lullaby_global_styles statt global_styles (kein happy/moderate tempo) und zusaetzlich lullaby_negative_styles.",
+    "_hinweis_classic": "Klassiker (Feld melody im Lied, z. B. 'the well-known traditional melody of Twinkle Twinkle Little Star'): der Musikauftrag beginnt mit 'sung to <melody>' und classic_styles, 'simple catchy sing-along melody' aus global_styles faellt weg (sonst erfindet die KI eine neue Melodie).",
+    "classic_styles": [
+      "the famous traditional nursery rhyme tune that every parent knows, sung note for note in its usual well-known form",
+      "do not invent a new melody, keep the original traditional tune and rhythm"
+    ],
+    "classic_negative_styles": [
+      "new melody",
+      "different tune",
+      "rearranged melody"
+    ],
+    "_hinweis_gap": "Lange Musik-Pausen ohne Gesang mitten im Lied (src/gaps.py): Luecken zwischen zwei gesungenen Woertern ueber max_gap_sec werden auf keep_gap_sec gekuerzt, das Lied bleibt mindestens min_duration_sec lang. Grund: Twinkle-Probe 9.12.2026 hatte 12 s nur Musik. 0 = aus.",
+    "max_gap_sec": 4.0,
+    "keep_gap_sec": 1.6,
     "lullaby_global_styles": [
       "soft lullaby for toddlers",
       "gentle, quiet, hushed warm female vocal, every word easy to understand",
@@ -98,14 +117,15 @@
     }
   },
   "compilation": {
-    "_hinweis": "Woechentliches Themen-Sammelvideo (src/compilation.py, Faelligkeit src/weekly.py): am weekday (0 = Montag ... 6 = Sonntag, UTC) ab hour_utc, 30-45 Minuten aus veroeffentlichten Liedern im GitHub-Release song-library (nicht loeschen). Thema: Saisonthema (months) zuerst, sonst das Thema, das am laengsten nicht dran war. Lieder, die in den wenigsten langen Videos waren, zuerst. Nie dieselbe Liederliste zweimal, hoechstens max_overlap gleiche Lieder wie ein frueheres Sammelvideo. Eigenes Gemini-Thumbnail (thumb_text in der freien Ecke). Kodiert mit Bitraten-Deckel unter max_file_mb (Make Core: 100 MB pro Datei). playlist_id leer = keine Playlist (Thema kann eigene playlist_id haben).",
+    "_hinweis": "Woechentliches Themen-Sammelvideo (src/compilation.py, Faelligkeit src/weekly.py): am weekday (0 = Montag ... 6 = Sonntag, UTC) ab hour_utc, 15-30 Minuten (Owner-Regel 28.12.2026) aus veroeffentlichten Liedern im GitHub-Release song-library (nicht loeschen). Thema: Saisonthema (months) zuerst, sonst das Thema, das am laengsten nicht dran war. Lieder, die in den wenigsten langen Videos waren, zuerst. Nie dieselbe Liederliste zweimal, hoechstens max_overlap gleiche Lieder wie ein frueheres Sammelvideo. Eigenes Gemini-Thumbnail (thumb_text in der freien Ecke). Kodiert mit Bitraten-Deckel unter max_file_mb (Make Core: 100 MB pro Datei). playlist_id leer = keine Playlist (Thema kann eigene playlist_id haben).",
     "enabled": true,
     "weekday": 5,
     "hour_utc": 14,
     "max_attempts_per_day": 2,
-    "target_min": 32,
-    "min_min": 30,
-    "max_min": 45,
+    "_hinweis_laenge": "Owner-Freigabe 28.12.2026: Sammelvideos 15-30 Minuten mit klarem Thema (Tiere, Schlafenszeit, Klassiker ...), hoechstens eins pro Woche (das Sonntags-Schlaflied-Video ist dafuer aus, lullaby.enabled false).",
+    "target_min": 22,
+    "min_min": 15,
+    "max_min": 30,
     "_hinweis_rotation": "Owner-Regel 5.12.2026 (Klarstellung): Themen duerfen sich jede Woche wiederholen (z. B. Winter jeden Samstag im Dezember). theme_cooldown_days = 0 heisst keine Themen-Sperre (>0 = dasselbe Thema hoechstens alle so viele Tage). Verboten ist nur, dass ein Sammelvideo im Kern dasselbe Video ist wie ein frueheres: hoechstens max_overlap (30 %) gleiche Lieder wie jedes fruehere Sammelvideo, alt/neu nie gemischt.",
     "theme_cooldown_days": 0,
     "max_overlap": 0.3,
@@ -117,11 +137,49 @@
     "sunday_old_until": "2026-12-13",
     "themes": [
       {
+        "key": "classics",
+        "classic": true,
+        "name": "Classic Nursery Rhymes",
+        "title": "Classic Nursery Rhymes for Kids",
+        "thumb_text": "Nursery Rhymes",
+        "friends": [],
+        "motif": "Humbi happily holding a big glowing golden star with a gentle smiling face, a soft night-blue sky behind him.",
+        "intro": "Twinkle Twinkle Little Star, Old MacDonald, Baa Baa Black Sheep and more: {minutes} minutes of the best-loved traditional nursery rhymes, sung with Humbi Bear and his friends, with on-screen lyrics.",
+        "hashtags": "#nurseryrhymes #kidssongs #humbibear",
+        "tags": ["nursery rhymes", "classic nursery rhymes", "nursery rhymes collection", "kids songs", "nursery rhymes for toddlers"],
+        "keywords": ["classic nursery rhyme", "traditional"]
+      },
+      {
+        "key": "bedtime",
+        "lullaby": true,
+        "name": "Bedtime Songs",
+        "title": "Bedtime Songs for Toddlers",
+        "thumb_text": "Sleepy Time",
+        "friends": [],
+        "motif": "Humbi in soft pyjamas cuddling a small pillow, a big friendly crescent moon in a calm night-blue sky, warm night light glow.",
+        "intro": "Time to rest with Humbi: {minutes} minutes of calm bedtime songs and lullabies for toddlers, with gentle pictures and on-screen lyrics.",
+        "hashtags": "#lullaby #bedtimesongs #humbibear",
+        "tags": ["bedtime songs for toddlers", "lullaby for babies", "calm songs for kids", "sleep songs"],
+        "keywords": ["lullaby", "sleep", "bedtime", "goodnight", "good night", "night", "moon", "dream", "yawn", "sleepy"]
+      },
+      {
+        "key": "animals",
+        "name": "Animal Songs",
+        "title": "Animal Songs for Kids",
+        "thumb_text": "Animal Songs",
+        "friends": ["dot"],
+        "motif": "Humbi smiling next to a little red wooden barn toy, a soft green meadow behind him.",
+        "intro": "Quack, moo, hop and buzz! {minutes} minutes of animal songs for toddlers with Humbi and his friends, with on-screen lyrics.",
+        "hashtags": "#animalsongs #kidssongs #humbibear",
+        "tags": ["animal songs for kids", "farm animal songs", "animal songs for toddlers"],
+        "keywords": ["animal", "farm", "duck", "cow", "sheep", "lamb", "frog", "bug", "bee", "bird", "dog", "cat", "pig", "horse", "fish", "bunny", "owl", "fox", "hedgehog", "mouse", "firefl", "butterfl"]
+      },
+      {
         "key": "winter",
         "name": "Cozy Winter Songs",
-        "title": "Cozy Winter Songs with Humbi Bear",
-        "thumb_text": "Cozy Winter Songs",
-        "months": [12, 1],
+        "title": "Winter Songs for Kids",
+        "thumb_text": "Winter Songs",
+        "months": [12],
         "min_core_songs": 5,
         "fill_from": ["routines", "friends"],
         "friends": ["finn"],
@@ -134,8 +192,8 @@
       {
         "key": "moving",
         "name": "Move and Dance Songs",
-        "title": "Move and Dance with Humbi Bear",
-        "thumb_text": "Move and Dance",
+        "title": "Dance and Movement Songs for Kids",
+        "thumb_text": "Let's Dance",
         "friends": ["dot"],
         "motif": "Humbi dancing happily with arms up on a sunny meadow, a little duck friend dancing along.",
         "intro": "Jump, stomp, wiggle and freeze! {minutes} minutes of movement songs that get little ones moving, with on-screen lyrics.",
@@ -146,8 +204,8 @@
       {
         "key": "routines",
         "name": "Daily Routine Songs",
-        "title": "Bath, Brush and Bedtime Routines with Humbi Bear",
-        "thumb_text": "Splash and Brush",
+        "title": "Daily Routine Songs for Toddlers",
+        "thumb_text": "Bath Time",
         "friends": [],
         "motif": "Humbi in a bubbly bath with a toothbrush and a rubber duck, soft bubbles floating, cozy bathroom.",
         "intro": "Brush your teeth, wash your hands, splash in the bath and get dressed: {minutes} minutes of everyday routine songs with Humbi, with on-screen lyrics.",
@@ -158,8 +216,8 @@
       {
         "key": "friends",
         "name": "Feelings and Friendship Songs",
-        "title": "Feelings and Friends with Humbi Bear",
-        "thumb_text": "Feelings and Friends",
+        "title": "Feelings and Friendship Songs for Kids",
+        "thumb_text": "Best Friends",
         "friends": ["pip"],
         "motif": "Humbi giving a warm hug to a shy little grey bunny friend on a sunny meadow, both smiling.",
         "intro": "Sharing, saying sorry, waiting your turn and big feelings: {minutes} minutes of kind songs about friendship with Humbi, with on-screen lyrics.",
@@ -170,8 +228,8 @@
       {
         "key": "learning",
         "name": "Counting, Colors and Shapes",
-        "title": "Counting, Colors and Shapes with Humbi Bear",
-        "thumb_text": "Count with Humbi",
+        "title": "Counting, Colors and Shapes Songs for Toddlers",
+        "thumb_text": "Let's Count",
         "friends": ["hazel"],
         "motif": "Humbi happily counting colourful wooden blocks and shapes on a playroom rug, a little hedgehog friend helping.",
         "intro": "Count, sort colours, find shapes and compare big and small: {minutes} minutes of learning songs with Humbi, with on-screen lyrics.",
@@ -211,8 +269,9 @@
     ]
   },
   "lullaby": {
+    "_hinweis_aus": "Seit 28.12.2026 aus (enabled false, fallback_compilation false): hoechstens ein langes Video pro Woche, Schlafenszeit ist jetzt ein Thema des Samstags-Sammelvideos (compilation.themes -> bedtime).",
     "_hinweis": "Woechentliches Schlaflied-Video (src/lullaby.py): am weekday ab hour_utc (UTC), 60-90 Minuten nur aus ruhigen Liedern im Lieder-Archiv. Ruhig = Wertung >= min_score (calm_words im Musikstil doppelt, im Titel/Tags einfach, busy_words ziehen ab) oder in include; exclude = nie. Owner-Regel: nur mit mindestens min_songs (10) verschiedenen veroeffentlichten ruhigen Liedern, jedes Lied hoechstens max_repeats (2) mal pro Video; reicht das nicht fuer min_min Minuten, faellt der Sonntag aus (Log-Zeile + Telegram). Lieder mit \"category\": \"lullaby\" zaehlen immer als ruhig. Bild: eine neue dunkle Gemini-Abend-Szene pro Video (auch Thumbnail, gespeichert in scenes_dir), fruehere Szenen wechseln sich ab, Blende ueber Schwarz zwischen den Liedern. Nie dieselbe Liste zweimal; require_new_song true = mindestens ein Lied, das im letzten Schlaflied-Video fehlte (sonst Woche aussetzen).",
-    "enabled": true,
+    "enabled": false,
     "weekday": 6,
     "hour_utc": 17,
     "max_attempts_per_day": 2,
@@ -224,7 +283,7 @@
     "min_score": 5,
     "require_new_song": false,
     "_hinweis_fallback": "Owner-Regel 5.12.2026: faellt das Schlaflied-Video aus (zu wenige ruhige Lieder pro Bildstil), kommt sonntags stattdessen ein zweites Sammelvideo (30-45 Min., Einstellungen und Playlist wie compilation) mit anderem Thema als samstags, hoechstens max_overlap gleiche Lieder zu jedem frueheren Sammelvideo, alt/neu nie gemischt. false = Sonntag faellt einfach aus.",
-    "fallback_compilation": true,
+    "fallback_compilation": false,
     "include": [],
     "exclude": [],
     "calm_words": ["lullaby", "sleep", "bedtime", "goodnight", "good night", "soothing", "calm", "dreamy", "soft", "gentle", "slow", "quiet", "cozy", "music box", "harp", "hush", "night", "moon", "star"],
@@ -279,6 +338,8 @@
     "tagline": "Sing-along songs & stories for little ones"
   },
   "stories": {
+    "_hinweis_enabled": "Schalter fuer die Geschichten (Owner 28.12.2026: pausiert). false = keine Folge wird erzeugt oder hochgeladen, egal ob Make, Zeitplan oder Hand den Lauf startet. true = wieder an (Make-Szenario 'Zeitplan Geschichten' ebenfalls wieder einschalten).",
+    "enabled": false,
     "_hinweis": "Geschichten-Serie (Aufgabe story). Folgen liegen als stories/ep001.json usw. im Repo, der Stand in stories/_status.json. privacy_status: public = jede Folge geht automatisch oeffentlich online (private = erst pruefen), playlist_id = YouTube-Playlist 'Tiny Tune Bear Stories'.",
     "series_name": "Humbi Bear Stories",
     "episodes_per_chapter": 10,
@@ -520,6 +581,17 @@
         "description": "a friendly young beaver boy, a little bigger than Little Bear, with soft chestnut-brown fur, a big flat dark-brown tail, two small white front teeth, a round cream-coloured muzzle, small round dark-brown eyes with tiny white highlights and rosy cheeks, wearing a small brown leather tool belt with a tiny wooden hammer"
       }
     }
+  },
+  "titles": {
+    "_hinweis": "YouTube-Titel (Owner-Freigabe 28.12.2026): bekannter Liedname zuerst, so wie Eltern suchen. classic = Klassiker, original = eigene Lieder, short = Ersatz, wenn ein Titel ueber 100 Zeichen waere. {title} = Liedname, {channel} = Kanalname.",
+    "classic": "{title} | Nursery Rhymes & Kids Songs | {channel}",
+    "original": "{title} | Nursery Rhymes for Toddlers | Kids Songs | {channel}",
+    "short": "{title} | Kids Songs | {channel}"
+  },
+  "thumbnails": {
+    "_hinweis": "Lied-Thumbnails (Owner-Freigabe 28.12.2026): ein grosses froehliches Humbi-Gesicht, ein Gegenstand (Feld thumbnail_object im Lied, sonst waehlt Gemini), hoechstens max_words Woerter (Feld thumbnail_text im Lied, sonst die zwei wichtigsten Woerter des Titels). Text und Logo nie auf Figuren, kein Balken. friend true = wieder mit einem Freund aus dem Lied.",
+    "max_words": 2,
+    "friend": false
   },
   "upload": {
     "method": "make",

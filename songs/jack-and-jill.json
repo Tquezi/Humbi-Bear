@@ -1,0 +1,117 @@
+{
+  "id": "jack-and-jill",
+  "title": "Jack and Jill",
+  "classic": true,
+  "classic_order": 13,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme, printed 1765; melody James William Elliott, 1870 (public domain)",
+  "melody": "the well-known traditional melody of Jack and Jill (James William Elliott, 1870)",
+  "language": "en",
+  "learning_goal": "Helping each other: walking up a hill, taking a soft tumble, getting up again and being looked after",
+  "tags": [
+    "jack and jill",
+    "jack and jill nursery rhyme",
+    "jack and jill song for kids",
+    "jack and jill went up the hill",
+    "classic nursery rhymes",
+    "nursery rhymes for kids"
+  ],
+  "description_hook": "Sing \"Jack and Jill\", the traditional nursery rhyme, with Humbi Bear and his friends! Finn and Hazel play Jack and Jill and walk up the hill to fetch a pail of water, and Humbi helps when they tumble down softly into the grass.",
+  "thumbnail_text": "Jack & Jill",
+  "thumbnail_object": "a little wooden water pail",
+  "music_style": [
+    "gentle cheerful classic nursery rhyme in a light 6/8 feel",
+    "moderate tempo",
+    "ukulele, glockenspiel and soft piano"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 24,
+      "lines": [
+        "Jack and Jill went up the hill",
+        "To fetch a pail of water;",
+        "Jack fell down and broke his crown,",
+        "And Jill came tumbling after.",
+        "Up Jack got, and home did trot,",
+        "As fast as he could caper,",
+        "He went to bed to mend his head",
+        "With vinegar and brown paper."
+      ],
+      "scene": "on a soft round green hill in Honey Hollow with a little wooden well on top, flowers and a calm blue sky, Finn the fox and Hazel the hedgehog girl walk up the soft grassy hill together carrying a small wooden pail, the bear waves from the bottom of the hill, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 24,
+      "lines": [
+        "Jack and Jill went up the hill",
+        "To fetch a pail of water;",
+        "Jack fell down and broke his crown,",
+        "And Jill came tumbling after.",
+        "Up Jack got, and home did trot,",
+        "As fast as he could caper,",
+        "He went to bed to mend his head",
+        "With vinegar and brown paper."
+      ],
+      "scene": "on a soft round green hill in Honey Hollow with a little wooden well on top, flowers and a calm blue sky, Finn the fox tumbles softly down the grassy slope and Hazel rolls gently after him, both land safely in soft grass and laugh, the wooden pail rolls beside them, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 24,
+      "lines": [
+        "Jack and Jill went up the hill",
+        "To fetch a pail of water;",
+        "Jack fell down and broke his crown,",
+        "And Jill came tumbling after.",
+        "Up Jack got, and home did trot,",
+        "As fast as he could caper,",
+        "He went to bed to mend his head",
+        "With vinegar and brown paper."
+      ],
+      "scene": "on a soft round green hill in Honey Hollow with a little wooden well on top, flowers and a calm blue sky, the bear helps Finn the fox stand up, Hazel brushes grass off her spines, everyone smiles, nobody is hurt, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 24,
+      "lines": [
+        "Jack and Jill went up the hill",
+        "To fetch a pail of water;",
+        "Jack fell down and broke his crown,",
+        "And Jill came tumbling after.",
+        "Up Jack got, and home did trot,",
+        "As fast as he could caper,",
+        "He went to bed to mend his head",
+        "With vinegar and brown paper."
+      ],
+      "scene": "inside the cozy bear family hut, Finn the fox sits in a little bed and Mama Bear in her peach apron gently puts a small brown paper plaster on his head, the bear and Hazel bring him a cup of water, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 24,
+      "lines": [
+        "Jack and Jill went up the hill",
+        "To fetch a pail of water;",
+        "Jack fell down and broke his crown,",
+        "And Jill came tumbling after.",
+        "Up Jack got, and home did trot,",
+        "As fast as he could caper,",
+        "He went to bed to mend his head",
+        "With vinegar and brown paper."
+      ],
+      "scene": "on a soft round green hill in Honey Hollow with a little wooden well on top, flowers and a calm blue sky, Finn, Hazel and the bear walk up the hill together holding paws, carrying the little wooden pail full of water, happy and careful, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short gentle ukulele ending"
+      ]
+    }
+  ],
+  "created": "2026-12-28",
+  "written_by": "studio"
+}

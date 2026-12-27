@@ -72,6 +72,14 @@ def build_composition_plan(song: dict, settings: dict) -> dict:
     else:
         positive = list(music["global_styles"])
         negative = list(music["negative_styles"])
+    # Klassiker (bekannte gemeinfreie Kinderlieder): ausdruecklich die
+    # bekannte traditionelle Melodie statt einer neu erfundenen
+    # (settings.json -> music.classic_styles, Feld "melody" im Lied).
+    if song.get("melody"):
+        positive = ([f"sung to {song['melody']}"]
+                    + list(music.get("classic_styles") or [])
+                    + [p for p in positive if "catchy" not in p.lower()])
+        negative = negative + list(music.get("classic_negative_styles") or [])
     return {
         "positive_global_styles": positive + list(song.get("music_style", [])),
         "negative_global_styles": negative,
@@ -222,6 +230,33 @@ def _post_with_retry(body: dict, music: dict) -> requests.Response:
                        f"({last})")
 
 
+
+def _rejected(resp: requests.Response) -> bool:
+    text_l = resp.text.lower()
+    return resp.status_code in (400, 422) and any(
+        k in text_l for k in ("bad_prompt", "bad_composition_plan",
+                              "copyright", "terms of service"))
+
+
+def _plan_variants(plan: dict, song: dict, settings: dict):
+    """Klassiker: lehnt der Musikdienst den Auftrag ab (z. B.
+    "copyrighted_material_detected", obwohl Text und Melodie gemeinfrei
+    sind), bis zu CLASSIC_TRIES Versuche mit demselben Auftrag: die Pruefung
+    schwankt (Probe 28.12.2026: derselbe Auftrag wie am 9.12. erst
+    abgelehnt, spaeter angenommen) und Ablehnungen kosten nichts.
+    Bewusst KEINE vorsichtigere Beschreibung ohne Liednamen: damit kam in
+    der Probe eine neue Melodie heraus, ein Klassiker braucht aber die
+    bekannte. Bleibt es bei der Ablehnung, wird der Klassiker an diesem Tag
+    uebersprungen (SongError, spaeter neuer Versuch: songs.pending_songs)."""
+    yield plan
+    if song.get("melody"):
+        for _ in range(CLASSIC_TRIES - 1):
+            yield plan
+
+
+CLASSIC_TRIES = 4
+
+
 def generate_song_audio(song: dict, settings: dict, out_dir: Path) -> dict:
     """
     Gibt {"audio_path", "duration", "words"} zurueck.
@@ -238,16 +273,22 @@ def generate_song_audio(song: dict, settings: dict, out_dir: Path) -> dict:
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
     else:
         plan = build_composition_plan(song, settings)
-        body = {
-            "composition_plan": plan,
-            "model_id": music["model_id"],
-            "with_timestamps": True,
-        }
-        resp = _post_with_retry(body, music)
+        resp = None
+        for attempt, p in enumerate(_plan_variants(plan, song, settings)):
+            if attempt:
+                print(f"  Musikdienst hat abgelehnt, Versuch {attempt + 1} "
+                      f"von {CLASSIC_TRIES} mit demselben Auftrag...")
+            body = {
+                "composition_plan": p,
+                "model_id": music["model_id"],
+                "with_timestamps": True,
+            }
+            resp = _post_with_retry(body, music)
+            if not _rejected(resp):
+                break
+            time.sleep(5)
         text_l = resp.text.lower()
-        if resp.status_code in (400, 422) and any(
-                k in text_l for k in ("bad_prompt", "bad_composition_plan",
-                                      "copyright", "terms of service")):
+        if _rejected(resp):
             # Inhalt abgelehnt (z. B. Liedtext) -> dieses Lied ueberspringen
             raise SongError(f"ElevenLabs hat das Lied abgelehnt "
                             f"({resp.status_code}): {resp.text[:400]}")

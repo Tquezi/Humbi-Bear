@@ -1,0 +1,130 @@
+{
+  "id": "mary-had-a-little-lamb",
+  "title": "Mary Had a Little Lamb",
+  "classic": true,
+  "classic_order": 5,
+  "image_style": "gemini",
+  "source": "traditional: words Sarah Josepha Hale, 1830; melody as arranged by Lowell Mason, 1830s (public domain)",
+  "melody": "the well-known traditional melody of Mary Had a Little Lamb",
+  "language": "en",
+  "learning_goal": "Friendship and caring: a little friend who always stays close, and a kind answer about why",
+  "tags": [
+    "mary had a little lamb",
+    "mary had a little lamb nursery rhyme",
+    "mary had a little lamb song for kids",
+    "nursery rhymes for kids",
+    "school song for toddlers",
+    "classic nursery rhymes"
+  ],
+  "description_hook": "Sing \"Mary Had a Little Lamb\", the traditional nursery rhyme, with Humbi Bear and his friends! Hazel plays Mary and her little friend Pip plays the lamb who follows her all the way to Grandpa Owl's woodland school.",
+  "thumbnail_text": "Little Lamb",
+  "thumbnail_object": "a fluffy white toy lamb",
+  "music_style": [
+    "gentle cheerful classic nursery rhyme, warm and friendly",
+    "moderate tempo, about 100 beats per minute",
+    "soft piano, glockenspiel and ukulele"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 16,
+      "lines": [
+        "Mary had a little lamb, little lamb, little lamb,",
+        "Mary had a little lamb, its fleece was white as snow.",
+        "And everywhere that Mary went, Mary went, Mary went,",
+        "Everywhere that Mary went, the lamb was sure to go."
+      ],
+      "scene": "on the sunny green meadow of Honey Hollow with soft flowers, Hazel the little hedgehog girl with her round glasses walks along a path and Pip the little grey bunny in a fluffy white lamb costume hops happily right behind her, the bear waves from the side, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 16,
+      "lines": [
+        "It followed her to school one day, school one day, school one day,",
+        "It followed her to school one day, which was against the rule.",
+        "It made the children laugh and play, laugh and play, laugh and play,",
+        "It made the children laugh and play to see a lamb at school."
+      ],
+      "scene": "in a cozy little woodland school room with a round window, small wooden desks and a green chalkboard with simple drawings and no writing, Pip the little grey bunny in a fluffy white lamb costume peeks in at the door while Hazel sits at her little desk, the bear and Finn the fox at the next desks laugh happily, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 16,
+      "lines": [
+        "And so the teacher turned it out, turned it out, turned it out,",
+        "And so the teacher turned it out, but still it lingered near.",
+        "And waited patiently about, patiently about, patiently about,",
+        "And waited patiently about till Mary did appear."
+      ],
+      "scene": "outside the little woodland school under a big round tree, Pip the little grey bunny in a fluffy white lamb costume waits patiently on the grass and looks at the school door, Grandpa Owl with his round golden glasses smiles kindly from the doorway, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 16,
+      "lines": [
+        "\"Why does the lamb love Mary so, Mary so, Mary so?\"",
+        "\"Why does the lamb love Mary so?\" the eager children cry.",
+        "\"Why, Mary loves the lamb, you know, lamb, you know, lamb, you know,\"",
+        "\"Why, Mary loves the lamb, you know,\" the teacher did reply."
+      ],
+      "scene": "outside the little woodland school, Hazel the hedgehog girl comes out of the door and gives Pip the little grey bunny in a fluffy white lamb costume a warm hug, the bear and Finn ask Grandpa Owl, who answers with a gentle smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 16,
+      "lines": [
+        "Mary had a little lamb, little lamb, little lamb,",
+        "Mary had a little lamb, its fleece was white as snow.",
+        "And everywhere that Mary went, Mary went, Mary went,",
+        "Everywhere that Mary went, the lamb was sure to go."
+      ],
+      "scene": "on the sunny green meadow of Honey Hollow with soft flowers, Hazel the little hedgehog girl with her round glasses walks along a path and Pip the little grey bunny in a fluffy white lamb costume hops happily right behind her, the bear waves from the side, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 6",
+      "duration_sec": 16,
+      "lines": [
+        "It followed her to school one day, school one day, school one day,",
+        "It followed her to school one day, which was against the rule.",
+        "It made the children laugh and play, laugh and play, laugh and play,",
+        "It made the children laugh and play to see a lamb at school."
+      ],
+      "scene": "in a cozy little woodland school room with a round window, small wooden desks and a green chalkboard with simple drawings and no writing, Pip the little grey bunny in a fluffy white lamb costume peeks in at the door while Hazel sits at her little desk, the bear and Finn the fox at the next desks laugh happily, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 7",
+      "duration_sec": 16,
+      "lines": [
+        "And so the teacher turned it out, turned it out, turned it out,",
+        "And so the teacher turned it out, but still it lingered near.",
+        "And waited patiently about, patiently about, patiently about,",
+        "And waited patiently about till Mary did appear."
+      ],
+      "scene": "outside the little woodland school under a big round tree, Pip the little grey bunny in a fluffy white lamb costume waits patiently on the grass and looks at the school door, Grandpa Owl with his round golden glasses smiles kindly from the doorway, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 8",
+      "duration_sec": 16,
+      "lines": [
+        "\"Why does the lamb love Mary so, Mary so, Mary so?\"",
+        "\"Why does the lamb love Mary so?\" the eager children cry.",
+        "\"Why, Mary loves the lamb, you know, lamb, you know, lamb, you know,\"",
+        "\"Why, Mary loves the lamb, you know,\" the teacher did reply."
+      ],
+      "scene": "outside the little woodland school, Hazel the hedgehog girl comes out of the door and gives Pip the little grey bunny in a fluffy white lamb costume a warm hug, the bear and Finn ask Grandpa Owl, who answers with a gentle smile, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "gentle glockenspiel ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}

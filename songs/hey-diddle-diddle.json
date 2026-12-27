@@ -1,0 +1,137 @@
+{
+  "id": "hey-diddle-diddle",
+  "title": "Hey Diddle Diddle",
+  "classic": true,
+  "classic_order": 12,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme, printed 1765; melody James William Elliott, 1870 (public domain)",
+  "melody": "the well-known traditional melody of Hey Diddle Diddle (James William Elliott, 1870)",
+  "language": "en",
+  "learning_goal": "Silly fun with words and pictures: a fiddle, a jumping cow, a laughing dog and a running dish and spoon",
+  "tags": [
+    "hey diddle diddle",
+    "hey diddle diddle nursery rhyme",
+    "hey diddle diddle song for kids",
+    "the cow jumped over the moon",
+    "classic nursery rhymes",
+    "nursery rhymes for kids"
+  ],
+  "description_hook": "Sing \"Hey Diddle Diddle\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi and his friends put on a puppet show: the cat plays the fiddle, the cow jumps over the moon and the dish runs away with the spoon.",
+  "thumbnail_text": "Hey Diddle",
+  "thumbnail_object": "a big friendly golden crescent moon with a gentle smile",
+  "music_style": [
+    "playful, cheerful classic nursery rhyme in a bouncy 6/8 feel",
+    "moderate tempo",
+    "violin, glockenspiel, ukulele and soft piano"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 24,
+      "lines": [
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon.",
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon."
+      ],
+      "scene": "in the cozy playroom of the bear family hut with a small wooden puppet theatre with soft red curtains, the bear stands behind the little puppet theatre and holds up a soft cat hand puppet with a tiny toy fiddle, Pip the little grey bunny and Hazel the hedgehog watch and smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 24,
+      "lines": [
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon.",
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon."
+      ],
+      "scene": "in the cozy playroom of the bear family hut with a small wooden puppet theatre with soft red curtains, a soft cow hand puppet jumps over a big paper crescent moon on a stick, the bear laughs behind the theatre, Pip and Hazel clap, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 24,
+      "lines": [
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon.",
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon."
+      ],
+      "scene": "in the cozy playroom of the bear family hut with a small wooden puppet theatre with soft red curtains, a soft little dog hand puppet laughs on the puppet stage, Finn the fox moves it from behind the curtain, the bear giggles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 24,
+      "lines": [
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon.",
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon."
+      ],
+      "scene": "in the cozy playroom of the bear family hut with a small wooden puppet theatre with soft red curtains, a smiling toy dish and a smiling toy spoon run across the little puppet stage, the bear and Finn move them, the friends laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 24,
+      "lines": [
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon.",
+        "Hey diddle diddle,",
+        "The cat and the fiddle,",
+        "The cow jumped over the moon;",
+        "The little dog laughed",
+        "To see such sport,",
+        "And the dish ran away with the spoon."
+      ],
+      "scene": "in the cozy playroom of the bear family hut with a small wooden puppet theatre with soft red curtains, all the puppets bow on the little stage, the bear, Finn, Pip and Hazel take a bow too and wave, warm cozy light, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short playful fiddle ending"
+      ]
+    }
+  ],
+  "created": "2026-12-28",
+  "written_by": "studio"
+}

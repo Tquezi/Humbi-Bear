@@ -1,0 +1,147 @@
+{
+  "id": "row-row-row-your-boat",
+  "title": "Row Row Row Your Boat",
+  "classic": true,
+  "classic_order": 4,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme, first printed 1852, melody published 1881 (public domain)",
+  "melody": "the well-known traditional melody of Row Row Row Your Boat",
+  "language": "en",
+  "learning_goal": "Rowing together with gentle arm movements: forward and back, slow and steady, with a friend",
+  "tags": [
+    "row row row your boat",
+    "row row row your boat nursery rhyme",
+    "row your boat song for kids",
+    "nursery rhymes for kids",
+    "boat song for toddlers",
+    "classic nursery rhymes"
+  ],
+  "description_hook": "Sing \"Row Row Row Your Boat\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi and Finn row a little wooden boat gently down the stream, and Dot swims along beside them.",
+  "thumbnail_text": "Row Row",
+  "thumbnail_object": "a little wooden rowing boat with two small oars",
+  "music_style": [
+    "gentle, flowing classic nursery rhyme in a soft 6/8 rowing sway",
+    "moderate tempo",
+    "soft acoustic guitar, glockenspiel and light piano"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 18,
+      "lines": [
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream.",
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream."
+      ],
+      "scene": "on the calm little stream of Honey Hollow with soft green banks, flowers and the little wooden bridge, gentle ripples, the bear and Finn the fox in his mint-green scarf sit in a small round wooden rowing boat, each holding a little oar, rowing gently and smiling, both wear small orange life jackets, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 18,
+      "lines": [
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream.",
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream."
+      ],
+      "scene": "on the calm little stream of Honey Hollow with soft green banks, flowers and the little wooden bridge, gentle ripples, the small wooden boat with the bear and Finn in their orange life jackets glides gently under the little wooden bridge, Hazel the hedgehog waves from the bridge, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 18,
+      "lines": [
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream.",
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream."
+      ],
+      "scene": "on the calm little stream of Honey Hollow with soft green banks, flowers and the little wooden bridge, gentle ripples, Dot the little yellow duck in her sky-blue hat swims happily next to the small wooden boat, the bear and Finn in their orange life jackets row and laugh, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 18,
+      "lines": [
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream.",
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream."
+      ],
+      "scene": "on the calm little stream of Honey Hollow with soft green banks, flowers and the little wooden bridge, gentle ripples, the small wooden boat with the bear and Finn in their orange life jackets floats past water lilies and tall reeds, little dragonflies fly by, calm and dreamy, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 18,
+      "lines": [
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream.",
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream."
+      ],
+      "scene": "on the calm little stream of Honey Hollow with soft green banks, flowers and the little wooden bridge, gentle ripples, the small wooden boat reaches the soft grassy bank, Papa Bear in his cozy sky-blue knitted sweater helps the bear and Finn step out, Dot waves from the water, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 6",
+      "duration_sec": 18,
+      "lines": [
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream.",
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream."
+      ],
+      "scene": "on the calm little stream of Honey Hollow with soft green banks, flowers and the little wooden bridge, gentle ripples, the bear and Finn the fox in his mint-green scarf sit in a small round wooden rowing boat, each holding a little oar, rowing gently and smiling, both wear small orange life jackets, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 7",
+      "duration_sec": 18,
+      "lines": [
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream.",
+        "Row, row, row your boat",
+        "Gently down the stream,",
+        "Merrily, merrily, merrily, merrily,",
+        "Life is but a dream."
+      ],
+      "scene": "on the calm little stream of Honey Hollow with soft green banks, flowers and the little wooden bridge, gentle ripples, the small wooden boat with the bear and Finn in their orange life jackets glides gently under the little wooden bridge, Hazel the hedgehog waves from the bridge, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "gentle soft guitar ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "are-you-sleeping-brother-john",
+  "title": "Are You Sleeping Brother John",
+  "classic": true,
+  "classic_order": 10,
+  "image_style": "gemini",
+  "source": "traditional: French round 'Frère Jacques' (printed about 1780), English words 19th century (public domain)",
+  "melody": "the well-known traditional melody of Are You Sleeping, Brother John (Frère Jacques)",
+  "language": "en",
+  "learning_goal": "Waking up in the morning: a sleepy friend, ringing morning bells and getting up for a new day",
+  "tags": [
+    "are you sleeping brother john",
+    "frere jacques",
+    "are you sleeping song for kids",
+    "morning song for toddlers",
+    "classic nursery rhymes",
+    "nursery rhymes for kids"
+  ],
+  "description_hook": "Sing \"Are You Sleeping Brother John\", the traditional nursery rhyme, with Humbi Bear and his friends! Finn is still fast asleep after a sleepover, so Humbi rings a little morning bell to wake him up.",
+  "thumbnail_text": "Brother John",
+  "thumbnail_object": "a small shiny golden hand bell",
+  "music_style": [
+    "gentle cheerful classic nursery rhyme, warm and friendly",
+    "moderate tempo",
+    "soft piano, glockenspiel, small bells and ukulele"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 26,
+      "lines": [
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong.",
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong."
+      ],
+      "scene": "in a cozy bedroom of the bear family hut in the early morning, soft golden sunlight through a round window, Finn the fox in his mint-green scarf is fast asleep in a little bed under a soft quilt, the bear tiptoes in and peeks at him with a smile, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 26,
+      "lines": [
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong.",
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong."
+      ],
+      "scene": "in a cozy bedroom of the bear family hut in the early morning, soft golden sunlight through a round window, the bear holds a small shiny golden hand bell and rings it gently next to Finn's bed, Finn still sleeps with a happy face, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 26,
+      "lines": [
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong.",
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong."
+      ],
+      "scene": "in a cozy bedroom of the bear family hut in the early morning, soft golden sunlight through a round window, Finn the fox opens one eye and yawns, the bear laughs and rings the little golden bell again, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 26,
+      "lines": [
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong.",
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong."
+      ],
+      "scene": "in a cozy bedroom of the bear family hut in the early morning, soft golden sunlight through a round window, Finn the fox sits up in bed and stretches his arms, the bear waves good morning, the sun shines in, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 26,
+      "lines": [
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong.",
+        "Are you sleeping, are you sleeping,",
+        "Brother John, Brother John?",
+        "Morning bells are ringing, morning bells are ringing,",
+        "Ding, dang, dong. Ding, dang, dong."
+      ],
+      "scene": "at the breakfast table in the cozy bear family kitchen in the morning, the bear and Finn the fox eat porridge together, Mama Bear in her peach apron pours warm milk, the little golden bell stands on the table, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "gentle soft bell ending"
+      ]
+    }
+  ],
+  "created": "2026-12-28",
+  "written_by": "studio"
+}
