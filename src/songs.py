@@ -266,12 +266,25 @@ def songs_since_lullaby(catalog: list[dict], state: dict) -> int:
     return 10**6
 
 
+CLASSIC_REJECT_LIMIT = 3
+
+
 def pending_songs(catalog: list[dict], state: dict,
                   focus: dict | None = None,
                   images_cfg: dict | None = None,
                   schedule: dict | None = None) -> list[dict]:
+    # Klassiker, die der Musikdienst nur abgelehnt hat (Pruefung schwankt),
+    # bekommen an bis zu CLASSIC_REJECT_LIMIT Liedtagen einen neuen Versuch
+    classic_ids = {s["id"] for s in catalog if is_classic(s)}
+    rejected: dict[str, int] = {}
+    for e in state["failed"]:
+        if (e["id"] in classic_ids
+                and "abgelehnt" in str(e.get("reason", ""))):
+            rejected[e["id"]] = rejected.get(e["id"], 0) + 1
     done = ({e["id"] for e in state["published"]}
-            | {e["id"] for e in state["failed"]}
+            | {e["id"] for e in state["failed"]
+               if not (e["id"] in rejected
+                       and rejected[e["id"]] < CLASSIC_REJECT_LIMIT)}
             | {e["id"] for e in state.get("pending_uploads", [])})
     if focus is None or images_cfg is None or schedule is None:
         try:

@@ -238,51 +238,24 @@ def _rejected(resp: requests.Response) -> bool:
                               "copyright", "terms of service"))
 
 
-def _remember_suggestion(resp: requests.Response, song: dict) -> None:
-    """Stilvorschlag des Musikdienstes (composition_plan_suggestion) fuer
-    den naechsten Versuch merken (nur globale Stile, nie Liedzeilen)."""
-    try:
-        sug = (resp.json().get("detail") or {}).get("data", {}).get(
-            "composition_plan_suggestion") or {}
-    except (ValueError, AttributeError):
-        sug = {}
-    pos = [str(x) for x in sug.get("positive_global_styles") or [] if x]
-    if pos:
-        song["_suggested_styles"] = {
-            "positive": pos,
-            "negative": [str(x) for x in
-                         sug.get("negative_global_styles") or [] if x]}
-        print("  Vorschlag des Musikdienstes: " + "; ".join(pos)[:300])
-
-
 def _plan_variants(plan: dict, song: dict, settings: dict):
     """Klassiker: lehnt der Musikdienst den Auftrag ab (z. B.
     "copyrighted_material_detected", obwohl Text und Melodie gemeinfrei
-    sind), weitere Versuche mit gleichen Liedzeilen und vorsichtigerer
-    Beschreibung: 1. unveraendert (die Pruefung schwankt), 2. Stilvorschlag
-    des Dienstes, 3. ohne Liednamen in der Stilbeschreibung."""
+    sind), bis zu CLASSIC_TRIES Versuche mit demselben Auftrag: die Pruefung
+    schwankt (Probe 28.12.2026: derselbe Auftrag wie am 9.12. erst
+    abgelehnt, spaeter angenommen) und Ablehnungen kosten nichts.
+    Bewusst KEINE vorsichtigere Beschreibung ohne Liednamen: damit kam in
+    der Probe eine neue Melodie heraus, ein Klassiker braucht aber die
+    bekannte. Bleibt es bei der Ablehnung, wird der Klassiker an diesem Tag
+    uebersprungen (SongError, spaeter neuer Versuch: songs.pending_songs)."""
     yield plan
-    if not song.get("melody"):
-        return
-    yield plan
-    sug = song.pop("_suggested_styles", None)
-    own = list(song.get("music_style", []))
-    if sug:
-        yield {**plan,
-               "positive_global_styles": sug["positive"] + own,
-               "negative_global_styles": (sug["negative"]
-                                          or plan["negative_global_styles"])}
-    music = settings["music"]
-    neutral = ["sung to a simple, very old traditional public-domain "
-               "nursery rhyme melody in its usual well-known form",
-               "children's nursery rhyme",
-               "clear warm friendly female vocal, every word easy to "
-               "understand"]
-    neutral += [x for x in music["global_styles"]
-                if "catchy" not in x.lower() and x not in neutral]
-    yield {**plan,
-           "positive_global_styles": neutral + own,
-           "negative_global_styles": list(music["negative_styles"])}
+    if song.get("melody"):
+        for _ in range(CLASSIC_TRIES - 1):
+            yield plan
+
+
+CLASSIC_TRIES = 4
+
 
 def generate_song_audio(song: dict, settings: dict, out_dir: Path) -> dict:
     """
@@ -304,19 +277,16 @@ def generate_song_audio(song: dict, settings: dict, out_dir: Path) -> dict:
         for attempt, p in enumerate(_plan_variants(plan, song, settings)):
             if attempt:
                 print(f"  Musikdienst hat abgelehnt, Versuch {attempt + 1} "
-                      "mit vorsichtigerer Stilbeschreibung (Text bleibt)...")
+                      f"von {CLASSIC_TRIES} mit demselben Auftrag...")
             body = {
                 "composition_plan": p,
                 "model_id": music["model_id"],
                 "with_timestamps": True,
             }
             resp = _post_with_retry(body, music)
-            if not _rejected(resp) or not song.get("melody"):
+            if not _rejected(resp):
                 break
-            # Ablehnungen kosten nichts; die Liedzeilen bleiben gleich,
-            # nur die Stilbeschreibung wird vorsichtiger (siehe
-            # _plan_variants). Vorschlag des Dienstes merken.
-            _remember_suggestion(resp, song)
+            time.sleep(5)
         text_l = resp.text.lower()
         if _rejected(resp):
             # Inhalt abgelehnt (z. B. Liedtext) -> dieses Lied ueberspringen
