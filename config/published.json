@@ -1795,15 +1795,22 @@
         "url": "https://www.tiktok.com/@humbibear/video/7723604929553698087",
         "status": "published"
       }
+    },
+    {
+      "id": "glow-little-fireflies",
+      "title": "Glow, Little Fireflies",
+      "video_id": "_o6Vw0XPLS4",
+      "date": "2026-12-27T13:33:23+00:00",
+      "tiktok": {
+        "post_id": "6b3113a5371c1738637584ce",
+        "url": "https://www.tiktok.com/@humbibear/video/7723976517469883681",
+        "status": "published"
+      }
     }
   ],
   "failed": [],
   "pending_uploads": [],
   "attempts": [
-    {
-      "id": "bubble-bath-time",
-      "date": "2026-10-04T13:53:52+00:00"
-    },
     {
       "id": "i-love-my-family",
       "date": "2026-10-04T18:05:43+00:00"
@@ -2599,6 +2606,10 @@
     {
       "id": "wave-bye-from-the-window",
       "date": "2026-12-26T13:27:51+00:00"
+    },
+    {
+      "id": "glow-little-fireflies",
+      "date": "2026-12-27T13:27:47+00:00"
     }
   ],
   "compilations": [
