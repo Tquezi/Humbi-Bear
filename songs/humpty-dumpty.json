@@ -1,0 +1,117 @@
+{
+  "id": "humpty-dumpty",
+  "title": "Humpty Dumpty",
+  "classic": true,
+  "classic_order": 6,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme, first printed 1803; melody James William Elliott, 1870 (public domain)",
+  "melody": "the well-known traditional melody of Humpty Dumpty (James William Elliott, 1870)",
+  "language": "en",
+  "learning_goal": "Careful play and helping: building a wall, being gentle, and trying together when something breaks",
+  "tags": [
+    "humpty dumpty",
+    "humpty dumpty nursery rhyme",
+    "humpty dumpty song for kids",
+    "nursery rhymes for kids",
+    "classic nursery rhymes",
+    "toddler songs"
+  ],
+  "description_hook": "Sing \"Humpty Dumpty\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi and his friends play Humpty Dumpty with a smiling toy egg, a wall of toy blocks and soft cushions.",
+  "thumbnail_text": "Humpty Dumpty",
+  "thumbnail_object": "a big round toy egg with a painted smiling face",
+  "music_style": [
+    "gentle cheerful classic nursery rhyme, warm and playful",
+    "moderate tempo, about 96 beats per minute",
+    "soft piano, ukulele, glockenspiel and light pizzicato strings"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 24,
+      "lines": [
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again.",
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug, big soft cushions and colourful wooden toy blocks, a big round toy egg with a painted friendly smiling face, made of two halves that click together sits on top of a low wall of colourful toy blocks, the bear kneels beside it and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 24,
+      "lines": [
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again.",
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug, big soft cushions and colourful wooden toy blocks, the toy egg with the painted smiling face wobbles and tumbles softly off the low block wall onto a big soft cushion, its two halves come apart, the bear covers his mouth in surprise, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 24,
+      "lines": [
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again.",
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug, big soft cushions and colourful wooden toy blocks, Finn the fox and Benny the beaver wear paper crowns and ride little wooden hobby horses around the cushion like the king's horses and men, the bear laughs, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 24,
+      "lines": [
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again.",
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug, big soft cushions and colourful wooden toy blocks, Benny the beaver with his tool belt, Finn in his paper crown and the bear look closely at the two halves of the toy egg on the cushion and try to put them together, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 24,
+      "lines": [
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again.",
+        "Humpty Dumpty sat on a wall,",
+        "Humpty Dumpty had a great fall.",
+        "All the king's horses and all the king's men",
+        "Couldn't put Humpty together again."
+      ],
+      "scene": "in the bright cozy playroom of the bear family hut with a soft rug, big soft cushions and colourful wooden toy blocks, Papa Bear in his cozy sky-blue knitted sweater kneels down and shows the bear how the two toy egg halves click together, the smiling toy egg sits safely on the soft rug, everyone cheers, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "gentle cheerful ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}

@@ -127,3 +127,41 @@ def line_timings(song: dict, windows: list[dict],
         result.append({"text": line["text"], "start": wlist[0]["start"],
                        "end": wlist[-1]["end"], "words": wlist})
     return result
+
+
+def align_windows(windows: list[dict], lines: list[dict],
+                  lead: float = 0.4) -> list[dict]:
+    """Abschnittsgrenzen an den echten Gesang anpassen: ein gesungener
+    Abschnitt beginnt kurz (lead) vor seiner ersten Liedzeile. Vorher waren
+    die Grenzen nur die geplanten Dauern, auf die Audiolaenge skaliert; singt
+    der Musikdienst schneller oder wurden Musik-Pausen gekuerzt
+    (src/gaps.py), passten Bild und Kapitel nicht mehr zum Gesang.
+    lines muss in derselben Reihenfolge wie die Zeilen der Abschnitte sein
+    (line_timings). Passt die Zeilenzahl nicht, bleibt alles wie es ist."""
+    counts = [len(w["section"].get("lines", [])) for w in windows]
+    if not lines or sum(counts) != len(lines):
+        return windows
+    out = [dict(w) for w in windows]
+    idx = 0
+    starts: list[float] = []
+    sung_end = 0.0                 # Ende der letzten Zeile davor
+    for w, n in zip(out, counts):
+        if n:
+            starts.append(max(0.0, lines[idx]["start"] - lead))
+            sung_end = lines[idx + n - 1]["end"]
+        else:
+            # Instrumental (Intro/Outro): nie mitten in den Gesang davor
+            starts.append(max(w["start"], sung_end + 0.3) if idx else
+                          w["start"])
+        idx += n
+    end = out[-1]["end"]
+    prev = 0.0
+    for i, w in enumerate(out):
+        w["start"] = min(max(prev, starts[i]), end - 0.5)
+        prev = w["start"]
+    out[0]["start"] = 0.0
+    for i in range(len(out) - 1):
+        out[i]["end"] = max(out[i]["start"] + 0.5, out[i + 1]["start"])
+        out[i + 1]["start"] = out[i]["end"]
+    out[-1]["end"] = max(end, out[-1]["start"] + 0.5)
+    return out

@@ -72,6 +72,14 @@ def build_composition_plan(song: dict, settings: dict) -> dict:
     else:
         positive = list(music["global_styles"])
         negative = list(music["negative_styles"])
+    # Klassiker (bekannte gemeinfreie Kinderlieder): ausdruecklich die
+    # bekannte traditionelle Melodie statt einer neu erfundenen
+    # (settings.json -> music.classic_styles, Feld "melody" im Lied).
+    if song.get("melody"):
+        positive = ([f"sung to {song['melody']}"]
+                    + list(music.get("classic_styles") or [])
+                    + [p for p in positive if "catchy" not in p.lower()])
+        negative = negative + list(music.get("classic_negative_styles") or [])
     return {
         "positive_global_styles": positive + list(song.get("music_style", [])),
         "negative_global_styles": negative,

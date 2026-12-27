@@ -1,0 +1,161 @@
+{
+  "id": "hickory-dickory-dock",
+  "title": "Hickory Dickory Dock",
+  "classic": true,
+  "classic_order": 7,
+  "image_style": "gemini",
+  "source": "traditional: nursery rhyme, first printed 1744 (public domain)",
+  "melody": "the well-known traditional melody of Hickory Dickory Dock",
+  "language": "en",
+  "learning_goal": "Up and down, tick and tock: moving with the rhythm, up and down, and hearing the clock strike one",
+  "tags": [
+    "hickory dickory dock",
+    "hickory dickory dock nursery rhyme",
+    "hickory dickory dock song for kids",
+    "nursery rhymes for kids",
+    "clock song for toddlers",
+    "classic nursery rhymes"
+  ],
+  "description_hook": "Sing \"Hickory Dickory Dock\", the traditional nursery rhyme, with Humbi Bear and his friends! Milo the little mouse runs up the tall clock in Humbi's home, and down again when the clock strikes one!",
+  "thumbnail_text": "Hickory Dickory",
+  "thumbnail_object": "a tall wooden grandfather clock with a friendly face",
+  "music_style": [
+    "playful bouncy classic nursery rhyme with a tick-tock feel",
+    "moderate tempo, about 104 beats per minute",
+    "wood block tick-tock, pizzicato strings, glockenspiel and soft piano"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 19,
+      "lines": [
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock.",
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock."
+      ],
+      "scene": "inside the cozy bear family hut next to a tall old wooden grandfather clock with a round friendly clock face and a golden pendulum, Milo the little mouse with his red backpack runs up the side of the tall clock, the bear watches with big surprised eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 19,
+      "lines": [
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock.",
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock."
+      ],
+      "scene": "inside the cozy bear family hut next to a tall old wooden grandfather clock with a round friendly clock face and a golden pendulum, Milo the little mouse sits on top of the tall clock and waves, the golden pendulum swings, the bear swings his arms like the pendulum, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 19,
+      "lines": [
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock.",
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock."
+      ],
+      "scene": "inside the cozy bear family hut next to a tall old wooden grandfather clock with a round friendly clock face and a golden pendulum, the clock strikes one with a soft golden glow around the clock face, Milo the little mouse slides happily down the side of the clock, the bear laughs, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 19,
+      "lines": [
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock.",
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock."
+      ],
+      "scene": "inside the cozy bear family hut next to a tall old wooden grandfather clock with a round friendly clock face and a golden pendulum, the bear and Milo the little mouse stand side by side and stretch up high, then crouch down low, playing up and down next to the tall clock, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 19,
+      "lines": [
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock.",
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock."
+      ],
+      "scene": "inside the cozy bear family hut next to a tall old wooden grandfather clock with a round friendly clock face and a golden pendulum, the bear sits on the soft rug with Milo the little mouse on his paw, both smile up at the friendly clock face, Mama Bear in her peach apron smiles nearby, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 6",
+      "duration_sec": 19,
+      "lines": [
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock.",
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock."
+      ],
+      "scene": "inside the cozy bear family hut next to a tall old wooden grandfather clock with a round friendly clock face and a golden pendulum, Milo the little mouse with his red backpack runs up the side of the tall clock, the bear watches with big surprised eyes, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 7",
+      "duration_sec": 19,
+      "lines": [
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock.",
+        "Hickory, dickory, dock,",
+        "The mouse ran up the clock;",
+        "The clock struck one,",
+        "The mouse ran down,",
+        "Hickory, dickory, dock."
+      ],
+      "scene": "inside the cozy bear family hut next to a tall old wooden grandfather clock with a round friendly clock face and a golden pendulum, Milo the little mouse sits on top of the tall clock and waves, the golden pendulum swings, the bear swings his arms like the pendulum, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short playful tick-tock ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}

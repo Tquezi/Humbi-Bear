@@ -54,11 +54,11 @@ from src import songs as songlib
 from src import upload_budget as budget
 from src.brand_assets import font, hex_rgb
 from src.config import OUTPUT_DIR, load_settings
-from src.lyrics_timing import line_timings, section_windows
+from src.lyrics_timing import align_windows, line_timings, section_windows
 from src.metadata import build_metadata, build_short_metadata, tiktok_caption
 from src.secrets_env import load_secrets_env
 from src.subtitles import build_ass
-from src.thumbnail_generator import short_cover, song_thumbnail
+from src.thumbnail_generator import short_cover, song_thumbnail, thumb_text
 from src.shorts import song_short
 from src.video_assembler import render_video
 
@@ -158,8 +158,15 @@ def produce(song: dict, settings: dict, demo: bool) -> dict:
                 raise songlib.SongError(
                     f"Lied nur {music['duration']:.1f} s lang")
 
+    # Lange Musik-Pausen mitten im Lied kuerzen (src/gaps.py)
+    if not demo:
+        from src.gaps import close_gaps
+        music = close_gaps(music, settings, work)
+
     windows = section_windows(song, music["duration"])
     lines = line_timings(song, windows, music["words"])
+    # Bildwechsel und Kapitel an den echten Gesang anpassen
+    windows = align_windows(windows, lines)
     opening = None
     if fast:
         cut = fast_start.trim_point(song, music, settings)
@@ -201,7 +208,7 @@ def produce(song: dict, settings: dict, demo: bool) -> dict:
             try:
                 # Vorschaubild 9:16 aus dem Thumbnail-Bild statt Standbild
                 short["thumbnail"] = short_cover(
-                    th["base"], song["title"], settings,
+                    th["base"], thumb_text(song, settings), settings,
                     work / f"{song['id']}_short.jpg", th["chars"])
             except Exception as e:  # noqa: BLE001
                 print(f"  Short-Vorschaubild: Standbild bleibt ({e})")
@@ -719,6 +726,23 @@ def main() -> int:
     if (args.song or "").strip().lower().startswith("weekly-probe:"):
         return weekly_probe(args.song.split(":", 1)[1].strip().lower(),
                             settings, state, catalog)
+
+    # Probe eines einzelnen Liedes: --song song-probe:<song-id> (auch ueber
+    # "Run workflow", Feld song). Erzeugt Gesang, Bilder, Video, Thumbnail
+    # und youtube.json (Ergebnis 2 Tage unter Artifacts). Kein Upload, kein
+    # Lieder-Archiv, kein Short/Telegram, kein Eintrag in published.json.
+    if (args.song or "").strip().lower().startswith("song-probe:"):
+        sid = args.song.split(":", 1)[1].strip()
+        song = next((s for s in catalog if s["id"] == sid), None)
+        if not song:
+            print(f"Probe: Song-ID '{sid}' nicht gefunden.")
+            return 1
+        probe_settings = json.loads(json.dumps(settings))
+        probe_settings.setdefault("shorts", {})["enabled"] = False
+        result = produce(song, probe_settings, args.demo)
+        print(f"Probe fertig (kein Upload): {result['video']}, "
+              f"{result['thumbnail']}")
+        return 0
 
     # Probe eines Sonder-Sammelvideos: --song compilation-probe:<key>
     # (auch ueber "Run workflow", Feld song). Nur bauen, kein Upload,

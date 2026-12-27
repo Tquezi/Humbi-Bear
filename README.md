@@ -6,6 +6,20 @@ Die Pipeline erstellt jeden Tag **3 Videos mit verschiedenen Liedern** und lädt
 (über Zernio, sonst per Telegram aufs Handy). Alles läuft in GitHub Actions, dein PC muss
 nicht an sein.
 
+> **Kanal-Umbau 28.12.2026 (gilt vor allem anderen hier):**
+> - **Rhythmus:** 1 Lied an 4 Tagen pro Woche (Mo, Mi, Fr, So), Zeitfenster 13:00 UTC
+>   (= morgens an der US-Ostküste). Einstellung `schedule.weekdays` / `slot_hours_utc`.
+> - **Klassiker:** gemeinfreie Kinderlieder mit Humbi (`songs/*.json` mit `"classic": true`)
+>   im Muster `schedule.classic_pattern` = `CCO` (2 Klassiker, dann 1 anderes Lied).
+> - **Geschichten pausiert:** `stories.enabled` = `false` (auf `true` stellen = wieder an).
+> - **Schlaflied-Video am Sonntag aus:** `lullaby.enabled` = `false`.
+> - **Titel:** Vorlagen in `titles` (Klassiker / eigene Lieder), höchstens 100 Zeichen.
+> - **Thumbnails:** großes Humbi-Gesicht, ein Gegenstand, höchstens 2 Wörter (`thumbnails`).
+> - **Start:** Humbi sofort im Bild, Gesang sofort; lange Musik-Pausen werden gekürzt
+>   (`music.max_gap_sec`, `src/gaps.py`).
+> - **Sammelvideo:** samstags 15–30 Minuten mit klarem Thema, höchstens 30 % gleiche Lieder
+>   wie ein früheres, alte und neue Lieder nie gemischt.
+
 ## So entsteht ein Video
 
 ```

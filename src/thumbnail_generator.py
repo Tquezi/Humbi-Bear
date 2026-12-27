@@ -98,6 +98,35 @@ def short_title(title: str, max_words: int = MAX_WORDS) -> str:
     return " ".join(cut)
 
 
+_WEAK = _STOP | {"every", "each", "some", "this", "that", "little",
+                 "bear", "bear's", "humbi", "humbi's", "time", "song"}
+
+
+def thumb_text(song: dict, settings: dict | None = None) -> str:
+    """Thumbnail-Text (Owner-Regel 28.12.2026): hoechstens
+    thumbnails.max_words Woerter (Standard 2). Feld thumbnail_text im Lied
+    gewinnt, sonst die zwei wichtigsten Woerter des Titels."""
+    n = int(((settings or {}).get("thumbnails") or {}).get("max_words", 2))
+    own = str(song.get("thumbnail_text") or "").strip()
+    if own:
+        # "&" und aehnliche Zeichen zaehlen nicht als Wort ("Jack & Jill")
+        out, k = [], 0
+        for tok in own.split():
+            if re.search(r"\w", tok):
+                if k == n:
+                    break
+                k += 1
+            out.append(tok)
+        return " ".join(out).rstrip(" &+-")
+    t = short_title(song.get("title", ""), max_words=n)
+    words = re.sub(r"[,!?.]", "", t).split()
+    if len(words) <= n:
+        return " ".join(words)
+    strong = [w for w in words if w.lower() not in _WEAK]
+    pick = strong[:n] if len(strong) >= n else words[:n]
+    return " ".join(pick)
+
+
 # --------------------------------------------------------------------------
 # Geometrie
 # --------------------------------------------------------------------------
@@ -336,10 +365,13 @@ def _scenes(song: dict) -> list[tuple[str, str]]:
     return out
 
 
-def thumbnail_friend(song: dict) -> str | None:
+def thumbnail_friend(song: dict, settings: dict | None = None) -> str | None:
     """Hoechstens ein Freund: die Figur, die im Lied am haeufigsten
-    vorkommt."""
+    vorkommt. Seit 28.12.2026 Standard: kein Freund, nur Humbi gross
+    (settings.json -> thumbnails.friend true = wieder mit Freund)."""
     from .image_generator import gemini_characters
+    if not ((settings or {}).get("thumbnails") or {}).get("friend", False):
+        return None
     if song.get("thumbnail_characters") is not None:
         figs = [f for f in song["thumbnail_characters"] if f != "humbi"]
         return figs[0] if figs else None
@@ -359,40 +391,51 @@ def thumbnail_motif(song: dict) -> str:
     return chorus.strip()
 
 
+def thumbnail_object(song: dict) -> str:
+    """Der eine Gegenstand im Thumbnail (Feld thumbnail_object im Lied),
+    sonst eine Bitte an Gemini, selbst den passendsten zu waehlen."""
+    if song.get("thumbnail_object"):
+        return str(song["thumbnail_object"]).strip()
+    goal = song.get("learning_goal", "")
+    return ("one single simple object that best stands for the song "
+            f"\"{song['title']}\"" + (f" (about: {goal})" if goal else "")
+            + ", for example a toy, a fruit, a vehicle or an animal toy")
+
+
 def build_thumbnail_prompt(song: dict, friend: str | None) -> str:
+    """Owner-Regel 28.12.2026: ein grosses, froehliches Humbi-Gesicht, ein
+    Gegenstand, ruhiger Hintergrund mit Platz fuer hoechstens zwei Woerter."""
     from .image_generator import GEMINI_MASCOT, GEMINI_STYLE
     who = ("the little bear cub with headphones from the first attached "
            "reference image")
     friend_txt = ""
     if friend:
         nice = friend.replace("_", " ").title()
-        friend_txt = (f" Next to him, slightly behind, {nice} from the second "
-                      "attached reference image, also with a warm, friendly "
-                      "smile and looking exactly like the reference.")
-    goal = song.get("learning_goal", "")
+        friend_txt = (f" Next to him, smaller and slightly behind, {nice} from "
+                      "the second attached reference image, also smiling and "
+                      "looking exactly like the reference.")
     return (
         "Create an image. A YouTube thumbnail illustration for a toddler "
-        f"song called \"{song['title']}\""
-        + (f" (about: {goal})" if goal else "") + ". "
-        f"Close-up shot: {who}, big in the frame (head and upper body), "
-        "facing the viewer with a clear, happy, natural smile and bright "
-        f"eyes.{friend_txt} The picture shows the main idea of the song "
-        f"clearly and simply, as one single easy-to-read motif: {thumbnail_motif(song)} "
-        "Composition: all characters stand in the right 60 percent of the "
-        "picture, their faces are large and fully visible, nothing covers "
-        "their faces. The left 40 percent of the picture, especially the "
-        "upper-left area, is empty: only a calm, simple, softly out-of-focus "
-        "part of the same background (wall, sky or tiles) with no "
-        "characters, no faces and no important objects. The bottom-right "
-        "corner is also calm and simple. Show exactly one bear cub (the one "
-        "with headphones), no second cub and no copies of him. Every head "
-        "is completely inside the picture with some space around it, no "
-        "head is cut off by the picture edge. "
-        "Gentle, friendly and calm expressions: no exaggerated, shocked or "
-        "screaming faces, no wide-open mouths, nothing sensational or scary. "
-        "Keep the bear cub's face, fur colour, proportions and headphones "
-        f"exactly the same ({GEMINI_MASCOT}). Style: {GEMINI_STYLE}, bright "
-        "colours and good contrast. Wide 16:9 landscape composition, the "
+        f"song called \"{song['title']}\". "
+        f"Big close-up of {who}: his head and shoulders fill about two "
+        "thirds of the picture height, he faces the viewer with a big, warm, "
+        "happy smile and bright sparkling eyes."
+        f"{friend_txt} He holds or points at exactly ONE object, shown large "
+        f"and very clear: {thumbnail_object(song)}. No other objects and no "
+        "other characters. "
+        "Composition: the bear and the object stand in the right 60 percent "
+        "of the picture; his whole face is large and fully visible and "
+        "nothing covers it. The left 40 percent, especially the upper-left "
+        "area, is a calm, plain, softly out-of-focus background in one "
+        "bright colour (sky, wall or meadow) with nothing in it. The "
+        "bottom-right corner is also calm and plain. Show exactly one bear "
+        "cub (the one with headphones), no copies of him. His head is "
+        "completely inside the picture with some space around it. "
+        "Friendly and natural expression: no shocked or screaming face, no "
+        "wide-open mouth, nothing scary. Keep the bear cub's face, fur "
+        f"colour, proportions and headphones exactly the same ({GEMINI_MASCOT}). "
+        f"Style: {GEMINI_STYLE}, bright colours and strong contrast so it "
+        "reads well as a small picture. Wide 16:9 landscape composition, the "
         "illustration fills the whole frame edge to edge: no border, no "
         "frame. Child-friendly and safe for toddlers. Absolutely no text "
         "anywhere in the picture: no title, no words, no letters, no "
@@ -413,7 +456,7 @@ def generate_thumbnail_image(song: dict, settings: dict, out_path: Path
     refs = [d / "humbi_full.png"]
     if not refs[0].exists():
         raise RuntimeError(f"Gemini-Vorlage fehlt: {refs[0]}")
-    friend = thumbnail_friend(song)
+    friend = thumbnail_friend(song, settings)
     if friend and (d / f"{friend}_full.png").exists():
         refs.append(d / f"{friend}_full.png")
     else:
@@ -466,8 +509,8 @@ def song_thumbnail(song: dict, images: dict[int, list[Path]], settings: dict,
     elif not demo:
         chars = gemini_image.detect_characters(
             base, settings["images"].get("vision_model"))
-    render_thumbnail(base, song["title"], settings, out, chars=chars or [],
-                     detect=False)
+    render_thumbnail(base, thumb_text(song, settings), settings, out,
+                     chars=chars or [], detect=False)
     return {"thumbnail": out, "base": base, "chars": chars or []}
 
 

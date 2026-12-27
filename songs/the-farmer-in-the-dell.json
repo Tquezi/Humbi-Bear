@@ -1,0 +1,117 @@
+{
+  "id": "the-farmer-in-the-dell",
+  "title": "The Farmer in the Dell",
+  "classic": true,
+  "classic_order": 14,
+  "image_style": "gemini",
+  "source": "traditional: singing game, printed 1883 (William Wells Newell, Games and Songs of American Children) (public domain)",
+  "melody": "the well-known traditional melody of The Farmer in the Dell",
+  "language": "en",
+  "learning_goal": "A circle game: taking turns, choosing a friend and counting who comes next, one after another",
+  "tags": [
+    "the farmer in the dell",
+    "farmer in the dell song",
+    "farmer in the dell nursery rhyme",
+    "circle game song for kids",
+    "classic nursery rhymes",
+    "nursery rhymes for kids"
+  ],
+  "description_hook": "Sing \"The Farmer in the Dell\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi and his friends play the circle game: Papa Bear is the farmer, and one by one everybody joins in, until the cheese stands alone.",
+  "thumbnail_text": "The Farmer",
+  "thumbnail_object": "a little red wooden toy barn",
+  "music_style": [
+    "cheerful, bouncy classic nursery rhyme and circle game in a light 6/8 feel",
+    "moderate tempo",
+    "banjo, ukulele, glockenspiel and light hand claps"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 21,
+      "lines": [
+        "The farmer in the dell,",
+        "The farmer in the dell,",
+        "Hi-ho, the derry-o,",
+        "The farmer in the dell.",
+        "The farmer takes a wife,",
+        "The farmer takes a wife,",
+        "Hi-ho, the derry-o,",
+        "The farmer takes a wife."
+      ],
+      "scene": "on a sunny green meadow in a little valley next to a red wooden barn, the friends play a circle game holding paws, Papa Bear in a straw hat and his sky-blue sweater stands in the middle of the circle, then Mama Bear in her peach apron joins him, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 21,
+      "lines": [
+        "The wife takes a child,",
+        "The wife takes a child,",
+        "Hi-ho, the derry-o,",
+        "The wife takes a child.",
+        "The child takes a nurse,",
+        "The child takes a nurse,",
+        "Hi-ho, the derry-o,",
+        "The child takes a nurse."
+      ],
+      "scene": "on a sunny green meadow in a little valley next to a red wooden barn, the friends play a circle game holding paws, the bear joins Papa Bear and Mama Bear in the middle, then Doctor Badger with his lantern joins them, the friends in the circle cheer, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 21,
+      "lines": [
+        "The nurse takes a dog,",
+        "The nurse takes a dog,",
+        "Hi-ho, the derry-o,",
+        "The nurse takes a dog.",
+        "The dog takes a cat,",
+        "The dog takes a cat,",
+        "Hi-ho, the derry-o,",
+        "The dog takes a cat."
+      ],
+      "scene": "on a sunny green meadow in a little valley next to a red wooden barn, the friends play a circle game holding paws, Benny the beaver wearing soft floppy dog ears joins the middle, then Pip the little grey bunny wearing little cat ears joins too, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 21,
+      "lines": [
+        "The cat takes a rat,",
+        "The cat takes a rat,",
+        "Hi-ho, the derry-o,",
+        "The cat takes a rat.",
+        "The rat takes the cheese,",
+        "The rat takes the cheese,",
+        "Hi-ho, the derry-o,",
+        "The rat takes the cheese."
+      ],
+      "scene": "on a sunny green meadow in a little valley next to a red wooden barn, the friends play a circle game holding paws, Milo the little mouse with his red backpack joins the middle and proudly holds up a big round toy cheese, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 21,
+      "lines": [
+        "The cheese stands alone,",
+        "The cheese stands alone,",
+        "Hi-ho, the derry-o,",
+        "The cheese stands alone.",
+        "The farmer in the dell,",
+        "The farmer in the dell,",
+        "Hi-ho, the derry-o,",
+        "The farmer in the dell."
+      ],
+      "scene": "on a sunny green meadow in a little valley next to a red wooden barn, the friends play a circle game holding paws, the big round toy cheese stands alone on a little tree stump in the middle and everybody claps and laughs around it, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "short cheerful banjo ending"
+      ]
+    }
+  ],
+  "created": "2026-12-28",
+  "written_by": "studio"
+}

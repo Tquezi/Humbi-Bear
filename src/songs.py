@@ -253,11 +253,16 @@ def interleave_lullabies(queue: list[dict], every: int,
 def songs_since_lullaby(catalog: list[dict], state: dict) -> int:
     """Anzahl veroeffentlichter Lieder seit dem letzten Schlaflied."""
     calm = {s["id"] for s in catalog if is_lullaby(s)}
+    # Klassiker zaehlen nicht mit: sie haben ihren eigenen Platz
+    # (interleave_classics), sonst kaeme in jeden anderen Platz ein
+    # Schlaflied und die vorproduzierten Lieder kaemen nie dran.
+    classic = {s["id"] for s in catalog if is_classic(s)}
     n = 0
     for e in reversed(state.get("published", [])):
         if e["id"] in calm:
             return n
-        n += 1
+        if e["id"] not in classic:
+            n += 1
     return 10**6
 
 
@@ -296,13 +301,99 @@ def pending_songs(catalog: list[dict], state: dict,
     # zu landen. Vor schedule.lullaby_from erst nach den vorproduzierten
     # Liedern, ab lullaby_from auch zwischen ihnen (die vorproduzierten
     # bleiben vor allen anderen normalen Liedern).
+    # Bekannte Klassiker (gemeinfreie Kinderlieder, "classic": true) laufen
+    # getrennt: jedes classic_every-te Lied ist ein Klassiker (siehe unten).
+    classics = [s for s in queue if is_classic(s)]
+    queue = [s for s in queue if not is_classic(s)]
     every = int(schedule.get("lullaby_every", 2))
     since = songs_since_lullaby(catalog, state)
     if today >= str(schedule.get("lullaby_from") or "9999"):
-        return interleave_lullabies(queue, every, since)
-    head = [s for s in queue if s["id"] in prepared]
-    tail = [s for s in queue if s["id"] not in prepared]
-    return head + interleave_lullabies(tail, every, since)
+        queue = interleave_lullabies(queue, every, since)
+    else:
+        head = [s for s in queue if s["id"] in prepared]
+        tail = [s for s in queue if s["id"] not in prepared]
+        queue = head + interleave_lullabies(tail, every, since)
+    return interleave_classics(queue, classics, schedule, catalog, state,
+                               today)
+
+
+# --------------------------------------------------------------------------
+# Klassiker (bekannte gemeinfreie Kinderlieder)
+# --------------------------------------------------------------------------
+
+def is_classic(song: dict) -> bool:
+    """Bekanntes, gemeinfreies Kinderlied ("classic": true im Lied)."""
+    return bool(song.get("classic"))
+
+
+def songs_since_classic(catalog: list[dict], state: dict) -> int:
+    """Anzahl veroeffentlichter Lieder seit dem letzten Klassiker."""
+    ids = {s["id"] for s in catalog if is_classic(s)}
+    n = 0
+    for e in reversed(state.get("published", [])):
+        if e["id"] in ids:
+            return n
+        n += 1
+    return 10**6
+
+
+def _classic_key(song: dict) -> tuple:
+    # Lieder mit Termin (publish_by, z. B. Weihnachtslieder) zuerst, dann
+    # die feste Reihenfolge classic_order, dann die ID.
+    return (str(song.get("publish_by") or "9999-12-31"),
+            int(song.get("classic_order", 999)), song["id"])
+
+
+def interleave_classics(queue: list[dict], classics: list[dict],
+                        schedule: dict, catalog: list[dict], state: dict,
+                        today: str) -> list[dict]:
+    """Klassiker zwischen die anderen Lieder streuen (settings.json ->
+    schedule.classic_every): nach jedem Klassiker kommen classic_every-1
+    andere Lieder (3 = jedes 3. Lied, bei 1 Lied pro Tag 2-3 pro Woche).
+    Vor schedule.classic_from gar keine Klassiker; classic_every <= 0 =
+    Klassiker erst, wenn sonst nichts mehr da ist. Ein Klassiker mit
+    publish_by (JJJJ-MM-TT) kommt spaetestens classic_deadline_days Tage
+    vorher sofort dran, damit z. B. Weihnachtslieder vor Weihnachten
+    erscheinen."""
+    if not classics:
+        return queue
+    classics = sorted(classics, key=_classic_key)
+    every = int(schedule.get("classic_every", 3))
+    if today < str(schedule.get("classic_from") or "0000") or every <= 0:
+        return queue + classics
+    from datetime import date, timedelta
+    lead = int(schedule.get("classic_deadline_days", 3))
+    soon = (date.fromisoformat(today) + timedelta(days=lead)).isoformat()
+    urgent = [s for s in classics if str(s.get("publish_by") or "9999") <= soon]
+    classics = [s for s in classics if s not in urgent]
+    out: list[dict] = list(urgent)
+    rest = list(queue)
+    pattern = str(schedule.get("classic_pattern") or "").upper()
+    if pattern and set(pattern) <= {"C", "O"} and "C" in pattern:
+        # Fester Wechsel, z. B. "CCO" = Klassiker, Klassiker, anderes Lied.
+        # Die Stelle im Muster ergibt sich aus der Zahl der seit
+        # classic_from veroeffentlichten Lieder (die Warteschlange wird
+        # jeden Lauf neu berechnet).
+        since = str(schedule.get("classic_from") or "0000")
+        n = sum(1 for e in state.get("published", [])
+                if str(e.get("date", ""))[:10] >= since) + len(out)
+        while classics or rest:
+            want = pattern[n % len(pattern)] == "C"
+            if classics and (want or not rest):
+                out.append(classics.pop(0))
+            else:
+                out.append(rest.pop(0))
+            n += 1
+        return out
+    gap = 0 if urgent else songs_since_classic(catalog, state)
+    while classics or rest:
+        if classics and (gap >= every - 1 or not rest):
+            out.append(classics.pop(0))
+            gap = 0
+        else:
+            out.append(rest.pop(0))
+            gap += 1
+    return out
 
 
 def mark_short(state: dict, song: dict, short_id: str | None) -> None:

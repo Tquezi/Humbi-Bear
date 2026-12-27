@@ -1,0 +1,119 @@
+{
+  "id": "twinkle-twinkle-little-star",
+  "title": "Twinkle Twinkle Little Star",
+  "classic": true,
+  "classic_order": 1,
+  "image_style": "gemini",
+  "source": "traditional: words Jane Taylor, 'The Star', 1806; melody French folk tune 'Ah! vous dirai-je, maman', 1761 (public domain)",
+  "melody": "the well-known traditional melody of Twinkle Twinkle Little Star (the French folk tune 'Ah! vous dirai-je, maman')",
+  "language": "en",
+  "learning_goal": "Wondering about the stars in the night sky: looking up, noticing light and dark, day and night",
+  "tags": [
+    "twinkle twinkle little star",
+    "twinkle twinkle little star nursery rhyme",
+    "twinkle twinkle little star song for kids",
+    "nursery rhymes for kids",
+    "star song for toddlers",
+    "classic nursery rhymes"
+  ],
+  "description_hook": "Sing \"Twinkle Twinkle Little Star\", the traditional nursery rhyme, with Humbi Bear and his friends! Humbi looks up at the night sky with Papa Bear and Grandpa Owl and wonders about the little star.",
+  "thumbnail_text": "Little Star",
+  "thumbnail_object": "a big glowing golden star with a gentle smiling face",
+  "music_style": [
+    "gentle, warm and calm, moderate-slow tempo, about 90 beats per minute",
+    "soft piano, glockenspiel and light ukulele"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "duration_sec": 3
+    },
+    {
+      "name": "Verse 1",
+      "duration_sec": 21,
+      "lines": [
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!",
+        "Up above the world so high,",
+        "Like a diamond in the sky.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!"
+      ],
+      "scene": "on the green meadow in front of the bear family hut in the evening, calm evening light, soft deep blue sky with a big bright friendly golden star and tiny sparkling stars, warm amber glow, the bear sits in the soft grass and looks up at the bright golden star with big wondering eyes, one paw pointing up, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 2",
+      "duration_sec": 21,
+      "lines": [
+        "When the blazing sun is gone,",
+        "When he nothing shines upon,",
+        "Then you show your little light,",
+        "Twinkle, twinkle, all the night.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!"
+      ],
+      "scene": "on the green meadow at sunset turning into evening, the sun sinks behind the round hills and the first golden star appears, the bear and Papa Bear in his cozy sky-blue knitted sweater sit together on a little wooden bench and watch, warm orange and soft blue sky, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 3",
+      "duration_sec": 21,
+      "lines": [
+        "Then the traveller in the dark",
+        "Thanks you for your tiny spark;",
+        "He could not see which way to go,",
+        "If you did not twinkle so.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!"
+      ],
+      "scene": "at the edge of the friendly forest in the evening, calm evening light, soft deep blue sky with a big bright friendly golden star and tiny sparkling stars, warm amber glow, the bear walks along a little path holding a small warm lantern, the golden star shines above the path and shows the way, Grandpa Owl with his round golden glasses sits on a branch and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 4",
+      "duration_sec": 21,
+      "lines": [
+        "In the dark blue sky you keep,",
+        "And often through my curtains peep,",
+        "For you never shut your eye",
+        "Till the sun is in the sky.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!"
+      ],
+      "scene": "in the bear's cozy bedroom at night, the bear peeks out through soft curtains at a round window, the bright golden star twinkles outside in the deep blue sky, a small warm night light, low contrast, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 5",
+      "duration_sec": 21,
+      "lines": [
+        "As your bright and tiny spark",
+        "Lights the traveller in the dark,",
+        "Though I know not what you are,",
+        "Twinkle, twinkle, little star.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!"
+      ],
+      "scene": "at the edge of the friendly forest in the evening, calm evening light, soft deep blue sky with a big bright friendly golden star and tiny sparkling stars, warm amber glow, the bear sits on a little wooden bridge with his small warm lantern, the golden star shines above the path and shines softly on the water, Grandpa Owl with his round golden glasses sits on a branch and smiles, only the bear wears headphones."
+    },
+    {
+      "name": "Verse 6",
+      "duration_sec": 21,
+      "lines": [
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!",
+        "Up above the world so high,",
+        "Like a diamond in the sky.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!"
+      ],
+      "scene": "on the green meadow in the evening, calm evening light, soft deep blue sky with a big bright friendly golden star and tiny sparkling stars, warm amber glow, the bear, Finn the fox in his mint-green scarf and Pip the little grey bunny lie on a soft blanket in the grass and point up at the twinkling stars together, only the bear wears headphones."
+    },
+    {
+      "name": "Outro",
+      "duration_sec": 6,
+      "styles": [
+        "gentle soft piano and glockenspiel ending"
+      ]
+    }
+  ],
+  "created": "2026-12-09",
+  "written_by": "studio"
+}
