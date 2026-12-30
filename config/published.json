@@ -1817,19 +1817,29 @@
         "url": "https://www.tiktok.com/@humbibear/video/7724347067610434855",
         "status": "published"
       }
+    },
+    {
+      "id": "wait-for-the-morning-light",
+      "title": "Wait for the Morning Light",
+      "video_id": "rx2kYW6lFkM",
+      "date": "2026-12-30T13:33:02+00:00",
+      "tiktok": {
+        "post_id": "6b350810bff0594948d08b8c",
+        "url": "https://www.tiktok.com/@humbibear/video/7725089667481160999",
+        "status": "published"
+      }
     }
   ],
-  "failed": [],
+  "failed": [
+    {
+      "id": "old-macdonald-had-a-farm",
+      "title": "Old MacDonald Had a Farm",
+      "reason": "ElevenLabs hat das Lied abgelehnt (400): {\"detail\":{\"type\":\"invalid_request\",\"code\":\"bad_request\",\"message\":\"Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.\",\"status\":\"bad_composition_plan\",\"request_id\":\"03faf4321dbe6940a358235",
+      "date": "2026-12-30T13:29:18+00:00"
+    }
+  ],
   "pending_uploads": [],
   "attempts": [
-    {
-      "id": "five-red-apples",
-      "date": "2026-10-05T06:06:34+00:00"
-    },
-    {
-      "id": "wash-your-hands",
-      "date": "2026-10-05T12:07:53+00:00"
-    },
     {
       "id": "good-morning-sunshine",
       "date": "2026-10-05T18:05:46+00:00"
@@ -2621,6 +2631,14 @@
     {
       "id": "twinkle-twinkle-little-star",
       "date": "2026-12-28T13:27:41+00:00"
+    },
+    {
+      "id": "old-macdonald-had-a-farm",
+      "date": "2026-12-30T13:27:48+00:00"
+    },
+    {
+      "id": "wait-for-the-morning-light",
+      "date": "2026-12-30T13:29:18+00:00"
     }
   ],
   "compilations": [
