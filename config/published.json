@@ -1828,6 +1828,17 @@
         "url": "https://www.tiktok.com/@humbibear/video/7725089667481160999",
         "status": "published"
       }
+    },
+    {
+      "id": "pitter-patter-sleepy-rain",
+      "title": "Pitter Patter, Sleepy Rain",
+      "video_id": "hEfYR7RCfz4",
+      "date": "2027-01-01T13:11:03+00:00",
+      "tiktok": {
+        "post_id": "6b37a5e95c8f424882ab0ab9",
+        "url": "https://www.tiktok.com/@humbibear/video/7725826164656311591",
+        "status": "published"
+      }
     }
   ],
   "failed": [
@@ -1840,10 +1851,6 @@
   ],
   "pending_uploads": [],
   "attempts": [
-    {
-      "id": "good-morning-sunshine",
-      "date": "2026-10-05T18:05:46+00:00"
-    },
     {
       "id": "good-morning-sunshine",
       "date": "2026-10-05T21:38:45+00:00"
@@ -2639,6 +2646,10 @@
     {
       "id": "wait-for-the-morning-light",
       "date": "2026-12-30T13:29:18+00:00"
+    },
+    {
+      "id": "pitter-patter-sleepy-rain",
+      "date": "2027-01-01T13:06:51+00:00"
     }
   ],
   "compilations": [
